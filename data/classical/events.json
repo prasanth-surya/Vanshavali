@@ -1,0 +1,336 @@
+[
+  {
+    "id": "event:demetrius-200",
+    "type": "event",
+    "kind": "other",
+    "name": "The Greeks come back to India",
+    "date": {
+      "value": "-0200",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Demetrius of Bactria crossed the Hindu Kush and took the Punjab and Taxila, 125 years after Alexander. Greek kings ruled parts of north-west India for two centuries and struck coins in Greek and Indian scripts.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom"
+      }
+    ],
+    "place": "place:taxila"
+  },
+  {
+    "id": "event:heliodorus-113",
+    "type": "event",
+    "kind": "artefact",
+    "name": "The Heliodorus pillar",
+    "date": {
+      "value": "-0113",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Heliodorus, a Greek ambassador, put up a stone pillar at Vidisha in honour of the god Vasudeva. A Greek who worshipped an Indian god: it still stands.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heliodorus_pillar"
+      }
+    ],
+    "place": "place:vidisha"
+  },
+  {
+    "id": "event:milinda-150",
+    "type": "event",
+    "kind": "other",
+    "name": "King Milinda questions the monk",
+    "date": {
+      "value": "-0150",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "King Menander asked the monk Nagasena hard questions about the self and rebirth. Their talk became the Buddhist book Milinda Panha, 'the questions of Milinda'.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milinda_Panha"
+      }
+    ],
+    "place": "place:sagala"
+  },
+  {
+    "id": "event:hathigumpha-150",
+    "type": "event",
+    "kind": "artefact",
+    "name": "The Hathigumpha inscription",
+    "date": {
+      "value": "-0150",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Kharavela of Kalinga had seventeen lines carved over a cave at Udayagiri listing each year of his reign: canals dug, music festivals, armies sent against the Satavahanas and the Greeks.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hathigumpha_inscription"
+      }
+    ],
+    "place": "place:udayagiri-odisha"
+  },
+  {
+    "id": "event:maues-taxila-80",
+    "type": "event",
+    "kind": "battle",
+    "name": "The Shakas take Taxila",
+    "date": {
+      "value": "-0080",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Maues led the Shakas, horsemen from Central Asia, into Gandhara and took Taxila from the Greek kings.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maues"
+      }
+    ],
+    "place": "place:taxila",
+    "outcome": "Shaka win. Greek rule in India began to end.",
+    "winners": [
+      "polity:western-satraps"
+    ],
+    "against": "The Greek kings of Taxila"
+  },
+  {
+    "id": "event:naneghat-70",
+    "type": "event",
+    "kind": "artefact",
+    "name": "The Naneghat inscription",
+    "date": {
+      "value": "-0070",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Queen Naganika had her family's record carved in a cave on the Naneghat pass, with life-size portraits of the Satavahana kings, now worn away, and some of the earliest written numbers in India.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Naneghat"
+      }
+    ],
+    "place": "place:naneghat"
+  },
+  {
+    "id": "event:sanchi-gateways-50",
+    "type": "event",
+    "kind": "building",
+    "name": "The gateways of Sanchi",
+    "date": {
+      "value": "-0050",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Carvers in the Satavahana king Satakarni's time added four great stone gateways to the Sanchi stupa, covered with scenes from the Buddha's life.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sanchi"
+      }
+    ],
+    "place": "place:sanchi"
+  },
+  {
+    "id": "event:pandya-augustus-13",
+    "type": "event",
+    "kind": "other",
+    "name": "A Pandya embassy reaches Rome",
+    "date": {
+      "value": "0013",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Pandya king sent envoys with gifts to the Roman emperor Augustus. Roman gold poured into the south for pepper, pearls and fine cloth.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Early_Pandyan_kingdom"
+      }
+    ],
+    "place": "place:madurai"
+  },
+  {
+    "id": "event:periplus-75",
+    "type": "event",
+    "kind": "other",
+    "name": "A Greek sailor's guide to India",
+    "date": {
+      "value": "0075",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "An Egyptian Greek wrote the Periplus, a guide to the ports of India: Barygaza, Muziris, Puhar. Ships rode the monsoon winds straight across the Arabian Sea.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Periplus_of_the_Erythraean_Sea"
+      }
+    ],
+    "place": "place:muziris"
+  },
+  {
+    "id": "event:venni-100",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Venni",
+    "date": {
+      "value": "0100",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Karikala, the young Chola, beat the Chera and Pandya kings together at Venni near Thanjavur. The Chera king, wounded in the back, starved himself to death in shame, say the poets.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karikala"
+      }
+    ],
+    "place": "place:thanjavur",
+    "outcome": "Chola win.",
+    "winners": [
+      "polity:early-chola"
+    ],
+    "against": "The Chera and Pandya kings"
+  },
+  {
+    "id": "event:karla-120",
+    "type": "event",
+    "kind": "building",
+    "name": "The Karla caves",
+    "date": {
+      "value": "0120",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Traders and the Shaka governor Ushavadata paid for the great prayer hall cut into the rock at Karla, the largest in India, with a roof like an upturned boat.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karla_Caves"
+      }
+    ],
+    "place": "place:karla"
+  },
+  {
+    "id": "event:gautamiputra-nahapana-124",
+    "type": "event",
+    "kind": "battle",
+    "name": "Gautamiputra destroys Nahapana",
+    "date": {
+      "value": "0124",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Gautamiputra Satakarni beat the Shaka ruler Nahapana and took back the Deccan. He had Nahapana's silver coins struck again with his own name, and his mother called him the one who wiped out the Shakas.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gautamiputra_Satakarni"
+      }
+    ],
+    "place": "place:nashik",
+    "outcome": "Satavahana win.",
+    "winners": [
+      "polity:satavahana"
+    ]
+  },
+  {
+    "id": "event:junagadh-150",
+    "type": "event",
+    "kind": "artefact",
+    "name": "Rudradaman's rock at Junagadh",
+    "date": {
+      "value": "0150",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Rudradaman had his deeds carved on the same rock Ashoka had used three centuries before: how he rebuilt the Sudarshana lake after a storm with his own money, and how he beat the Satavahanas. It is the first long inscription in proper Sanskrit.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Junagadh_rock_inscription_of_Rudradaman"
+      }
+    ],
+    "place": "place:junagadh"
+  },
+  {
+    "id": "event:silappatikaram-180",
+    "type": "event",
+    "kind": "other",
+    "name": "Kannaki and the Chera king",
+    "date": {
+      "value": "0180",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The epic Silappatikaram tells how Kannaki burned Madurai to avenge her husband, wrongly put to death by the Pandya king. The Chera king Senguttuvan built her a temple with a stone he fetched from the Himalaya.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Silappatikaram"
+      }
+    ],
+    "place": "place:karur"
+  },
+  {
+    "id": "event:amaravati-200",
+    "type": "event",
+    "kind": "building",
+    "name": "The Amaravati stupa",
+    "date": {
+      "value": "0200",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "On the Krishna river the Satavahanas' great stupa was covered with white marble carvings of the Buddha's life, now in museums in Chennai and London.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amaravati_Stupa"
+      }
+    ],
+    "place": "place:amaravati"
+  },
+  {
+    "id": "event:arikamedu-roman",
+    "type": "event",
+    "kind": "other",
+    "name": "Roman traders at Arikamedu",
+    "date": {
+      "value": "0050",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "At Arikamedu near Pondicherry archaeologists found Roman wine jars, red Arretine plates and glass beads: a trading post where Roman ships bought cloth and pearls.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arikamedu"
+      }
+    ],
+    "place": "place:arikamedu"
+  }
+]

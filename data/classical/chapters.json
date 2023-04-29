@@ -1,0 +1,77 @@
+[
+  {
+    "id": "chapter:classical",
+    "type": "chapter",
+    "title": "Greeks, Shakas, Satavahanas and the Sangam south",
+    "order": 3.5,
+    "from": {
+      "value": "-0200",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0250",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "When the Mauryas fell, Greek kings rode in from Bactria and Shaka horsemen after them. In the Deccan the Satavahanas held out and struck their names over the invaders' coins. Far south, Chola, Chera and Pandya kings fought each other while Tamil poets sang and Roman ships came for pepper.",
+    "shape": "tree",
+    "roots": [
+      "person:simuka"
+    ],
+    "lists": [
+      {
+        "title": "Greek kings in India",
+        "members": [
+          "person:demetrius-i",
+          "person:menander-i"
+        ]
+      },
+      {
+        "title": "The Shakas",
+        "members": [
+          "person:maues",
+          "person:nahapana",
+          "person:rudradaman-i"
+        ],
+        "note": "Horsemen from Central Asia who ruled the north-west and Gujarat for four centuries."
+      },
+      {
+        "title": "Kharavela of Kalinga",
+        "members": [
+          "person:kharavela"
+        ]
+      },
+      {
+        "title": "The Sangam kings of the south",
+        "members": [
+          "person:karikala",
+          "person:senguttuvan",
+          "person:nedunjeliyan-ii"
+        ],
+        "note": "Known from Tamil poems, not inscriptions; their dates are rough."
+      },
+      {
+        "title": "The queen mother",
+        "members": [
+          "person:gautami-balashri"
+        ],
+        "word": "Queen"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sangam_period"
+      }
+    ]
+  }
+]

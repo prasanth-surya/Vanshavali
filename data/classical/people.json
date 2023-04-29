@@ -1,0 +1,248 @@
+[
+  {
+    "id": "person:simuka",
+    "type": "person",
+    "name": "Simuka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "The first Satavahana king, who rose in the Deccan as the Mauryas fell. A carved stone at Kanaganahalli shows him and names him.",
+    "epithet": "First Satavahana king"
+  },
+  {
+    "id": "person:kanha-satavahana",
+    "type": "person",
+    "name": "Kanha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Simuka's brother and the next king, who cut a cave for monks at Nashik."
+  },
+  {
+    "id": "person:satakarni-i",
+    "type": "person",
+    "name": "Satakarni I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Took western Malwa and performed the horse sacrifice. His widow Naganika's long inscription at Naneghat is the first Satavahana record with a king's name."
+  },
+  {
+    "id": "person:naganika",
+    "type": "person",
+    "name": "Naganika",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Naganika"
+      }
+    ],
+    "gender": "f",
+    "hook": "Satakarni I's queen, who ruled for her young sons and had the Naneghat inscription carved listing her husband's sacrifices and gifts.",
+    "epithet": "Queen who left the Naneghat inscription"
+  },
+  {
+    "id": "person:gautamiputra-satakarni",
+    "type": "person",
+    "name": "Gautamiputra Satakarni",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gautamiputra_Satakarni"
+      }
+    ],
+    "gender": "m",
+    "hook": "The greatest Satavahana, who crushed the Shaka ruler Nahapana and struck his own name over Nahapana's coins. His mother Gautami Balashri's inscription at Nashik praises him as 'the one Brahmin'.",
+    "epithet": "Crushed the Shakas"
+  },
+  {
+    "id": "person:gautami-balashri",
+    "type": "person",
+    "name": "Gautami Balashri",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gautamiputra_Satakarni"
+      }
+    ],
+    "gender": "f",
+    "hook": "Gautamiputra's mother, who had his deeds carved in a Nashik cave in the 19th year of her grandson's reign."
+  },
+  {
+    "id": "person:vasishthiputra-pulumavi",
+    "type": "person",
+    "name": "Vasishthiputra Pulumavi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Gautamiputra's son, whose lead coins show two-masted ships: the Satavahanas traded across the sea. Ptolemy in Egypt knew his capital Paithan.",
+    "epithet": "The king of the ship coins"
+  },
+  {
+    "id": "person:vashishtiputra-satakarni",
+    "type": "person",
+    "name": "Vashishtiputra Satakarni",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Pulumavi's brother, who married the daughter of his enemy Rudradaman and was twice beaten by him, and twice spared for the family tie."
+  },
+  {
+    "id": "person:yajna-sri-satakarni",
+    "type": "person",
+    "name": "Yajna Sri Satakarni",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "The last strong Satavahana, who won back land from the Shakas. After him the kingdom broke into pieces."
+  },
+  {
+    "id": "person:demetrius-i",
+    "type": "person",
+    "name": "Demetrius I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom"
+      }
+    ],
+    "gender": "m",
+    "hook": "The Greek king of Bactria who marched into India around 200 BCE as the Mauryas fell. His coins show him wearing an elephant's head.",
+    "epithet": "Wore an elephant's head"
+  },
+  {
+    "id": "person:menander-i",
+    "type": "person",
+    "name": "Menander I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Menander_I"
+      }
+    ],
+    "gender": "m",
+    "hook": "The greatest Greek king in India, ruling from Sagala in the Punjab. He talked with the Buddhist monk Nagasena, in the book Milinda Panha, and became a Buddhist. Cities fought over his ashes.",
+    "epithet": "Milinda of the Milinda Panha"
+  },
+  {
+    "id": "person:maues",
+    "type": "person",
+    "name": "Maues",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maues"
+      }
+    ],
+    "gender": "m",
+    "hook": "The first Shaka, or Scythian, king in India, who took Taxila from the Greeks.",
+    "epithet": "First Shaka king"
+  },
+  {
+    "id": "person:nahapana",
+    "type": "person",
+    "name": "Nahapana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nahapana"
+      }
+    ],
+    "gender": "m",
+    "hook": "The Shaka ruler of Gujarat and the Deccan coast whom Gautamiputra destroyed; thousands of his coins were found restruck with Gautamiputra's name."
+  },
+  {
+    "id": "person:rudradaman-i",
+    "type": "person",
+    "name": "Rudradaman I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rudradaman_I"
+      }
+    ],
+    "gender": "m",
+    "hook": "The Shaka ruler of Ujjain who rebuilt the great lake at Junagadh and had the first long inscription in good Sanskrit carved on a rock there. He beat the Satavahanas twice.",
+    "epithet": "The Junagadh rock"
+  },
+  {
+    "id": "person:kharavela",
+    "type": "person",
+    "name": "Kharavela",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kharavela"
+      }
+    ],
+    "gender": "m",
+    "hook": "The Jain king of Kalinga whose deeds are carved in the Hathigumpha cave: he rebuilt his flooded capital, beat the Satavahanas and a Greek king, and brought back a Jain image the Nandas had taken.",
+    "epithet": "The Hathigumpha inscription"
+  },
+  {
+    "id": "person:karikala",
+    "type": "person",
+    "name": "Karikala Chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karikala"
+      }
+    ],
+    "gender": "m",
+    "hook": "The most famous Sangam king, burned as a child and king by right. Poets praise his victory at Venni over the Cheras and Pandyas, and later legend says he built the Grand Anicut dam on the Kaveri.",
+    "epithet": "Won at Venni"
+  },
+  {
+    "id": "person:senguttuvan",
+    "type": "person",
+    "name": "Senguttuvan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Senguttuvan"
+      }
+    ],
+    "gender": "m",
+    "hook": "The Chera king who marched north to fetch a stone from the Himalaya for a temple to Kannaki, the heroine of the epic Silappatikaram, which his brother Ilango wrote.",
+    "epithet": "The Chera of the Silappatikaram"
+  },
+  {
+    "id": "person:nedunjeliyan-ii",
+    "type": "person",
+    "name": "Nedunjeliyan II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nedunjeliyan_II"
+      }
+    ],
+    "gender": "m",
+    "hook": "The young Pandya who beat the Cheras, the Cholas and five chiefs together at Talaiyalanganam, and is sung of in the Purananuru.",
+    "epithet": "Won at Talaiyalanganam"
+  }
+]

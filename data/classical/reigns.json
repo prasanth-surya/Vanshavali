@@ -1,0 +1,391 @@
+[
+  {
+    "id": "reign:simuka-100bce",
+    "type": "reign",
+    "person": "person:simuka",
+    "polity": "polity:satavahana",
+    "start": {
+      "value": "-0100",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0070",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ],
+    "began": "founding",
+    "ended": "death",
+    "notes": "Dates are a rough guess; some put him two centuries earlier."
+  },
+  {
+    "id": "reign:kanha-satavahana-70bce",
+    "type": "reign",
+    "person": "person:kanha-satavahana",
+    "polity": "polity:satavahana",
+    "start": {
+      "value": "-0070",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0060",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:satakarni-i-60bce",
+    "type": "reign",
+    "person": "person:satakarni-i",
+    "polity": "polity:satavahana",
+    "start": {
+      "value": "-0060",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0050",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:gautamiputra-satakarni-106",
+    "type": "reign",
+    "person": "person:gautamiputra-satakarni",
+    "polity": "polity:satavahana",
+    "start": {
+      "value": "0106",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0130",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gautamiputra_Satakarni"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Dates are disputed; 60–85 CE in another reckoning."
+  },
+  {
+    "id": "reign:vasishthiputra-pulumavi-130",
+    "type": "reign",
+    "person": "person:vasishthiputra-pulumavi",
+    "polity": "polity:satavahana",
+    "start": {
+      "value": "0130",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0158",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vashishtiputra-satakarni-158",
+    "type": "reign",
+    "person": "person:vashishtiputra-satakarni",
+    "polity": "polity:satavahana",
+    "start": {
+      "value": "0158",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0165",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:yajna-sri-satakarni-170",
+    "type": "reign",
+    "person": "person:yajna-sri-satakarni",
+    "polity": "polity:satavahana",
+    "start": {
+      "value": "0170",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0199",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:demetrius-i-200bce",
+    "type": "reign",
+    "person": "person:demetrius-i",
+    "polity": "polity:indo-greek",
+    "start": {
+      "value": "-0200",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0190",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:menander-i-165bce",
+    "type": "reign",
+    "person": "person:menander-i",
+    "polity": "polity:indo-greek",
+    "start": {
+      "value": "-0165",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0130",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Menander_I"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:maues-85bce",
+    "type": "reign",
+    "person": "person:maues",
+    "polity": "polity:western-satraps",
+    "start": {
+      "value": "-0085",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0060",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maues"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:nahapana-100",
+    "type": "reign",
+    "person": "person:nahapana",
+    "polity": "polity:western-satraps",
+    "start": {
+      "value": "0100",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0124",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nahapana"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Dates are disputed."
+  },
+  {
+    "id": "reign:rudradaman-i-130",
+    "type": "reign",
+    "person": "person:rudradaman-i",
+    "polity": "polity:western-satraps",
+    "start": {
+      "value": "0130",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0150",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rudradaman_I"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kharavela-193bce",
+    "type": "reign",
+    "person": "person:kharavela",
+    "polity": "polity:kalinga",
+    "start": {
+      "value": "-0193",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0170",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kharavela"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "His century is disputed."
+  },
+  {
+    "id": "reign:karikala-90",
+    "type": "reign",
+    "person": "person:karikala",
+    "polity": "polity:early-chola",
+    "start": {
+      "value": "0090",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0120",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karikala"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Sangam dates are rough guesses."
+  },
+  {
+    "id": "reign:senguttuvan-180",
+    "type": "reign",
+    "person": "person:senguttuvan",
+    "polity": "polity:chera",
+    "start": {
+      "value": "0180",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0210",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Senguttuvan"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:nedunjeliyan-ii-200",
+    "type": "reign",
+    "person": "person:nedunjeliyan-ii",
+    "polity": "polity:early-pandya",
+    "start": {
+      "value": "0200",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0230",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nedunjeliyan_II"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  }
+]

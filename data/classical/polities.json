@@ -1,0 +1,141 @@
+[
+  {
+    "id": "polity:satavahana",
+    "type": "polity",
+    "name": "Satavahana kingdom",
+    "from": {
+      "value": "-0100",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0224",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:paithan"
+      },
+      {
+        "place": "place:amaravati"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:indo-greek",
+    "type": "polity",
+    "name": "Indo-Greek kingdom",
+    "from": {
+      "value": "-0200",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0010",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:sagala"
+      },
+      {
+        "place": "place:taxila"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom"
+      }
+    ]
+  },
+  {
+    "id": "polity:early-chola",
+    "type": "polity",
+    "name": "Early Cholas (Sangam age)",
+    "from": {
+      "value": "-0300",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0300",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:puhar"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Early_Cholas"
+      }
+    ]
+  },
+  {
+    "id": "polity:chera",
+    "type": "polity",
+    "name": "Cheras (Sangam age)",
+    "from": {
+      "value": "-0300",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0300",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:karur"
+      },
+      {
+        "place": "place:muziris"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chera_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:early-pandya",
+    "type": "polity",
+    "name": "Early Pandyas (Sangam age)",
+    "from": {
+      "value": "-0300",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0300",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:madurai"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Early_Pandyan_kingdom"
+      }
+    ]
+  }
+]

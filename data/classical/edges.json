@@ -1,0 +1,441 @@
+[
+  {
+    "type": "related_to",
+    "from": "person:kanha-satavahana",
+    "to": "person:simuka",
+    "label": "brother of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:satakarni-i",
+    "to": "person:simuka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:satakarni-i",
+    "to": "person:naganika",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Naganika"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:gautamiputra-satakarni",
+    "to": "person:gautami-balashri",
+    "label": "son of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gautamiputra_Satakarni"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vasishthiputra-pulumavi",
+    "to": "person:gautamiputra-satakarni",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vashishtiputra-satakarni",
+    "to": "person:gautamiputra-satakarni",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:simuka",
+    "to": "dynasty:satavahana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kanha-satavahana",
+    "to": "dynasty:satavahana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:satakarni-i",
+    "to": "dynasty:satavahana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:gautamiputra-satakarni",
+    "to": "dynasty:satavahana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vasishthiputra-pulumavi",
+    "to": "dynasty:satavahana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vashishtiputra-satakarni",
+    "to": "dynasty:satavahana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:yajna-sri-satakarni",
+    "to": "dynasty:satavahana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:simuka",
+    "to": "person:kanha-satavahana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kanha-satavahana",
+    "to": "person:satakarni-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:satakarni-i",
+    "to": "person:gautamiputra-satakarni",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:gautamiputra-satakarni",
+    "to": "person:vasishthiputra-pulumavi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vasishthiputra-pulumavi",
+    "to": "person:vashishtiputra-satakarni",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vashishtiputra-satakarni",
+    "to": "person:yajna-sri-satakarni",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:demetrius-200",
+    "to": "place:taxila",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indo-Greek_Kingdom"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:heliodorus-113",
+    "to": "place:vidisha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heliodorus_pillar"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:milinda-150",
+    "to": "place:sagala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Milinda_Panha"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:hathigumpha-150",
+    "to": "place:udayagiri-odisha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hathigumpha_inscription"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:maues-taxila-80",
+    "to": "place:taxila",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maues"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:maues",
+    "to": "event:maues-taxila-80",
+    "side": "polity:western-satraps",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maues"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:naneghat-70",
+    "to": "place:naneghat",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Naneghat"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:sanchi-gateways-50",
+    "to": "place:sanchi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sanchi"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:pandya-augustus-13",
+    "to": "place:madurai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Early_Pandyan_kingdom"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:periplus-75",
+    "to": "place:muziris",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Periplus_of_the_Erythraean_Sea"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:venni-100",
+    "to": "place:thanjavur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karikala"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:karikala",
+    "to": "event:venni-100",
+    "side": "polity:early-chola",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karikala"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:karla-120",
+    "to": "place:karla",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karla_Caves"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:gautamiputra-nahapana-124",
+    "to": "place:nashik",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gautamiputra_Satakarni"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:gautamiputra-satakarni",
+    "to": "event:gautamiputra-nahapana-124",
+    "side": "polity:satavahana",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gautamiputra_Satakarni"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:nahapana",
+    "to": "event:gautamiputra-nahapana-124",
+    "side": "polity:western-satraps",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gautamiputra_Satakarni"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:junagadh-150",
+    "to": "place:junagadh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Junagadh_rock_inscription_of_Rudradaman"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:silappatikaram-180",
+    "to": "place:karur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Silappatikaram"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:amaravati-200",
+    "to": "place:amaravati",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amaravati_Stupa"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:arikamedu-roman",
+    "to": "place:arikamedu",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arikamedu"
+      }
+    ]
+  }
+]
