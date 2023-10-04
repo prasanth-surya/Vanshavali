@@ -1,0 +1,58 @@
+{
+  "wikidata": {
+    "title": "Wikidata",
+    "url": "https://www.wikidata.org",
+    "tier": 4
+  },
+  "wikipedia": {
+    "title": "Wikipedia",
+    "url": "https://en.wikipedia.org",
+    "tier": 4
+  },
+  "britannica": {
+    "title": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com",
+    "tier": 3
+  },
+  "banglapedia": {
+    "title": "Banglapedia",
+    "url": "https://en.banglapedia.org",
+    "tier": 3
+  },
+  "iranica": {
+    "title": "Encyclopaedia Iranica",
+    "url": "https://www.iranicaonline.org",
+    "tier": 3
+  },
+  "baburnama-beveridge": {
+    "title": "The Babur-nama in English",
+    "author": "Annette Beveridge (tr.)",
+    "year": 1922,
+    "url": "https://archive.org/details/baburnamainengli01babu",
+    "tier": 2
+  },
+  "akbarnama-beveridge": {
+    "title": "The Akbarnama of Abu-l-Fazl",
+    "author": "Henry Beveridge (tr.)",
+    "year": 1907,
+    "url": "https://archive.org/details/akbarnama01abulgoog",
+    "tier": 2
+  },
+  "tuzuk-rogers-beveridge": {
+    "title": "The Tuzuk-i-Jahangiri, or Memoirs of Jahangir",
+    "author": "Alexander Rogers (tr.), Henry Beveridge (ed.)",
+    "year": 1909,
+    "url": "https://archive.org/details/tuzukijahangirio01jahauoft",
+    "tier": 2
+  },
+  "unesco": {
+    "title": "UNESCO World Heritage Centre",
+    "url": "https://whc.unesco.org",
+    "tier": 3
+  },
+  "asi": {
+    "title": "Archaeological Survey of India",
+    "url": "https://asi.nic.in",
+    "tier": 3
+  }
+}

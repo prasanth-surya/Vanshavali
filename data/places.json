@@ -1,0 +1,3163 @@
+[
+  {
+    "id": "place:panipat",
+    "type": "place",
+    "name": "Panipat",
+    "lat": 29.39,
+    "lon": 76.97,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q230004"
+      }
+    ],
+    "wikidata": "Q230004"
+  },
+  {
+    "id": "place:khanwa",
+    "type": "place",
+    "name": "Khanwa",
+    "lat": 27.14,
+    "lon": 77.33,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanwa"
+      }
+    ]
+  },
+  {
+    "id": "place:chanderi",
+    "type": "place",
+    "name": "Chanderi",
+    "lat": 24.72,
+    "lon": 78.14,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1066693"
+      }
+    ],
+    "wikidata": "Q1066693"
+  },
+  {
+    "id": "place:ghaghra-chhapra",
+    "type": "place",
+    "name": "Banks of the Ghaghra near Chhapra",
+    "lat": 25.78,
+    "lon": 84.73,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banks_of_the_Ghaghra_near_Chhapra"
+      }
+    ],
+    "modernName": "Chhapra"
+  },
+  {
+    "id": "place:chausa",
+    "type": "place",
+    "name": "Chausa",
+    "lat": 25.52,
+    "lon": 83.89,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5088165"
+      }
+    ],
+    "wikidata": "Q5088165"
+  },
+  {
+    "id": "place:bilgram",
+    "type": "place",
+    "name": "Bilgram, near Kannauj",
+    "lat": 27.17,
+    "lon": 80.03,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2726934"
+      }
+    ],
+    "modernName": "Bilgram",
+    "wikidata": "Q2726934"
+  },
+  {
+    "id": "place:sirhind",
+    "type": "place",
+    "name": "Sirhind",
+    "lat": 30.64,
+    "lon": 76.38,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1472108"
+      }
+    ],
+    "modernName": "Sirhind-Fategarh",
+    "wikidata": "Q1472108"
+  },
+  {
+    "id": "place:tughlaqabad",
+    "type": "place",
+    "name": "Tughlaqabad",
+    "lat": 28.51,
+    "lon": 77.26,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1340389"
+      }
+    ],
+    "modernName": "Delhi",
+    "wikidata": "Q1340389"
+  },
+  {
+    "id": "place:chittorgarh",
+    "type": "place",
+    "name": "Chittorgarh",
+    "lat": 24.89,
+    "lon": 74.65,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1123305"
+      }
+    ],
+    "wikidata": "Q1123305"
+  },
+  {
+    "id": "place:ranthambore",
+    "type": "place",
+    "name": "Ranthambore",
+    "lat": 26.02,
+    "lon": 76.46,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1074290"
+      }
+    ],
+    "wikidata": "Q1074290"
+  },
+  {
+    "id": "place:haldighati",
+    "type": "place",
+    "name": "Haldighati",
+    "lat": 24.89,
+    "lon": 73.69,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5641812"
+      }
+    ],
+    "wikidata": "Q5641812"
+  },
+  {
+    "id": "place:tukaroi",
+    "type": "place",
+    "name": "Tukaroi",
+    "lat": 22.03,
+    "lon": 87.26,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tukaroi"
+      }
+    ],
+    "modernName": "Mogalmari"
+  },
+  {
+    "id": "place:asirgarh",
+    "type": "place",
+    "name": "Asirgarh",
+    "lat": 21.47,
+    "lon": 76.29,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4806812"
+      }
+    ],
+    "wikidata": "Q4806812"
+  },
+  {
+    "id": "place:kangra",
+    "type": "place",
+    "name": "Kangra",
+    "lat": 32.09,
+    "lon": 76.26,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1024227"
+      }
+    ],
+    "wikidata": "Q1024227"
+  },
+  {
+    "id": "place:samugarh",
+    "type": "place",
+    "name": "Samugarh",
+    "lat": 27.1,
+    "lon": 78.1,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Samugarh"
+      }
+    ],
+    "modernName": "near Agra"
+  },
+  {
+    "id": "place:khajwa",
+    "type": "place",
+    "name": "Khajwa",
+    "lat": 25.97,
+    "lon": 80.54,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khajwa"
+      }
+    ],
+    "modernName": "Khajuha"
+  },
+  {
+    "id": "place:deorai",
+    "type": "place",
+    "name": "Deorai",
+    "lat": 26.4,
+    "lon": 74.65,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deorai"
+      }
+    ],
+    "modernName": "near Ajmer"
+  },
+  {
+    "id": "place:bijapur",
+    "type": "place",
+    "name": "Bijapur",
+    "lat": 16.83,
+    "lon": 75.71,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7795296"
+      }
+    ],
+    "modernName": "Vijayapura",
+    "wikidata": "Q7795296"
+  },
+  {
+    "id": "place:golconda",
+    "type": "place",
+    "name": "Golconda",
+    "lat": 17.38,
+    "lon": 78.4,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1119215"
+      }
+    ],
+    "modernName": "Hyderabad",
+    "wikidata": "Q1119215"
+  },
+  {
+    "id": "place:jajau",
+    "type": "place",
+    "name": "Jajau",
+    "lat": 26.97,
+    "lon": 77.95,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jajau"
+      }
+    ],
+    "modernName": "near Agra"
+  },
+  {
+    "id": "place:karnal",
+    "type": "place",
+    "name": "Karnal",
+    "lat": 29.69,
+    "lon": 76.98,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1118254"
+      }
+    ],
+    "wikidata": "Q1118254"
+  },
+  {
+    "id": "place:plassey",
+    "type": "place",
+    "name": "Plassey",
+    "lat": 23.8,
+    "lon": 88.25,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1079094"
+      }
+    ],
+    "modernName": "Palashi",
+    "wikidata": "Q1079094"
+  },
+  {
+    "id": "place:buxar",
+    "type": "place",
+    "name": "Buxar",
+    "lat": 25.56,
+    "lon": 83.98,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1021012"
+      }
+    ],
+    "wikidata": "Q1021012"
+  },
+  {
+    "id": "place:delhi",
+    "type": "place",
+    "name": "Delhi",
+    "lat": 28.65,
+    "lon": 77.23,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1353"
+      }
+    ],
+    "wikidata": "Q1353"
+  },
+  {
+    "id": "place:agra",
+    "type": "place",
+    "name": "Agra",
+    "lat": 27.18,
+    "lon": 78.02,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q42941"
+      }
+    ],
+    "wikidata": "Q42941"
+  },
+  {
+    "id": "place:fatehpur-sikri",
+    "type": "place",
+    "name": "Fatehpur Sikri",
+    "lat": 27.09,
+    "lon": 77.66,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q164926"
+      }
+    ],
+    "wikidata": "Q164926"
+  },
+  {
+    "id": "place:lahore",
+    "type": "place",
+    "name": "Lahore",
+    "lat": 31.56,
+    "lon": 74.35,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q11739"
+      }
+    ],
+    "wikidata": "Q11739"
+  },
+  {
+    "id": "place:kalinjar",
+    "type": "place",
+    "name": "Kalinjar",
+    "lat": 25.0,
+    "lon": 80.49,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1021459"
+      }
+    ],
+    "wikidata": "Q1021459"
+  },
+  {
+    "id": "place:mehrgarh",
+    "type": "place",
+    "name": "Mehrgarh",
+    "lat": 29.38,
+    "lon": 67.63,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q242148"
+      }
+    ],
+    "wikidata": "Q242148"
+  },
+  {
+    "id": "place:harappa",
+    "type": "place",
+    "name": "Harappa",
+    "lat": 30.63,
+    "lon": 72.86,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q185562"
+      }
+    ],
+    "wikidata": "Q185562"
+  },
+  {
+    "id": "place:mohenjo-daro",
+    "type": "place",
+    "name": "Mohenjo-daro",
+    "lat": 27.33,
+    "lon": 68.14,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5725"
+      }
+    ],
+    "wikidata": "Q5725"
+  },
+  {
+    "id": "place:ganweriwala",
+    "type": "place",
+    "name": "Ganweriwala",
+    "lat": 28.6,
+    "lon": 71.17,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5521450"
+      }
+    ],
+    "wikidata": "Q5521450"
+  },
+  {
+    "id": "place:kalibangan",
+    "type": "place",
+    "name": "Kalibangan",
+    "lat": 29.47,
+    "lon": 74.13,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1722226"
+      }
+    ],
+    "wikidata": "Q1722226"
+  },
+  {
+    "id": "place:rakhigarhi",
+    "type": "place",
+    "name": "Rakhigarhi",
+    "lat": 29.29,
+    "lon": 76.11,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3418050"
+      }
+    ],
+    "wikidata": "Q3418050"
+  },
+  {
+    "id": "place:dholavira",
+    "type": "place",
+    "name": "Dholavira",
+    "lat": 23.89,
+    "lon": 70.21,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9468"
+      }
+    ],
+    "wikidata": "Q9468"
+  },
+  {
+    "id": "place:lothal",
+    "type": "place",
+    "name": "Lothal",
+    "lat": 22.52,
+    "lon": 72.25,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9443"
+      }
+    ],
+    "wikidata": "Q9443"
+  },
+  {
+    "id": "place:rajgir",
+    "type": "place",
+    "name": "Rajgir (Rajagriha)",
+    "lat": 25.03,
+    "lon": 85.42,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q863683"
+      }
+    ],
+    "wikidata": "Q863683"
+  },
+  {
+    "id": "place:pataliputra",
+    "type": "place",
+    "name": "Pataliputra (Patna)",
+    "lat": 25.61,
+    "lon": 85.14,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q80484"
+      }
+    ],
+    "wikidata": "Q80484"
+  },
+  {
+    "id": "place:vaishali",
+    "type": "place",
+    "name": "Vaishali",
+    "lat": 25.99,
+    "lon": 85.13,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1053953"
+      }
+    ],
+    "wikidata": "Q1053953"
+  },
+  {
+    "id": "place:shravasti",
+    "type": "place",
+    "name": "Shravasti",
+    "lat": 27.52,
+    "lon": 82.05,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q209653"
+      }
+    ],
+    "wikidata": "Q209653"
+  },
+  {
+    "id": "place:taxila",
+    "type": "place",
+    "name": "Taxila",
+    "lat": 33.74,
+    "lon": 72.79,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q156093"
+      }
+    ],
+    "wikidata": "Q156093"
+  },
+  {
+    "id": "place:hydaspes",
+    "type": "place",
+    "name": "Jhelum river (Hydaspes)",
+    "lat": 32.93,
+    "lon": 73.73,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q213074"
+      }
+    ],
+    "wikidata": "Q213074"
+  },
+  {
+    "id": "place:dhauli",
+    "type": "place",
+    "name": "Dhauli, Kalinga",
+    "lat": 20.19,
+    "lon": 85.84,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5269626"
+      }
+    ],
+    "wikidata": "Q5269626"
+  },
+  {
+    "id": "place:shravanabelagola",
+    "type": "place",
+    "name": "Shravanabelagola",
+    "lat": 12.86,
+    "lon": 76.49,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1049296"
+      }
+    ],
+    "wikidata": "Q1049296"
+  },
+  {
+    "id": "place:sanchi",
+    "type": "place",
+    "name": "Sanchi",
+    "lat": 23.48,
+    "lon": 77.74,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q181123"
+      }
+    ],
+    "wikidata": "Q181123"
+  },
+  {
+    "id": "place:sarnath",
+    "type": "place",
+    "name": "Sarnath",
+    "lat": 25.38,
+    "lon": 83.02,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1097432"
+      }
+    ],
+    "wikidata": "Q1097432"
+  },
+  {
+    "id": "place:vidisha",
+    "type": "place",
+    "name": "Vidisha",
+    "lat": 23.52,
+    "lon": 77.81,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1026565"
+      }
+    ],
+    "wikidata": "Q1026565"
+  },
+  {
+    "id": "place:ujjain",
+    "type": "place",
+    "name": "Ujjain",
+    "lat": 23.18,
+    "lon": 75.78,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q200119"
+      }
+    ],
+    "wikidata": "Q200119"
+  },
+  {
+    "id": "place:peshawar",
+    "type": "place",
+    "name": "Peshawar (Purushapura)",
+    "lat": 34.01,
+    "lon": 71.58,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshawar"
+      }
+    ]
+  },
+  {
+    "id": "place:mathura",
+    "type": "place",
+    "name": "Mathura",
+    "lat": 27.49,
+    "lon": 77.67,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mathura"
+      }
+    ]
+  },
+  {
+    "id": "place:prayag",
+    "type": "place",
+    "name": "Prayag (Allahabad)",
+    "lat": 25.43,
+    "lon": 81.85,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prayag"
+      }
+    ]
+  },
+  {
+    "id": "place:nalanda",
+    "type": "place",
+    "name": "Nalanda",
+    "lat": 25.14,
+    "lon": 85.44,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nalanda"
+      }
+    ]
+  },
+  {
+    "id": "place:ajanta",
+    "type": "place",
+    "name": "Ajanta caves",
+    "lat": 20.55,
+    "lon": 75.7,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajanta_caves"
+      }
+    ]
+  },
+  {
+    "id": "place:eran",
+    "type": "place",
+    "name": "Eran",
+    "lat": 24.09,
+    "lon": 78.17,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eran"
+      }
+    ]
+  },
+  {
+    "id": "place:mandsaur",
+    "type": "place",
+    "name": "Mandsaur (Sondani)",
+    "lat": 24.07,
+    "lon": 75.07,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mandsaur"
+      }
+    ]
+  },
+  {
+    "id": "place:thanesar",
+    "type": "place",
+    "name": "Thanesar",
+    "lat": 29.97,
+    "lon": 76.82,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanesar"
+      }
+    ]
+  },
+  {
+    "id": "place:kannauj",
+    "type": "place",
+    "name": "Kannauj",
+    "lat": 27.06,
+    "lon": 79.92,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kannauj"
+      }
+    ]
+  },
+  {
+    "id": "place:kashmir",
+    "type": "place",
+    "name": "Kashmir",
+    "lat": 34.08,
+    "lon": 74.8,
+    "kind": "region",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kashmir"
+      }
+    ]
+  },
+  {
+    "id": "place:narmada",
+    "type": "place",
+    "name": "The Narmada river",
+    "lat": 22.3,
+    "lon": 73.2,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Narmada_river"
+      }
+    ]
+  },
+  {
+    "id": "place:deogarh",
+    "type": "place",
+    "name": "Deogarh",
+    "lat": 24.53,
+    "lon": 78.24,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deogarh"
+      }
+    ]
+  },
+  {
+    "id": "place:sialkot",
+    "type": "place",
+    "name": "Sialkot (Sagala)",
+    "lat": 32.5,
+    "lon": 74.53,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sialkot"
+      }
+    ]
+  },
+  {
+    "id": "place:tarim",
+    "type": "place",
+    "name": "Tarim basin (Kashgar)",
+    "lat": 39.47,
+    "lon": 75.99,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tarim_basin"
+      }
+    ]
+  },
+  {
+    "id": "place:badami",
+    "type": "place",
+    "name": "Badami (Vatapi)",
+    "lat": 15.92,
+    "lon": 75.68,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Badami"
+      }
+    ]
+  },
+  {
+    "id": "place:thanjavur",
+    "type": "place",
+    "name": "Thanjavur",
+    "lat": 10.79,
+    "lon": 79.14,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur"
+      }
+    ]
+  },
+  {
+    "id": "place:gangaikonda-cholapuram",
+    "type": "place",
+    "name": "Gangaikonda Cholapuram",
+    "lat": 11.21,
+    "lon": 79.45,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gangaikonda_Cholapuram"
+      }
+    ]
+  },
+  {
+    "id": "place:takkolam",
+    "type": "place",
+    "name": "Takkolam",
+    "lat": 13.02,
+    "lon": 79.74,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takkolam"
+      }
+    ]
+  },
+  {
+    "id": "place:koppam",
+    "type": "place",
+    "name": "Koppam (Khidrapur)",
+    "lat": 16.62,
+    "lon": 74.64,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Koppam"
+      }
+    ]
+  },
+  {
+    "id": "place:palembang",
+    "type": "place",
+    "name": "Palembang (Srivijaya)",
+    "lat": -2.99,
+    "lon": 104.76,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Palembang"
+      }
+    ]
+  },
+  {
+    "id": "place:anuradhapura",
+    "type": "place",
+    "name": "Anuradhapura",
+    "lat": 8.35,
+    "lon": 80.39,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anuradhapura"
+      }
+    ]
+  },
+  {
+    "id": "place:madurai",
+    "type": "place",
+    "name": "Madurai",
+    "lat": 9.93,
+    "lon": 78.12,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai"
+      }
+    ]
+  },
+  {
+    "id": "place:ghazni",
+    "type": "place",
+    "name": "Ghazni",
+    "lat": 33.55,
+    "lon": 68.42,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghazni"
+      }
+    ]
+  },
+  {
+    "id": "place:somnath",
+    "type": "place",
+    "name": "Somnath",
+    "lat": 20.89,
+    "lon": 70.4,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Somnath"
+      }
+    ]
+  },
+  {
+    "id": "place:tarain",
+    "type": "place",
+    "name": "Tarain (Taraori)",
+    "lat": 29.8,
+    "lon": 76.93,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tarain"
+      }
+    ]
+  },
+  {
+    "id": "place:chandawar",
+    "type": "place",
+    "name": "Chandawar (Firozabad)",
+    "lat": 27.15,
+    "lon": 78.4,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandawar"
+      }
+    ]
+  },
+  {
+    "id": "place:ajmer",
+    "type": "place",
+    "name": "Ajmer",
+    "lat": 26.45,
+    "lon": 74.64,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajmer"
+      }
+    ]
+  },
+  {
+    "id": "place:chach",
+    "type": "place",
+    "name": "Chach (near Attock)",
+    "lat": 33.77,
+    "lon": 72.37,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chach"
+      }
+    ]
+  },
+  {
+    "id": "place:kasahrada",
+    "type": "place",
+    "name": "Kasahrada (Mount Abu)",
+    "lat": 24.59,
+    "lon": 72.72,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kasahrada"
+      }
+    ]
+  },
+  {
+    "id": "place:kabul",
+    "type": "place",
+    "name": "Kabul",
+    "lat": 34.53,
+    "lon": 69.17,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kabul"
+      }
+    ]
+  },
+  {
+    "id": "place:warangal",
+    "type": "place",
+    "name": "Warangal",
+    "lat": 17.97,
+    "lon": 79.59,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Warangal"
+      }
+    ]
+  },
+  {
+    "id": "place:daulatabad",
+    "type": "place",
+    "name": "Daulatabad (Devagiri)",
+    "lat": 19.94,
+    "lon": 75.21,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Daulatabad"
+      }
+    ]
+  },
+  {
+    "id": "place:multan",
+    "type": "place",
+    "name": "Multan",
+    "lat": 30.2,
+    "lon": 71.47,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Multan"
+      }
+    ]
+  },
+  {
+    "id": "place:beas",
+    "type": "place",
+    "name": "The Beas river",
+    "lat": 31.45,
+    "lon": 75.2,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Beas_river"
+      }
+    ]
+  },
+  {
+    "id": "place:kara",
+    "type": "place",
+    "name": "Kara, on the Ganges",
+    "lat": 25.7,
+    "lon": 81.35,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kara"
+      }
+    ]
+  },
+  {
+    "id": "place:khatoli",
+    "type": "place",
+    "name": "Khatoli",
+    "lat": 26.52,
+    "lon": 75.85,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khatoli"
+      }
+    ]
+  },
+  {
+    "id": "place:jaunpur",
+    "type": "place",
+    "name": "Jaunpur",
+    "lat": 25.75,
+    "lon": 82.68,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jaunpur"
+      }
+    ]
+  },
+  {
+    "id": "place:samarkand",
+    "type": "place",
+    "name": "Samarkand",
+    "lat": 39.65,
+    "lon": 66.96,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Samarkand"
+      }
+    ]
+  },
+  {
+    "id": "place:kaithal",
+    "type": "place",
+    "name": "Kaithal",
+    "lat": 29.8,
+    "lon": 76.4,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kaithal"
+      }
+    ]
+  },
+  {
+    "id": "place:hampi",
+    "type": "place",
+    "name": "Hampi (Vijayanagara)",
+    "lat": 15.34,
+    "lon": 76.46,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hampi"
+      }
+    ]
+  },
+  {
+    "id": "place:talikota",
+    "type": "place",
+    "name": "Talikota",
+    "lat": 16.47,
+    "lon": 76.31,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Talikota"
+      }
+    ]
+  },
+  {
+    "id": "place:raichur",
+    "type": "place",
+    "name": "Raichur",
+    "lat": 16.21,
+    "lon": 77.36,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raichur"
+      }
+    ]
+  },
+  {
+    "id": "place:gulbarga",
+    "type": "place",
+    "name": "Gulbarga",
+    "lat": 17.33,
+    "lon": 76.83,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gulbarga"
+      }
+    ]
+  },
+  {
+    "id": "place:bidar",
+    "type": "place",
+    "name": "Bidar",
+    "lat": 17.91,
+    "lon": 77.52,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bidar"
+      }
+    ]
+  },
+  {
+    "id": "place:ahmadnagar",
+    "type": "place",
+    "name": "Ahmadnagar",
+    "lat": 19.09,
+    "lon": 74.74,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar"
+      }
+    ]
+  },
+  {
+    "id": "place:hyderabad",
+    "type": "place",
+    "name": "Hyderabad",
+    "lat": 17.39,
+    "lon": 78.49,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyderabad"
+      }
+    ]
+  },
+  {
+    "id": "place:kumbhalgarh",
+    "type": "place",
+    "name": "Kumbhalgarh",
+    "lat": 25.15,
+    "lon": 73.59,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kumbhalgarh"
+      }
+    ]
+  },
+  {
+    "id": "place:udaipur",
+    "type": "place",
+    "name": "Udaipur",
+    "lat": 24.58,
+    "lon": 73.71,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Udaipur"
+      }
+    ]
+  },
+  {
+    "id": "place:gogunda",
+    "type": "place",
+    "name": "Gogunda",
+    "lat": 24.74,
+    "lon": 73.53,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gogunda"
+      }
+    ]
+  },
+  {
+    "id": "place:penukonda",
+    "type": "place",
+    "name": "Penukonda",
+    "lat": 14.08,
+    "lon": 77.59,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Penukonda"
+      }
+    ]
+  },
+  {
+    "id": "place:singoli",
+    "type": "place",
+    "name": "Singoli",
+    "lat": 24.97,
+    "lon": 75.3,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Singoli"
+      }
+    ]
+  },
+  {
+    "id": "place:gagron",
+    "type": "place",
+    "name": "Gagron",
+    "lat": 24.63,
+    "lon": 76.18,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gagron"
+      }
+    ]
+  },
+  {
+    "id": "place:dewair",
+    "type": "place",
+    "name": "Dewair",
+    "lat": 25.37,
+    "lon": 73.69,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dewair"
+      }
+    ]
+  },
+  {
+    "id": "place:bhatvadi",
+    "type": "place",
+    "name": "Bhatvadi",
+    "lat": 19.27,
+    "lon": 74.75,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhatvadi"
+      }
+    ]
+  },
+  {
+    "id": "place:kalpi",
+    "type": "place",
+    "name": "Kalpi",
+    "lat": 26.12,
+    "lon": 79.73,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kalpi"
+      }
+    ]
+  },
+  {
+    "id": "place:calcutta",
+    "type": "place",
+    "name": "Calcutta (Kolkata)",
+    "lat": 22.57,
+    "lon": 88.36,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Calcutta"
+      }
+    ]
+  },
+  {
+    "id": "place:faizabad",
+    "type": "place",
+    "name": "Faizabad",
+    "lat": 26.77,
+    "lon": 82.15,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Faizabad"
+      }
+    ]
+  },
+  {
+    "id": "place:lucknow",
+    "type": "place",
+    "name": "Lucknow",
+    "lat": 26.85,
+    "lon": 80.95,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lucknow"
+      }
+    ]
+  },
+  {
+    "id": "place:shivneri",
+    "type": "place",
+    "name": "Shivneri",
+    "lat": 19.2,
+    "lon": 73.86,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivneri"
+      }
+    ]
+  },
+  {
+    "id": "place:pratapgad",
+    "type": "place",
+    "name": "Pratapgad",
+    "lat": 17.93,
+    "lon": 73.58,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pratapgad"
+      }
+    ]
+  },
+  {
+    "id": "place:pavan-khind",
+    "type": "place",
+    "name": "Pavan Khind",
+    "lat": 16.63,
+    "lon": 73.84,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pavan_Khind"
+      }
+    ]
+  },
+  {
+    "id": "place:pune",
+    "type": "place",
+    "name": "Pune",
+    "lat": 18.52,
+    "lon": 73.86,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pune"
+      }
+    ]
+  },
+  {
+    "id": "place:surat",
+    "type": "place",
+    "name": "Surat",
+    "lat": 21.17,
+    "lon": 72.83,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Surat"
+      }
+    ]
+  },
+  {
+    "id": "place:purandar",
+    "type": "place",
+    "name": "Purandar",
+    "lat": 18.28,
+    "lon": 73.98,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Purandar"
+      }
+    ]
+  },
+  {
+    "id": "place:sinhagad",
+    "type": "place",
+    "name": "Sinhagad",
+    "lat": 18.37,
+    "lon": 73.76,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sinhagad"
+      }
+    ]
+  },
+  {
+    "id": "place:raigad",
+    "type": "place",
+    "name": "Raigad",
+    "lat": 18.23,
+    "lon": 73.44,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raigad"
+      }
+    ]
+  },
+  {
+    "id": "place:tulapur",
+    "type": "place",
+    "name": "Tulapur",
+    "lat": 18.67,
+    "lon": 73.98,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tulapur"
+      }
+    ]
+  },
+  {
+    "id": "place:jinji",
+    "type": "place",
+    "name": "Jinji (Gingee)",
+    "lat": 12.25,
+    "lon": 79.42,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jinji"
+      }
+    ]
+  },
+  {
+    "id": "place:satara",
+    "type": "place",
+    "name": "Satara",
+    "lat": 17.69,
+    "lon": 74.0,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satara"
+      }
+    ]
+  },
+  {
+    "id": "place:kolhapur",
+    "type": "place",
+    "name": "Kolhapur",
+    "lat": 16.7,
+    "lon": 74.24,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kolhapur"
+      }
+    ]
+  },
+  {
+    "id": "place:khed",
+    "type": "place",
+    "name": "Khed",
+    "lat": 18.85,
+    "lon": 73.39,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khed"
+      }
+    ]
+  },
+  {
+    "id": "place:palkhed",
+    "type": "place",
+    "name": "Palkhed",
+    "lat": 20.2,
+    "lon": 74.0,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Palkhed"
+      }
+    ]
+  },
+  {
+    "id": "place:bhopal",
+    "type": "place",
+    "name": "Bhopal",
+    "lat": 23.26,
+    "lon": 77.41,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhopal"
+      }
+    ]
+  },
+  {
+    "id": "place:vasai",
+    "type": "place",
+    "name": "Vasai (Bassein)",
+    "lat": 19.33,
+    "lon": 72.81,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vasai"
+      }
+    ]
+  },
+  {
+    "id": "place:raverkhedi",
+    "type": "place",
+    "name": "Raverkhedi",
+    "lat": 22.27,
+    "lon": 75.97,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raverkhedi"
+      }
+    ]
+  },
+  {
+    "id": "place:attock",
+    "type": "place",
+    "name": "Attock",
+    "lat": 33.77,
+    "lon": 72.36,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Attock"
+      }
+    ]
+  },
+  {
+    "id": "place:wadgaon",
+    "type": "place",
+    "name": "Wadgaon",
+    "lat": 18.75,
+    "lon": 73.63,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wadgaon"
+      }
+    ]
+  },
+  {
+    "id": "place:salbai",
+    "type": "place",
+    "name": "Salbai",
+    "lat": 26.15,
+    "lon": 78.3,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salbai"
+      }
+    ]
+  },
+  {
+    "id": "place:varanasi",
+    "type": "place",
+    "name": "Varanasi",
+    "lat": 25.32,
+    "lon": 83.01,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Varanasi"
+      }
+    ]
+  },
+  {
+    "id": "place:kharda",
+    "type": "place",
+    "name": "Kharda",
+    "lat": 18.63,
+    "lon": 75.47,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kharda"
+      }
+    ]
+  },
+  {
+    "id": "place:assaye",
+    "type": "place",
+    "name": "Assaye",
+    "lat": 20.25,
+    "lon": 75.88,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Assaye"
+      }
+    ]
+  },
+  {
+    "id": "place:laswari",
+    "type": "place",
+    "name": "Laswari",
+    "lat": 27.62,
+    "lon": 76.72,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laswari"
+      }
+    ]
+  },
+  {
+    "id": "place:khadki",
+    "type": "place",
+    "name": "Khadki",
+    "lat": 18.56,
+    "lon": 73.85,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khadki"
+      }
+    ]
+  },
+  {
+    "id": "place:koregaon",
+    "type": "place",
+    "name": "Koregaon Bhima",
+    "lat": 18.64,
+    "lon": 74.06,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Koregaon_Bhima"
+      }
+    ]
+  },
+  {
+    "id": "place:bithur",
+    "type": "place",
+    "name": "Bithur",
+    "lat": 26.61,
+    "lon": 80.27,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bithur"
+      }
+    ]
+  },
+  {
+    "id": "place:indore",
+    "type": "place",
+    "name": "Indore",
+    "lat": 22.72,
+    "lon": 75.86,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indore"
+      }
+    ]
+  },
+  {
+    "id": "place:gwalior",
+    "type": "place",
+    "name": "Gwalior",
+    "lat": 26.22,
+    "lon": 78.18,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gwalior"
+      }
+    ]
+  },
+  {
+    "id": "place:nagpur",
+    "type": "place",
+    "name": "Nagpur",
+    "lat": 21.15,
+    "lon": 79.09,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nagpur"
+      }
+    ]
+  },
+  {
+    "id": "place:baroda",
+    "type": "place",
+    "name": "Baroda (Vadodara)",
+    "lat": 22.31,
+    "lon": 73.19,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Baroda"
+      }
+    ]
+  },
+  {
+    "id": "place:maheshwar",
+    "type": "place",
+    "name": "Maheshwar",
+    "lat": 22.18,
+    "lon": 75.59,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maheshwar"
+      }
+    ]
+  },
+  {
+    "id": "place:nankana-sahib",
+    "type": "place",
+    "name": "Nankana Sahib",
+    "lat": 31.45,
+    "lon": 73.71,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nankana_Sahib"
+      }
+    ]
+  },
+  {
+    "id": "place:amritsar",
+    "type": "place",
+    "name": "Amritsar",
+    "lat": 31.63,
+    "lon": 74.87,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amritsar"
+      }
+    ]
+  },
+  {
+    "id": "place:anandpur",
+    "type": "place",
+    "name": "Anandpur Sahib",
+    "lat": 31.24,
+    "lon": 76.5,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anandpur_Sahib"
+      }
+    ]
+  },
+  {
+    "id": "place:chamkaur",
+    "type": "place",
+    "name": "Chamkaur",
+    "lat": 30.89,
+    "lon": 76.42,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chamkaur"
+      }
+    ]
+  },
+  {
+    "id": "place:nanded",
+    "type": "place",
+    "name": "Nanded",
+    "lat": 19.15,
+    "lon": 77.32,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nanded"
+      }
+    ]
+  },
+  {
+    "id": "place:chappar-chiri",
+    "type": "place",
+    "name": "Chappar Chiri",
+    "lat": 30.7,
+    "lon": 76.69,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chappar_Chiri"
+      }
+    ]
+  },
+  {
+    "id": "place:kup-rahira",
+    "type": "place",
+    "name": "Kup Rahira",
+    "lat": 30.45,
+    "lon": 75.9,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kup_Rahira"
+      }
+    ]
+  },
+  {
+    "id": "place:nowshera",
+    "type": "place",
+    "name": "Nowshera",
+    "lat": 34.02,
+    "lon": 71.98,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nowshera"
+      }
+    ]
+  },
+  {
+    "id": "place:jamrud",
+    "type": "place",
+    "name": "Jamrud",
+    "lat": 34.0,
+    "lon": 71.38,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jamrud"
+      }
+    ]
+  },
+  {
+    "id": "place:mudki",
+    "type": "place",
+    "name": "Mudki",
+    "lat": 30.78,
+    "lon": 74.88,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mudki"
+      }
+    ]
+  },
+  {
+    "id": "place:ferozeshah",
+    "type": "place",
+    "name": "Ferozeshah",
+    "lat": 30.87,
+    "lon": 74.73,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ferozeshah"
+      }
+    ]
+  },
+  {
+    "id": "place:sobraon",
+    "type": "place",
+    "name": "Sobraon",
+    "lat": 31.17,
+    "lon": 74.83,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sobraon"
+      }
+    ]
+  },
+  {
+    "id": "place:chillianwala",
+    "type": "place",
+    "name": "Chillianwala",
+    "lat": 32.65,
+    "lon": 73.6,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chillianwala"
+      }
+    ]
+  },
+  {
+    "id": "place:gujrat-punjab",
+    "type": "place",
+    "name": "Gujrat (Punjab)",
+    "lat": 32.57,
+    "lon": 74.08,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gujrat"
+      }
+    ]
+  },
+  {
+    "id": "place:srinagar",
+    "type": "place",
+    "name": "Srinagar",
+    "lat": 34.08,
+    "lon": 74.8,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Srinagar"
+      }
+    ]
+  },
+  {
+    "id": "place:gujranwala",
+    "type": "place",
+    "name": "Gujranwala",
+    "lat": 32.16,
+    "lon": 74.19,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gujranwala"
+      }
+    ]
+  },
+  {
+    "id": "place:goindwal",
+    "type": "place",
+    "name": "Goindwal",
+    "lat": 31.37,
+    "lon": 75.15,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Goindwal"
+      }
+    ]
+  },
+  {
+    "id": "place:murshidabad",
+    "type": "place",
+    "name": "Murshidabad",
+    "lat": 24.18,
+    "lon": 88.27,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Murshidabad"
+      }
+    ]
+  },
+  {
+    "id": "place:giria",
+    "type": "place",
+    "name": "Giria",
+    "lat": 24.4,
+    "lon": 88.1,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Giria"
+      }
+    ]
+  },
+  {
+    "id": "place:allahabad",
+    "type": "place",
+    "name": "Allahabad (Prayagraj)",
+    "lat": 25.44,
+    "lon": 81.85,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Allahabad"
+      }
+    ]
+  },
+  {
+    "id": "place:shakar-kheda",
+    "type": "place",
+    "name": "Shakar Kheda",
+    "lat": 20.08,
+    "lon": 76.33,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shakar_Kheda"
+      }
+    ]
+  },
+  {
+    "id": "place:srirangapatna",
+    "type": "place",
+    "name": "Srirangapatna",
+    "lat": 12.42,
+    "lon": 76.69,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Srirangapatna"
+      }
+    ]
+  },
+  {
+    "id": "place:pollilur",
+    "type": "place",
+    "name": "Pollilur",
+    "lat": 12.99,
+    "lon": 79.72,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pollilur"
+      }
+    ]
+  },
+  {
+    "id": "place:porto-novo",
+    "type": "place",
+    "name": "Porto Novo (Parangipettai)",
+    "lat": 11.5,
+    "lon": 79.76,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Porto_Novo"
+      }
+    ]
+  },
+  {
+    "id": "place:mangalore",
+    "type": "place",
+    "name": "Mangalore",
+    "lat": 12.91,
+    "lon": 74.86,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mangalore"
+      }
+    ]
+  },
+  {
+    "id": "place:colachel",
+    "type": "place",
+    "name": "Colachel",
+    "lat": 8.18,
+    "lon": 77.26,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Colachel"
+      }
+    ]
+  },
+  {
+    "id": "place:trivandrum",
+    "type": "place",
+    "name": "Thiruvananthapuram",
+    "lat": 8.52,
+    "lon": 76.94,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thiruvananthapuram"
+      }
+    ]
+  },
+  {
+    "id": "place:mysore",
+    "type": "place",
+    "name": "Mysore",
+    "lat": 12.3,
+    "lon": 76.65,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mysore"
+      }
+    ]
+  },
+  {
+    "id": "place:chittoor",
+    "type": "place",
+    "name": "Chittoor",
+    "lat": 13.22,
+    "lon": 79.1,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chittoor"
+      }
+    ]
+  },
+  {
+    "id": "place:madras",
+    "type": "place",
+    "name": "Madras (Chennai)",
+    "lat": 13.08,
+    "lon": 80.27,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madras"
+      }
+    ]
+  },
+  {
+    "id": "place:meerut",
+    "type": "place",
+    "name": "Meerut",
+    "lat": 28.98,
+    "lon": 77.71,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Meerut"
+      }
+    ]
+  },
+  {
+    "id": "place:kanpur",
+    "type": "place",
+    "name": "Kanpur",
+    "lat": 26.45,
+    "lon": 80.33,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanpur"
+      }
+    ]
+  },
+  {
+    "id": "place:barrackpore",
+    "type": "place",
+    "name": "Barrackpore",
+    "lat": 22.76,
+    "lon": 88.37,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Barrackpore"
+      }
+    ]
+  },
+  {
+    "id": "place:jhansi",
+    "type": "place",
+    "name": "Jhansi",
+    "lat": 25.45,
+    "lon": 78.57,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jhansi"
+      }
+    ]
+  },
+  {
+    "id": "place:arrah",
+    "type": "place",
+    "name": "Arrah",
+    "lat": 25.56,
+    "lon": 84.66,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arrah"
+      }
+    ]
+  },
+  {
+    "id": "place:bombay",
+    "type": "place",
+    "name": "Bombay (Mumbai)",
+    "lat": 18.94,
+    "lon": 72.84,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bombay"
+      }
+    ]
+  },
+  {
+    "id": "place:shivpuri",
+    "type": "place",
+    "name": "Shivpuri",
+    "lat": 25.43,
+    "lon": 77.65,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivpuri"
+      }
+    ]
+  },
+  {
+    "id": "place:rangoon",
+    "type": "place",
+    "name": "Rangoon (Yangon)",
+    "lat": 16.87,
+    "lon": 96.2,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rangoon"
+      }
+    ]
+  },
+  {
+    "id": "place:london",
+    "type": "place",
+    "name": "London",
+    "lat": 51.51,
+    "lon": -0.13,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/London"
+      }
+    ]
+  },
+  {
+    "id": "place:ahmedabad",
+    "type": "place",
+    "name": "Ahmedabad",
+    "lat": 23.02,
+    "lon": 72.57,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmedabad"
+      }
+    ]
+  },
+  {
+    "id": "place:dandi",
+    "type": "place",
+    "name": "Dandi",
+    "lat": 20.88,
+    "lon": 72.8,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dandi"
+      }
+    ]
+  },
+  {
+    "id": "place:chauri-chaura",
+    "type": "place",
+    "name": "Chauri Chaura",
+    "lat": 26.65,
+    "lon": 83.59,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chauri_Chaura"
+      }
+    ]
+  },
+  {
+    "id": "place:champaran",
+    "type": "place",
+    "name": "Champaran (Motihari)",
+    "lat": 26.65,
+    "lon": 84.92,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Champaran"
+      }
+    ]
+  },
+  {
+    "id": "place:dhaka",
+    "type": "place",
+    "name": "Dhaka",
+    "lat": 23.81,
+    "lon": 90.41,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dhaka"
+      }
+    ]
+  },
+  {
+    "id": "place:kakori",
+    "type": "place",
+    "name": "Kakori",
+    "lat": 26.87,
+    "lon": 80.79,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakori"
+      }
+    ]
+  },
+  {
+    "id": "place:chittagong",
+    "type": "place",
+    "name": "Chittagong",
+    "lat": 22.36,
+    "lon": 91.78,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chittagong"
+      }
+    ]
+  },
+  {
+    "id": "place:imphal",
+    "type": "place",
+    "name": "Imphal",
+    "lat": 24.82,
+    "lon": 93.94,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Imphal"
+      }
+    ]
+  },
+  {
+    "id": "place:singapore",
+    "type": "place",
+    "name": "Singapore",
+    "lat": 1.35,
+    "lon": 103.82,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Singapore"
+      }
+    ]
+  },
+  {
+    "id": "place:taipei",
+    "type": "place",
+    "name": "Taipei",
+    "lat": 25.03,
+    "lon": 121.57,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taipei"
+      }
+    ]
+  },
+  {
+    "id": "place:simla",
+    "type": "place",
+    "name": "Shimla",
+    "lat": 31.1,
+    "lon": 77.17,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shimla"
+      }
+    ]
+  },
+  {
+    "id": "place:hastinapur",
+    "type": "place",
+    "name": "Hastinapur",
+    "lat": 29.16,
+    "lon": 78.02,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hastinapur"
+      }
+    ]
+  },
+  {
+    "id": "place:kurukshetra",
+    "type": "place",
+    "name": "Kurukshetra",
+    "lat": 29.97,
+    "lon": 76.88,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kurukshetra"
+      }
+    ]
+  },
+  {
+    "id": "place:parushni",
+    "type": "place",
+    "name": "The Ravi river (Parushni)",
+    "lat": 31.0,
+    "lon": 73.0,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Ravi_river"
+      }
+    ]
+  },
+  {
+    "id": "place:mithila",
+    "type": "place",
+    "name": "Mithila (Janakpur)",
+    "lat": 26.73,
+    "lon": 85.93,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mithila"
+      }
+    ]
+  },
+  {
+    "id": "place:sagala",
+    "type": "place",
+    "name": "Sagala (Sialkot)",
+    "lat": 32.49,
+    "lon": 74.53,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sagala"
+      }
+    ]
+  },
+  {
+    "id": "place:junagadh",
+    "type": "place",
+    "name": "Junagadh",
+    "lat": 21.52,
+    "lon": 70.46,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Junagadh"
+      }
+    ]
+  },
+  {
+    "id": "place:nashik",
+    "type": "place",
+    "name": "Nashik",
+    "lat": 19.99,
+    "lon": 73.79,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nashik"
+      }
+    ]
+  },
+  {
+    "id": "place:naneghat",
+    "type": "place",
+    "name": "Naneghat",
+    "lat": 19.29,
+    "lon": 73.67,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Naneghat"
+      }
+    ]
+  },
+  {
+    "id": "place:paithan",
+    "type": "place",
+    "name": "Paithan (Pratishthana)",
+    "lat": 19.48,
+    "lon": 75.38,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paithan"
+      }
+    ]
+  },
+  {
+    "id": "place:amaravati",
+    "type": "place",
+    "name": "Amaravati",
+    "lat": 16.57,
+    "lon": 80.36,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amaravati"
+      }
+    ]
+  },
+  {
+    "id": "place:karla",
+    "type": "place",
+    "name": "Karla caves",
+    "lat": 18.75,
+    "lon": 73.47,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karla_caves"
+      }
+    ]
+  },
+  {
+    "id": "place:udayagiri-odisha",
+    "type": "place",
+    "name": "Udayagiri caves, Odisha",
+    "lat": 20.26,
+    "lon": 85.78,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Udayagiri_caves,_Odisha"
+      }
+    ]
+  },
+  {
+    "id": "place:puhar",
+    "type": "place",
+    "name": "Puhar (Kaveripattinam)",
+    "lat": 11.14,
+    "lon": 79.85,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Puhar"
+      }
+    ]
+  },
+  {
+    "id": "place:karur",
+    "type": "place",
+    "name": "Karur (Vanchi)",
+    "lat": 10.96,
+    "lon": 78.08,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karur"
+      }
+    ]
+  },
+  {
+    "id": "place:muziris",
+    "type": "place",
+    "name": "Muziris (Pattanam)",
+    "lat": 10.16,
+    "lon": 76.21,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muziris"
+      }
+    ]
+  },
+  {
+    "id": "place:arikamedu",
+    "type": "place",
+    "name": "Arikamedu",
+    "lat": 11.91,
+    "lon": 79.83,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arikamedu"
+      }
+    ]
+  },
+  {
+    "id": "place:kanchipuram",
+    "type": "place",
+    "name": "Kanchipuram",
+    "lat": 12.84,
+    "lon": 79.7,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanchipuram"
+      }
+    ]
+  },
+  {
+    "id": "place:pullalur",
+    "type": "place",
+    "name": "Pullalur",
+    "lat": 13.08,
+    "lon": 79.68,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pullalur"
+      }
+    ]
+  },
+  {
+    "id": "place:mahabalipuram",
+    "type": "place",
+    "name": "Mahabalipuram",
+    "lat": 12.62,
+    "lon": 80.19,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahabalipuram"
+      }
+    ]
+  },
+  {
+    "id": "place:aihole",
+    "type": "place",
+    "name": "Aihole",
+    "lat": 16.02,
+    "lon": 75.88,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aihole"
+      }
+    ]
+  },
+  {
+    "id": "place:pattadakal",
+    "type": "place",
+    "name": "Pattadakal",
+    "lat": 15.95,
+    "lon": 75.82,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pattadakal"
+      }
+    ]
+  },
+  {
+    "id": "place:ellora",
+    "type": "place",
+    "name": "Ellora",
+    "lat": 20.03,
+    "lon": 75.18,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ellora"
+      }
+    ]
+  },
+  {
+    "id": "place:manyakheta",
+    "type": "place",
+    "name": "Manyakheta (Malkhed)",
+    "lat": 17.19,
+    "lon": 77.16,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Manyakheta"
+      }
+    ]
+  },
+  {
+    "id": "place:navsari",
+    "type": "place",
+    "name": "Navsari",
+    "lat": 20.95,
+    "lon": 72.93,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Navsari"
+      }
+    ]
+  },
+  {
+    "id": "place:gwalior-battle",
+    "type": "place",
+    "name": "Near Gwalior",
+    "lat": 26.22,
+    "lon": 78.18,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Near_Gwalior"
+      }
+    ]
+  },
+  {
+    "id": "place:munger",
+    "type": "place",
+    "name": "Munger",
+    "lat": 25.38,
+    "lon": 86.47,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Munger"
+      }
+    ]
+  },
+  {
+    "id": "place:vikramashila",
+    "type": "place",
+    "name": "Vikramashila",
+    "lat": 25.32,
+    "lon": 87.29,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vikramashila"
+      }
+    ]
+  },
+  {
+    "id": "place:khajuraho",
+    "type": "place",
+    "name": "Khajuraho",
+    "lat": 24.85,
+    "lon": 79.92,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khajuraho"
+      }
+    ]
+  },
+  {
+    "id": "place:dhar",
+    "type": "place",
+    "name": "Dhar (Dhara)",
+    "lat": 22.6,
+    "lon": 75.3,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dhar"
+      }
+    ]
+  },
+  {
+    "id": "place:patan",
+    "type": "place",
+    "name": "Patan (Anahilavada)",
+    "lat": 23.85,
+    "lon": 72.12,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Patan"
+      }
+    ]
+  },
+  {
+    "id": "place:belur",
+    "type": "place",
+    "name": "Belur",
+    "lat": 13.17,
+    "lon": 75.86,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Belur"
+      }
+    ]
+  },
+  {
+    "id": "place:kalyani",
+    "type": "place",
+    "name": "Kalyani (Basavakalyan)",
+    "lat": 17.87,
+    "lon": 76.95,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kalyani"
+      }
+    ]
+  },
+  {
+    "id": "place:debal",
+    "type": "place",
+    "name": "Debal (near Karachi)",
+    "lat": 24.8,
+    "lon": 67.3,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Debal"
+      }
+    ]
+  },
+  {
+    "id": "place:kanaganahalli",
+    "type": "place",
+    "name": "Kanaganahalli",
+    "lat": 16.8,
+    "lon": 76.9,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanaganahalli"
+      }
+    ]
+  }
+]
