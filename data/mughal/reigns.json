@@ -1,0 +1,697 @@
+[
+  {
+    "id": "reign:babur-1526",
+    "type": "reign",
+    "person": "person:babur",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1526-04-21",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "end": {
+      "value": "1530-12-26",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:humayun-1531",
+    "type": "reign",
+    "person": "person:humayun",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1531-01-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1540-05-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ],
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:humayun-1555",
+    "type": "reign",
+    "person": "person:humayun",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1555-02-22",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "end": {
+      "value": "1556-01-27",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ],
+    "began": "reconquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:akbar-1556",
+    "type": "reign",
+    "person": "person:akbar",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1556-02-14",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "end": {
+      "value": "1605-10-27",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Akbar"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:jahangir-1605",
+    "type": "reign",
+    "person": "person:jahangir",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1605-11-03",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1627-10-28",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "id": "reign:shah-jahan-1628",
+    "type": "reign",
+    "person": "person:shah-jahan",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1628-01-19",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1658-07-31",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ],
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:aurangzeb-1658",
+    "type": "reign",
+    "person": "person:aurangzeb",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1658-07-31",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1707-03-03",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ],
+    "began": "coup"
+  },
+  {
+    "id": "reign:azam-shah-1707",
+    "type": "reign",
+    "person": "person:azam-shah",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1707-03-14",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1707-06-08",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6932430"
+      }
+    ],
+    "ended": "death",
+    "coRule": true,
+    "notes": "Crowned himself in the Deccan while his brother Muazzam marched from Kabul; killed at Jajau three months later. Usually left out of the count of emperors."
+  },
+  {
+    "id": "reign:bahadur-shah-i-1707",
+    "type": "reign",
+    "person": "person:bahadur-shah-i",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1707-06-19",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1712-02-27",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544228"
+      }
+    ]
+  },
+  {
+    "id": "reign:jahandar-shah-1712",
+    "type": "reign",
+    "person": "person:jahandar-shah",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1712-03-29",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1713-01-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544182"
+      }
+    ],
+    "ended": "deposed",
+    "notes": "Defeated by Farrukhsiyar near Agra on 10 Jan 1713 and put to death on 11 Feb 1713; Wikidata ends the reign at the execution."
+  },
+  {
+    "id": "reign:farrukhsiyar-1713",
+    "type": "reign",
+    "person": "person:farrukhsiyar",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1713-01-11",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1719-02-28",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q559490"
+      }
+    ],
+    "began": "coup"
+  },
+  {
+    "id": "reign:rafi-ud-darajat-1719",
+    "type": "reign",
+    "person": "person:rafi-ud-darajat",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1719-02-28",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1719-06-06",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3236324"
+      }
+    ]
+  },
+  {
+    "id": "reign:shah-jahan-ii-1719",
+    "type": "reign",
+    "person": "person:shah-jahan-ii",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1719-06-06",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1719-09-17",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3238719"
+      }
+    ]
+  },
+  {
+    "id": "reign:muhammad-shah-1719",
+    "type": "reign",
+    "person": "person:muhammad-shah",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1719-09-27",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1748-04-26",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q558714"
+      }
+    ]
+  },
+  {
+    "id": "reign:ahmad-shah-bahadur-1748",
+    "type": "reign",
+    "person": "person:ahmad-shah-bahadur",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1748-04-26",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1754-06-02",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q400807"
+      }
+    ]
+  },
+  {
+    "id": "reign:alamgir-ii-1754",
+    "type": "reign",
+    "person": "person:alamgir-ii",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1754-06-03",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1759-11-29",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q732026"
+      }
+    ]
+  },
+  {
+    "id": "reign:shah-jahan-iii-1759",
+    "type": "reign",
+    "person": "person:shah-jahan-iii",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1759-12-10",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1760-10-10",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2627138"
+      }
+    ]
+  },
+  {
+    "id": "reign:shah-alam-ii-1760",
+    "type": "reign",
+    "person": "person:shah-alam-ii",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1760-10-10",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1788-07-31",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q719449"
+      }
+    ]
+  },
+  {
+    "id": "reign:jahan-shah-iv-1788",
+    "type": "reign",
+    "person": "person:jahan-shah-iv",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1788-07-31",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1788-10-16",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6123062"
+      }
+    ]
+  },
+  {
+    "id": "reign:shah-alam-ii-1788",
+    "type": "reign",
+    "person": "person:shah-alam-ii",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1788-10-16",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1806-11-19",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q719449"
+      }
+    ]
+  },
+  {
+    "id": "reign:akbar-shah-ii-1806",
+    "type": "reign",
+    "person": "person:akbar-shah-ii",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1806-11-19",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1837-09-28",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2091579"
+      }
+    ]
+  },
+  {
+    "id": "reign:bahadur-shah-zafar-1837",
+    "type": "reign",
+    "person": "person:bahadur-shah-zafar",
+    "polity": "polity:mughal-empire",
+    "start": {
+      "value": "1837-09-28",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "end": {
+      "value": "1857-09-21",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ],
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:sher-shah-suri-1540",
+    "type": "reign",
+    "person": "person:sher-shah-suri",
+    "polity": "polity:sur-empire",
+    "start": {
+      "value": "1540-05-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1545-05-22",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "began": "conquest",
+    "ended": "death",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Sher-Shah-of-Sur"
+      }
+    ],
+    "notes": "Took Delhi after defeating Humayun at Kannauj; died in the siege of Kalinjar."
+  },
+  {
+    "id": "reign:islam-shah-suri-1545",
+    "type": "reign",
+    "person": "person:islam-shah-suri",
+    "polity": "polity:sur-empire",
+    "start": {
+      "value": "1545",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1554",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "began": "succession",
+    "ended": "death",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/topic/Sur-dynasty"
+      }
+    ]
+  },
+  {
+    "id": "reign:firuz-shah-suri-1554",
+    "type": "reign",
+    "person": "person:firuz-shah-suri",
+    "polity": "polity:sur-empire",
+    "start": {
+      "value": "1554",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1554",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "began": "succession",
+    "ended": "murdered",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Firuz_Shah_Suri"
+      }
+    ],
+    "notes": "A boy king, killed within days by his uncle Muhammad Adil Shah."
+  },
+  {
+    "id": "reign:muhammad-adil-shah-suri-1554",
+    "type": "reign",
+    "person": "person:muhammad-adil-shah-suri",
+    "polity": "polity:sur-empire",
+    "start": {
+      "value": "1554",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1557",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "began": "coup",
+    "ended": "death",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/topic/Sur-dynasty"
+      }
+    ],
+    "coRule": true,
+    "notes": "One of the rivals for the throne after 1555; his general Hemu held Delhi for him in 1556. Killed fighting the Sultan of Bengal in 1557."
+  },
+  {
+    "id": "reign:ibrahim-shah-suri-1555",
+    "type": "reign",
+    "person": "person:ibrahim-shah-suri",
+    "polity": "polity:sur-empire",
+    "start": {
+      "value": "1555",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1555",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "coRule": true,
+    "began": "coup",
+    "ended": "deposed",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ibrahim_Shah_Suri"
+      }
+    ],
+    "notes": "Rival claimant; the Sur realm split between three cousins in 1554 to 1555."
+  },
+  {
+    "id": "reign:sikandar-shah-suri-1555",
+    "type": "reign",
+    "person": "person:sikandar-shah-suri",
+    "polity": "polity:sur-empire",
+    "start": {
+      "value": "1555",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1556",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "coRule": true,
+    "began": "coup",
+    "ended": "deposed",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/topic/Sur-dynasty"
+      }
+    ],
+    "notes": "Rival claimant; lost Delhi to Humayun after Sirhind in June 1555 and was finally driven out in 1556."
+  }
+]

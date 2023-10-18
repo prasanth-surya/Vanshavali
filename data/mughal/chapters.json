@@ -1,0 +1,65 @@
+[
+  {
+    "id": "chapter:mughal",
+    "type": "chapter",
+    "title": "The Mughals",
+    "order": 10,
+    "from": {
+      "value": "1526",
+      "precision": "year",
+      "certainty": "attested"
+    },
+    "to": {
+      "value": "1857",
+      "precision": "year",
+      "certainty": "attested"
+    },
+    "hook": "Babur wins at Panipat and his family rules India for three centuries: Akbar the Great, the Taj Mahal, Aurangzeb's wars, then the slow fall to the British.",
+    "shape": "tree",
+    "roots": [
+      "person:babur"
+    ],
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/topic/Mughal-dynasty"
+      }
+    ],
+    "wikidata": "Q33296",
+    "lists": [
+      {
+        "title": "The Surs who pushed Humayun out",
+        "members": [
+          "person:sher-shah-suri",
+          "person:islam-shah-suri",
+          "person:muhammad-adil-shah-suri",
+          "person:sikandar-shah-suri"
+        ],
+        "note": "Sher Shah beat Humayun twice and ruled north India for five years; his Grand Trunk Road and his rupee outlived him."
+      },
+      {
+        "title": "Akbar's men",
+        "members": [
+          "person:bairam-khan",
+          "person:man-singh-i",
+          "person:birbal",
+          "person:tansen",
+          "person:abul-fazl",
+          "person:todar-mal",
+          "person:abdul-rahim-khan-i-khanan",
+          "person:faizi"
+        ],
+        "note": "The guardian who won Panipat for a boy king, the Rajput general, and six of the nine gems of the court.",
+        "word": "Courtier"
+      },
+      {
+        "title": "Who came against the Mughals",
+        "members": [
+          "person:hemu",
+          "person:nader-shah"
+        ],
+        "word": "Invader"
+      }
+    ]
+  }
+]

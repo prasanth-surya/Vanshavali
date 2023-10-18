@@ -1,0 +1,28 @@
+[
+  {
+    "id": "dynasty:timurid",
+    "type": "dynasty",
+    "name": "Timurid",
+    "founded": { "value": "1370", "precision": "year", "certainty": "attested" },
+    "sources": [{ "ref": "britannica", "url": "https://www.britannica.com/topic/Timurid-dynasty" }],
+    "wikidata": "Q20737645"
+  },
+  {
+    "id": "dynasty:mughal",
+    "type": "dynasty",
+    "name": "Mughal",
+    "parent": "dynasty:timurid",
+    "founded": { "value": "1526", "precision": "year", "certainty": "attested" },
+    "ended": { "value": "1857", "precision": "year", "certainty": "attested" },
+    "sources": [{ "ref": "britannica", "url": "https://www.britannica.com/topic/Mughal-dynasty" }],
+    "wikidata": "Q15242416"
+  },
+  {
+    "id": "dynasty:sur",
+    "type": "dynasty",
+    "name": "Sur",
+    "founded": { "value": "1540", "precision": "year", "certainty": "attested" },
+    "ended": { "value": "1556", "precision": "year", "certainty": "attested" },
+    "sources": [{ "ref": "britannica", "url": "https://www.britannica.com/topic/Sur-dynasty" }]
+  }
+]

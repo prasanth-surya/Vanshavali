@@ -1,0 +1,21 @@
+[
+  {
+    "id": "polity:mughal-empire",
+    "type": "polity",
+    "name": "Mughal Empire",
+    "dynasty": "dynasty:mughal",
+    "from": { "value": "1526", "precision": "year", "certainty": "attested" },
+    "to": { "value": "1857", "precision": "year", "certainty": "attested" },
+    "sources": [{ "ref": "britannica", "url": "https://www.britannica.com/topic/Mughal-dynasty" }],
+    "wikidata": "Q33296"
+  },
+  {
+    "id": "polity:sur-empire",
+    "type": "polity",
+    "name": "Sur Empire",
+    "dynasty": "dynasty:sur",
+    "from": { "value": "1540", "precision": "year", "certainty": "attested" },
+    "to": { "value": "1556", "precision": "year", "certainty": "attested" },
+    "sources": [{ "ref": "britannica", "url": "https://www.britannica.com/topic/Sur-dynasty" }]
+  }
+]

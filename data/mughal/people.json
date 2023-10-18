@@ -1,0 +1,3847 @@
+[
+  {
+    "id": "person:ahmad-shah-bahadur",
+    "type": "person",
+    "name": "Ahmad Shah Bahadur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q400807"
+      }
+    ],
+    "wikidata": "Q400807",
+    "born": {
+      "value": "1725-12-23",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1775-01-01",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "hook": "Lost the Punjab to the Afghan Ahmad Shah Durrani. In 1754 his own chief minister threw him off the throne and blinded him.",
+    "epithet": "Blinded by his minister"
+  },
+  {
+    "id": "person:aisha-sultan-begum",
+    "type": "person",
+    "name": "Aisha Sultan Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4699149"
+      }
+    ],
+    "wikidata": "Q4699149",
+    "born": {
+      "value": "1400",
+      "precision": "century",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1500",
+      "precision": "century",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:akbar",
+    "type": "person",
+    "name": "Akbar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      },
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Akbar"
+      }
+    ],
+    "wikidata": "Q8597",
+    "born": {
+      "value": "1542-10-15",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1605-10-27",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "gender": "m",
+    "hook": "Ruled for 49 years, ended the tax on non-Muslims, married Rajput princesses and built Fatehpur Sikri. The greatest Mughal.",
+    "epithet": "The Great"
+  },
+  {
+    "id": "person:akbar-shah-ii",
+    "type": "person",
+    "name": "Akbar Shah II",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2091579"
+      }
+    ],
+    "wikidata": "Q2091579",
+    "born": {
+      "value": "1760-04-22",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1837-09-28",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "hook": "Lived on money paid by the East India Company. He sent Ram Mohan Roy to London to ask for more.",
+    "epithet": "Paid by the Company"
+  },
+  {
+    "id": "person:al-aman-mirza",
+    "type": "person",
+    "name": "Al-aman Mirza",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15391471"
+      }
+    ],
+    "wikidata": "Q15391471",
+    "born": {
+      "value": "1528-11",
+      "precision": "month",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1540",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:alamgir-ii",
+    "type": "person",
+    "name": "Alamgir II",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q732026"
+      }
+    ],
+    "wikidata": "Q732026",
+    "born": {
+      "value": "1699-06-06",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1759-11-29",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "hook": "A puppet emperor, controlled by the chief minister Imad-ul-Mulk, who had him murdered in 1759.",
+    "epithet": "The murdered puppet"
+  },
+  {
+    "id": "person:altun-bishik",
+    "type": "person",
+    "name": "Altun Bishik",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4737026"
+      }
+    ],
+    "wikidata": "Q4737026",
+    "born": {
+      "value": "1500",
+      "precision": "century",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1500",
+      "precision": "century",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:anwer-ali",
+    "type": "person",
+    "name": "Anwer Ali",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4778084"
+      }
+    ],
+    "wikidata": "Q4778084",
+    "gender": "m"
+  },
+  {
+    "id": "person:aram-banu-begum",
+    "type": "person",
+    "name": "Aram Banu Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q28966703"
+      }
+    ],
+    "wikidata": "Q28966703",
+    "born": {
+      "value": "1584-12-22",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1624-06-17",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:askari-mirza",
+    "type": "person",
+    "name": "Askari Mirza",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4807138"
+      }
+    ],
+    "wikidata": "Q4807138",
+    "born": {
+      "value": "1516",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1558",
+      "precision": "year",
+      "certainty": "disputed",
+      "calendar": "gregorian",
+      "alternatives": [
+        {
+          "value": "1557",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:aurangzeb",
+    "type": "person",
+    "name": "Aurangzeb",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ],
+    "wikidata": "Q485547",
+    "born": {
+      "value": "1618-11-03",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1707-03-03",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "hook": "Made the empire its biggest ever in 49 years of rule. Strict, and always at war; he spent his last 25 years fighting in the Deccan.",
+    "epithet": "The Conqueror"
+  },
+  {
+    "id": "person:azam-shah",
+    "type": "person",
+    "name": "Azam Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6932430"
+      }
+    ],
+    "wikidata": "Q6932430",
+    "born": {
+      "value": "1653-06-28",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1707-06-08",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian",
+      "alternatives": [
+        {
+          "value": "1707-06-20",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "gender": "m",
+    "notes": "Killed at Jajau. The date is 8 June in the old-style reckoning used by the chronicles; Wikidata gives 20 June (new style).",
+    "hook": "Crowned himself when Aurangzeb died. His brother killed him three months later at Jajau.",
+    "epithet": "Three months on the throne"
+  },
+  {
+    "id": "person:azim-ush-shan",
+    "type": "person",
+    "name": "Azim-ush-Shan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3535972"
+      }
+    ],
+    "wikidata": "Q3535972",
+    "born": {
+      "value": "1664-12-15",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1712-03-18",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:azz-ud-din",
+    "type": "person",
+    "name": "Azz-ud-din",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q136342142"
+      }
+    ],
+    "wikidata": "Q136342142",
+    "born": {
+      "value": "1664",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:azz-ud-din-mirza",
+    "type": "person",
+    "name": "Azz-ud-din Mirza",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q89874203"
+      }
+    ],
+    "wikidata": "Q89874203",
+    "born": {
+      "value": "1691",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1744-12-12",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:babur",
+    "type": "person",
+    "name": "Babur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ],
+    "wikidata": "Q797848",
+    "born": {
+      "value": "1483-02-14",
+      "precision": "day",
+      "certainty": "disputed",
+      "calendar": "julian",
+      "alternatives": [
+        {
+          "value": "1483-02-15",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "died": {
+      "value": "1530-12-26",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "gender": "m",
+    "hook": "Started the Mughal Empire by winning at Panipat in 1526. He also wrote the Baburnama, the story of his own life.",
+    "epithet": "The Founder"
+  },
+  {
+    "id": "person:badr-un-nissa-begum",
+    "type": "person",
+    "name": "Badr-un-Nissa Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4841088"
+      }
+    ],
+    "wikidata": "Q4841088",
+    "born": {
+      "value": "1647-11-27",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1670-04-09",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:badshah-begum",
+    "type": "person",
+    "name": "Badshah Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6743642"
+      }
+    ],
+    "wikidata": "Q6743642",
+    "born": {
+      "value": "1703",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1789-12-14",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:bahadur-shah-i",
+    "type": "person",
+    "name": "Bahadur Shah I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544228"
+      }
+    ],
+    "wikidata": "Q544228",
+    "born": {
+      "value": "1643-10-14",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1712-02-27",
+      "precision": "day",
+      "certainty": "disputed",
+      "calendar": "gregorian",
+      "alternatives": [
+        {
+          "value": "1712-02-18",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "gender": "m",
+    "hook": "Became emperor at 63 after beating his brothers. Made peace with the Rajputs and with the Sikh guru Gobind Singh.",
+    "epithet": "The Peacemaker"
+  },
+  {
+    "id": "person:bahadur-shah-zafar",
+    "type": "person",
+    "name": "Bahadur Shah Zafar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ],
+    "wikidata": "Q127369",
+    "born": {
+      "value": "1775-10-24",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1862-11-07",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "hook": "The last Mughal, and a poet. The rebels of 1857 made him their leader in name only. The British sent him away to Rangoon.",
+    "epithet": "The Last Mughal"
+  },
+  {
+    "id": "person:bahar-banu-begum",
+    "type": "person",
+    "name": "Bahar Banu Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q56064483"
+      }
+    ],
+    "wikidata": "Q56064483",
+    "born": {
+      "value": "1590-09-14",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1653-09-08",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:bairam-khan",
+    "type": "person",
+    "name": "Bairam Khan",
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Bayram-Khan"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bairam_Khan"
+      }
+    ],
+    "wikidata": "Q2888734",
+    "born": {
+      "value": "1501",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1561-01-31",
+      "precision": "day",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "person:bakht-un-nissa-begum",
+    "type": "person",
+    "name": "Bakht-un-Nissa Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q56225996"
+      }
+    ],
+    "wikidata": "Q56225996",
+    "born": {
+      "value": "1547",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1608-06-02",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:bakshi-banu-begum",
+    "type": "person",
+    "name": "Bakshi Banu Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15391578"
+      }
+    ],
+    "wikidata": "Q15391578",
+    "born": {
+      "value": "1540-09",
+      "precision": "month",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1596",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:bega-begum",
+    "type": "person",
+    "name": "Bega Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4880399"
+      }
+    ],
+    "wikidata": "Q4880399",
+    "born": {
+      "value": "1511",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1582-01-17",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:bidar-bakht",
+    "type": "person",
+    "name": "Bidar Bakht",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4904016"
+      }
+    ],
+    "wikidata": "Q4904016",
+    "born": {
+      "value": "1670-08-04",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1707-06-08",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:dara-shikoh",
+    "type": "person",
+    "name": "Dara Shikoh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q604647"
+      }
+    ],
+    "wikidata": "Q604647",
+    "born": {
+      "value": "1615-03-20",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1659-08-30",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "hook": "A prince who loved learning; he put the Upanishads, Hindu holy books, into Persian. Beaten at Samugarh and put to death by his brother Aurangzeb.",
+    "epithet": "The Scholar Prince"
+  },
+  {
+    "id": "person:dilras-banu-begum",
+    "type": "person",
+    "name": "Dilras Banu Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5277043"
+      }
+    ],
+    "wikidata": "Q5277043",
+    "born": {
+      "value": "1622",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1657-10-08",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:fakhr-un-nissa",
+    "type": "person",
+    "name": "Fakhr-un-Nissa",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15391383"
+      }
+    ],
+    "wikidata": "Q15391383",
+    "born": {
+      "value": "1501",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1501",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:farrukhsiyar",
+    "type": "person",
+    "name": "Farrukhsiyar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q559490"
+      }
+    ],
+    "wikidata": "Q559490",
+    "born": {
+      "value": "1685-08-20",
+      "precision": "day",
+      "certainty": "disputed",
+      "calendar": "gregorian",
+      "alternatives": [
+        {
+          "value": "1683-09-11",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "died": {
+      "value": "1719-04-28",
+      "precision": "day",
+      "certainty": "disputed",
+      "calendar": "gregorian",
+      "alternatives": [
+        {
+          "value": "1719-04-19",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "gender": "m",
+    "hook": "Put on the throne by the Sayyid brothers, known as the kingmakers. Later they threw him off it, blinded him and killed him.",
+    "epithet": "The Kingmakers' puppet"
+  },
+  {
+    "id": "person:fatima-sultan-begum",
+    "type": "person",
+    "name": "Fatima Sultan Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q136652098"
+      }
+    ],
+    "wikidata": "Q136652098",
+    "born": {
+      "value": "1563",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1646-01-23",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    }
+  },
+  {
+    "id": "person:firuz-shah-suri",
+    "type": "person",
+    "name": "Firuz Shah Suri",
+    "died": {
+      "value": "1554",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Firuz_Shah_Suri"
+      }
+    ],
+    "hook": "A boy king, killed within days by his uncle Adil Shah.",
+    "epithet": "The boy king"
+  },
+  {
+    "id": "person:gauhar-ara-begum",
+    "type": "person",
+    "name": "Gauhar Ara Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5527644"
+      }
+    ],
+    "wikidata": "Q5527644",
+    "born": {
+      "value": "1631-06-17",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1706",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:gerard-lake",
+    "type": "person",
+    "name": "Gerard Lake",
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Gerard-Lake-1st-Viscount-Lake-of-Delhi-and-Leswarree"
+      }
+    ],
+    "wikidata": "Q336521",
+    "born": {
+      "value": "1744-07-27",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "died": {
+      "value": "1808-02-20",
+      "precision": "day",
+      "certainty": "attested"
+    }
+  },
+  {
+    "id": "person:gulbadan-begum",
+    "type": "person",
+    "name": "Gulbadan Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2041521"
+      }
+    ],
+    "wikidata": "Q2041521",
+    "born": {
+      "value": "1524",
+      "precision": "year",
+      "certainty": "disputed",
+      "calendar": "julian",
+      "alternatives": [
+        {
+          "value": "1523",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "died": {
+      "value": "1603-02-07",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f",
+    "hook": "Babur's daughter. She wrote the Humayun-nama, the story of her brother Humayun's reign.",
+    "epithet": "The Historian"
+  },
+  {
+    "id": "person:gulchehra-begum",
+    "type": "person",
+    "name": "Gulchehra Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15391394"
+      }
+    ],
+    "wikidata": "Q15391394",
+    "born": {
+      "value": "1515",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1557",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:gulrukh-begum",
+    "type": "person",
+    "name": "Gulrukh Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q29017145"
+      }
+    ],
+    "wikidata": "Q29017145",
+    "died": {
+      "value": "1539-07",
+      "precision": "month",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:gunwar-bibi",
+    "type": "person",
+    "name": "Gunwar Bibi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15391588"
+      }
+    ],
+    "wikidata": "Q15391588",
+    "gender": "f"
+  },
+  {
+    "id": "person:hamida-banu-begum",
+    "type": "person",
+    "name": "Hamida Banu Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3299940"
+      }
+    ],
+    "wikidata": "Q3299940",
+    "born": {
+      "value": "1527",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1604-08-29",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f",
+    "hook": "Humayun's wife and Akbar's mother. She had Humayun's tomb built in Delhi.",
+    "epithet": "Akbar's mother"
+  },
+  {
+    "id": "person:hazrat-begum",
+    "type": "person",
+    "name": "Hazrat Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q40097685"
+      }
+    ],
+    "wikidata": "Q40097685",
+    "born": {
+      "value": "1741-11-04",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1774",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:hemu",
+    "type": "person",
+    "name": "Hemu",
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Hemu"
+      }
+    ],
+    "wikidata": "Q3129548",
+    "born": {
+      "value": "1501",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1556-11-05",
+      "precision": "day",
+      "certainty": "attested"
+    }
+  },
+  {
+    "id": "person:humayun",
+    "type": "person",
+    "name": "Humayun",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ],
+    "wikidata": "Q486188",
+    "born": {
+      "value": "1508-03-06",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1556-01-27",
+      "precision": "day",
+      "certainty": "disputed",
+      "calendar": "julian",
+      "alternatives": [
+        {
+          "value": "1556-02-22",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "gender": "m",
+    "hook": "Lost the empire to Sher Shah, won it back fifteen years later, then died within a year after falling down his library stairs.",
+    "epithet": "The Wanderer"
+  },
+  {
+    "id": "person:hur-ul-nisa-begum",
+    "type": "person",
+    "name": "Hur-ul-Nisa Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q108718448"
+      }
+    ],
+    "wikidata": "Q108718448",
+    "born": {
+      "value": "1613-03-30",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1616-06-05",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:ibrahim-lodi",
+    "type": "person",
+    "name": "Ibrahim Lodi",
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Ibrahim-Lodi"
+      }
+    ],
+    "wikidata": "Q2600583",
+    "died": {
+      "value": "1526-04-21",
+      "precision": "day",
+      "certainty": "attested"
+    }
+  },
+  {
+    "id": "person:ibrahim-shah-suri",
+    "type": "person",
+    "name": "Ibrahim Shah Suri",
+    "died": {
+      "value": "1567",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ibrahim_Shah_Suri"
+      }
+    ],
+    "hook": "One of three cousins fighting over the Sur throne in 1555.",
+    "epithet": "A rival cousin"
+  },
+  {
+    "id": "person:indira-kanwar",
+    "type": "person",
+    "name": "Indira Kanwar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19288319"
+      }
+    ],
+    "wikidata": "Q19288319",
+    "born": {
+      "value": "1696",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1763",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:islam-shah-suri",
+    "type": "person",
+    "name": "Islam Shah Suri",
+    "otherNames": [
+      "Jalal Khan"
+    ],
+    "died": {
+      "value": "1554",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/topic/Sur-dynasty"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Islam_Shah_Suri"
+      }
+    ],
+    "wikidata": "Q1055716",
+    "hook": "Sher Shah's son, who kept the Sur empire together for nine years.",
+    "epithet": "Sher Shah's heir"
+  },
+  {
+    "id": "person:izz-un-nissa",
+    "type": "person",
+    "name": "Izz-un-Nissa",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q24947129"
+      }
+    ],
+    "wikidata": "Q24947129",
+    "died": {
+      "value": "1678-01-28",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:jagat-gosain",
+    "type": "person",
+    "name": "Jagat Gosain",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2903776"
+      }
+    ],
+    "wikidata": "Q2903776",
+    "born": {
+      "value": "1573-05-23",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1619-04-18",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:jahan-shah",
+    "type": "person",
+    "name": "Jahan Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4159991"
+      }
+    ],
+    "wikidata": "Q4159991",
+    "born": {
+      "value": "1673-10-04",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1712-03-30",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "otherNames": [
+      "Q4159991"
+    ],
+    "notes": "Mirza Jahan Shah, son of Bahadur Shah I and father of Muhammad Shah. Killed at Agra in the war between the brothers in 1712."
+  },
+  {
+    "id": "person:jahan-shah-iv",
+    "type": "person",
+    "name": "Jahan Shah IV",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6123062"
+      }
+    ],
+    "wikidata": "Q6123062",
+    "born": {
+      "value": "1749",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1790",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "hook": "A puppet emperor for two months in 1788, put up by Ghulam Qadir while Shah Alam II was blinded.",
+    "epithet": "Two months"
+  },
+  {
+    "id": "person:jahanara-begum",
+    "type": "person",
+    "name": "Jahanara Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q467310"
+      }
+    ],
+    "wikidata": "Q467310",
+    "born": {
+      "value": "1614-04-02",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1681-09-16",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f",
+    "hook": "Shah Jahan's eldest daughter and the most powerful woman at court. She stayed with her father when he was locked up.",
+    "epithet": "First Lady of the court"
+  },
+  {
+    "id": "person:jahandar-shah",
+    "type": "person",
+    "name": "Jahandar Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544182"
+      }
+    ],
+    "wikidata": "Q544182",
+    "born": {
+      "value": "1661-05-09",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1713-02-11",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "hook": "Ruled for eleven months. Then his nephew Farrukhsiyar beat him and had him killed.",
+    "epithet": "Eleven months"
+  },
+  {
+    "id": "person:jahangir",
+    "type": "person",
+    "name": "Jahangir",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ],
+    "wikidata": "Q83653",
+    "born": {
+      "value": "1569-08-31",
+      "precision": "day",
+      "certainty": "disputed",
+      "calendar": "julian",
+      "alternatives": [
+        {
+          "value": "1569-08-30",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "died": {
+      "value": "1627-10-28",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "otherNames": [
+      "Nur-ud-Din Muhammad Salim"
+    ],
+    "hook": "Loved painting and gardens. His wife Nur Jahan ran much of the government. He let the English East India Company trade in India.",
+    "epithet": "The Art Lover"
+  },
+  {
+    "id": "person:jahanzeb-banu-begum",
+    "type": "person",
+    "name": "Jahanzeb Banu Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6123209"
+      }
+    ],
+    "wikidata": "Q6123209",
+    "born": {
+      "value": "1649",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1705-04",
+      "precision": "month",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:kam-bakhsh",
+    "type": "person",
+    "name": "Kam Bakhsh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6932564"
+      }
+    ],
+    "wikidata": "Q6932564",
+    "born": {
+      "value": "1667-03-06",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1709-01-14",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:kamran-mirza",
+    "type": "person",
+    "name": "Kamran Mirza",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q12419221"
+      }
+    ],
+    "wikidata": "Q12419221",
+    "born": {
+      "value": "1512",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1557-10-05",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:kandahari-begum",
+    "type": "person",
+    "name": "Kandahari Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19288474"
+      }
+    ],
+    "wikidata": "Q19288474",
+    "born": {
+      "value": "1593",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:khas-mahal",
+    "type": "person",
+    "name": "Khas Mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q56274614"
+      }
+    ],
+    "wikidata": "Q56274614",
+    "died": {
+      "value": "1627-06-10",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:khusrau-mirza",
+    "type": "person",
+    "name": "Khusrau Mirza",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q26177"
+      }
+    ],
+    "wikidata": "Q26177",
+    "born": {
+      "value": "1587-08-16",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1622-01-26",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:lal-bai",
+    "type": "person",
+    "name": "Lal Bai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q76238080"
+      }
+    ],
+    "wikidata": "Q76238080",
+    "gender": "f",
+    "otherNames": [
+      "Lal Bai Timurid Qudsia Begum Sahiba, Kallu Bai"
+    ]
+  },
+  {
+    "id": "person:lal-kunwar",
+    "type": "person",
+    "name": "Lal Kunwar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q18457000"
+      }
+    ],
+    "wikidata": "Q18457000",
+    "born": {
+      "value": "1691-03-18",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1759-06-17",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:mah-chuchak-begum",
+    "type": "person",
+    "name": "Mah Chuchak Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q16931909"
+      }
+    ],
+    "wikidata": "Q16931909",
+    "died": {
+      "value": "1564-03-28",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:maham-begum",
+    "type": "person",
+    "name": "Maham Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15391482"
+      }
+    ],
+    "wikidata": "Q15391482",
+    "died": {
+      "value": "1534-03-28",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:maharajkumari-amrita-bai-sahiba",
+    "type": "person",
+    "name": "Maharajkumari Amrita Bai Sahiba",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15402061"
+      }
+    ],
+    "wikidata": "Q15402061",
+    "gender": "f"
+  },
+  {
+    "id": "person:maharana-pratap",
+    "type": "person",
+    "name": "Maharana Pratap",
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Rana-Pratap-Singh"
+      }
+    ],
+    "wikidata": "Q1193138",
+    "born": {
+      "value": "1540-05-09",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "died": {
+      "value": "1597-01-19",
+      "precision": "day",
+      "certainty": "attested"
+    }
+  },
+  {
+    "id": "person:malika-jahan",
+    "type": "person",
+    "name": "Malika Jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q56064241"
+      }
+    ],
+    "wikidata": "Q56064241",
+    "gender": "f"
+  },
+  {
+    "id": "person:man-singh-i",
+    "type": "person",
+    "name": "Man Singh I",
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Man_Singh_I"
+      }
+    ],
+    "wikidata": "Q3086258",
+    "born": {
+      "value": "1550-12-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1614-07-06",
+      "precision": "day",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "person:mariam-uz-zamani",
+    "type": "person",
+    "name": "Mariam-uz-Zamani",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2724440"
+      }
+    ],
+    "wikidata": "Q2724440",
+    "born": {
+      "value": "1543-10-01",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1623-05-19",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f",
+    "hook": "The Rajput princess of Amber who married Akbar and became Jahangir's mother.",
+    "epithet": "The Rajput Empress"
+  },
+  {
+    "id": "person:masuma-sultan-begum-babur-daughter",
+    "type": "person",
+    "name": "Masuma Sultan Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q56248794"
+      }
+    ],
+    "wikidata": "Q56248794",
+    "born": {
+      "value": "1508",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:masuma-sultan-begum-babur-wife",
+    "type": "person",
+    "name": "Masuma Sultan Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q18746546"
+      }
+    ],
+    "wikidata": "Q18746546",
+    "died": {
+      "value": "1509",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:mehr-un-nissa",
+    "type": "person",
+    "name": "Mehr-un-Nissa",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6809706"
+      }
+    ],
+    "wikidata": "Q6809706",
+    "born": {
+      "value": "1661-09-28",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1706-04-02",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:mir-qasim",
+    "type": "person",
+    "name": "Mir Qasim",
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Mir-Qasim"
+      }
+    ],
+    "wikidata": "Q6873233",
+    "died": {
+      "value": "1777",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "born": {
+      "value": "1720",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Mir Jafar's son-in-law, made Nawab by the Company, who then tried to shake off its grip and lost at Buxar.",
+    "epithet": "Lost Buxar",
+    "famous": true,
+    "gk": true
+  },
+  {
+    "id": "person:mirza-babur",
+    "type": "person",
+    "name": "Mirza Babur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6874814"
+      }
+    ],
+    "wikidata": "Q6874814",
+    "born": {
+      "value": "1796",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1835-02-13",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-dara-bakht",
+    "type": "person",
+    "name": "Mirza Dara Bakht",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q16858024"
+      }
+    ],
+    "wikidata": "Q16858024",
+    "born": {
+      "value": "1790",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1849-02-08",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-farkhunda-shah",
+    "type": "person",
+    "name": "Mirza Farkhunda Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19660904"
+      }
+    ],
+    "wikidata": "Q19660904",
+    "died": {
+      "value": "1842-07",
+      "precision": "month",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-fath-ul-mulk-bahadur",
+    "type": "person",
+    "name": "Mirza Fath-ul-Mulk Bahadur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6874837"
+      }
+    ],
+    "wikidata": "Q6874837",
+    "born": {
+      "value": "1818",
+      "precision": "year",
+      "certainty": "disputed",
+      "calendar": "gregorian",
+      "alternatives": [
+        {
+          "value": "1816",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "died": {
+      "value": "1856-07-10",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-hindal",
+    "type": "person",
+    "name": "Mirza Hindal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5765897"
+      }
+    ],
+    "wikidata": "Q5765897",
+    "born": {
+      "value": "1519-03-04",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1551-11-20",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-jahan-shah",
+    "type": "person",
+    "name": "Mirza Jahan Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6874874"
+      }
+    ],
+    "wikidata": "Q6874874",
+    "born": {
+      "value": "1795",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1846",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-jahangir",
+    "type": "person",
+    "name": "Mirza Jahangir",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6874879"
+      }
+    ],
+    "wikidata": "Q6874879",
+    "born": {
+      "value": "1791",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1821-07-18",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-jawan-bakht-1749",
+    "type": "person",
+    "name": "Mirza Jawan Bakht",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q16859415"
+      }
+    ],
+    "wikidata": "Q16859415",
+    "born": {
+      "value": "1749",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1788-05-31",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-jawan-bakht-1841",
+    "type": "person",
+    "name": "Mirza Jawan Bakht",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1938563"
+      }
+    ],
+    "wikidata": "Q1938563",
+    "born": {
+      "value": "1841",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1884",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-khizr-sultan",
+    "type": "person",
+    "name": "Mirza Khizr Sultan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19660946"
+      }
+    ],
+    "wikidata": "Q19660946",
+    "born": {
+      "value": "1834",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1857-09-21",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-mughal",
+    "type": "person",
+    "name": "Mirza Mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1444511"
+      }
+    ],
+    "wikidata": "Q1444511",
+    "born": {
+      "value": "1828",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1857",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-muhammad-hakim",
+    "type": "person",
+    "name": "Mirza Muhammad Hakim",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6874895"
+      }
+    ],
+    "wikidata": "Q6874895",
+    "born": {
+      "value": "1553-04-29",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1585-10-10",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-nazim-shah",
+    "type": "person",
+    "name": "Mirza Nazim Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6874903"
+      }
+    ],
+    "wikidata": "Q6874903",
+    "born": {
+      "value": "1820",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1902-08-30",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-salim",
+    "type": "person",
+    "name": "Mirza Salim",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q16858029"
+      }
+    ],
+    "wikidata": "Q16858029",
+    "born": {
+      "value": "1799",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1836-09-08",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-shah-abbas",
+    "type": "person",
+    "name": "Mirza Shah Abbas",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6874917"
+      }
+    ],
+    "wikidata": "Q6874917",
+    "born": {
+      "value": "1845",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1910-12-25",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mirza-ulugh-tahir",
+    "type": "person",
+    "name": "Mirza Ulugh Tahir",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19561584"
+      }
+    ],
+    "wikidata": "Q19561584",
+    "born": {
+      "value": "1830",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1857-10-13",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mubarak-mahal",
+    "type": "person",
+    "name": "Mubarak Mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q76163758"
+      }
+    ],
+    "wikidata": "Q76163758",
+    "died": {
+      "value": "1816-02-15",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f",
+    "otherNames": [
+      "H.H. Mubaraq Timurid Nawab Qudsia Begum Mubaraq Mahal Sahiba"
+    ]
+  },
+  {
+    "id": "person:mubarika-yusufzai",
+    "type": "person",
+    "name": "Mubarika Yusufzai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3918316"
+      }
+    ],
+    "wikidata": "Q3918316",
+    "died": {
+      "value": "1631-06-17",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:muhammad-adil-shah-suri",
+    "type": "person",
+    "name": "Muhammad Adil Shah Suri",
+    "died": {
+      "value": "1557",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/topic/Sur-dynasty"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shah_Suri"
+      }
+    ],
+    "hook": "His Hindu general Hemu won battle after battle for him, until Panipat in 1556.",
+    "epithet": "Hemu's master"
+  },
+  {
+    "id": "person:muhammad-shah",
+    "type": "person",
+    "name": "Muhammad Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q558714"
+      },
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Muhammad-Shah"
+      }
+    ],
+    "wikidata": "Q558714",
+    "born": {
+      "value": "1702-08-07",
+      "precision": "day",
+      "certainty": "disputed",
+      "calendar": "gregorian",
+      "alternatives": [
+        {
+          "value": "1702-08-17",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "died": {
+      "value": "1748-04-26",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "notes": "Wikidata also gives 16 Apr 1747 for his death; 26 Apr 1748 matches the end of his reign in Wikidata and in Britannica.",
+    "hook": "Called Rangila, the pleasure-lover. In 1739 Nader Shah of Persia looted Delhi and carried off the Peacock Throne.",
+    "epithet": "Rangila, the colourful one"
+  },
+  {
+    "id": "person:muhammad-sultan-of-mughal",
+    "type": "person",
+    "name": "Muhammad Sultan of Mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6932749"
+      }
+    ],
+    "wikidata": "Q6932749",
+    "born": {
+      "value": "1639-12-29",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1676-12-14",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:muhi-us-sunnat",
+    "type": "person",
+    "name": "Muhi us-Sunnat",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q64031653"
+      }
+    ],
+    "wikidata": "Q64031653",
+    "died": {
+      "value": "1747-01-29",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:mumtaz-mahal",
+    "type": "person",
+    "name": "Mumtaz Mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q231693"
+      }
+    ],
+    "wikidata": "Q231693",
+    "born": {
+      "value": "1593-04-27",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1631-06-17",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f",
+    "hook": "Shah Jahan's wife. He built the Taj Mahal for her after she died giving birth to their fourteenth child.",
+    "epithet": "The Lady of the Taj"
+  },
+  {
+    "id": "person:mumtaz-un-nisa-timurid",
+    "type": "person",
+    "name": "Mumtaz un-nisa Timurid",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q76231668"
+      }
+    ],
+    "wikidata": "Q76231668",
+    "gender": "f"
+  },
+  {
+    "id": "person:murad-bakhsh",
+    "type": "person",
+    "name": "Murad Bakhsh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q715820"
+      }
+    ],
+    "wikidata": "Q715820",
+    "born": {
+      "value": "1624-10-08",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1661-12-14",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "hook": "Fought alongside Aurangzeb in the war between the brothers, then became his prisoner. Put to death in 1661."
+  },
+  {
+    "id": "person:nader-shah",
+    "type": "person",
+    "name": "Nader Shah",
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Nader-Shah"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nader_Shah"
+      }
+    ],
+    "wikidata": "Q188622",
+    "born": {
+      "value": "1688-08-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1747-06",
+      "precision": "month",
+      "certainty": "attested"
+    }
+  },
+  {
+    "id": "person:nawab-bai",
+    "type": "person",
+    "name": "Nawab Bai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6982746"
+      }
+    ],
+    "wikidata": "Q6982746",
+    "born": {
+      "value": "1620",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1691",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:nawab-muhammadi-begum-sahiba",
+    "type": "person",
+    "name": "Nawab Muhammadi Begum Sahiba",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q66922192"
+      }
+    ],
+    "wikidata": "Q66922192",
+    "gender": "f"
+  },
+  {
+    "id": "person:nawab-najabat-afruz-banu-begum",
+    "type": "person",
+    "name": "Nawab Najabat Afruz Banu Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q66921929"
+      }
+    ],
+    "wikidata": "Q66921929",
+    "gender": "f"
+  },
+  {
+    "id": "person:nizam-bai",
+    "type": "person",
+    "name": "Nizam Bai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15402051"
+      }
+    ],
+    "wikidata": "Q15402051",
+    "born": {
+      "value": "1631",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1692",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:nur-jahan",
+    "type": "person",
+    "name": "Nur Jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q541530"
+      }
+    ],
+    "wikidata": "Q541530",
+    "born": {
+      "value": "1577-05-31",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1645-12-19",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f",
+    "hook": "Jahangir's wife, who ran the empire in his name. Coins were made with her name on them.",
+    "epithet": "The Empress who ruled"
+  },
+  {
+    "id": "person:nur-un-nisa-begum",
+    "type": "person",
+    "name": "Nur un-nisa Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15401909"
+      }
+    ],
+    "wikidata": "Q15401909",
+    "gender": "f"
+  },
+  {
+    "id": "person:nur-un-nissa-begum-1570",
+    "type": "person",
+    "name": "Nur-un-Nissa Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q48734345"
+      }
+    ],
+    "wikidata": "Q48734345",
+    "born": {
+      "value": "1570",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:nur-un-nissa-begum-1645",
+    "type": "person",
+    "name": "Nur-un-nissa Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q29640931"
+      }
+    ],
+    "wikidata": "Q29640931",
+    "born": {
+      "value": "1645",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1701-02",
+      "precision": "month",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:parhez-banu-begum",
+    "type": "person",
+    "name": "Parhez Banu Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q28848687"
+      }
+    ],
+    "wikidata": "Q28848687",
+    "born": {
+      "value": "1611-08-21",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1675-10-19",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:parviz",
+    "type": "person",
+    "name": "Parviz",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7141352"
+      }
+    ],
+    "wikidata": "Q7141352",
+    "born": {
+      "value": "1589-10-02",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1626-10-28",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:prince-daniyal",
+    "type": "person",
+    "name": "Prince Daniyal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7243878"
+      }
+    ],
+    "wikidata": "Q7243878",
+    "born": {
+      "value": "1572-09-11",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1605-03-19",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:prince-hassan",
+    "type": "person",
+    "name": "Prince Hassan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q112845469"
+      }
+    ],
+    "wikidata": "Q112845469",
+    "gender": "m"
+  },
+  {
+    "id": "person:prince-hussain",
+    "type": "person",
+    "name": "Prince Hussain",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q112619742"
+      }
+    ],
+    "wikidata": "Q112619742",
+    "born": {
+      "value": "1564-10-19",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1564-10-29",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:prince-murad",
+    "type": "person",
+    "name": "Prince Murad",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7244169"
+      }
+    ],
+    "wikidata": "Q7244169",
+    "born": {
+      "value": "1570-06-07",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1599-05-12",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:prince-uisu",
+    "type": "person",
+    "name": "Prince Uisu",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q29369258"
+      }
+    ],
+    "wikidata": "Q29369258",
+    "born": {
+      "value": "1698-08-14",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1745-12-20",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "notes": "Wikidata lists him as a son of Akbar, which his dates rule out; the claim is dropped here until a source places him."
+  },
+  {
+    "id": "person:qudsia-begum",
+    "type": "person",
+    "name": "Qudsia Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7877192"
+      }
+    ],
+    "wikidata": "Q7877192",
+    "born": {
+      "value": "1700",
+      "precision": "century",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1765",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:qudsiya-begam",
+    "type": "person",
+    "name": "Qudsiya Begam",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15410515"
+      }
+    ],
+    "wikidata": "Q15410515",
+    "gender": "f"
+  },
+  {
+    "id": "person:qutlugh-nigar-khanum",
+    "type": "person",
+    "name": "Qutlugh Nigar Khanum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7273017"
+      }
+    ],
+    "wikidata": "Q7273017",
+    "died": {
+      "value": "1505-06",
+      "precision": "month",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:rafi-ud-darajat",
+    "type": "person",
+    "name": "Rafi ud-Darajat",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3236324"
+      }
+    ],
+    "wikidata": "Q3236324",
+    "born": {
+      "value": "1699-11-30",
+      "precision": "day",
+      "certainty": "disputed",
+      "calendar": "gregorian",
+      "alternatives": [
+        {
+          "value": "1699-12-01",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "died": {
+      "value": "1719-06-06",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "hook": "A puppet of the Sayyid brothers. Emperor for three months in 1719 before illness killed him.",
+    "epithet": "Three months"
+  },
+  {
+    "id": "person:rafi-ush-shan",
+    "type": "person",
+    "name": "Rafi-ush-Shan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7282618"
+      }
+    ],
+    "wikidata": "Q7282618",
+    "born": {
+      "value": "1671",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1712-03-29",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:rahmat-banu-begum",
+    "type": "person",
+    "name": "Rahmat Banu Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q17479441"
+      }
+    ],
+    "wikidata": "Q17479441",
+    "born": {
+      "value": "1656",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1684",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:rana-sanga",
+    "type": "person",
+    "name": "Rana Sanga",
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Rana-Sanga"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Sanga"
+      }
+    ],
+    "wikidata": "Q2043516",
+    "born": {
+      "value": "1482",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1528-01-30",
+      "precision": "day",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "person:raziat-un-nisa-begum",
+    "type": "person",
+    "name": "Raziat-un-Nisa Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15402222"
+      }
+    ],
+    "wikidata": "Q15402222",
+    "gender": "f"
+  },
+  {
+    "id": "person:robert-clive",
+    "type": "person",
+    "name": "Robert Clive",
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Robert-Clive"
+      }
+    ],
+    "wikidata": "Q314114",
+    "born": {
+      "value": "1725-09-29",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "died": {
+      "value": "1774-11-22",
+      "precision": "day",
+      "certainty": "attested"
+    }
+  },
+  {
+    "id": "person:roshanara-begum",
+    "type": "person",
+    "name": "Roshanara Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7368827"
+      }
+    ],
+    "wikidata": "Q7368827",
+    "born": {
+      "value": "1617-09-03",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1671-09-11",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:ruqaiya-sultan-begum",
+    "type": "person",
+    "name": "Ruqaiya Sultan Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7380456"
+      }
+    ],
+    "wikidata": "Q7380456",
+    "born": {
+      "value": "1542",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1626-01-19",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:sahib-jamal",
+    "type": "person",
+    "name": "Sahib Jamal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15401559"
+      }
+    ],
+    "wikidata": "Q15401559",
+    "died": {
+      "value": "1599-06-25",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:sahiba-nizwan",
+    "type": "person",
+    "name": "Sahiba Nizwan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15402146"
+      }
+    ],
+    "wikidata": "Q15402146",
+    "gender": "f"
+  },
+  {
+    "id": "person:sakina-banu-begum",
+    "type": "person",
+    "name": "Sakina Banu Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q56064511"
+      }
+    ],
+    "wikidata": "Q56064511",
+    "died": {
+      "value": "1605-08-25",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:saliha-banu-begum",
+    "type": "person",
+    "name": "Saliha Banu Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q28534059"
+      }
+    ],
+    "wikidata": "Q28534059",
+    "died": {
+      "value": "1620-06-10",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:salima-sultan-begum",
+    "type": "person",
+    "name": "Salima Sultan Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7404601"
+      }
+    ],
+    "wikidata": "Q7404601",
+    "born": {
+      "value": "1539-03-05",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1612-12-15",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:shah-alam-ii",
+    "type": "person",
+    "name": "Shah Alam II",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q719449"
+      }
+    ],
+    "wikidata": "Q719449",
+    "born": {
+      "value": "1728-06-25",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1806-11-19",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "hook": "Lost at Buxar in 1764 and gave the British the right to collect Bengal's taxes. Blinded by Ghulam Qadir in 1788.",
+    "epithet": "The blinded emperor"
+  },
+  {
+    "id": "person:shah-begum",
+    "type": "person",
+    "name": "Shah Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19882214"
+      }
+    ],
+    "wikidata": "Q19882214",
+    "born": {
+      "value": "1570",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1604-05-16",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:shah-jahan",
+    "type": "person",
+    "name": "Shah Jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ],
+    "wikidata": "Q83672",
+    "born": {
+      "value": "1592-01-15",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1666-01-22",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "hook": "Built the Taj Mahal for his wife Mumtaz Mahal. His own son Aurangzeb locked him up for the last eight years of his life.",
+    "epithet": "The Builder"
+  },
+  {
+    "id": "person:shah-jahan-ii",
+    "type": "person",
+    "name": "Shah Jahan II",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3238719"
+      }
+    ],
+    "wikidata": "Q3238719",
+    "born": {
+      "value": "1696-06-07",
+      "precision": "day",
+      "certainty": "disputed",
+      "calendar": "gregorian",
+      "alternatives": [
+        {
+          "value": "1698",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "died": {
+      "value": "1719-09-17",
+      "precision": "day",
+      "certainty": "disputed",
+      "calendar": "gregorian",
+      "alternatives": [
+        {
+          "value": "1719-09-19",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "gender": "m",
+    "hook": "The second puppet emperor of 1719. Already ill when crowned, and dead within three months.",
+    "epithet": "Three months"
+  },
+  {
+    "id": "person:shah-jahan-iii",
+    "type": "person",
+    "name": "Shah Jahan III",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2627138"
+      }
+    ],
+    "wikidata": "Q2627138",
+    "born": {
+      "value": "1711",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1772",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "hook": "Put on the throne by Imad-ul-Mulk for about a year while the true heir, Shah Alam II, was away in hiding.",
+    "epithet": "The stand-in"
+  },
+  {
+    "id": "person:shah-shuja",
+    "type": "person",
+    "name": "Shah Shuja",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1645415"
+      }
+    ],
+    "wikidata": "Q1645415",
+    "born": {
+      "value": "1616-06-23",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1661-02-07",
+      "precision": "day",
+      "certainty": "disputed",
+      "calendar": "gregorian",
+      "alternatives": [
+        {
+          "value": "1660",
+          "source": "wikidata"
+        }
+      ]
+    },
+    "gender": "m",
+    "hook": "Governor of Bengal who wanted the throne. Beaten at Khajwa, he fled to Arakan and was never seen again."
+  },
+  {
+    "id": "person:shahar-banu-begum",
+    "type": "person",
+    "name": "Shahar Banu Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q16864265"
+      }
+    ],
+    "wikidata": "Q16864265",
+    "born": {
+      "value": "1663",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:shahzada-khanam",
+    "type": "person",
+    "name": "Shahzada Khanam",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q108772762"
+      }
+    ],
+    "wikidata": "Q108772762",
+    "born": {
+      "value": "1569-09-21",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:shakr-un-nissa-begum",
+    "type": "person",
+    "name": "Shakr-un-Nissa Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q56226042"
+      }
+    ],
+    "wikidata": "Q56226042",
+    "died": {
+      "value": "1653-01-01",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:sheharyar",
+    "type": "person",
+    "name": "Sheharyar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7462296"
+      }
+    ],
+    "wikidata": "Q7462296",
+    "born": {
+      "value": "1605-01-16",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1628-01-23",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:sher-shah-suri",
+    "type": "person",
+    "name": "Sher Shah Suri",
+    "otherNames": [
+      "Farid Khan"
+    ],
+    "born": {
+      "value": "1486",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1545-05-22",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Sher-Shah-of-Sur"
+      }
+    ],
+    "wikidata": "Q319052",
+    "hook": "Drove Humayun out and ruled for five years. Built the Grand Trunk Road and made the rupiya, the first rupee.",
+    "epithet": "The Road Builder"
+  },
+  {
+    "id": "person:sikandar-shah-suri",
+    "type": "person",
+    "name": "Sikandar Shah Suri",
+    "died": {
+      "value": "1559",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/topic/Sur-dynasty"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikandar_Shah_Suri"
+      }
+    ],
+    "hook": "Lost Sirhind to Humayun in 1555, which opened the road back to Delhi.",
+    "epithet": "The last Sur"
+  },
+  {
+    "id": "person:siraj-ud-daulah",
+    "type": "person",
+    "name": "Siraj ud-Daulah",
+    "gender": "m",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Siraj-al-Dawlah"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siraj_ud-Daulah"
+      }
+    ],
+    "wikidata": "Q1998495",
+    "born": {
+      "value": "1733",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1757-07-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "hook": "Nawab of Bengal at 23. He took Calcutta from the Company in 1756, then lost at Plassey when his general Mir Jafar stood still, and was put to death a week later. The British rule of India starts with his fall.",
+    "epithet": "Lost Plassey"
+  },
+  {
+    "id": "person:sulaiman-shikoh-1765",
+    "type": "person",
+    "name": "Sulaiman Shikoh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q76237531"
+      }
+    ],
+    "wikidata": "Q76237531",
+    "born": {
+      "value": "1765-04",
+      "precision": "month",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1838-02-24",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m",
+    "otherNames": [
+      "Muhammad Sulaiman Shikoh Shahzada Mirza Muhammad Sulaiman Shikoh Bahadur"
+    ]
+  },
+  {
+    "id": "person:sultan-muhammad-akbar",
+    "type": "person",
+    "name": "Sultan Muhammad Akbar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3595706"
+      }
+    ],
+    "wikidata": "Q3595706",
+    "born": {
+      "value": "1657-09-11",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1706-03-31",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:sultan-un-nissa-begum",
+    "type": "person",
+    "name": "Sultan-un-Nissa Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q108699415"
+      }
+    ],
+    "wikidata": "Q108699415",
+    "born": {
+      "value": "1586-04-25",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1646-09-05",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:taj-mahal-begum",
+    "type": "person",
+    "name": "Taj Mahal Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q13601496"
+      }
+    ],
+    "wikidata": "Q13601496",
+    "gender": "f"
+  },
+  {
+    "id": "person:umar-shaikh-mirza-ii",
+    "type": "person",
+    "name": "Umar Shaikh Mirza II",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3351845"
+      }
+    ],
+    "wikidata": "Q3351845",
+    "born": {
+      "value": "1456",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "died": {
+      "value": "1494-06-09",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:zainab-sultan-begum",
+    "type": "person",
+    "name": "Zainab Sultan Begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19899443"
+      }
+    ],
+    "wikidata": "Q19899443",
+    "died": {
+      "value": "1506",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:zainabadi-mahal",
+    "type": "person",
+    "name": "Zainabadi Mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19666444"
+      }
+    ],
+    "wikidata": "Q19666444",
+    "died": {
+      "value": "1654",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:zeb-un-nisa",
+    "type": "person",
+    "name": "Zeb-un-Nisa",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q169346"
+      }
+    ],
+    "wikidata": "Q169346",
+    "born": {
+      "value": "1638-02-15",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1702-05-26",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f",
+    "hook": "Aurangzeb's daughter, a poet in Persian who wrote under the name Makhfi, the hidden one.",
+    "epithet": "The Hidden Poet"
+  },
+  {
+    "id": "person:zeenat-mahal",
+    "type": "person",
+    "name": "Zeenat Mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q204281"
+      }
+    ],
+    "wikidata": "Q204281",
+    "born": {
+      "value": "1823",
+      "precision": "year",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1886-07-17",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:zinat-un-nisa",
+    "type": "person",
+    "name": "Zinat un-nisa",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q204282"
+      }
+    ],
+    "wikidata": "Q204282",
+    "born": {
+      "value": "1643-10-05",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1721-05-07",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:zubdat-un-nissa",
+    "type": "person",
+    "name": "Zubdat-un-Nissa",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8074928"
+      }
+    ],
+    "wikidata": "Q8074928",
+    "born": {
+      "value": "1651-09-02",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "died": {
+      "value": "1707-02-17",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "gregorian"
+    },
+    "gender": "f"
+  },
+  {
+    "id": "person:birbal",
+    "type": "person",
+    "name": "Birbal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2360855"
+      }
+    ],
+    "born": {
+      "value": "1528",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1586-02-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Akbar's witty minister and closest friend. The Akbar–Birbal stories children still tell show him outsmarting everyone at court. He died leading an army in the Afghan hills, and Akbar did not eat for two days.",
+    "epithet": "Akbar's clever friend",
+    "wikidata": "Q2605491"
+  },
+  {
+    "id": "person:tansen",
+    "type": "person",
+    "name": "Tansen",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1363240"
+      }
+    ],
+    "born": {
+      "value": "1500",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1586",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The greatest singer of Akbar's court. Legend says his Raga Deepak lit the lamps and his Raga Megh Malhar brought rain.",
+    "epithet": "The singer who brought rain",
+    "wikidata": "Q469894"
+  },
+  {
+    "id": "person:abul-fazl",
+    "type": "person",
+    "name": "Abul Fazl",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q313718"
+      }
+    ],
+    "born": {
+      "value": "1551-01-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1602-08-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Akbar's historian, who wrote the Akbarnama, the story of the reign, and the Ain-i-Akbari, a huge record of how the empire worked. Prince Salim had him murdered.",
+    "epithet": "Wrote the Akbarnama",
+    "wikidata": "Q334752"
+  },
+  {
+    "id": "person:todar-mal",
+    "type": "person",
+    "name": "Todar Mal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2415215"
+      }
+    ],
+    "died": {
+      "value": "1589-11-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Akbar's finance minister, who measured the land and fixed fair taxes. His system lasted into British times.",
+    "epithet": "Fixed the taxes",
+    "wikidata": "Q982653"
+  },
+  {
+    "id": "person:abdul-rahim-khan-i-khanan",
+    "type": "person",
+    "name": "Abdul Rahim Khan-i-Khanan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3617034"
+      }
+    ],
+    "born": {
+      "value": "1556-12-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1627-10-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Bairam Khan's son, a general and a poet whose Hindi couplets, the dohe of Rahim, children still learn.",
+    "epithet": "Poet of the dohe",
+    "wikidata": "Q317364"
+  },
+  {
+    "id": "person:faizi",
+    "type": "person",
+    "name": "Faizi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3064537"
+      }
+    ],
+    "born": {
+      "value": "1547",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1595",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Abul Fazl's elder brother and Akbar's poet laureate, who put the Lilavati maths book into Persian.",
+    "wikidata": "Q336120"
+  }
+]

@@ -1,0 +1,1077 @@
+[
+  {
+    "id": "event:panipat-1526",
+    "type": "event",
+    "kind": "battle",
+    "name": "First Battle of Panipat",
+    "date": {
+      "value": "1526-04-21",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "place": "place:panipat",
+    "summary": "Babur, the ruler of Kabul, had about 12,000 men. Sultan Ibrahim Lodi's army was far bigger. They met on the flat land north of Delhi. Babur tied carts together as a wall, put his guns and cannon behind it, and sent archers on horseback round both sides of the enemy. The Lodi army was beaten in one morning and the sultan died on the field.",
+    "outcome": "Big Mughal win. The Lodi kingdom ended and Babur took Delhi and Agra.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battles-of-Panipat"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q605321"
+      }
+    ],
+    "wikidata": "Q605321",
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "series": {
+      "title": "The battles of Panipat",
+      "n": 1,
+      "of": 3
+    }
+  },
+  {
+    "id": "event:khanwa-1527",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Khanwa",
+    "date": {
+      "value": "1527-03-17",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "place": "place:khanwa",
+    "summary": "Less than a year after Panipat, Babur faced the Rajput kings led by Rana Sanga of Mewar, the strongest power in north India. His soldiers were scared by the enemy's numbers, so Babur gave up wine and called the war a holy war to give them courage. The same carts-and-cannon plan broke the Rajput charge.",
+    "outcome": "Big Mughal win. Mewar's attempt to drive Babur out failed.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Babur"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q4166578"
+      }
+    ],
+    "wikidata": "Q4166578",
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "series": {
+      "title": "Rana Sanga's wars",
+      "n": 3
+    }
+  },
+  {
+    "id": "event:chanderi-1528",
+    "type": "event",
+    "kind": "siege",
+    "name": "Siege of Chanderi",
+    "date": {
+      "value": "1528-01-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:chanderi",
+    "summary": "Babur attacked the fort of Chanderi, held by Medini Rai, a friend of Rana Sanga. The soldiers inside refused to give up. When the walls were taken, the defenders fought to the death rather than surrender.",
+    "outcome": "Mughal win. The fort fell in a day.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Chanderi"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q4958836"
+      }
+    ],
+    "wikidata": "Q4958836",
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "against": "Medini Rai of Chanderi"
+  },
+  {
+    "id": "event:ghaghra-1529",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of the Ghaghra",
+    "date": {
+      "value": "1529-05-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:ghaghra-chhapra",
+    "summary": "Babur's last big battle was fought on and beside the Ghaghra river in Bihar, against the Afghan chiefs of the east and the Sultan of Bengal. Part of it was a river fight, with boats and guns on both banks.",
+    "outcome": "Mughal win. Babur's rule now reached east along the Ganges.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Ghaghra"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q4871091"
+      }
+    ],
+    "wikidata": "Q4871091",
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "against": "The Afghan chiefs and the Sultan of Bengal"
+  },
+  {
+    "id": "event:chausa-1539",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Chausa",
+    "date": {
+      "value": "1539-06-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:chausa",
+    "summary": "Sher Khan, the Afghan ruler of Bihar, caught Humayun's army camped by the Ganges at Chausa during the rains. He attacked at dawn, the Mughal camp broke up, and Humayun only escaped by swimming across the river.",
+    "outcome": "Big Sur win. Humayun lost most of his army.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Humayun"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Chausa"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q12427302"
+      }
+    ],
+    "wikidata": "Q12427302",
+    "winners": [
+      "polity:sur-empire"
+    ],
+    "series": {
+      "title": "Sher Shah against Humayun",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:kannauj-1540",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Kannauj",
+    "date": {
+      "value": "1540-05-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:bilgram",
+    "summary": "Humayun gathered what soldiers he could and met Sher Khan again near Bilgram on the Ganges. The Mughal army fell apart almost without a fight. Humayun fled west and then into Persia. Sher Khan, who now called himself Sher Shah, ruled from Delhi.",
+    "outcome": "Big Sur win. Humayun was out of India for fifteen years.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Sher-Shah-of-Sur"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Kannauj"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q108485662"
+      }
+    ],
+    "wikidata": "Q108485662",
+    "winners": [
+      "polity:sur-empire"
+    ],
+    "series": {
+      "title": "Sher Shah against Humayun",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:sirhind-1555",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Sirhind",
+    "date": {
+      "value": "1555-06-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:sirhind",
+    "summary": "Humayun came back from Persia with a borrowed army. At Sirhind in the Punjab he beat Sikandar Shah Suri, one of the rivals fighting over the Sur throne. The road to Delhi was open.",
+    "outcome": "Mughal win. Humayun was back in Delhi in July 1555.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sirhind_(1555)"
+      },
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Humayun"
+      }
+    ],
+    "winners": [
+      "polity:mughal-empire"
+    ]
+  },
+  {
+    "id": "event:tughlaqabad-1556",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Tughlaqabad",
+    "date": {
+      "value": "1556-10-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:tughlaqabad",
+    "summary": "A few months after Humayun died, Hemu, the Hindu general of the Sur rival Adil Shah, marched on Delhi. Outside Tughlaqabad he badly beat the Mughal governor Tardi Beg. He then crowned himself in Delhi as Hemchandra Vikramaditya.",
+    "outcome": "Win for Hemu. Delhi was taken while Akbar was only thirteen and others ruled in his name.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1556)"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q4870858"
+      }
+    ],
+    "wikidata": "Q4870858",
+    "winners": [
+      "Sur claimant Adil Shah"
+    ],
+    "against": "The Mughal army under Tardi Beg"
+  },
+  {
+    "id": "event:panipat-1556",
+    "type": "event",
+    "kind": "battle",
+    "name": "Second Battle of Panipat",
+    "date": {
+      "value": "1556-11-05",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "place": "place:panipat",
+    "summary": "Bairam Khan, who ran the empire for the young Akbar, met Hemu's larger army on the same plain where Babur had won thirty years before. Hemu's war elephants were winning until an arrow hit him in the eye. His army broke, and he was caught and killed.",
+    "outcome": "Big Mughal win. Akbar's throne was safe.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battles-of-Panipat"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q233414"
+      }
+    ],
+    "wikidata": "Q233414",
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "series": {
+      "title": "The battles of Panipat",
+      "n": 2,
+      "of": 3
+    }
+  },
+  {
+    "id": "event:chittorgarh-1567",
+    "type": "event",
+    "kind": "siege",
+    "name": "Siege of Chittorgarh",
+    "date": {
+      "value": "1567-10",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "place": "place:chittorgarh",
+    "summary": "Akbar surrounded Mewar's great hill fort for four months and dug tunnels under the walls while the Rajput soldiers inside, led by Jaimal, held on. When the fort fell, the women inside burned themselves rather than be captured, a custom called jauhar, and the men fought to the end. Akbar's troops killed thousands of the people living there.",
+    "outcome": "Mughal win. Mewar's capital was taken, but its king, the Rana, got away.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/place/Chittaurgarh"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Chittorgarh_(1567%E2%80%931568)"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q16931406"
+      }
+    ],
+    "end": {
+      "value": "1568-02-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "wikidata": "Q16931406",
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "series": {
+      "title": "Akbar's sieges",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:ranthambore-1569",
+    "type": "event",
+    "kind": "siege",
+    "name": "Siege of Ranthambore",
+    "date": {
+      "value": "1569-02",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "place": "place:ranthambore",
+    "summary": "After Chittorgarh, Akbar turned to Ranthambore, held by the Hada Rajputs of Bundi. Mughal cannon were dragged up the hills next to the fort to fire into it. Its lord Surjan Hada made a deal and gave up within weeks.",
+    "outcome": "Mughal win. The fort gave up after talks.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Ranthambore_(1568)"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q7297831"
+      }
+    ],
+    "end": {
+      "value": "1569-03-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "series": {
+      "title": "Akbar's sieges",
+      "n": 2
+    },
+    "against": "Rao Surjan of Bundi"
+  },
+  {
+    "id": "event:tukaroi-1575",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Tukaroi",
+    "date": {
+      "value": "1575-03-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:tukaroi",
+    "summary": "Akbar's general Munim Khan fought Daud Khan Karrani, the Afghan Sultan of Bengal, near the Subarnarekha river. The middle of the Mughal army nearly broke before the day was won.",
+    "outcome": "Mughal win. Within a year the Afghan kingdom of Bengal was finished.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Tukaroi"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q3297309"
+      }
+    ],
+    "wikidata": "Q3297309",
+    "against": "Daud Khan Karrani of Bengal",
+    "winners": [
+      "polity:mughal-empire"
+    ]
+  },
+  {
+    "id": "event:haldighati-1576",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Haldighati",
+    "date": {
+      "value": "1576-06-18",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "place": "place:haldighati",
+    "summary": "Maharana Pratap of Mewar refused to accept Akbar as his ruler. He met a Mughal army led by Man Singh of Amber, a Rajput noble, in a narrow pass in the Aravalli hills. The battle was fierce and short. Pratap was wounded and pulled back into the hills, where he kept fighting the Mughals for the rest of his life.",
+    "outcome": "The Mughals won the battle, but Pratap escaped and Mewar was never fully conquered.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Rana-Pratap-Singh"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q3635360"
+      }
+    ],
+    "wikidata": "Q3635360",
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "series": {
+      "title": "Mewar against the Mughals",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:asirgarh-1599",
+    "type": "event",
+    "kind": "siege",
+    "name": "Siege of Asirgarh",
+    "date": {
+      "value": "1599-12",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "place": "place:asirgarh",
+    "summary": "Akbar's last war was against the Faruqi rulers of Khandesh and their fort of Asirgarh, said to be one of the strongest in India. The siege went on for over a year and was won as much by bribes and secret deals as by fighting.",
+    "outcome": "Mughal win. Khandesh became part of the empire.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Asirgarh"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q7510650"
+      }
+    ],
+    "end": {
+      "value": "1601-01-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "series": {
+      "title": "Akbar's sieges",
+      "n": 3
+    },
+    "against": "The Faruqi sultan of Khandesh"
+  },
+  {
+    "id": "event:kangra-1620",
+    "type": "event",
+    "kind": "siege",
+    "name": "Siege of Kangra",
+    "date": {
+      "value": "1620-11",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "place": "place:kangra",
+    "summary": "Jahangir's army took the hill fort of Kangra after a long siege. Akbar had never managed it. Jahangir visited the fort the next year and wrote happily about it in his diary.",
+    "outcome": "Mughal win.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Kangra"
+      },
+      {
+        "ref": "tuzuk-rogers-beveridge",
+        "url": "https://archive.org/details/tuzukijahangirio02jahauoft",
+        "note": "vol. 2, the visit of 1622"
+      }
+    ],
+    "against": "The Katoch rajas of Kangra",
+    "winners": [
+      "polity:mughal-empire"
+    ]
+  },
+  {
+    "id": "event:samugarh-1658",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Samugarh",
+    "date": {
+      "value": "1658-05-29",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "place": "place:samugarh",
+    "summary": "When Shah Jahan fell ill, his sons fought each other for the throne. Aurangzeb and Murad Bakhsh marched up from the Deccan and met the eldest brother Dara Shikoh's larger army east of Agra. At a key moment Dara got down from his elephant. His men thought he was running away, and the army broke.",
+    "outcome": "Big win for Aurangzeb. Dara fled and Shah Jahan was locked up.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Aurangzeb"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q4087464"
+      }
+    ],
+    "wikidata": "Q4087464",
+    "winners": [
+      "Aurangzeb and Murad"
+    ],
+    "series": {
+      "title": "The war for Shah Jahan's throne",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:khajwa-1659",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Khajwa",
+    "date": {
+      "value": "1659-01-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:khajwa",
+    "summary": "Aurangzeb now held Agra and Delhi. He turned east to face his brother Shah Shuja, the governor of Bengal, who also wanted the throne. The night before the battle a Rajput partner left Aurangzeb's side, but he stood firm and won.",
+    "outcome": "Win for Aurangzeb. Shuja went back to Bengal and later fled to Arakan.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Khajwa"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q4871417"
+      }
+    ],
+    "wikidata": "Q4871417",
+    "winners": [
+      "Aurangzeb"
+    ],
+    "series": {
+      "title": "The war for Shah Jahan's throne",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:deorai-1659",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Deorai",
+    "date": {
+      "value": "1659-03-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:deorai",
+    "summary": "Dara Shikoh made a last stand south of Ajmer with an army he had raised in Gujarat. Three days of fighting ended his hopes. He was betrayed while running away, taken to Delhi, and put to death in August 1659.",
+    "outcome": "Aurangzeb's last win in the war between the brothers.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Deorai"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q4871097"
+      }
+    ],
+    "end": {
+      "value": "1659-03-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "winners": [
+      "Aurangzeb"
+    ],
+    "series": {
+      "title": "The war for Shah Jahan's throne",
+      "n": 3
+    }
+  },
+  {
+    "id": "event:bijapur-1685",
+    "type": "event",
+    "kind": "siege",
+    "name": "Siege of Bijapur",
+    "date": {
+      "value": "1685-04",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "place": "place:bijapur",
+    "summary": "Aurangzeb spent the second half of his reign in the Deccan. Bijapur, a kingdom that had long paid money to the Mughals, was surrounded for over a year and starved until it gave up. Aurangzeb came in person for the end.",
+    "outcome": "Mughal win. Bijapur became part of the empire.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/place/Vijayapura"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Bijapur"
+      }
+    ],
+    "end": {
+      "value": "1686-09-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "series": {
+      "title": "Aurangzeb in the Deccan",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:golconda-1687",
+    "type": "event",
+    "kind": "siege",
+    "name": "Siege of Golconda",
+    "date": {
+      "value": "1687-01",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "place": "place:golconda",
+    "summary": "Golconda, the fort of the Qutb Shahi kings, was rich from its diamond trade. It held out for eight months against Aurangzeb's army, through tunnels under the walls, attacks and monsoon floods. It fell in September 1687 when a gate was opened from the inside.",
+    "outcome": "Mughal win. The last Deccan kingdom became part of the empire, which was now at its biggest.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/place/Golconda-India"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Golconda"
+      }
+    ],
+    "end": {
+      "value": "1687-09-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "series": {
+      "title": "Aurangzeb in the Deccan",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:jajau-1707",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Jajau",
+    "date": {
+      "value": "1707-06-08",
+      "precision": "day",
+      "certainty": "estimated",
+      "calendar": "julian",
+      "alternatives": [
+        {
+          "value": "1707-06-20",
+          "source": "wikipedia"
+        }
+      ]
+    },
+    "place": "place:jajau",
+    "summary": "Aurangzeb's death started another war between brothers. Prince Muazzam came from Kabul and beat Azam Shah, who had crowned himself in the Deccan, near Agra. Azam and his sons were killed. Muazzam ruled as Bahadur Shah.",
+    "outcome": "Win for Bahadur Shah I.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Jajau"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q21244903"
+      }
+    ],
+    "wikidata": "Q21244903",
+    "winners": [
+      "Bahadur Shah"
+    ]
+  },
+  {
+    "id": "event:karnal-1739",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Karnal",
+    "date": {
+      "value": "1739-02-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:karnal",
+    "summary": "Nader Shah of Persia came into India through the Khyber Pass and met Muhammad Shah's huge, slow army north of Delhi. The Persians won in a few hours. Nader then took over Delhi, killed thousands of its people after a riot, and left with the Peacock Throne and the Koh-i-Noor diamond.",
+    "outcome": "Big Persian win. The empire lost its wealth and its pride.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Nader-Shah"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q2736986"
+      }
+    ],
+    "wikidata": "Q2736986",
+    "winners": [
+      "Afsharid Persia"
+    ]
+  },
+  {
+    "id": "event:plassey-1757",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Plassey",
+    "date": {
+      "value": "1757-06-23",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "place": "place:plassey",
+    "summary": "Robert Clive's small East India Company army faced Siraj ud-Daulah, the Nawab of Bengal, who ruled in the emperor's name but really for himself. Most of the Nawab's army did not fight, because of a secret deal with Clive. The rest ran after a short exchange of fire.",
+    "outcome": "Company win. Bengal came under British control.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battle-of-Plassey"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q203233"
+      }
+    ],
+    "wikidata": "Q203233",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The Company takes Bengal",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:buxar-1764",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Buxar",
+    "date": {
+      "value": "1764-10-22",
+      "precision": "day",
+      "certainty": "attested",
+      "alternatives": [
+        {
+          "value": "1764-10-23",
+          "source": "wikipedia"
+        }
+      ]
+    },
+    "place": "place:buxar",
+    "summary": "The emperor Shah Alam II, the Nawab of Awadh and Mir Qasim, the Nawab of Bengal who had been thrown out by the British, joined together against the Company. Hector Munro's army beat them by the Ganges at Buxar. The next year Shah Alam gave the Company the right to collect Bengal's taxes.",
+    "outcome": "Company win. The emperor now lived on money paid by the British.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battle-of-Buxar"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q2355467"
+      }
+    ],
+    "wikidata": "Q2355467",
+    "winners": [
+      "East India Company"
+    ],
+    "series": {
+      "title": "The Company takes Bengal",
+      "n": 3
+    },
+    "against": "East India Company"
+  },
+  {
+    "id": "event:delhi-1803",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Delhi",
+    "date": {
+      "value": "1803-09-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:delhi",
+    "summary": "During the Second Anglo-Maratha War, General Lake beat the Maratha army that held Delhi, which was trained and led by French officers. The blind emperor Shah Alam II, who had long been under Maratha control, came under British control instead.",
+    "outcome": "Company win. Delhi and the emperor were in British hands.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1803)"
+      },
+      {
+        "ref": "wikidata",
+        "id": "Q4871006"
+      }
+    ],
+    "wikidata": "Q4871006",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The Anglo-Maratha wars",
+      "n": 2,
+      "of": 3
+    }
+  },
+  {
+    "id": "event:delhi-1857",
+    "type": "event",
+    "kind": "siege",
+    "name": "Siege of Delhi",
+    "date": {
+      "value": "1857-06-08",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "place": "place:delhi",
+    "summary": "In May 1857 Indian soldiers of the British army rebelled, took Delhi, and declared the old Bahadur Shah Zafar their emperor. A British force held the ridge north of the city all summer and captured the city in September. Zafar was put on trial and sent away to Rangoon. His sons were shot.",
+    "outcome": "British win. Mughal rule ended.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Indian-Mutiny"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Delhi"
+      }
+    ],
+    "end": {
+      "value": "1857-09-21",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The rising of 1857",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:fatehpur-sikri-1571",
+    "type": "event",
+    "kind": "building",
+    "name": "Akbar builds Fatehpur Sikri",
+    "date": {
+      "value": "1571",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Akbar built a whole new red sandstone capital near the home of the saint Salim Chishti, who had promised him a son. He left it fifteen years later, short of water.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fatehpur_Sikri"
+      }
+    ],
+    "place": "place:fatehpur-sikri"
+  },
+  {
+    "id": "event:ibadat-khana-1575",
+    "type": "event",
+    "kind": "other",
+    "name": "Akbar's house of debate",
+    "date": {
+      "value": "1575",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Akbar built the Ibadat Khana at Fatehpur Sikri, where Hindu, Muslim, Jain, Parsi and Christian teachers argued about God while he listened. He ended the tax on non-Muslims and came to believe all faiths held truth.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ibadat_Khana"
+      }
+    ],
+    "place": "place:fatehpur-sikri"
+  },
+  {
+    "id": "event:taj-mahal-1632",
+    "type": "event",
+    "kind": "building",
+    "name": "The Taj Mahal",
+    "date": {
+      "value": "1632",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Shah Jahan began the Taj Mahal at Agra for his wife Mumtaz Mahal, who died giving birth to their fourteenth child. Twenty thousand workers took about twenty years to finish it.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taj_Mahal"
+      }
+    ],
+    "place": "place:agra",
+    "end": {
+      "value": "1653",
+      "precision": "year",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:red-fort-1648",
+    "type": "event",
+    "kind": "building",
+    "name": "The Red Fort and Shahjahanabad",
+    "date": {
+      "value": "1648",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Shah Jahan moved the capital from Agra to a new city at Delhi, Shahjahanabad, with the Red Fort and the Jama Masjid at its heart.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_Fort"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:jat-rising-1669",
+    "type": "event",
+    "kind": "other",
+    "name": "The Jat farmers rise",
+    "date": {
+      "value": "1669",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Farmers around Mathura, led by Gokula, rose against Aurangzeb's taxes and his order to pull down temples. Gokula was caught and put to death, but the Jats fought on for decades and later built the kingdom of Bharatpur.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jat_rebellion_(1669)"
+      }
+    ],
+    "place": "place:mathura"
+  },
+  {
+    "id": "event:satnami-1672",
+    "type": "event",
+    "kind": "other",
+    "name": "The Satnami rising",
+    "date": {
+      "value": "1672",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "A sect of farmers and craftsmen near Narnaul, who believed all were equal, beat the local Mughal troops before Aurangzeb's army crushed them.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satnami_rebellion"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:jizya-1679",
+    "type": "event",
+    "kind": "other",
+    "name": "Aurangzeb brings back the jizya",
+    "date": {
+      "value": "1679",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Aurangzeb put back the tax on non-Muslims that Akbar had ended a century before. Rajputs, Marathas and Sikhs all turned harder against him.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aurangzeb"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:aurangzeb-death-1707",
+    "type": "event",
+    "kind": "death",
+    "name": "Aurangzeb dies in the Deccan",
+    "date": {
+      "value": "1707-03-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "After 26 years of war against the Marathas, Aurangzeb died at Ahmadnagar at 88, asking to be buried in a plain grave. His sons fought over the throne and the empire began to break up.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aurangzeb"
+      }
+    ],
+    "place": "place:ahmadnagar"
+  },
+  {
+    "id": "event:delhi-sack-1739",
+    "type": "event",
+    "kind": "other",
+    "name": "Nadir Shah sacks Delhi",
+    "date": {
+      "value": "1739-03-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "After beating the Mughals at Karnal, Nadir Shah of Persia entered Delhi. When a riot killed some of his men he ordered a massacre; some 30,000 died in a day. He left with the Peacock Throne and the Koh-i-Noor diamond.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nader_Shah%27s_invasion_of_India"
+      }
+    ],
+    "place": "place:delhi"
+  }
+]

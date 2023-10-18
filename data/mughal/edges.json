@@ -1,0 +1,3611 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:ahmad-shah-bahadur",
+    "to": "person:muhammad-shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q400807"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ahmad-shah-bahadur",
+    "to": "person:qudsia-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q400807"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jahan-shah-iv",
+    "to": "person:ahmad-shah-bahadur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q400807"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:humayun",
+    "to": "person:babur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:humayun",
+    "to": "person:maham-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:akbar",
+    "to": "person:humayun",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-muhammad-hakim",
+    "to": "person:humayun",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:al-aman-mirza",
+    "to": "person:humayun",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bakshi-banu-begum",
+    "to": "person:humayun",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sakina-banu-begum",
+    "to": "person:humayun",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bakht-un-nissa-begum",
+    "to": "person:humayun",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:hamida-banu-begum",
+    "to": "person:humayun",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:bega-begum",
+    "to": "person:humayun",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:gunwar-bibi",
+    "to": "person:humayun",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:humayun",
+    "to": "person:mah-chuchak-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jahandar-shah",
+    "to": "person:bahadur-shah-i",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544182"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jahandar-shah",
+    "to": "person:nizam-bai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544182"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:alamgir-ii",
+    "to": "person:jahandar-shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544182"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:azz-ud-din-mirza",
+    "to": "person:jahandar-shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544182"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:jahandar-shah",
+    "to": "person:lal-kunwar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544182"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muhammad-shah",
+    "to": "person:jahan-shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q558714"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muhammad-shah",
+    "to": "person:qudsiya-begam",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q558714"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:anwer-ali",
+    "to": "person:muhammad-shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q558714"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:hazrat-begum",
+    "to": "person:muhammad-shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q558714"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:badshah-begum",
+    "to": "person:muhammad-shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q558714"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:muhammad-shah",
+    "to": "person:qudsia-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q558714"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:farrukhsiyar",
+    "to": "person:azim-ush-shan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q559490"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:farrukhsiyar",
+    "to": "person:sahiba-nizwan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q559490"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:badshah-begum",
+    "to": "person:farrukhsiyar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q559490"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:farrukhsiyar",
+    "to": "person:indira-kanwar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q559490"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shah-alam-ii",
+    "to": "person:alamgir-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q719449"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:akbar-shah-ii",
+    "to": "person:shah-alam-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q719449"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-jawan-bakht-1749",
+    "to": "person:shah-alam-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q719449"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sulaiman-shikoh-1765",
+    "to": "person:shah-alam-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q719449"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:mubarak-mahal",
+    "to": "person:shah-alam-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q719449"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shah-jahan-iii",
+    "to": "person:muhi-us-sunnat",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2627138"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:jahan-shah-iv",
+    "to": "person:nawab-najabat-afruz-banu-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6123062"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:jahan-shah-iv",
+    "to": "person:nawab-muhammadi-begum-sahiba",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6123062"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rafi-ud-darajat",
+    "to": "person:rafi-ush-shan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3236324"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rafi-ud-darajat",
+    "to": "person:raziat-un-nisa-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3236324"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:azam-shah",
+    "to": "person:aurangzeb",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6932430"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:azam-shah",
+    "to": "person:dilras-banu-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6932430"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bidar-bakht",
+    "to": "person:azam-shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6932430"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:azam-shah",
+    "to": "person:jahanzeb-banu-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6932430"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:azam-shah",
+    "to": "person:shahar-banu-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6932430"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:azam-shah",
+    "to": "person:rahmat-banu-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6932430"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bahadur-shah-i",
+    "to": "person:aurangzeb",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544228"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bahadur-shah-i",
+    "to": "person:nawab-bai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544228"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:azim-ush-shan",
+    "to": "person:bahadur-shah-i",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544228"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jahan-shah",
+    "to": "person:bahadur-shah-i",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544228"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rafi-ush-shan",
+    "to": "person:bahadur-shah-i",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544228"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:azz-ud-din",
+    "to": "person:bahadur-shah-i",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544228"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:bahadur-shah-i",
+    "to": "person:nur-un-nisa-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544228"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:bahadur-shah-i",
+    "to": "person:nizam-bai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544228"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:bahadur-shah-i",
+    "to": "person:maharajkumari-amrita-bai-sahiba",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544228"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:bahadur-shah-i",
+    "to": "person:nur-un-nissa-begum-1645",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544228"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bahadur-shah-zafar",
+    "to": "person:akbar-shah-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bahadur-shah-zafar",
+    "to": "person:lal-bai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-mughal",
+    "to": "person:bahadur-shah-zafar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-jawan-bakht-1841",
+    "to": "person:bahadur-shah-zafar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-fath-ul-mulk-bahadur",
+    "to": "person:bahadur-shah-zafar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-shah-abbas",
+    "to": "person:bahadur-shah-zafar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-dara-bakht",
+    "to": "person:bahadur-shah-zafar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-ulugh-tahir",
+    "to": "person:bahadur-shah-zafar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-farkhunda-shah",
+    "to": "person:bahadur-shah-zafar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-khizr-sultan",
+    "to": "person:bahadur-shah-zafar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:bahadur-shah-zafar",
+    "to": "person:zeenat-mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:bahadur-shah-zafar",
+    "to": "person:taj-mahal-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:akbar-shah-ii",
+    "to": "person:mubarak-mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2091579"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-babur",
+    "to": "person:akbar-shah-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2091579"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-jahan-shah",
+    "to": "person:akbar-shah-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2091579"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-jahangir",
+    "to": "person:akbar-shah-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2091579"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-nazim-shah",
+    "to": "person:akbar-shah-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2091579"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-salim",
+    "to": "person:akbar-shah-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2091579"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:akbar-shah-ii",
+    "to": "person:mumtaz-un-nisa-timurid",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2091579"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:akbar-shah-ii",
+    "to": "person:lal-bai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2091579"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:babur",
+    "to": "person:umar-shaikh-mirza-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:babur",
+    "to": "person:qutlugh-nigar-khanum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:gulbadan-begum",
+    "to": "person:babur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:altun-bishik",
+    "to": "person:babur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:askari-mirza",
+    "to": "person:babur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-hindal",
+    "to": "person:babur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kamran-mirza",
+    "to": "person:babur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:fakhr-un-nissa",
+    "to": "person:babur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:gulchehra-begum",
+    "to": "person:babur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:gulrukh-begum",
+    "to": "person:babur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:masuma-sultan-begum-babur-daughter",
+    "to": "person:babur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:babur",
+    "to": "person:mubarika-yusufzai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:aisha-sultan-begum",
+    "to": "person:babur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:babur",
+    "to": "person:maham-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:babur",
+    "to": "person:masuma-sultan-begum-babur-wife",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:babur",
+    "to": "person:zainab-sultan-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shah-jahan",
+    "to": "person:jahangir",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shah-jahan",
+    "to": "person:jagat-gosain",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jahanara-begum",
+    "to": "person:shah-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:aurangzeb",
+    "to": "person:shah-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:dara-shikoh",
+    "to": "person:shah-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:murad-bakhsh",
+    "to": "person:shah-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shah-shuja",
+    "to": "person:shah-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:gauhar-ara-begum",
+    "to": "person:shah-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:roshanara-begum",
+    "to": "person:shah-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:parhez-banu-begum",
+    "to": "person:shah-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:hur-ul-nisa-begum",
+    "to": "person:shah-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:mumtaz-mahal",
+    "to": "person:shah-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:kandahari-begum",
+    "to": "person:shah-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:izz-un-nissa",
+    "to": "person:shah-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jahangir",
+    "to": "person:akbar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jahangir",
+    "to": "person:mariam-uz-zamani",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:khusrau-mirza",
+    "to": "person:jahangir",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:parviz",
+    "to": "person:jahangir",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sheharyar",
+    "to": "person:jahangir",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bahar-banu-begum",
+    "to": "person:jahangir",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sultan-un-nissa-begum",
+    "to": "person:jahangir",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:jahangir",
+    "to": "person:nur-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:jagat-gosain",
+    "to": "person:jahangir",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:jahangir",
+    "to": "person:sahib-jamal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:jahangir",
+    "to": "person:shah-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:jahangir",
+    "to": "person:saliha-banu-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:jahangir",
+    "to": "person:nur-un-nissa-begum-1570",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:jahangir",
+    "to": "person:malika-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:jahangir",
+    "to": "person:khas-mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shah-jahan-ii",
+    "to": "person:rafi-ush-shan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3238719"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shah-jahan-ii",
+    "to": "person:nur-un-nisa-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3238719"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:aurangzeb",
+    "to": "person:mumtaz-mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:zeb-un-nisa",
+    "to": "person:aurangzeb",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:zinat-un-nisa",
+    "to": "person:aurangzeb",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sultan-muhammad-akbar",
+    "to": "person:aurangzeb",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:badr-un-nissa-begum",
+    "to": "person:aurangzeb",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mehr-un-nissa",
+    "to": "person:aurangzeb",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kam-bakhsh",
+    "to": "person:aurangzeb",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muhammad-sultan-of-mughal",
+    "to": "person:aurangzeb",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:zubdat-un-nissa",
+    "to": "person:aurangzeb",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:aurangzeb",
+    "to": "person:dilras-banu-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:aurangzeb",
+    "to": "person:nawab-bai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:aurangzeb",
+    "to": "person:zainabadi-mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:akbar",
+    "to": "person:hamida-banu-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prince-daniyal",
+    "to": "person:akbar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prince-murad",
+    "to": "person:akbar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:aram-banu-begum",
+    "to": "person:akbar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shakr-un-nissa-begum",
+    "to": "person:akbar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shahzada-khanam",
+    "to": "person:akbar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prince-hussain",
+    "to": "person:akbar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prince-hassan",
+    "to": "person:akbar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:fatima-sultan-begum",
+    "to": "person:akbar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:akbar",
+    "to": "person:mariam-uz-zamani",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:akbar",
+    "to": "person:ruqaiya-sultan-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:akbar",
+    "to": "person:salima-sultan-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-jawan-bakht-1841",
+    "to": "person:zeenat-mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q204281"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jahanzeb-banu-begum",
+    "to": "person:dara-shikoh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6123209"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bidar-bakht",
+    "to": "person:jahanzeb-banu-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6123209"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-muhammad-hakim",
+    "to": "person:mah-chuchak-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6874895"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:al-aman-mirza",
+    "to": "person:bega-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15391471"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rafi-ush-shan",
+    "to": "person:nur-un-nissa-begum-1645",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q29640931"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:badr-un-nissa-begum",
+    "to": "person:nawab-bai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6982746"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muhammad-sultan-of-mughal",
+    "to": "person:nawab-bai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6982746"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:jahan-shah",
+    "to": "person:qudsiya-begam",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4159991"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:azim-ush-shan",
+    "to": "person:maharajkumari-amrita-bai-sahiba",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3535972"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:azim-ush-shan",
+    "to": "person:sahiba-nizwan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3535972"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bakht-un-nissa-begum",
+    "to": "person:mah-chuchak-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q56225996"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muhi-us-sunnat",
+    "to": "person:kam-bakhsh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q64031653"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:zeb-un-nisa",
+    "to": "person:dilras-banu-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5277043"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:zinat-un-nisa",
+    "to": "person:dilras-banu-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5277043"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sultan-muhammad-akbar",
+    "to": "person:dilras-banu-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5277043"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:zubdat-un-nissa",
+    "to": "person:dilras-banu-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5277043"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sakina-banu-begum",
+    "to": "person:mah-chuchak-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q16931909"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bakshi-banu-begum",
+    "to": "person:gunwar-bibi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15391578"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sulaiman-shikoh-1765",
+    "to": "person:mubarak-mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q76163758"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jahanara-begum",
+    "to": "person:mumtaz-mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q467310"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:dara-shikoh",
+    "to": "person:mumtaz-mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q604647"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:gauhar-ara-begum",
+    "to": "person:mumtaz-mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5527644"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:roshanara-begum",
+    "to": "person:mumtaz-mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7368827"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:parhez-banu-begum",
+    "to": "person:kandahari-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q28848687"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:fakhr-un-nissa",
+    "to": "person:aisha-sultan-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15391383"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:masuma-sultan-begum-babur-daughter",
+    "to": "person:masuma-sultan-begum-babur-wife",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q18746546"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:parviz",
+    "to": "person:sahib-jamal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15401559"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prince-daniyal",
+    "to": "person:mariam-uz-zamani",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2724440"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prince-hussain",
+    "to": "person:mariam-uz-zamani",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2724440"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prince-hassan",
+    "to": "person:mariam-uz-zamani",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2724440"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:fatima-sultan-begum",
+    "to": "person:mariam-uz-zamani",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2724440"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:khusrau-mirza",
+    "to": "person:shah-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19882214"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sultan-un-nissa-begum",
+    "to": "person:shah-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19882214"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ruqaiya-sultan-begum",
+    "to": "person:mirza-hindal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5765897"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:hur-ul-nisa-begum",
+    "to": "person:mumtaz-mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q108718448"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:qutlugh-nigar-khanum",
+    "to": "person:umar-shaikh-mirza-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3351845"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:murad-bakhsh",
+    "to": "person:mumtaz-mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q231693"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shah-shuja",
+    "to": "person:mumtaz-mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q231693"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-salim",
+    "to": "person:mumtaz-un-nisa-timurid",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q16858029"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:salima-sultan-begum",
+    "to": "person:gulrukh-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q29017145"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prince-murad",
+    "to": "person:salima-sultan-begum",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7404601"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:babur",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q797848"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:humayun",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:akbar",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jahangir",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shah-jahan",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:aurangzeb",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:azam-shah",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6932430"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bahadur-shah-i",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544228"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jahandar-shah",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544182"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:farrukhsiyar",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q559490"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rafi-ud-darajat",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3236324"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shah-jahan-ii",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3238719"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:muhammad-shah",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q558714"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ahmad-shah-bahadur",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q400807"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:alamgir-ii",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q732026"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shah-jahan-iii",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2627138"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shah-alam-ii",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q719449"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jahan-shah-iv",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6123062"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:akbar-shah-ii",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2091579"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bahadur-shah-zafar",
+    "to": "dynasty:mughal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:babur",
+    "to": "person:humayun",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q486188"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:humayun",
+    "to": "person:akbar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8597"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:akbar",
+    "to": "person:jahangir",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83653"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:jahangir",
+    "to": "person:shah-jahan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83672"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shah-jahan",
+    "to": "person:aurangzeb",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q485547"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:aurangzeb",
+    "to": "person:azam-shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6932430"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:azam-shah",
+    "to": "person:bahadur-shah-i",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544228"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bahadur-shah-i",
+    "to": "person:jahandar-shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q544182"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:jahandar-shah",
+    "to": "person:farrukhsiyar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q559490"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:farrukhsiyar",
+    "to": "person:rafi-ud-darajat",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3236324"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rafi-ud-darajat",
+    "to": "person:shah-jahan-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3238719"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shah-jahan-ii",
+    "to": "person:muhammad-shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q558714"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:muhammad-shah",
+    "to": "person:ahmad-shah-bahadur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q400807"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ahmad-shah-bahadur",
+    "to": "person:alamgir-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q732026"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:alamgir-ii",
+    "to": "person:shah-jahan-iii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2627138"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shah-jahan-iii",
+    "to": "person:shah-alam-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q719449"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shah-alam-ii",
+    "to": "person:jahan-shah-iv",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6123062"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:jahan-shah-iv",
+    "to": "person:shah-alam-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q719449"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shah-alam-ii",
+    "to": "person:akbar-shah-ii",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2091579"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:akbar-shah-ii",
+    "to": "person:bahadur-shah-zafar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q127369"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sher-shah-suri",
+    "to": "dynasty:sur",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Sher-Shah-of-Sur"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:islam-shah-suri",
+    "to": "dynasty:sur",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/topic/Sur-dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:firuz-shah-suri",
+    "to": "dynasty:sur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Firuz_Shah_Suri"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:muhammad-adil-shah-suri",
+    "to": "dynasty:sur",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/topic/Sur-dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ibrahim-shah-suri",
+    "to": "dynasty:sur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ibrahim_Shah_Suri"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sikandar-shah-suri",
+    "to": "dynasty:sur",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/topic/Sur-dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:islam-shah-suri",
+    "to": "person:sher-shah-suri",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/topic/Sur-dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:firuz-shah-suri",
+    "to": "person:islam-shah-suri",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Firuz_Shah_Suri"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:panipat-1526",
+    "to": "place:panipat",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battles-of-Panipat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:babur",
+    "to": "event:panipat-1526",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battles-of-Panipat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ibrahim-lodi",
+    "to": "event:panipat-1526",
+    "side": "Lodi Sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battles-of-Panipat"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:khanwa-1527",
+    "to": "place:khanwa",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Babur"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:babur",
+    "to": "event:khanwa-1527",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Babur"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rana-sanga",
+    "to": "event:khanwa-1527",
+    "side": "Rajput confederacy",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Babur"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chanderi-1528",
+    "to": "place:chanderi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Chanderi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:babur",
+    "to": "event:chanderi-1528",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Chanderi"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ghaghra-1529",
+    "to": "place:ghaghra-chhapra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Ghaghra"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:babur",
+    "to": "event:ghaghra-1529",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Ghaghra"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chausa-1539",
+    "to": "place:chausa",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Humayun"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:humayun",
+    "to": "event:chausa-1539",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Humayun"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:sher-shah-suri",
+    "to": "event:chausa-1539",
+    "side": "polity:sur-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Humayun"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kannauj-1540",
+    "to": "place:bilgram",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Sher-Shah-of-Sur"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:humayun",
+    "to": "event:kannauj-1540",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Sher-Shah-of-Sur"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:sher-shah-suri",
+    "to": "event:kannauj-1540",
+    "side": "polity:sur-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Sher-Shah-of-Sur"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:sirhind-1555",
+    "to": "place:sirhind",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sirhind_(1555)"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:humayun",
+    "to": "event:sirhind-1555",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sirhind_(1555)"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bairam-khan",
+    "to": "event:sirhind-1555",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sirhind_(1555)"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:sikandar-shah-suri",
+    "to": "event:sirhind-1555",
+    "side": "polity:sur-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sirhind_(1555)"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:tughlaqabad-1556",
+    "to": "place:tughlaqabad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1556)"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hemu",
+    "to": "event:tughlaqabad-1556",
+    "side": "Sur claimant Adil Shah",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1556)"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:panipat-1556",
+    "to": "place:panipat",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battles-of-Panipat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:akbar",
+    "to": "event:panipat-1556",
+    "side": "polity:mughal-empire",
+    "role": "nominal head",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battles-of-Panipat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bairam-khan",
+    "to": "event:panipat-1556",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battles-of-Panipat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hemu",
+    "to": "event:panipat-1556",
+    "side": "Sur claimant Adil Shah",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battles-of-Panipat"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chittorgarh-1567",
+    "to": "place:chittorgarh",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/place/Chittaurgarh"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:akbar",
+    "to": "event:chittorgarh-1567",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/place/Chittaurgarh"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ranthambore-1569",
+    "to": "place:ranthambore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Ranthambore_(1568)"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:akbar",
+    "to": "event:ranthambore-1569",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Ranthambore_(1568)"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:tukaroi-1575",
+    "to": "place:tukaroi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Tukaroi"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:haldighati-1576",
+    "to": "place:haldighati",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Rana-Pratap-Singh"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:man-singh-i",
+    "to": "event:haldighati-1576",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Rana-Pratap-Singh"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:maharana-pratap",
+    "to": "event:haldighati-1576",
+    "side": "polity:mewar",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Rana-Pratap-Singh"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:asirgarh-1599",
+    "to": "place:asirgarh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Asirgarh"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:akbar",
+    "to": "event:asirgarh-1599",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Asirgarh"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kangra-1620",
+    "to": "place:kangra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Kangra"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:samugarh-1658",
+    "to": "place:samugarh",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Aurangzeb"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:aurangzeb",
+    "to": "event:samugarh-1658",
+    "side": "Aurangzeb and Murad",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Aurangzeb"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:murad-bakhsh",
+    "to": "event:samugarh-1658",
+    "side": "Aurangzeb and Murad",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Aurangzeb"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:dara-shikoh",
+    "to": "event:samugarh-1658",
+    "side": "Dara Shikoh",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Aurangzeb"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:khajwa-1659",
+    "to": "place:khajwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Khajwa"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:aurangzeb",
+    "to": "event:khajwa-1659",
+    "side": "Aurangzeb",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Khajwa"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:shah-shuja",
+    "to": "event:khajwa-1659",
+    "side": "Shah Shuja",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Khajwa"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:deorai-1659",
+    "to": "place:deorai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Deorai"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:aurangzeb",
+    "to": "event:deorai-1659",
+    "side": "Aurangzeb",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Deorai"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:dara-shikoh",
+    "to": "event:deorai-1659",
+    "side": "Dara Shikoh",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Deorai"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:bijapur-1685",
+    "to": "place:bijapur",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/place/Vijayapura"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:aurangzeb",
+    "to": "event:bijapur-1685",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/place/Vijayapura"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:golconda-1687",
+    "to": "place:golconda",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/place/Golconda-India"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:aurangzeb",
+    "to": "event:golconda-1687",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/place/Golconda-India"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:jajau-1707",
+    "to": "place:jajau",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Jajau"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bahadur-shah-i",
+    "to": "event:jajau-1707",
+    "side": "Bahadur Shah",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Jajau"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:azam-shah",
+    "to": "event:jajau-1707",
+    "side": "Azam Shah",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Jajau"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:karnal-1739",
+    "to": "place:karnal",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Nader-Shah"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:muhammad-shah",
+    "to": "event:karnal-1739",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Nader-Shah"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:nader-shah",
+    "to": "event:karnal-1739",
+    "side": "Afsharid Persia",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Nader-Shah"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:plassey-1757",
+    "to": "place:plassey",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battle-of-Plassey"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:robert-clive",
+    "to": "event:plassey-1757",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battle-of-Plassey"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:siraj-ud-daulah",
+    "to": "event:plassey-1757",
+    "side": "Bengal",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battle-of-Plassey"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:buxar-1764",
+    "to": "place:buxar",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battle-of-Buxar"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:shah-alam-ii",
+    "to": "event:buxar-1764",
+    "side": "Allied Indian rulers",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battle-of-Buxar"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mir-qasim",
+    "to": "event:buxar-1764",
+    "side": "Allied Indian rulers",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battle-of-Buxar"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:delhi-1803",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1803)"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:gerard-lake",
+    "to": "event:delhi-1803",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1803)"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:delhi-1857",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Indian-Mutiny"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bahadur-shah-zafar",
+    "to": "event:delhi-1857",
+    "side": "Rebels",
+    "role": "nominal head",
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Indian-Mutiny"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:birbal",
+    "to": "person:akbar",
+    "label": "served at the court of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Navaratnas"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:tansen",
+    "to": "person:akbar",
+    "label": "served at the court of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Navaratnas"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:abul-fazl",
+    "to": "person:akbar",
+    "label": "served at the court of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Navaratnas"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:todar-mal",
+    "to": "person:akbar",
+    "label": "served at the court of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Navaratnas"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:abdul-rahim-khan-i-khanan",
+    "to": "person:akbar",
+    "label": "served at the court of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Navaratnas"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:faizi",
+    "to": "person:akbar",
+    "label": "served at the court of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Navaratnas"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:abdul-rahim-khan-i-khanan",
+    "to": "person:bairam-khan",
+    "label": "son of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abdul_Rahim_Khan-i-Khanan"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:fatehpur-sikri-1571",
+    "to": "place:fatehpur-sikri",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fatehpur_Sikri"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ibadat-khana-1575",
+    "to": "place:fatehpur-sikri",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ibadat_Khana"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:taj-mahal-1632",
+    "to": "place:agra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taj_Mahal"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:red-fort-1648",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_Fort"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:jat-rising-1669",
+    "to": "place:mathura",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jat_rebellion_(1669)"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:satnami-1672",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satnami_rebellion"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:jizya-1679",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aurangzeb"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:aurangzeb-death-1707",
+    "to": "place:ahmadnagar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aurangzeb"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:delhi-sack-1739",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nader_Shah%27s_invasion_of_India"
+      }
+    ]
+  }
+]
