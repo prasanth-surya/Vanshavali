@@ -1,0 +1,22 @@
+[
+  {
+    "id": "event:samarkand-timur",
+    "type": "event",
+    "kind": "building",
+    "name": "Timur's Samarkand",
+    "date": {
+      "value": "1370",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Timur made Samarkand his capital and filled it with mosques and gardens built by craftsmen carried off from the lands he conquered, including Delhi.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Timur"
+      }
+    ],
+    "place": "place:samarkand"
+  }
+]

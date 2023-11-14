@@ -1,0 +1,93 @@
+[
+  {
+    "id": "person:timur",
+    "type": "person",
+    "name": "Timur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8462"
+      }
+    ],
+    "wikidata": "Q8462",
+    "born": {
+      "value": "1336",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1405-02-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The lame conqueror from Samarkand who built an empire from Turkey to India and sacked Delhi in 1398. Babur was his great-great-great-grandson, and the Mughals called themselves Timur's house.",
+    "epithet": "The conqueror of Asia",
+    "otherNames": [
+      "Tamerlane",
+      "Timur the Lame"
+    ]
+  },
+  {
+    "id": "person:miran-shah",
+    "type": "person",
+    "name": "Miran Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Miran_Shah"
+      }
+    ],
+    "wikidata": "Q1340163",
+    "born": {
+      "value": "1366",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1408",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Timur's third son, governor of Persia. A fall from his horse left him strange, and he was killed in a battle for his father's empire."
+  },
+  {
+    "id": "person:sultan-muhammad-mirza",
+    "type": "person",
+    "name": "Sultan Muhammad Mirza",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Timurid_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Miran Shah's son, about whom little is known. His son Abu Sa'id rebuilt the family's power.",
+    "notes": "The usual family trees make him Miran Shah's son and Abu Sa'id's father; old texts do not spell this out."
+  },
+  {
+    "id": "person:abu-said-mirza",
+    "type": "person",
+    "name": "Abu Sa'id Mirza",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abu_Sa%27id_Mirza"
+      }
+    ],
+    "wikidata": "Q1370006",
+    "born": {
+      "value": "1424",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1469",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ruled most of Timur's old empire from Samarkand and Herat. He had eleven sons, one of them Babur's father, and was killed invading Persia."
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "reign:timur-1370",
+    "type": "reign",
+    "person": "person:timur",
+    "polity": "polity:timurid-empire",
+    "start": {
+      "value": "1370",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1405-02-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8462"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:abu-said-mirza-1451",
+    "type": "reign",
+    "person": "person:abu-said-mirza",
+    "polity": "polity:timurid-empire",
+    "start": {
+      "value": "1451",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1469",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abu_Sa%27id_Mirza"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  }
+]

@@ -1,0 +1,103 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:miran-shah",
+    "to": "person:timur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Miran_Shah"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sultan-muhammad-mirza",
+    "to": "person:miran-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Timurid_dynasty"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "child_of",
+    "from": "person:abu-said-mirza",
+    "to": "person:sultan-muhammad-mirza",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Timurid_dynasty"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "child_of",
+    "from": "person:umar-shaikh-mirza-ii",
+    "to": "person:abu-said-mirza",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abu_Sa%27id_Mirza"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:timur",
+    "to": "dynasty:timurid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Timurid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:miran-shah",
+    "to": "dynasty:timurid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Timurid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sultan-muhammad-mirza",
+    "to": "dynasty:timurid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Timurid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:abu-said-mirza",
+    "to": "dynasty:timurid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Timurid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:samarkand-timur",
+    "to": "place:samarkand",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Timur"
+      }
+    ]
+  }
+]

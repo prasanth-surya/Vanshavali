@@ -1,0 +1,29 @@
+[
+  {
+    "id": "polity:timurid-empire",
+    "type": "polity",
+    "name": "Timurid Empire",
+    "from": {
+      "value": "1370",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1507",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:samarkand"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Timurid_Empire"
+      }
+    ],
+    "wikidata": "Q1072949"
+  }
+]
