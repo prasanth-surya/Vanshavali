@@ -1,0 +1,544 @@
+"use client";
+
+import "@xyflow/react/dist/style.css";
+import {
+  Background,
+  BackgroundVariant,
+  Controls,
+  Panel as FlowPanel,
+  ReactFlow,
+  ReactFlowProvider,
+  useReactFlow,
+  type Edge,
+  type Node,
+  type NodeMouseHandler,
+  type OnNodesChange,
+  type Viewport,
+} from "@xyflow/react";
+import { Crown, Eye, EyeOff, Menu, Swords, X } from "lucide-react";
+import { useSearchParams } from "next/navigation";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { type Tree, type TreeNode } from "@/lib/tree/tree";
+import { chapterFor, fromFamousCanvas, type EventCard as EventCardData, type CanvasWorld, type FamousCanvas } from "@/lib/tree/world";
+import { ChapterBox, EventCard, RowLabel, YearRule, type ChapterBoxNode, type EventCardNode, type RowLabelNode, type YearRuleNode } from "./chapter-nodes";
+import { edgeTypes, MARKER, TreeMarkers } from "./edges";
+import { Find } from "./find";
+import { relatedTo } from "./highlight";
+import { PersonCard, type Detail, type PersonCardNode } from "./nodes";
+import { EventPanel, HoverCard } from "./panels";
+import { Panel } from "./panel";
+import { QuietContext, ShowAllContext } from "./quiet";
+import { FamousToggle, LinesButton, Switch } from "./switches";
+import { chapterTone } from "@/lib/tree/tones";
+import { YearRail } from "./year-rail";
+
+type CanvasNode = PersonCardNode | ChapterBoxNode | RowLabelNode | EventCardNode | YearRuleNode;
+const nodeTypes = { person: PersonCard, chapter: ChapterBox, label: RowLabel, event: EventCard, rule: YearRule };
+const SHEET = "(max-width: 767px)";
+// Below this zoom, cards show only the name; further out, only the
+// chapter covers are drawn.
+const COMPACT_BELOW = 0.55;
+const WORLD_BELOW = 0.2;
+// A chapter box shows only its cover while it is shorter than this on screen.
+const COVER_PX = 480;
+
+// Two worlds are laid out at build time: everyone, and the famous only
+// (the default). The famous one arrives as positions over the same cards
+// and is put together here; the switch picks which one is drawn.
+export type Worlds = { all: CanvasWorld; famous: CanvasWorld };
+export function TreeFlow({ all, famous }: { all: CanvasWorld; famous: FamousCanvas }) {
+  const worlds = useMemo<Worlds>(() => ({ all, famous: fromFamousCanvas(all, famous) }), [all, famous]);
+  return (
+    <ReactFlowProvider>
+      <Inner worlds={worlds} />
+    </ReactFlowProvider>
+  );
+}
+
+// The world is laid out at build time; here it is drawn. A click on a card
+// opens the panel and lights up that person's line. Wars live on their
+// own page: a card's wars chip and the panel's war names go there.
+function Inner({ worlds }: { worlds: Worlds }) {
+  const flow = useReactFlow<CanvasNode, Edge>();
+  const params = useSearchParams();
+  const [famousOnly, setFamousOnly] = useState(params.get("all") !== "1");
+  const world = famousOnly ? worlds.famous : worlds.all;
+  // Someone to fly to once the canvas has switched to everyone.
+  const [pending, setPending] = useState<string | null>(null);
+  // The guide drawer, and the chapters the reader has switched off.
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [hiddenChapters, setHiddenChapters] = useState<Set<string>>(() => new Set());
+  // One line per family (the default): a parent's children all hang from
+  // one bar. ?lines=each draws a line to each child instead.
+  const [oneLine, setOneLine] = useState(params.get("lines") !== "each");
+  const toggleChapter = useCallback((id: string) => {
+    setHiddenChapters((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  }, []);
+  const fitAll = useCallback((duration = 500) => flow.fitView({ padding: 0.06, duration }), [flow]);
+  const byId = useMemo(() => new Map(world.people.map((n) => [n.id, n])), [world]);
+  const eventsById = useMemo(() => new Map(world.events.map((n) => [n.id, n])), [world]);
+  // Which tree a person sits in, for lighting up their line.
+  // Each card's own tree (its cards and lines), rebuilt from ids: the canvas
+  // world does not carry a second copy of the cards.
+  const treeOf = useMemo(() => {
+    const m = new Map<string, Pick<Tree, "nodes" | "edges">>();
+    for (const c of world.chapters)
+      for (const t of c.trees) {
+        const ids = new Set(t.nodes);
+        const tree = { nodes: t.nodes.map((id) => byId.get(id)!).filter(Boolean), edges: world.edges.filter((e) => ids.has(e.source) && ids.has(e.target)) };
+        for (const id of t.nodes) m.set(id, tree);
+      }
+    return m;
+  }, [world, byId]);
+  const [chosen, setChosen] = useState<string | null>(null);
+  const [chosenEvent, setChosenEvent] = useState<string | null>(null);
+  // The canvas ends a little past its content: no panning off into nothing.
+  const extent = useMemo<[[number, number], [number, number]]>(() => {
+    const top = Math.min(0, ...world.chapters.map((c) => c.y), ...world.ticks.map((t) => t.y));
+    // Plenty of empty room each way: the reader can drift well past the
+    // last card and still finds a wall before the map is lost.
+    return [
+      [-6000, top - 4000],
+      [world.w + 6000, world.h + 4000],
+    ];
+  }, [world]);
+  const [detail, setDetail] = useState<Detail>("full");
+
+  // Which chapter boxes are too small on screen to show their cards.
+  const [coveredKey, setCoveredKey] = useState("");
+  const covered = useMemo(() => new Set(coveredKey.split("|").filter(Boolean)), [coveredKey]);
+  const [far, setFar] = useState(false);
+  // A small card with the basics while the pointer rests on a card.
+  const [hover, setHover] = useState<{ id: string } | null>(null);
+  const hoverId = hover?.id ?? null;
+  // While a card's own wars list is open, the quick-look card steps aside.
+  const [quiet, setQuiet] = useState(false);
+  const related = useMemo(() => {
+    if (!chosen) return null;
+    const t = treeOf.get(chosen);
+    return t ? relatedTo(t, chosen) : { near: new Set([chosen]), line: new Set<string>() };
+  }, [treeOf, chosen]);
+
+  // The cards' data objects change only with the world and the zoom, so a
+  // click or a hover re-renders the chosen cards, not every card on screen.
+  const baseNodes = useMemo<CanvasNode[]>(() => {
+    const out: CanvasNode[] = world.chapters.map(
+      (c) =>
+        ({
+          id: c.id,
+          type: "chapter" as const,
+          position: { x: c.x, y: c.y },
+          width: c.w,
+          height: c.h,
+          data: { title: c.title, years: c.years, hook: c.hook, portraits: c.portraits, width: c.w, height: c.h, detail: covered.has(c.id) ? "world" : detail, shape: c.shape, order: c.order, years_: world.ticks.filter((t) => t.y > c.y + 200 && t.y < c.y + c.h - 40).map((t) => ({ y: t.y - c.y, label: t.label })) },
+          hidden: hiddenChapters.has(c.id),
+          selectable: false,
+          focusable: false,
+          draggable: false,
+          zIndex: -3,
+        }) as ChapterBoxNode,
+    );
+    for (const n of world.people) {
+      out.push({
+        id: n.id,
+        type: "person" as const,
+        position: { x: n.x, y: n.y },
+        width: n.w,
+        height: n.h,
+        data: { ...n, detail },
+        hidden: covered.has(world.chapterOf[n.id]) || hiddenChapters.has(world.chapterOf[n.id]),
+        draggable: false,
+        connectable: false,
+      });
+    }
+    for (const ev of world.events) {
+      out.push({ id: ev.id, type: "event" as const, position: { x: ev.x, y: ev.y }, width: ev.w, height: ev.h, data: { ...ev, detail }, hidden: covered.has(world.chapterOf[ev.id]) || hiddenChapters.has(world.chapterOf[ev.id]), draggable: false, connectable: false } as EventCardNode);
+    }
+    // Year rules run behind everything, from the left margin across every column.
+    for (const t of world.ticks) {
+      out.push({ id: `rule:${t.year}`, type: "rule" as const, position: { x: -320, y: t.y }, data: { label: t.label, width: world.w + 400, detail: far ? "world" : detail, labelled: false }, selectable: false, focusable: false, draggable: false, zIndex: -5 } as YearRuleNode);
+    }
+    for (const c of world.chapters) {
+      for (const lb of c.labels) out.push({ id: lb.id, type: "label" as const, position: { x: lb.x, y: lb.y }, data: { text: lb.text, note: lb.note }, hidden: covered.has(c.id) || hiddenChapters.has(c.id), selectable: false, focusable: false, draggable: false } as RowLabelNode);
+    }
+    return out;
+  }, [world, detail, covered, far, hiddenChapters]);
+  const treeNodes = useMemo<CanvasNode[]>(
+    () =>
+      baseNodes.map((n) =>
+        n.type === "person"
+          ? { ...n, selected: n.id === chosen, className: related === null ? undefined : related.near.has(n.id) ? "near" : related.line.has(n.id) ? "line" : "faded" }
+          : n.type === "event"
+            ? { ...n, selected: n.id === chosenEvent }
+            : n,
+      ),
+    [baseNodes, chosen, chosenEvent, related],
+  );
+  // The bar each parent's children hang from, just above the highest child.
+  const busOf = useMemo(() => {
+    const m = new Map<string, number>();
+    if (!oneLine) return m;
+    for (const e of world.edges) {
+      if (e.kind !== "child" || e.route) continue;
+      const kid = byId.get(e.target);
+      if (!kid) continue;
+      const y = kid.y - 36 - (e.lane ?? 0) * 24;
+      m.set(e.source, Math.min(m.get(e.source) ?? Infinity, y));
+    }
+    return m;
+  }, [world, byId, oneLine]);
+  const treeEdges = useMemo<Edge[]>(() => {
+    return world.edges.map((e) => {
+        // A stacked sibling's line belongs to the parent (via) as much as to
+        // the card above it.
+        const owner = e.via ?? e.source;
+        const near = related !== null && (owner === chosen || e.source === chosen || e.target === chosen);
+        // Resting on a card lights its own lines so they can be followed
+        // through the crowd of other families' lines.
+        const hot = !near && hoverId !== null && (owner === hoverId || e.source === hoverId || e.target === hoverId);
+        const line = related !== null && !near && e.kind !== "marriage" && (related.near.has(e.source) || related.line.has(e.source)) && (related.near.has(e.target) || related.line.has(e.target));
+        // Labels on the lines of the chosen or hovered person: what each
+        // child is to them, and "married" on the line to a spouse.
+        const mine = owner === chosen || owner === hoverId;
+        const child = e.kind === "child" && mine ? byId.get(e.target) : undefined;
+        const label = child ? (child.role === "princess" ? "daughter" : child.role === "person" ? "child" : "son") : undefined;
+        const lit = near || hot;
+        return {
+          id: e.id,
+          source: e.source,
+          target: e.target,
+          // A "next ruler" line (no family link recorded) drops like a
+          // family line but dashed; a far-off second parent is a dashed curve.
+          type: e.kind === "marriage" ? "marriage" : e.route === "stack" ? "stack" : e.route === "link" && e.kind !== "next" ? "link" : "family",
+          sourceHandle: e.kind === "marriage" || (e.route === "link" && e.kind !== "next") ? "r" : undefined,
+          targetHandle: e.kind === "marriage" || (e.route === "link" && e.kind !== "next") ? "l" : undefined,
+          label: e.kind === "next" && mine ? "next ruler" : e.tradition && mine && label ? `${label} (as old books say)` : e.adopted && mine && label ? `adopted ${label}` : label,
+          hidden: covered.has(world.chapterOf[e.source]) || hiddenChapters.has(world.chapterOf[e.source]),
+          markerStart: e.kind !== "marriage" ? (lit ? MARKER.dotHot : MARKER.dot) : undefined,
+          markerEnd: e.kind !== "marriage" ? (lit ? MARKER.arrowHot : MARKER.arrow) : undefined,
+          data: { lane: e.lane, fan: e.kind === "next" ? undefined : e.fan, trunk: detail !== "full", bus: oneLine && e.kind === "child" && !e.route ? busOf.get(e.source) : undefined },
+          className: `tree-edge ${e.kind === "marriage" ? "marriage" : ""} ${e.route === "link" || e.tradition || e.adopted ? "link" : ""} ${near ? "near" : hot ? "hot" : line ? "line" : related !== null ? "faded" : ""}`,
+          selectable: false,
+          focusable: false,
+        };
+      });
+  }, [world, chosen, related, byId, hoverId, detail, covered, hiddenChapters, oneLine, busOf]);
+
+  const fitChapter = useCallback(
+    (id: string) => {
+      const c = world.chapters.find((x) => x.id === id);
+      if (!c) return;
+      setChosen(null);
+      setChosenEvent(null);
+      // Fit the box, but never so far out that only the cover shows: a tall
+      // chapter opens at its top, where the oldest people are.
+      const left = window.matchMedia(SHEET).matches ? 16 : 380;
+      const vw = window.innerWidth - left - 24;
+      const vh = window.innerHeight - 48;
+      // Never so far out that the box folds to its cover.
+      // A huge box is not shrunk to fit: it opens at a readable zoom on its founder.
+      const zoom = Math.max(0.32, (COVER_PX + 60) / c.h, Math.min(vw / c.w, vh / c.h) * 0.96);
+      // A box wider than the screen opens on its first tree's founder, not
+      // on the empty corner of the box; lanes and rows start at the left.
+      const root = c.trees[0] ? byId.get(c.trees[0].root) : undefined;
+      const focusX = root ? root.x + root.w / 2 : c.x + c.w / 2;
+      const centred = left + vw / 2 - focusX * zoom;
+      const x = Math.max(Math.min(centred, left + 24 - c.x * zoom), left + vw - 24 - (c.x + c.w) * zoom);
+      const y = 76 - c.y * zoom;
+      flow.setViewport({ x, y, zoom }, { duration: 700 });
+    },
+    [world, flow, byId],
+  );
+  const jump = useCallback(
+    (id: string, zoom = 1) => {
+      const n = byId.get(id) ?? eventsById.get(id);
+      if (!n) return;
+      if (byId.has(id)) {
+        setChosen(id);
+        setChosenEvent(null);
+      } else {
+        setChosenEvent(id);
+        setChosen(null);
+      }
+      // On a phone the panel is a sheet over the lower half, so the card is
+      // brought to the upper part of the screen instead of the centre.
+      const dy = window.matchMedia(SHEET).matches ? (window.innerHeight * 0.22) / zoom : 0;
+      flow.setCenter(n.x + n.w / 2, n.y + n.h / 2 + dy, { zoom, duration: 600 });
+    },
+    [byId, eventsById, flow],
+  );
+  // Show everyone, then fly to one card (a hidden relative, a search hit).
+  const showAll = useCallback((id?: string) => {
+    setFamousOnly(false);
+    if (id) setPending(id);
+  }, []);
+  useEffect(() => {
+    if (!pending || !byId.has(pending)) return;
+    const t = setTimeout(() => {
+      jump(pending);
+      setPending(null);
+    }, 50);
+    return () => clearTimeout(t);
+  }, [pending, byId, jump]);
+  // When chapters are switched on or off, the view fits what is left.
+  const firstFit = useRef(true);
+  useEffect(() => {
+    if (firstFit.current) {
+      firstFit.current = false;
+      return;
+    }
+    const shown = world.chapters.filter((c) => !hiddenChapters.has(c.id)).map((c) => ({ id: c.id }));
+    if (shown.length) flow.fitView({ nodes: shown, padding: 0.06, duration: 500 });
+  }, [hiddenChapters, world, flow]);
+  const toggleFamous = useCallback(
+    (on: boolean) => {
+      setFamousOnly(on);
+      setChosen(null);
+      setChosenEvent(null);
+      setTimeout(() => fitAll(600), 50);
+    },
+    [fitAll],
+  );
+  // A link from a page opens with that person, event or chapter in view;
+  // someone not among the famous brings everyone with them.
+  const wanted = params.get("focus");
+  useEffect(() => {
+    if (!wanted) return;
+    const t = setTimeout(() => {
+      if (byId.has(wanted) || eventsById.has(wanted)) jump(wanted);
+      else if (wanted.startsWith("chapter:")) fitChapter(wanted);
+      else if (worlds.all.people.some((n) => n.id === wanted) || worlds.all.events.some((n) => n.id === wanted)) showAll(wanted);
+    }, 150);
+    return () => clearTimeout(t);
+  }, [wanted, byId, eventsById, jump, fitChapter, showAll, worlds]);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.target as HTMLElement | null)?.tagName === "INPUT") return;
+      if (e.key === "Escape") {
+        setChosen(null);
+        setChosenEvent(null);
+        setMenuOpen(false);
+      }
+      if (e.key === "f" || e.key === "F") fitAll();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [flow, fitAll]);
+
+  const onMove = useCallback((_: unknown, vp: Viewport) => {
+    const next: Detail = vp.zoom < COMPACT_BELOW ? "compact" : "full";
+    setDetail((d) => (d === next ? d : next));
+    setFar(vp.zoom < WORLD_BELOW);
+    // Boxes too small on screen fold up to their covers; big ones stay open.
+    const key = world.chapters
+      .filter((c) => vp.zoom * c.h < COVER_PX)
+      .map((c) => c.id)
+      .join("|");
+    setCoveredKey((k) => (k === key ? k : key));
+  }, [world]);
+  const onNodeClick: NodeMouseHandler<CanvasNode> = useCallback(
+    (_, n) => {
+      if (n.type === "person") {
+        setChosen(n.id);
+        setChosenEvent(null);
+      }
+      if (n.type === "event") {
+        setChosenEvent(n.id);
+        setChosen(null);
+      }
+      if (n.type === "chapter" || n.type === "label" || n.type === "rule") {
+        setChosen(null);
+        setChosenEvent(null);
+      }
+      // Zoomed right out, a tap on a chapter's cover opens that chapter.
+      if (n.type === "chapter" && covered.has(n.id)) fitChapter(n.id);
+    },
+    [covered, fitChapter],
+  );
+  const onPaneClick = useCallback(
+    (ev: React.MouseEvent) => {
+      // Zoomed right out, a click on a chapter cover opens that chapter.
+      if (covered.size) {
+        const pos = flow.screenToFlowPosition({ x: ev.clientX, y: ev.clientY });
+        const hit = world.chapters.find((c) => covered.has(c.id) && pos.x >= c.x && pos.x <= c.x + c.w && pos.y >= c.y && pos.y <= c.y + c.h);
+        if (hit) {
+          fitChapter(hit.id);
+          return;
+        }
+      }
+      setChosen(null);
+      setChosenEvent(null);
+    },
+    [covered, flow, world, fitChapter],
+  );
+  // Double-click: a chapter box flies to that chapter, a card zooms in on itself.
+  const onNodeDoubleClick: NodeMouseHandler<CanvasNode> = useCallback(
+    (_, n) => {
+      if (n.type === "chapter") fitChapter(n.id);
+      else if (n.type === "person" || n.type === "event") jump(n.id, 1.3);
+    },
+    [jump, fitChapter],
+  );
+  const onNodeEnter: NodeMouseHandler<CanvasNode> = useCallback((_, n) => {
+    if (n.type !== "person" || !window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+    setHover({ id: n.id });
+  }, []);
+  const onNodeLeave: NodeMouseHandler<CanvasNode> = useCallback(() => setHover(null), []);
+  const hoverNode = hover && hover.id !== chosen && !quiet ? byId.get(hover.id) : undefined;
+  // Nodes are controlled, so keyboard selection (Tab, Enter) arrives here.
+  const onNodesChange: OnNodesChange<CanvasNode> = useCallback((changes) => {
+    for (const c of changes) if (c.type === "select" && c.selected && c.id.startsWith("person:")) setChosen(c.id);
+  }, []);
+
+  const chosenNode: TreeNode | undefined = chosen ? byId.get(chosen) : undefined;
+  const chosenCard: EventCardData | undefined = chosenEvent ? eventsById.get(chosenEvent) : undefined;
+
+  return (
+    <div className="fixed inset-0 bg-bg">
+      <QuietContext value={setQuiet}>
+      <ShowAllContext value={showAll}>
+      <ReactFlow
+        nodes={treeNodes}
+        edges={treeEdges}
+        nodeTypes={nodeTypes}
+        edgeTypes={edgeTypes}
+        onNodesChange={onNodesChange}
+        onNodeMouseEnter={onNodeEnter}
+        onNodeMouseLeave={onNodeLeave}
+        fitView
+        fitViewOptions={{ padding: 0.06 }}
+        minZoom={0.03}
+        maxZoom={2.5}
+        translateExtent={extent}
+        onMove={onMove}
+        onNodeClick={onNodeClick}
+        onNodeDoubleClick={onNodeDoubleClick}
+        onPaneClick={onPaneClick}
+        nodesDraggable={false}
+        onlyRenderVisibleElements
+        nodesConnectable={false}
+        elementsSelectable
+        nodesFocusable
+        edgesFocusable={false}
+        zoomOnDoubleClick={false}
+        selectionOnDrag={false}
+        defaultEdgeOptions={{ type: "smoothstep" }}
+        className="tree-flow"
+      >
+        <TreeMarkers />
+        <Background variant={BackgroundVariant.Dots} gap={22} size={1.6} />
+        <YearRail ticks={world.ticks} ages={world.ages} />
+        <Controls showInteractive={false} position="bottom-left" />
+        {/* The left column: the guide card, and under it the quick look at
+            whichever card the pointer rests on, so the tree itself is never
+            covered near the pointer. */}
+        {/* Top left: the menu button and the two switches. The guide itself
+            (search, chapters, key) lives in a drawer, out of the way. */}
+        <FlowPanel position="top-left" className="!m-3 flex flex-col items-start gap-2 md:!ml-[104px]">
+          <div className="flex flex-wrap items-center gap-1.5 rounded-2xl border border-border bg-card/92 p-1.5 shadow-[0_8px_24px_-12px_rgb(0_0_0/0.4)] backdrop-blur-md">
+            <button type="button" onClick={() => setMenuOpen((o) => !o)} aria-label="Menu" aria-expanded={menuOpen} className="grid size-9 place-items-center rounded-xl transition-colors hover:bg-fg/8">
+              <Menu className="size-5" aria-hidden="true" />
+            </button>
+            <span className="pr-1 text-sm font-semibold tracking-tight max-sm:hidden">Vanshavali</span>
+            <Switch current="people" compact />
+          </div>
+        </FlowPanel>
+        {/* The quick look at whichever card the pointer rests on: top right,
+            one fixed size, in ink so it reads as a note and not as a card;
+            it steps left when the details panel is open on that side. */}
+        {hoverNode && !menuOpen && (
+          <FlowPanel position={chosenNode || chosenCard ? "bottom-right" : "top-right"} className={`!m-3 max-md:hidden ${chosenNode || chosenCard ? "md:!mr-[24rem]" : ""}`}>
+            <HoverCard node={hoverNode} />
+          </FlowPanel>
+        )}
+      </ReactFlow>
+      </ShowAllContext>
+      </QuietContext>
+      {menuOpen && (
+        <>
+        <button type="button" aria-label="Close the menu" onClick={() => setMenuOpen(false)} className="absolute inset-0 z-[15] !cursor-default bg-fg/10" />
+        <aside aria-label="Guide" className="panel-in absolute inset-y-3 left-3 z-20 flex md:left-[104px] w-[min(21rem,calc(100vw-24px))] flex-col overflow-y-auto rounded-2xl border border-border bg-card p-4 shadow-[0_16px_48px_-20px_rgb(0_0_0/0.5)]">
+          <div className="flex items-start justify-between gap-3">
+            <div>
+              <p className="text-xs text-muted">Vanshavali · the history of India</p>
+              <h1 className="mt-0.5 flex items-center gap-2 text-lg font-semibold tracking-tight">
+                <Crown className="size-5 text-accent" aria-hidden="true" />
+                India&apos;s story, one canvas
+              </h1>
+            </div>
+            <button type="button" onClick={() => setMenuOpen(false)} aria-label="Close" className="-mt-1 -mr-2 grid size-9 shrink-0 place-items-center rounded-full text-muted transition-colors hover:bg-fg/8 hover:text-fg">
+              <X className="size-5" aria-hidden="true" />
+            </button>
+          </div>
+          <p className="mt-1 text-[13px] text-muted">Oldest at the top. Zoom in on a chapter to see its people. Click a card to see who they were.</p>
+          <Switch current="people" />
+          <FamousToggle on={famousOnly} onChange={toggleFamous} note={`${worlds.famous.people.length} people to remember`} />
+          <LinesButton one={oneLine} onChange={setOneLine} />
+          <div className="mt-3">
+            <Find tree={{ nodes: worlds.all.people }} onPick={(n) => { setMenuOpen(false); if (byId.has(n.id)) jump(n.id); else showAll(n.id); }} />
+          </div>
+          {/* The chapters, oldest first: the name flies to the box, the eye shows or hides it. */}
+          <div className="mt-4 flex items-baseline justify-between gap-3">
+            <p className="text-[11px] font-semibold tracking-wider text-muted uppercase">Chapters</p>
+            {hiddenChapters.size > 0 ? (
+              <button type="button" onClick={() => setHiddenChapters(new Set())} className="text-[12px] font-medium text-accent hover:underline underline-offset-4">
+                Show all
+              </button>
+            ) : (
+              <button type="button" onClick={() => setHiddenChapters(new Set(world.chapters.slice(1).map((c) => c.id)))} className="text-[12px] font-medium text-muted hover:text-fg hover:underline underline-offset-4">
+                Show one at a time
+              </button>
+            )}
+          </div>
+          <ol className="mt-1.5 grid grid-cols-[minmax(0,1fr)] gap-0.5" aria-label="Chapters">
+            {world.chapters.map((c) => {
+              const off = hiddenChapters.has(c.id);
+              return (
+                <li key={c.id} className={`flex items-center gap-1 rounded-lg ${off ? "opacity-55" : ""}`}>
+                  <button type="button" onClick={() => { if (off) toggleChapter(c.id); setMenuOpen(false); setTimeout(() => fitChapter(c.id), off ? 80 : 0); }} className="flex min-w-0 flex-1 items-baseline justify-between gap-3 overflow-hidden rounded-lg px-2 py-1 text-left text-[13px] transition-colors hover:bg-fg/6">
+                    <span className="flex min-w-0 items-baseline gap-2">
+                      <span className="inline-block size-2.5 shrink-0 translate-y-px rounded-full" style={{ background: chapterTone(c.order).dot }} aria-hidden="true" />
+                      <span className="min-w-0 truncate font-medium">{c.title}</span>
+                    </span>
+                    <span className="shrink-0 text-[11px] text-muted tabular-nums">{c.years}</span>
+                  </button>
+                  <button type="button" onClick={() => toggleChapter(c.id)} aria-pressed={!off} aria-label={off ? `Show ${c.title}` : `Hide ${c.title}`} className="grid size-8 shrink-0 place-items-center rounded-lg text-muted transition-colors hover:bg-fg/8 hover:text-fg">
+                    {off ? <EyeOff className="size-4" aria-hidden="true" /> : <Eye className="size-4" aria-hidden="true" />}
+                  </button>
+                </li>
+              );
+            })}
+          </ol>
+          <ul className="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted" aria-label="Key">
+            <li className="inline-flex items-center gap-1.5">
+              <span className="inline-block size-3 rounded-full border border-emperor-line bg-emperor-bg" /> Emperor
+            </li>
+            <li className="inline-flex items-center gap-1.5">
+              <span className="inline-block size-3 rounded-full border border-prince-line bg-prince-bg" /> Prince
+            </li>
+            <li className="inline-flex items-center gap-1.5">
+              <span className="inline-block size-3 rounded-full border border-princess-line bg-princess-bg" /> Princess
+            </li>
+            <li className="inline-flex items-center gap-1.5">
+              <span className="inline-block size-3 rounded-full border border-consort-line bg-consort-bg" /> Queen or Empress
+            </li>
+            <li className="inline-flex items-center gap-1">
+              <Swords className="size-3.5 text-bad" aria-hidden="true" /> wars fought (tap to see them)
+            </li>
+          </ul>
+        </aside>
+        </>
+      )}
+      {chosenNode && <Panel node={chosenNode} onClose={() => setChosen(null)} onJump={jump} />}
+      {chosenCard && <EventPanel card={chosenCard} chapter={chapterFor(world, chosenCard.id)?.title} onClose={() => setChosenEvent(null)} />}
+    </div>
+  );
+}
+
+export type { Node };
