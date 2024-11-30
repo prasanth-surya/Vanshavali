@@ -1,0 +1,1305 @@
+{
+  "person:bimbisara": {
+    "kind": "sculpture",
+    "caption": "A carving made a few hundred years later, showing him welcoming the Buddha"
+  },
+  "person:ajatashatru": {
+    "kind": "sculpture",
+    "caption": "A carving made a few hundred years later"
+  },
+  "person:prasenajit": {
+    "kind": "sculpture",
+    "caption": "A carving made a few hundred years later"
+  },
+  "person:udayin": {
+    "kind": "sculpture",
+    "caption": "A carving, not a portrait"
+  },
+  "person:mahapadma-nanda": {
+    "kind": "coin",
+    "caption": "A silver coin of Magadha from his time"
+  },
+  "person:dhana-nanda": {
+    "skip": true
+  },
+  "person:chandragupta-maurya": {
+    "kind": "statue",
+    "caption": "A modern statue; no picture of him survives"
+  },
+  "person:bindusara": {
+    "kind": "coin",
+    "caption": "A silver coin of the empire from his time"
+  },
+  "person:ashoka": {
+    "kind": "sculpture",
+    "caption": "A carving at Sanchi made about 200 years later, showing him on a visit"
+  },
+  "person:samprati": {
+    "skip": true
+  },
+  "person:pushyamitra-shunga": {
+    "skip": true
+  },
+  "person:agnimitra": {
+    "skip": true
+  },
+  "person:bhagabhadra": {
+    "skip": true
+  },
+  "person:devabhuti": {
+    "skip": true
+  },
+  "person:alexander-the-great": {
+    "kind": "sculpture",
+    "caption": "A marble head made soon after his death"
+  },
+  "person:seleucus-i": {
+    "skip": true
+  },
+  "person:porus": {
+    "skip": true
+  },
+  "person:chanakya": {
+    "skip": true
+  },
+  "person:mahinda": {
+    "kind": "statue",
+    "caption": "A modern statue in Sri Lanka"
+  },
+  "person:sanghamitta": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "event:dancing-girl": {
+    "kind": "artefact",
+    "caption": "The bronze itself"
+  },
+  "event:priest-king": {
+    "kind": "artefact",
+    "caption": "The stone bust itself"
+  },
+  "event:great-bath": {
+    "kind": "site",
+    "caption": "The Great Bath today"
+  },
+  "event:mohenjo-daro-dig-1922": {
+    "kind": "site",
+    "caption": "Mohenjo-daro today"
+  },
+  "event:mohenjo-daro-unesco-1980": {
+    "kind": "site",
+    "caption": "Mohenjo-daro today"
+  },
+  "event:dholavira-dig-1990": {
+    "kind": "site",
+    "caption": "Dholavira today"
+  },
+  "event:dholavira-unesco-2021": {
+    "kind": "site",
+    "caption": "Dholavira today"
+  },
+  "event:dholavira-signboard": {
+    "kind": "site",
+    "caption": "Dholavira today"
+  },
+  "event:lothal-dock": {
+    "kind": "site",
+    "caption": "The basin at Lothal today"
+  },
+  "event:lothal-dig-1955": {
+    "kind": "site",
+    "caption": "Lothal today"
+  },
+  "event:kalibangan-dig-1960": {
+    "kind": "site",
+    "caption": "Kalibangan today"
+  },
+  "event:rakhigarhi-dna-2019": {
+    "kind": "site",
+    "caption": "A burial at Rakhigarhi"
+  },
+  "event:mehrgarh-farming": {
+    "kind": "site",
+    "caption": "Mehrgarh today"
+  },
+  "event:sanchi-stupa": {
+    "kind": "site",
+    "caption": "The Great Stupa today"
+  },
+  "event:heliodorus-pillar": {
+    "kind": "site",
+    "caption": "The pillar today"
+  },
+  "event:kalinga-war": {
+    "skip": true
+  },
+  "event:hydaspes-326": {
+    "kind": "painting",
+    "caption": "A European painting made 2,000 years later"
+  },
+  "event:seleucid-mauryan-war": {
+    "skip": true
+  },
+  "event:buddha-death": {
+    "kind": "sculpture",
+    "caption": "A carving of the scene made later"
+  },
+  "event:megasthenes": {
+    "skip": true
+  },
+  "event:edicts": {
+    "kind": "site",
+    "caption": "An edict carved in stone"
+  },
+  "person:kujula-kadphises": {
+    "kind": "coin",
+    "caption": "A coin from his reign"
+  },
+  "person:vima-takto": {
+    "kind": "coin",
+    "caption": "A coin from his reign"
+  },
+  "person:vima-kadphises": {
+    "kind": "coin",
+    "caption": "A coin from his reign"
+  },
+  "person:huvishka": {
+    "kind": "coin",
+    "caption": "A gold coin from his reign"
+  },
+  "person:vasudeva-i": {
+    "kind": "coin",
+    "caption": "A coin from his reign"
+  },
+  "person:kanishka-ii": {
+    "kind": "coin",
+    "caption": "A coin from his reign"
+  },
+  "person:vasishka": {
+    "kind": "coin",
+    "caption": "A coin from his reign"
+  },
+  "person:chandragupta-i": {
+    "kind": "coin",
+    "caption": "A gold coin showing him with Queen Kumaradevi"
+  },
+  "person:kumaradevi": {
+    "kind": "coin",
+    "caption": "A gold coin showing her with Chandragupta I"
+  },
+  "person:samudragupta": {
+    "kind": "coin",
+    "caption": "A gold coin from his reign"
+  },
+  "person:chandragupta-ii": {
+    "kind": "coin",
+    "caption": "A gold coin from his reign"
+  },
+  "person:kumaragupta-i": {
+    "kind": "coin",
+    "caption": "A coin from his reign"
+  },
+  "person:budhagupta": {
+    "kind": "coin",
+    "caption": "A coin from his reign"
+  },
+  "person:narasimhagupta": {
+    "kind": "coin",
+    "caption": "A coin from his reign"
+  },
+  "person:harsha": {
+    "kind": "coin",
+    "caption": "A coin from his reign"
+  },
+  "person:ramagupta": {
+    "skip": true
+  },
+  "person:prabhavatigupta": {
+    "kind": "artefact",
+    "caption": "A seal or inscription of her time"
+  },
+  "person:sri-gupta": {
+    "skip": true
+  },
+  "event:sondani-528": {
+    "kind": "site",
+    "caption": "Yashodharman's victory pillars at Sondani"
+  },
+  "person:rajaraja-i": {
+    "kind": "painting",
+    "caption": "A painting at Thanjavur made in his own time, or a later copy"
+  },
+  "person:rajendra-i": {
+    "kind": "statue",
+    "caption": "A modern statue"
+  },
+  "person:rajadhiraja-i": {
+    "kind": "sculpture",
+    "caption": "A carving of the time"
+  },
+  "person:vijayalaya": {
+    "skip": true
+  },
+  "person:aditya-i": {
+    "skip": true
+  },
+  "person:parantaka-i": {
+    "skip": true
+  },
+  "person:mahmud-of-ghazni": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:prithviraj-iii": {
+    "kind": "painting",
+    "caption": "A painting made centuries later; no picture from his life exists"
+  },
+  "person:muhammad-of-ghor": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:qutb-ud-din-aibak": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:jayapala": {
+    "kind": "coin",
+    "caption": "A coin from his reign"
+  },
+  "person:anandapala": {
+    "kind": "coin",
+    "caption": "A coin from his reign"
+  },
+  "person:sabuktigin": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:vigraharaja-iv": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:krishna-iii": {
+    "skip": true
+  },
+  "person:bhima-i": {
+    "skip": true
+  },
+  "event:srivijaya-1025": {
+    "kind": "map",
+    "caption": "A map of the raid"
+  },
+  "event:tarain-1192": {
+    "kind": "painting",
+    "caption": "A painting made centuries later"
+  },
+  "person:iltutmish": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:razia-sultana": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:balban": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:jalal-ud-din-khalji": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:alauddin-khalji": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:malik-kafur": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:amir-khusrau": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:ghiyath-al-din-tughluq": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:muhammad-bin-tughluq": {
+    "kind": "coin",
+    "caption": "A coin from his reign"
+  },
+  "person:firuz-shah-tughlaq": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:bahlul-lodi": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:sikandar-lodi": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:ibn-battuta": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:hammiradeva": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:timur": {
+    "kind": "sculpture",
+    "caption": "A face rebuilt from his skull by a Soviet scientist in 1941"
+  },
+  "person:abu-said-mirza": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:miran-shah": {
+    "kind": "painting",
+    "caption": "A painting made long after"
+  },
+  "person:qutlugh-khwaja": {
+    "skip": true
+  },
+  "person:ratnasimha": {
+    "skip": true
+  },
+  "person:krishnadevaraya": {
+    "kind": "sculpture",
+    "caption": "His bronze statue at the Tirupati temple"
+  },
+  "person:tirumala-devi": {
+    "kind": "sculpture",
+    "caption": "Her bronze statue at Tirupati"
+  },
+  "person:chinna-devi": {
+    "kind": "sculpture",
+    "caption": "Her bronze statue at Tirupati"
+  },
+  "person:rama-raya": {
+    "kind": "painting",
+    "caption": "A painting made long after his death"
+  },
+  "person:ibrahim-adil-shah-ii": {
+    "kind": "painting",
+    "caption": "A Bijapur painting from his own court"
+  },
+  "person:mohammed-adil-shah": {
+    "kind": "painting",
+    "caption": "A Bijapur painting from his own court"
+  },
+  "person:muhammad-quli-qutb-shah": {
+    "kind": "painting",
+    "caption": "A Golconda painting from his own time"
+  },
+  "person:abdullah-qutb-shah": {
+    "kind": "painting",
+    "caption": "A Golconda painting from his own time"
+  },
+  "person:abul-hasan-qutb-shah": {
+    "kind": "painting",
+    "caption": "A Golconda painting from his own time"
+  },
+  "person:chand-bibi": {
+    "kind": "painting",
+    "caption": "A painting of her hawking, made about 1700"
+  },
+  "person:malik-ambar": {
+    "kind": "painting",
+    "caption": "A Mughal-style painting made in his own time"
+  },
+  "person:mahmud-gawan": {
+    "kind": "site",
+    "caption": "His college at Bidar, not a portrait"
+  },
+  "person:rana-kumbha": {
+    "kind": "painting",
+    "caption": "A painting made long after his death"
+  },
+  "person:udai-singh-ii": {
+    "kind": "painting",
+    "caption": "A painting made long after his death"
+  },
+  "person:amar-singh-i": {
+    "kind": "painting",
+    "caption": "A Mewar painting"
+  },
+  "person:raj-singh-i": {
+    "kind": "painting",
+    "caption": "A Mewar painting"
+  },
+  "event:talikota-1565": {
+    "kind": "painting",
+    "caption": "The sultans' army, from a book made soon after"
+  },
+  "event:gol-gumbaz-1656": {
+    "kind": "site",
+    "caption": "The Gol Gumbaz today"
+  },
+  "event:kumbhalgarh-1443": {
+    "kind": "site",
+    "caption": "The walls of Kumbhalgarh today"
+  },
+  "event:vijay-stambha-1448": {
+    "kind": "site",
+    "caption": "The Victory Tower at Chittor today"
+  },
+  "event:hampi-temples-1513": {
+    "kind": "site",
+    "caption": "The stone chariot at Hampi today"
+  },
+  "event:hyderabad-founded-1591": {
+    "kind": "site",
+    "caption": "The Charminar today"
+  },
+  "person:bukka-raya-i": {
+    "kind": "painting",
+    "caption": "A later painting of Harihara and Bukka meeting the sage Vidyaranya"
+  },
+  "person:achyuta-deva-raya": {
+    "kind": "sculpture",
+    "caption": "A carving of the king and his queen"
+  },
+  "person:bahadur-shah-of-gujarat": {
+    "kind": "painting",
+    "caption": "A Mughal painting of him fleeing Cambay in 1535"
+  },
+  "person:shivaji": {
+    "kind": "painting",
+    "caption": "A painting made in his own lifetime, about 1680"
+  },
+  "person:sambhaji": {
+    "kind": "painting",
+    "caption": "A painting made long after his death"
+  },
+  "person:shahaji": {
+    "kind": "painting",
+    "caption": "A painting made long after his death"
+  },
+  "person:jijabai": {
+    "kind": "painting",
+    "caption": "A painting of Jijabai with the young Shivaji"
+  },
+  "person:tarabai": {
+    "kind": "painting",
+    "caption": "A painting made long after her death"
+  },
+  "person:shahu-i": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  },
+  "person:bajirao-i": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  },
+  "person:balaji-bajirao": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  },
+  "person:madhavrao-i": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  },
+  "person:raghunathrao": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  },
+  "person:madhavrao-ii": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  },
+  "person:bajirao-ii": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  },
+  "person:mastani": {
+    "kind": "painting",
+    "caption": "A painting said to show her"
+  },
+  "person:tanaji-malusare": {
+    "kind": "sculpture",
+    "caption": "A modern statue, not a portrait"
+  },
+  "person:baji-prabhu-deshpande": {
+    "kind": "sculpture",
+    "caption": "A modern statue, not a portrait"
+  },
+  "person:afzal-khan": {
+    "kind": "painting",
+    "caption": "A later painting of his meeting with Shivaji"
+  },
+  "person:ahilyabai-holkar": {
+    "kind": "painting",
+    "caption": "An Indian postage stamp of 2025"
+  },
+  "person:mahadaji-scindia": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  },
+  "person:ahmad-shah-durrani": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  },
+  "person:arthur-wellesley": {
+    "kind": "painting",
+    "caption": "A painting made when he was older"
+  },
+  "event:panipat-1761": {
+    "kind": "painting",
+    "caption": "A painting of the battle made soon after"
+  },
+  "person:guru-nanak": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:guru-angad": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:guru-amar-das": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:guru-ram-das": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:guru-arjan": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:guru-hargobind": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:guru-har-rai": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:guru-har-krishan": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:guru-tegh-bahadur": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:guru-gobind-singh": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:banda-singh-bahadur": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:baba-deep-singh": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:jassa-singh-ahluwalia": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:jassa-singh-ramgarhia": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:charat-singh": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:mata-sundari": {
+    "kind": "painting",
+    "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:ranjit-singh": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:kharak-singh": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:nau-nihal-singh": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:sher-singh": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:hari-singh-nalwa": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:dhian-singh-dogra": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:gulab-singh": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:lal-singh": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:chand-kaur": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:mehtab-kaur": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:datar-kaur": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:duleep-singh": {
+    "kind": "painting",
+    "caption": "Painted in England by Winterhalter, 1854"
+  },
+  "person:jind-kaur": {
+    "kind": "painting",
+    "caption": "A painting from her own time"
+  },
+  "person:hugh-gough": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  },
+  "person:nana-sahib": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  },
+  "event:sobraon-1846": {
+    "kind": "painting",
+    "caption": "A British print of the battle"
+  },
+  "event:chillianwala-1849": {
+    "kind": "painting",
+    "caption": "A British print of the battle"
+  },
+  "event:assaye-1803": {
+    "kind": "painting",
+    "caption": "A British print of the battle"
+  },
+  "person:murshid-quli-khan": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:alivardi-khan": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:mir-jafar": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:shuja-ud-din-muhammad-khan": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:sarfaraz-khan": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:najm-ud-daulah": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:mubarak-ud-daulah": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:safdarjung": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:asaf-ud-daula": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:saadat-ali-khan-ii": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:nasir-ud-din-haidar": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:amjad-ali-shah": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:wajid-ali-shah": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:birjis-qadr": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:nasir-jung": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:salabat-jung": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:asaf-jah-ii": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:mahbub-ali-khan": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:osman-ali-khan": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:hyder-ali": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:tipu-sultan": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:krishnaraja-wodeyar-iii": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:chamarajendra-wodeyar-x": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:krishnaraja-wodeyar-iv": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:eyre-coote": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:swathi-thirunal": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:chithira-thirunal": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:cornwallis": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:siraj-ud-daulah": {
+    "kind": "painting",
+    "caption": "A painting said to show him"
+  },
+  "person:begum-hazrat-mahal": {
+    "kind": "painting",
+    "caption": "An Indian postage stamp of 1984"
+  },
+  "person:marthanda-varma": {
+    "kind": "painting",
+    "caption": "A painting made long after his death"
+  },
+  "person:dharma-raja": {
+    "kind": "painting",
+    "caption": "A painting made long after his death"
+  },
+  "person:chikka-devaraja-wodeyar": {
+    "kind": "painting",
+    "caption": "A painting made long after his death"
+  },
+  "person:mir-qasim": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  },
+  "event:pollilur-1780": {
+    "kind": "painting",
+    "caption": "Tipu's own mural of the battle at his summer palace"
+  },
+  "event:srirangapatna-1799": {
+    "kind": "painting",
+    "caption": "A British painting of the storming of the fort"
+  },
+  "event:colachel-1741": {
+    "kind": "site",
+    "caption": "The victory pillar at Colachel today"
+  },
+  "person:warren-hastings": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:john-shore": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:richard-wellesley": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:lord-minto": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:marquess-of-hastings": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:lord-amherst": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:william-bentinck": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:lord-auckland": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:lord-ellenborough": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:henry-hardinge": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:dalhousie": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:charles-canning": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:lord-elgin-8th": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:john-lawrence": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:lord-mayo": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:lord-northbrook": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-lytton": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-ripon": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-dufferin": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-lansdowne": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-elgin-9th": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-curzon": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-minto-ii": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-hardinge-penshurst": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-chelmsford": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-reading": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-irwin": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-willingdon": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-linlithgow": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-wavell": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lord-mountbatten": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:queen-victoria": {
+    "kind": "photo",
+    "caption": "A photograph from her own time"
+  },
+  "person:edward-vii": {
+    "kind": "photo",
+    "caption": "A photograph from his own time"
+  },
+  "person:george-v": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:edward-viii": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:george-vi": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:gangadhar-rao": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:rani-lakshmibai": {
+    "kind": "painting",
+    "caption": "A painting or drawing made later; no portrait from life is certain"
+  },
+  "person:damodar-rao": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:mangal-pandey": {
+    "kind": "painting",
+    "caption": "A painting or drawing made later; no portrait from life is certain"
+  },
+  "person:tatya-tope": {
+    "kind": "photo",
+    "caption": "A photograph taken shortly before he was hanged"
+  },
+  "person:kunwar-singh": {
+    "kind": "painting",
+    "caption": "A painting or drawing made later; no portrait from life is certain"
+  },
+  "person:bakht-khan": {
+    "kind": "painting",
+    "caption": "A painting or drawing made later; no portrait from life is certain"
+  },
+  "person:rao-tula-ram": {
+    "kind": "painting",
+    "caption": "A painting or drawing made later; no portrait from life is certain"
+  },
+  "person:maulvi-ahmadullah-shah": {
+    "kind": "painting",
+    "caption": "A painting or drawing made later; no portrait from life is certain"
+  },
+  "person:colin-campbell": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:henry-havelock": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:hugh-rose": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:john-nicholson": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:william-hodson": {
+    "kind": "painting",
+    "caption": "A painting from their own time"
+  },
+  "person:birbal": {
+    "kind": "painting",
+    "caption": "A Mughal painting"
+  },
+  "person:tansen": {
+    "kind": "painting",
+    "caption": "A Mughal painting"
+  },
+  "person:abul-fazl": {
+    "kind": "painting",
+    "caption": "A Mughal painting"
+  },
+  "person:todar-mal": {
+    "kind": "painting",
+    "caption": "A Mughal painting"
+  },
+  "person:abdul-rahim-khan-i-khanan": {
+    "kind": "painting",
+    "caption": "A Mughal painting"
+  },
+  "person:faizi": {
+    "kind": "painting",
+    "caption": "A Mughal painting"
+  },
+  "event:kanpur-1857": {
+    "kind": "painting",
+    "caption": "A British print of the fight"
+  },
+  "event:lucknow-1857": {
+    "kind": "photo",
+    "caption": "A photograph of the ruined Residency, 1858"
+  },
+  "event:jhansi-1858": {
+    "kind": "painting",
+    "caption": "A painting of the Rani's fight"
+  },
+  "person:mahatma-gandhi": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:kasturba-gandhi": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:jawaharlal-nehru": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:motilal-nehru": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:vallabhbhai-patel": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:b-r-ambedkar": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:subhas-chandra-bose": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:muhammad-ali-jinnah": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:rabindranath-tagore": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:bal-gangadhar-tilak": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:dadabhai-naoroji": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:gopal-krishna-gokhale": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lala-lajpat-rai": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:bipin-chandra-pal": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:a-o-hume": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:w-c-bonnerjee": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:sri-aurobindo": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:annie-besant": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:bhagat-singh": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:chandra-shekhar-azad": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:sukhdev-thapar": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:shivaram-rajguru": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:ram-prasad-bismil": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:ashfaqulla-khan": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:khudiram-bose": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:surya-sen": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:udham-singh": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:v-d-savarkar": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:sarojini-naidu": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:aruna-asaf-ali": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:matangini-hazra": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:lakshmi-sahgal": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:c-rajagopalachari": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:rajendra-prasad": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:abul-kalam-azad": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:khan-abdul-ghaffar-khan": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:muhammad-iqbal": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:syed-ahmad-khan": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:liaquat-ali-khan": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:ram-mohan-roy": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  },
+  "person:ishwar-chandra-vidyasagar": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:jyotirao-phule": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:dayananda-saraswati": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:swami-vivekananda": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:birsa-munda": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:reginald-dyer": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:michael-odwyer": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:stafford-cripps": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:clement-attlee": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "person:cyril-radcliffe": {
+    "kind": "photo",
+    "caption": "A photograph from their own time"
+  },
+  "event:dandi-1930": {
+    "kind": "photo",
+    "caption": "Gandhi picking up salt at Dandi, 6 April 1930"
+  },
+  "event:jallianwala-bagh-1919": {
+    "kind": "photo",
+    "caption": "The bullet marks on the garden wall"
+  },
+  "event:quit-india-1942": {
+    "kind": "photo",
+    "caption": "Gandhi at the Bombay meeting, August 1942"
+  },
+  "event:independence-1947": {
+    "kind": "photo",
+    "caption": "Nehru speaking at midnight"
+  },
+  "event:partition-1947": {
+    "kind": "photo",
+    "caption": "Refugees on the move, 1947"
+  },
+  "event:ina-1943": {
+    "kind": "photo",
+    "caption": "Bose reviewing the INA in Singapore"
+  },
+  "person:dost-mohammad-khan": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  },
+  "person:sher-singh-attariwala": {
+    "kind": "painting",
+    "caption": "A painting from his own time"
+  }
+}
