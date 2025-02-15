@@ -1,0 +1,553 @@
+[
+  {
+    "id": "event:mehrgarh-farming",
+    "type": "event",
+    "kind": "phase",
+    "name": "First farms at Mehrgarh",
+    "date": {
+      "value": "-7000",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "People in Balochistan began to farm wheat and barley and keep cattle. This is the oldest known farming village in the region, long before any city.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q242148"
+      }
+    ],
+    "place": "place:mehrgarh",
+    "end": {
+      "value": "-2500",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "wikidata": "Q242148"
+  },
+  {
+    "id": "event:early-harappan",
+    "type": "event",
+    "kind": "phase",
+    "name": "Early Harappan: villages become towns",
+    "date": {
+      "value": "-3300",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Small towns grew along the Indus and the Ghaggar rivers. People made painted pottery, and the first marks that may be writing appear at Harappa.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      }
+    ],
+    "place": "place:harappa",
+    "end": {
+      "value": "-2600",
+      "precision": "year",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:mature-harappan",
+    "type": "event",
+    "kind": "phase",
+    "name": "Mature Harappan: the great cities",
+    "date": {
+      "value": "-2600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Planned cities with straight streets, brick houses, covered drains and wells. Over a thousand sites are known. The biggest cities may have held 30,000 to 60,000 people each. We do not know who ruled them.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      }
+    ],
+    "place": "place:mohenjo-daro",
+    "end": {
+      "value": "-1900",
+      "precision": "year",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:indus-mesopotamia-trade",
+    "type": "event",
+    "kind": "other",
+    "name": "Trade with Mesopotamia",
+    "date": {
+      "value": "-2500",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Indus seals and beads reached the cities of Iraq. Sumerian texts speak of a land called Meluhha, which many think was the Indus region.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      }
+    ],
+    "end": {
+      "value": "-1900",
+      "precision": "year",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:drought-2200",
+    "type": "event",
+    "kind": "phase",
+    "name": "The rains fail",
+    "date": {
+      "value": "-2200",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Around 2200 BCE the monsoon grew weaker and a long drought began. The Ghaggar-Hakra river shrank towards the hills.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      }
+    ],
+    "end": {
+      "value": "-1900",
+      "precision": "year",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:late-harappan",
+    "type": "event",
+    "kind": "phase",
+    "name": "Late Harappan: the cities empty",
+    "date": {
+      "value": "-1900",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The big cities were slowly left. People moved east towards the Ganges plain and lived in smaller villages. Old ideas about an invasion have been dropped; the skeletons once used as proof date from after the cities were left.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      }
+    ],
+    "place": "place:harappa",
+    "end": {
+      "value": "-1300",
+      "precision": "year",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:dancing-girl",
+    "type": "event",
+    "kind": "artefact",
+    "name": "The Dancing Girl",
+    "date": {
+      "value": "-2500",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "A bronze figure of a girl, about 11 cm tall, standing with a hand on her hip. Found at Mohenjo-daro. Made by pouring metal into a wax mould.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q17008494"
+      }
+    ],
+    "place": "place:mohenjo-daro",
+    "wikidata": "Q17008494"
+  },
+  {
+    "id": "event:priest-king",
+    "type": "event",
+    "kind": "artefact",
+    "name": "The Priest-King",
+    "date": {
+      "value": "-2400",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "A stone bust of a bearded man wearing a patterned cloak, about 17 cm tall, from Mohenjo-daro. The name is a guess; nobody knows who he was.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q60847016"
+      }
+    ],
+    "place": "place:mohenjo-daro",
+    "wikidata": "Q60847016"
+  },
+  {
+    "id": "event:pashupati-seal",
+    "type": "event",
+    "kind": "artefact",
+    "name": "The Pashupati seal",
+    "date": {
+      "value": "-2350",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "A small stone seal showing a seated figure with horns, surrounded by animals. Some see an early form of the god Shiva; others disagree.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1942840"
+      }
+    ],
+    "place": "place:mohenjo-daro",
+    "wikidata": "Q1942840"
+  },
+  {
+    "id": "event:unicorn-seals",
+    "type": "event",
+    "kind": "artefact",
+    "name": "Unicorn seals",
+    "date": {
+      "value": "-2500",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Thousands of small square seals show a one-horned animal and a line of signs. The signs are the Indus script, which nobody can read yet.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      }
+    ],
+    "place": "place:harappa"
+  },
+  {
+    "id": "event:great-bath",
+    "type": "event",
+    "kind": "artefact",
+    "name": "The Great Bath",
+    "date": {
+      "value": "-2500",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "A large brick pool at Mohenjo-daro, made watertight with tar. It may have been used for special washing, but we are not sure.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1543007"
+      }
+    ],
+    "place": "place:mohenjo-daro",
+    "wikidata": "Q1543007"
+  },
+  {
+    "id": "event:harappan-weights",
+    "type": "event",
+    "kind": "artefact",
+    "name": "Stone weights",
+    "date": {
+      "value": "-2600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Small cube-shaped stone weights, made in exact steps so traders across the whole region weighed things the same way.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      }
+    ],
+    "place": "place:harappa",
+    "end": {
+      "value": "-1900",
+      "precision": "year",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:dholavira-signboard",
+    "type": "event",
+    "kind": "artefact",
+    "name": "The Dholavira signboard",
+    "date": {
+      "value": "-2500",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Ten large signs found near the city gate at Dholavira, the biggest Indus writing ever found. Nobody can read it.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9468"
+      }
+    ],
+    "place": "place:dholavira",
+    "wikidata": "Q9468"
+  },
+  {
+    "id": "event:lothal-dock",
+    "type": "event",
+    "kind": "artefact",
+    "name": "The Lothal basin",
+    "date": {
+      "value": "-2400",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "A big brick basin at Lothal near the sea. Some call it a dock for ships; others think it held fresh water.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9443"
+      }
+    ],
+    "place": "place:lothal",
+    "wikidata": "Q9443"
+  },
+  {
+    "id": "event:harappa-bricks-railway",
+    "type": "event",
+    "kind": "find",
+    "name": "Harappa's bricks used for a railway",
+    "date": {
+      "value": "1856",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Builders of the Lahore to Multan railway took ancient bricks from the Harappa mounds to lay under the track, before anyone knew how old they were.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harappa"
+      }
+    ],
+    "place": "place:harappa"
+  },
+  {
+    "id": "event:harappa-dig-1921",
+    "type": "event",
+    "kind": "find",
+    "name": "Harappa is dug up",
+    "date": {
+      "value": "1921",
+      "precision": "year",
+      "certainty": "attested"
+    },
+    "summary": "Daya Ram Sahni began the first large dig at Harappa for the Archaeological Survey of India. Charles Masson had visited in 1826 and Alexander Cunningham dug a little in 1872.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harappa"
+      },
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/place/Harappa"
+      }
+    ],
+    "place": "place:harappa"
+  },
+  {
+    "id": "event:mohenjo-daro-dig-1922",
+    "type": "event",
+    "kind": "find",
+    "name": "Mohenjo-daro is found",
+    "date": {
+      "value": "1922",
+      "precision": "year",
+      "certainty": "attested"
+    },
+    "summary": "R. D. Banerji saw that the mound at Mohenjo-daro held an ancient city. Digging started in earnest in 1924.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5725"
+      },
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/place/Mohenjo-daro"
+      }
+    ],
+    "place": "place:mohenjo-daro",
+    "wikidata": "Q5725"
+  },
+  {
+    "id": "event:marshall-announces-1924",
+    "type": "event",
+    "kind": "find",
+    "name": "A lost civilisation is announced",
+    "date": {
+      "value": "1924-09-24",
+      "precision": "day",
+      "certainty": "attested"
+    },
+    "summary": "John Marshall, head of the Archaeological Survey, told the world about the Indus cities in the Illustrated London News. India's history was suddenly 2,000 years older.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      },
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/topic/Indus-civilization"
+      }
+    ],
+    "place": "place:mohenjo-daro"
+  },
+  {
+    "id": "event:lothal-dig-1955",
+    "type": "event",
+    "kind": "find",
+    "name": "Lothal is dug up",
+    "date": {
+      "value": "1955",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "S. R. Rao's team dug the port town of Lothal in Gujarat and found the famous brick basin.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9443"
+      }
+    ],
+    "place": "place:lothal",
+    "wikidata": "Q9443"
+  },
+  {
+    "id": "event:kalibangan-dig-1960",
+    "type": "event",
+    "kind": "find",
+    "name": "Kalibangan is dug up",
+    "date": {
+      "value": "1960",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "summary": "Digs at Kalibangan in Rajasthan found a ploughed field from before the cities, the oldest known anywhere.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1722226"
+      }
+    ],
+    "place": "place:kalibangan",
+    "wikidata": "Q1722226"
+  },
+  {
+    "id": "event:mohenjo-daro-unesco-1980",
+    "type": "event",
+    "kind": "find",
+    "name": "Mohenjo-daro becomes a World Heritage Site",
+    "date": {
+      "value": "1980",
+      "precision": "year",
+      "certainty": "attested"
+    },
+    "summary": "UNESCO listed Mohenjo-daro as a World Heritage Site.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5725"
+      },
+      {
+        "ref": "unesco",
+        "url": "https://whc.unesco.org/en/list/138/"
+      }
+    ],
+    "place": "place:mohenjo-daro",
+    "wikidata": "Q5725"
+  },
+  {
+    "id": "event:dholavira-dig-1990",
+    "type": "event",
+    "kind": "find",
+    "name": "Dholavira is dug up",
+    "date": {
+      "value": "1990",
+      "precision": "year",
+      "certainty": "attested"
+    },
+    "summary": "R. S. Bisht led thirteen seasons of digging at Dholavira in the Rann of Kutch, finding huge water tanks and the signboard.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9468"
+      },
+      {
+        "ref": "asi",
+        "url": "https://asi.nic.in/pages/WrldHeritageDholavira"
+      }
+    ],
+    "place": "place:dholavira",
+    "wikidata": "Q9468"
+  },
+  {
+    "id": "event:rakhigarhi-dna-2019",
+    "type": "event",
+    "kind": "find",
+    "name": "DNA from Rakhigarhi",
+    "date": {
+      "value": "2019",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Scientists read the DNA of a woman buried at Rakhigarhi about 4,500 years ago. Her ancestors were local to the region and related to early Iranian farmers.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3418050"
+      }
+    ],
+    "place": "place:rakhigarhi",
+    "wikidata": "Q3418050"
+  },
+  {
+    "id": "event:dholavira-unesco-2021",
+    "type": "event",
+    "kind": "find",
+    "name": "Dholavira becomes a World Heritage Site",
+    "date": {
+      "value": "2021",
+      "precision": "year",
+      "certainty": "attested"
+    },
+    "summary": "UNESCO listed Dholavira as a World Heritage Site.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9468"
+      },
+      {
+        "ref": "unesco",
+        "url": "https://whc.unesco.org/en/list/1645/"
+      }
+    ],
+    "place": "place:dholavira",
+    "wikidata": "Q9468"
+  }
+]

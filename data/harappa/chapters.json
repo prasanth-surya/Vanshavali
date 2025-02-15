@@ -1,0 +1,69 @@
+[
+  {
+    "id": "chapter:harappa",
+    "type": "chapter",
+    "title": "The Harappan cities",
+    "order": 1,
+    "from": {
+      "value": "-3300",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "-1300",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "India's first cities, 4,500 years ago. Planned streets, brick drains and a writing nobody can read. No king's name is known.",
+    "shape": "timeline",
+    "lanes": [
+      {
+        "title": "What happened then",
+        "items": [
+          "event:mehrgarh-farming",
+          "event:early-harappan",
+          "event:mature-harappan",
+          "event:indus-mesopotamia-trade",
+          "event:drought-2200",
+          "event:late-harappan"
+        ]
+      },
+      {
+        "title": "What they left behind",
+        "items": [
+          "event:great-bath",
+          "event:dancing-girl",
+          "event:priest-king",
+          "event:pashupati-seal",
+          "event:unicorn-seals",
+          "event:harappan-weights",
+          "event:dholavira-signboard",
+          "event:lothal-dock"
+        ]
+      },
+      {
+        "title": "How we found them again",
+        "items": [
+          "event:harappa-bricks-railway",
+          "event:harappa-dig-1921",
+          "event:mohenjo-daro-dig-1922",
+          "event:marshall-announces-1924",
+          "event:lothal-dig-1955",
+          "event:kalibangan-dig-1960",
+          "event:mohenjo-daro-unesco-1980",
+          "event:dholavira-dig-1990",
+          "event:rakhigarhi-dna-2019",
+          "event:dholavira-unesco-2021"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      }
+    ],
+    "wikidata": "Q42534",
+    "notes": "Also called the Indus Valley or Indus-Sarasvati civilisation."
+  }
+]

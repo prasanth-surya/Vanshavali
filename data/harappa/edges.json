@@ -1,0 +1,244 @@
+[
+  {
+    "type": "happened_at",
+    "from": "event:mehrgarh-farming",
+    "to": "place:mehrgarh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q242148"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:early-harappan",
+    "to": "place:harappa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:mature-harappan",
+    "to": "place:mohenjo-daro",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:late-harappan",
+    "to": "place:harappa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:dancing-girl",
+    "to": "place:mohenjo-daro",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q17008494"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:priest-king",
+    "to": "place:mohenjo-daro",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q60847016"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:pashupati-seal",
+    "to": "place:mohenjo-daro",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1942840"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:unicorn-seals",
+    "to": "place:harappa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:great-bath",
+    "to": "place:mohenjo-daro",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1543007"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:harappan-weights",
+    "to": "place:harappa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:dholavira-signboard",
+    "to": "place:dholavira",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9468"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:lothal-dock",
+    "to": "place:lothal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9443"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:harappa-bricks-railway",
+    "to": "place:harappa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harappa"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:harappa-dig-1921",
+    "to": "place:harappa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harappa"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:mohenjo-daro-dig-1922",
+    "to": "place:mohenjo-daro",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5725"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:marshall-announces-1924",
+    "to": "place:mohenjo-daro",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:lothal-dig-1955",
+    "to": "place:lothal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9443"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kalibangan-dig-1960",
+    "to": "place:kalibangan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1722226"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:mohenjo-daro-unesco-1980",
+    "to": "place:mohenjo-daro",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5725"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:dholavira-dig-1990",
+    "to": "place:dholavira",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9468"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:rakhigarhi-dna-2019",
+    "to": "place:rakhigarhi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3418050"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:dholavira-unesco-2021",
+    "to": "place:dholavira",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9468"
+      }
+    ]
+  }
+]
