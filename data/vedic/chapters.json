@@ -1,0 +1,60 @@
+[
+  {
+    "id": "chapter:vedic",
+    "type": "chapter",
+    "title": "The Vedic age: hymns, iron and the first kingdoms",
+    "order": 1.5,
+    "from": {
+      "value": "-1500",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "-0600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "After the Harappan cities faded, herders in the Punjab sang the hymns of the Rigveda. Their children built the Kuru kingdom, learned to work iron, cleared the Ganga forests and asked the questions of the Upanishads. No king's bones or palace survive: we know these kings only from the old books.",
+    "shape": "timeline",
+    "lists": [
+      {
+        "title": "Kings named in the old books",
+        "members": [
+          "person:sudas",
+          "person:parikshit",
+          "person:janamejaya",
+          "person:janaka"
+        ],
+        "note": "Named in the Vedas and the epics; no inscription or coin of theirs exists, so their dates are unknown.",
+        "word": "Vedic king"
+      }
+    ],
+    "lanes": [
+      {
+        "title": "What happened",
+        "items": [
+          "event:rigveda-composed",
+          "event:ten-kings",
+          "event:kuru-kingdom",
+          "event:mahabharata-war",
+          "event:iron-age-india",
+          "event:upanishads",
+          "event:second-urbanisation"
+        ]
+      },
+      {
+        "title": "What they left behind",
+        "items": [
+          "event:painted-grey-ware",
+          "event:varna"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vedic_period"
+      }
+    ]
+  }
+]

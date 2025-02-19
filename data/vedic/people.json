@@ -1,0 +1,55 @@
+[
+  {
+    "id": "person:sudas",
+    "type": "person",
+    "name": "Sudas",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sudas"
+      }
+    ],
+    "gender": "m",
+    "hook": "A king of the Bharata tribe who, the Rigveda says, beat ten tribes together on the Ravi river. The oldest Indian king we have a name for.",
+    "epithet": "Won the battle of the ten kings"
+  },
+  {
+    "id": "person:parikshit",
+    "type": "person",
+    "name": "Parikshit",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parikshit"
+      }
+    ],
+    "gender": "m",
+    "hook": "The Atharvaveda praises him as the king of the Kurus in whose land people lived well. The Mahabharata makes him Arjuna's grandson."
+  },
+  {
+    "id": "person:janamejaya",
+    "type": "person",
+    "name": "Janamejaya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Janamejaya"
+      }
+    ],
+    "gender": "m",
+    "hook": "Parikshit's son, who held a great horse sacrifice, say the old books, and at whose court the Mahabharata was first told."
+  },
+  {
+    "id": "person:janaka",
+    "type": "person",
+    "name": "Janaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Janaka"
+      }
+    ],
+    "gender": "m",
+    "hook": "The wise king of Videha who held debates with the sages of the Upanishads. In the Ramayana he is Sita's father."
+  }
+]

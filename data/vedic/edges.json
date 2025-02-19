@@ -1,0 +1,126 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:janamejaya",
+    "to": "person:parikshit",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Janamejaya"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "happened_at",
+    "from": "event:rigveda-composed",
+    "to": "place:parushni",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vedic_period"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ten-kings",
+    "to": "place:parushni",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Ten_Kings"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:sudas",
+    "to": "event:ten-kings",
+    "side": "Bharatas",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Ten_Kings"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kuru-kingdom",
+    "to": "place:hastinapur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuru_kingdom"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:iron-age-india",
+    "to": "place:hastinapur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vedic_period"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:painted-grey-ware",
+    "to": "place:hastinapur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Painted_Grey_Ware_culture"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:varna",
+    "to": "place:hastinapur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vedic_period"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:upanishads",
+    "to": "place:mithila",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Upanishads"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:mahabharata-war",
+    "to": "place:kurukshetra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kurukshetra_War"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:second-urbanisation",
+    "to": "place:hastinapur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahajanapadas"
+      }
+    ]
+  }
+]

@@ -1,0 +1,217 @@
+[
+  {
+    "id": "event:rigveda-composed",
+    "type": "event",
+    "kind": "phase",
+    "name": "The Rigveda is composed",
+    "date": {
+      "value": "-1500",
+      "precision": "century",
+      "certainty": "estimated"
+    },
+    "summary": "Priests of the Punjab composed over a thousand hymns to Agni, Indra and the dawn, in a language that became Sanskrit. They were not written down for two thousand years; families learned them by heart, word for word.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vedic_period"
+      }
+    ],
+    "place": "place:parushni",
+    "end": {
+      "value": "-1200",
+      "precision": "century",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:ten-kings",
+    "type": "event",
+    "kind": "battle",
+    "name": "The battle of the ten kings",
+    "date": {
+      "value": "-1400",
+      "precision": "century",
+      "certainty": "estimated"
+    },
+    "summary": "Ten tribes joined against King Sudas of the Bharatas on the Ravi river. His priest Vasishtha prayed, the river flooded his enemies, and Sudas won. The Rigveda tells the story, so it is the oldest battle in India we know a name from.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Ten_Kings"
+      }
+    ],
+    "place": "place:parushni",
+    "outcome": "Bharata win, says the Rigveda.",
+    "winners": [
+      "Bharatas"
+    ],
+    "against": "Ten allied tribes"
+  },
+  {
+    "id": "event:kuru-kingdom",
+    "type": "event",
+    "kind": "phase",
+    "name": "The Kuru kingdom",
+    "date": {
+      "value": "-1200",
+      "precision": "century",
+      "certainty": "estimated"
+    },
+    "summary": "The Bharatas and Purus joined to form the Kurus, the first real state in India, around Hastinapur and Kurukshetra. Their priests put the Vedas in order and worked out the big royal sacrifices.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuru_kingdom"
+      }
+    ],
+    "place": "place:hastinapur",
+    "end": {
+      "value": "-0900",
+      "precision": "century",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:iron-age-india",
+    "type": "event",
+    "kind": "phase",
+    "name": "Iron comes to the Ganga plain",
+    "date": {
+      "value": "-1000",
+      "precision": "century",
+      "certainty": "estimated"
+    },
+    "summary": "With iron axes and ploughs, farmers cleared the thick forests of the Ganga plain and grew rice. Villages became towns again, 1,500 years after Harappa.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vedic_period"
+      }
+    ],
+    "place": "place:hastinapur",
+    "end": {
+      "value": "-0600",
+      "precision": "century",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:painted-grey-ware",
+    "type": "event",
+    "kind": "artefact",
+    "name": "Painted Grey Ware",
+    "date": {
+      "value": "-1200",
+      "precision": "century",
+      "certainty": "estimated"
+    },
+    "summary": "Thin grey bowls painted with black lines, found at Hastinapur and all over the Kuru lands. Archaeologists use them to spot Vedic-age villages.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Painted_Grey_Ware_culture"
+      }
+    ],
+    "place": "place:hastinapur",
+    "end": {
+      "value": "-0600",
+      "precision": "century",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:varna",
+    "type": "event",
+    "kind": "phase",
+    "name": "The four varnas",
+    "date": {
+      "value": "-1000",
+      "precision": "century",
+      "certainty": "estimated"
+    },
+    "summary": "The later Vedas divided people into four groups by birth: priests, warriors, farmers and traders, and servants. The idea of caste, which still shapes India, began here.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vedic_period"
+      }
+    ],
+    "place": "place:hastinapur"
+  },
+  {
+    "id": "event:upanishads",
+    "type": "event",
+    "kind": "phase",
+    "name": "The Upanishads",
+    "date": {
+      "value": "-0800",
+      "precision": "century",
+      "certainty": "estimated"
+    },
+    "summary": "Teachers in the forests asked what the self is and what happens after death, and wrote their answers in the Upanishads. King Janaka's court at Mithila held famous debates. These books are the start of Indian philosophy.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Upanishads"
+      }
+    ],
+    "place": "place:mithila",
+    "end": {
+      "value": "-0500",
+      "precision": "century",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:mahabharata-war",
+    "type": "event",
+    "kind": "other",
+    "name": "The Mahabharata war",
+    "date": {
+      "value": "-1000",
+      "precision": "century",
+      "certainty": "estimated"
+    },
+    "summary": "The great epic tells of a war between cousins, the Pandavas and Kauravas, at Kurukshetra. Historians cannot find it in the ground; if it happened, it was a small fight around 1000 BCE that grew in the telling.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kurukshetra_War"
+      }
+    ],
+    "place": "place:kurukshetra"
+  },
+  {
+    "id": "event:second-urbanisation",
+    "type": "event",
+    "kind": "phase",
+    "name": "Towns and kingdoms again",
+    "date": {
+      "value": "-0600",
+      "precision": "century",
+      "certainty": "estimated"
+    },
+    "summary": "By 600 BCE the Ganga plain had sixteen kingdoms and republics, the Mahajanapadas, with walled towns, coins and kings. Magadha would swallow them all.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahajanapadas"
+      }
+    ],
+    "place": "place:hastinapur",
+    "end": {
+      "value": "-0400",
+      "precision": "century",
+      "certainty": "estimated"
+    }
+  }
+]
