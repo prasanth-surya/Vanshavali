@@ -1,0 +1,332 @@
+[
+  {
+    "id": "person:bhattiya",
+    "type": "person",
+    "name": "Bhattiya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Named in Buddhist books as Bimbisara's father, who made his son king at fifteen. Little else is known.",
+    "notes": "Called Bhattiya in Buddhist texts and Hemajit in the Puranas."
+  },
+  {
+    "id": "person:bimbisara",
+    "type": "person",
+    "name": "Bimbisara",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q317765"
+      }
+    ],
+    "wikidata": "Q317765",
+    "born": {
+      "value": "-0558",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "-0492",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The first great king of Magadha. He took the land of Anga, made friends by marriage with Kosala and the Licchavis, and welcomed the Buddha.",
+    "epithet": "Friend of the Buddha",
+    "notes": "Dates follow the long chronology used in Indian school books; some scholars place him about 85 years later."
+  },
+  {
+    "id": "person:kosala-devi",
+    "type": "person",
+    "name": "Kosala Devi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6432971"
+      }
+    ],
+    "wikidata": "Q6432971",
+    "gender": "f",
+    "hook": "A princess of Kosala, sister of King Prasenajit. She married Bimbisara and brought the town of Kashi as her wedding gift."
+  },
+  {
+    "id": "person:chellana",
+    "type": "person",
+    "name": "Chellana",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q56653919"
+      }
+    ],
+    "wikidata": "Q56653919",
+    "gender": "f",
+    "hook": "A Licchavi princess from Vaishali, wife of Bimbisara. Jain books call her the mother of Ajatashatru."
+  },
+  {
+    "id": "person:khema",
+    "type": "person",
+    "name": "Khema",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2627201"
+      }
+    ],
+    "wikidata": "Q2627201",
+    "gender": "f",
+    "hook": "A queen of Bimbisara who became a Buddhist nun and was praised for her wisdom."
+  },
+  {
+    "id": "person:ajatashatru",
+    "type": "person",
+    "name": "Ajatashatru",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q379242"
+      }
+    ],
+    "wikidata": "Q379242",
+    "died": {
+      "value": "-0460",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "He locked up his own father to take the throne, then beat Kosala and the Vajji republic and built a fort at Pataligrama, the start of Pataliputra.",
+    "epithet": "The father-jailer"
+  },
+  {
+    "id": "person:vajira",
+    "type": "person",
+    "name": "Vajira",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q17014839"
+      }
+    ],
+    "wikidata": "Q17014839",
+    "gender": "f",
+    "hook": "Daughter of King Prasenajit of Kosala. Her marriage to Ajatashatru ended the war between Kosala and Magadha."
+  },
+  {
+    "id": "person:udayin",
+    "type": "person",
+    "name": "Udayin",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q10387142"
+      }
+    ],
+    "wikidata": "Q10387142",
+    "died": {
+      "value": "-0444",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Moved the capital of Magadha from Rajgir to Pataliputra, which stayed India's greatest city for centuries.",
+    "epithet": "Builder of Pataliputra"
+  },
+  {
+    "id": "person:anuruddha",
+    "type": "person",
+    "name": "Anuruddha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ],
+    "wikidata": "Q18237729",
+    "gender": "m",
+    "hook": "One of three short-lived kings after Udayin. Buddhist books say each of them killed his father to rule."
+  },
+  {
+    "id": "person:munda",
+    "type": "person",
+    "name": "Munda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ],
+    "wikidata": "Q10333145",
+    "died": {
+      "value": "-0437",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:nagadasaka",
+    "type": "person",
+    "name": "Nagadasaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ],
+    "wikidata": "Q16887366",
+    "gender": "m",
+    "hook": "The last Haryanka king. The people rose against him and made his minister Shishunaga king instead."
+  },
+  {
+    "id": "person:prasenajit",
+    "type": "person",
+    "name": "Prasenajit",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3055324"
+      }
+    ],
+    "wikidata": "Q3055324",
+    "gender": "m",
+    "hook": "King of Kosala, Magadha's great rival and in-law. He fought Ajatashatru over Kashi, then made peace by giving him his daughter.",
+    "epithet": "King of Kosala"
+  },
+  {
+    "id": "person:virudhaka",
+    "type": "person",
+    "name": "Virudhaka",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3052118"
+      }
+    ],
+    "wikidata": "Q3052118",
+    "gender": "m",
+    "hook": "Prasenajit's son, who took his father's throne while the old king was away. Buddhist books say he then destroyed the Shakyas, the Buddha's own people."
+  },
+  {
+    "id": "person:shishunaga",
+    "type": "person",
+    "name": "Shishunaga",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3632946"
+      }
+    ],
+    "wikidata": "Q3632946",
+    "died": {
+      "value": "-0395",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A minister who became king when the people threw out the last Haryanka. He took Avanti and its capital Ujjain for Magadha.",
+    "epithet": "The minister-king"
+  },
+  {
+    "id": "person:kalashoka",
+    "type": "person",
+    "name": "Kalashoka",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q10313627"
+      }
+    ],
+    "wikidata": "Q10313627",
+    "died": {
+      "value": "-0367",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Shishunaga's son. The Second Buddhist Council met at Vaishali in his time.",
+    "notes": "The Puranas call him Kakavarna; most scholars think the two names are one person."
+  },
+  {
+    "id": "person:nandivardhana",
+    "type": "person",
+    "name": "Nandivardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shaishunaga_dynasty"
+      }
+    ],
+    "died": {
+      "value": "-0355",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A later Shaishunaga king. The lists of this family differ from book to book."
+  },
+  {
+    "id": "person:mahanandin",
+    "type": "person",
+    "name": "Mahanandin",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6733116"
+      }
+    ],
+    "wikidata": "Q6733116",
+    "died": {
+      "value": "-0345",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Shaishunaga. The Puranas say his son by a low-born mother, Mahapadma, pushed him aside and started the Nanda line."
+  },
+  {
+    "id": "person:mahapadma-nanda",
+    "type": "person",
+    "name": "Mahapadma Nanda",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3267658"
+      }
+    ],
+    "wikidata": "Q3267658",
+    "died": {
+      "value": "-0329",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Called the first great emperor of north India. He crushed the old warrior kingdoms and built a huge army. Books disagree on who he was: a barber's son, or the son of the last Shaishunaga.",
+    "epithet": "The barber's son",
+    "notes": "Buddhist books call him Ugrasena and say nine brothers ruled in turn for 22 years; the Puranas give him 28 or 88 years."
+  },
+  {
+    "id": "person:dhana-nanda",
+    "type": "person",
+    "name": "Dhana Nanda",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q10265876"
+      }
+    ],
+    "wikidata": "Q10265876",
+    "died": {
+      "value": "-0321",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Nanda. Greek writers say his army had 200,000 foot soldiers and 3,000 elephants. He was hated for his taxes and was overthrown by Chandragupta Maurya.",
+    "epithet": "The rich king",
+    "notes": "The Greeks called him Agrammes or Xandrames."
+  }
+]

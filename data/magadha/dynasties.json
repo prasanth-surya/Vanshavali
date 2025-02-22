@@ -1,0 +1,68 @@
+[
+  {
+    "id": "dynasty:haryanka",
+    "type": "dynasty",
+    "name": "Haryanka",
+    "founded": {
+      "value": "-0544",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "-0413",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ],
+    "wikidata": "Q1588182"
+  },
+  {
+    "id": "dynasty:shaishunaga",
+    "type": "dynasty",
+    "name": "Shaishunaga",
+    "founded": {
+      "value": "-0413",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "-0345",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shaishunaga_dynasty"
+      }
+    ],
+    "wikidata": "Q1367291"
+  },
+  {
+    "id": "dynasty:nanda",
+    "type": "dynasty",
+    "name": "Nanda",
+    "founded": {
+      "value": "-0345",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "-0321",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nanda_Empire"
+      }
+    ],
+    "wikidata": "Q1364136"
+  }
+]

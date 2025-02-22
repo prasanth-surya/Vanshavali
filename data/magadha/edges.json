@@ -1,0 +1,572 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:bimbisara",
+    "to": "person:bhattiya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:bimbisara",
+    "to": "person:kosala-devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:bimbisara",
+    "to": "person:chellana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:bimbisara",
+    "to": "person:khema",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ajatashatru",
+    "to": "person:bimbisara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ajatashatru",
+    "to": "person:chellana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:ajatashatru",
+    "to": "person:vajira",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:udayin",
+    "to": "person:ajatashatru",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:udayin",
+    "to": "person:vajira",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "child_of",
+    "from": "person:anuruddha",
+    "to": "person:udayin",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "child_of",
+    "from": "person:munda",
+    "to": "person:anuruddha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "child_of",
+    "from": "person:nagadasaka",
+    "to": "person:munda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "child_of",
+    "from": "person:vajira",
+    "to": "person:prasenajit",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:virudhaka",
+    "to": "person:prasenajit",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:kosala-devi",
+    "to": "person:prasenajit",
+    "label": "sister of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kosala_Devi"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bimbisara",
+    "to": "dynasty:haryanka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ajatashatru",
+    "to": "dynasty:haryanka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:udayin",
+    "to": "dynasty:haryanka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:anuruddha",
+    "to": "dynasty:haryanka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:munda",
+    "to": "dynasty:haryanka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:nagadasaka",
+    "to": "dynasty:haryanka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kalashoka",
+    "to": "person:shishunaga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mahanandin",
+    "to": "person:nandivardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "member_of",
+    "from": "person:shishunaga",
+    "to": "dynasty:shaishunaga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shaishunaga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kalashoka",
+    "to": "dynasty:shaishunaga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shaishunaga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:nandivardhana",
+    "to": "dynasty:shaishunaga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shaishunaga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mahanandin",
+    "to": "dynasty:shaishunaga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shaishunaga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shishunaga",
+    "to": "person:kalashoka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_rulers_of_Magadha"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kalashoka",
+    "to": "person:nandivardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_rulers_of_Magadha"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:nandivardhana",
+    "to": "person:mahanandin",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_rulers_of_Magadha"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:dhana-nanda",
+    "to": "person:mahapadma-nanda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "child_of",
+    "from": "person:mahapadma-nanda",
+    "to": "person:mahanandin",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haryanka_dynasty"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "member_of",
+    "from": "person:mahapadma-nanda",
+    "to": "dynasty:nanda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nanda_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:dhana-nanda",
+    "to": "dynasty:nanda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nanda_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mahanandin",
+    "to": "person:mahapadma-nanda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_rulers_of_Magadha"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mahapadma-nanda",
+    "to": "person:dhana-nanda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_rulers_of_Magadha"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bimbisara",
+    "to": "event:bimbisara-takes-anga",
+    "side": "polity:magadha",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bimbisara"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ajatashatru-coup",
+    "to": "place:rajgir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajatashatru"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ajatashatru",
+    "to": "event:kosala-magadha-war",
+    "side": "polity:magadha",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajatashatru"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:prasenajit",
+    "to": "event:kosala-magadha-war",
+    "side": "polity:kosala",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajatashatru"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:pataliputra-fort",
+    "to": "place:pataliputra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pataliputra"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:vajji-war",
+    "to": "place:vaishali",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajatashatru"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ajatashatru",
+    "to": "event:vajji-war",
+    "side": "polity:magadha",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajatashatru"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:first-council",
+    "to": "place:rajgir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/First_Buddhist_council"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:capital-pataliputra",
+    "to": "place:pataliputra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Udayin"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:shishunaga-uprising",
+    "to": "place:pataliputra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shaishunaga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:magadha-takes-avanti",
+    "to": "place:ujjain",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shaishunaga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:shishunaga",
+    "to": "event:magadha-takes-avanti",
+    "side": "polity:magadha",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shaishunaga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:second-council",
+    "to": "place:vaishali",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Second_Buddhist_council"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:nanda-takeover",
+    "to": "place:pataliputra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nanda_Empire"
+      }
+    ]
+  }
+]

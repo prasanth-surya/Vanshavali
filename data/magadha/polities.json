@@ -1,0 +1,75 @@
+[
+  {
+    "id": "polity:magadha",
+    "type": "polity",
+    "name": "Magadha",
+    "dynasty": "dynasty:haryanka",
+    "from": {
+      "value": "-0544",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "-0321",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:rajgir",
+        "from": {
+          "value": "-0544",
+          "precision": "year",
+          "certainty": "estimated"
+        },
+        "to": {
+          "value": "-0450",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      },
+      {
+        "place": "place:pataliputra",
+        "from": {
+          "value": "-0450",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Magadha"
+      }
+    ],
+    "wikidata": "Q214432"
+  },
+  {
+    "id": "polity:kosala",
+    "type": "polity",
+    "name": "Kosala",
+    "from": {
+      "value": "-0600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "-0450",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:shravasti"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kosala"
+      }
+    ],
+    "wikidata": "Q1127046"
+  }
+]

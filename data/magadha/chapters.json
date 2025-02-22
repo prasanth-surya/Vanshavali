@@ -1,0 +1,58 @@
+[
+  {
+    "id": "chapter:magadha",
+    "type": "chapter",
+    "title": "Magadha: India's first great kingdom",
+    "order": 2,
+    "from": {
+      "value": "-0544",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "-0321",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Sixteen kingdoms, and the one that swallowed the rest. Bimbisara and Ajatashatru, the Buddha's own time, and the move to Pataliputra.",
+    "shape": "tree",
+    "roots": [
+      "person:bimbisara"
+    ],
+    "lists": [
+      {
+        "title": "Kings of Kosala, Magadha's rival",
+        "members": [
+          "person:prasenajit",
+          "person:virudhaka"
+        ],
+        "note": "Kosala fought Magadha, then joined it by marriage."
+      },
+      {
+        "title": "Shaishunaga kings",
+        "members": [
+          "person:shishunaga",
+          "person:kalashoka",
+          "person:nandivardhana",
+          "person:mahanandin"
+        ],
+        "note": "Old books give different names and orders."
+      },
+      {
+        "title": "Nanda kings",
+        "members": [
+          "person:mahapadma-nanda",
+          "person:dhana-nanda"
+        ],
+        "note": "Nine kings in all; only the first and last are known by name."
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Magadha"
+      }
+    ],
+    "wikidata": "Q214432"
+  }
+]

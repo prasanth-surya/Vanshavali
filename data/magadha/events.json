@@ -1,0 +1,278 @@
+[
+  {
+    "id": "event:bimbisara-takes-anga",
+    "type": "event",
+    "kind": "battle",
+    "name": "Bimbisara takes Anga",
+    "date": {
+      "value": "-0540",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "summary": "Bimbisara defeated the kingdom of Anga to the east and made its rich port city Champa part of Magadha. This was the first step in Magadha's rise.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bimbisara"
+      }
+    ],
+    "outcome": "Magadha win. Anga became part of Magadha.",
+    "winners": [
+      "polity:magadha"
+    ],
+    "series": {
+      "title": "Magadha grows",
+      "n": 1
+    },
+    "against": "Anga"
+  },
+  {
+    "id": "event:ajatashatru-coup",
+    "type": "event",
+    "kind": "other",
+    "name": "Ajatashatru takes the throne",
+    "date": {
+      "value": "-0492",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Ajatashatru put his father Bimbisara in prison and made himself king. Bimbisara died there.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajatashatru"
+      }
+    ],
+    "place": "place:rajgir"
+  },
+  {
+    "id": "event:kosala-magadha-war",
+    "type": "event",
+    "kind": "battle",
+    "name": "War with Kosala over Kashi",
+    "date": {
+      "value": "-0490",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "summary": "King Prasenajit of Kosala took back the town of Kashi after Bimbisara's death. The two kings fought back and forth. Peace came when Prasenajit gave his daughter Vajira to Ajatashatru, with Kashi as her wedding gift.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajatashatru"
+      }
+    ],
+    "outcome": "No clear winner. Peace by marriage; Kashi stayed with Magadha.",
+    "winners": [],
+    "series": {
+      "title": "Magadha grows",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:pataliputra-fort",
+    "type": "event",
+    "kind": "founding",
+    "name": "A fort at Pataligrama",
+    "date": {
+      "value": "-0490",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Ajatashatru built a fort at the village of Pataligrama where the Son river meets the Ganges, to watch the Vajji republic. The fort grew into the city of Pataliputra.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pataliputra"
+      }
+    ],
+    "place": "place:pataliputra"
+  },
+  {
+    "id": "event:vajji-war",
+    "type": "event",
+    "kind": "battle",
+    "name": "War against the Vajji republic",
+    "date": {
+      "value": "-0484",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Ajatashatru fought the Vajji republic of Vaishali for about sixteen years. Buddhist books say his minister Vassakara split the Vajji leaders with lies; Jain books say he used two new war machines, a giant stone-thrower and a chariot with blades.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajatashatru"
+      }
+    ],
+    "place": "place:vaishali",
+    "end": {
+      "value": "-0468",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "outcome": "Magadha win. Vaishali and the Vajji lands became part of Magadha.",
+    "winners": [
+      "polity:magadha"
+    ],
+    "series": {
+      "title": "Magadha grows",
+      "n": 3
+    },
+    "against": "The Vajji republic"
+  },
+  {
+    "id": "event:buddha-death",
+    "type": "event",
+    "kind": "death",
+    "name": "The Buddha dies at Kushinagar",
+    "date": {
+      "value": "-0483",
+      "precision": "year",
+      "certainty": "disputed"
+    },
+    "summary": "The Buddha died at Kushinagar in the kingdom of the Mallas. Indian school books put this around 483 BCE; many scholars now think it was closer to 400 BCE.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Buddha"
+      }
+    ],
+    "wikidata": "Q9441"
+  },
+  {
+    "id": "event:first-council",
+    "type": "event",
+    "kind": "other",
+    "name": "The First Buddhist Council",
+    "date": {
+      "value": "-0483",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Soon after the Buddha's death his followers met in a cave at Rajgir to agree on his teachings. Tradition says King Ajatashatru paid for the meeting.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/First_Buddhist_council"
+      }
+    ],
+    "place": "place:rajgir"
+  },
+  {
+    "id": "event:capital-pataliputra",
+    "type": "event",
+    "kind": "founding",
+    "name": "Pataliputra becomes the capital",
+    "date": {
+      "value": "-0450",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "King Udayin moved the capital from Rajgir in the hills to Pataliputra on the Ganges. It stayed the capital of Magadha and of the Maurya and Gupta empires.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Udayin"
+      }
+    ],
+    "place": "place:pataliputra"
+  },
+  {
+    "id": "event:shishunaga-uprising",
+    "type": "event",
+    "kind": "other",
+    "name": "The people make Shishunaga king",
+    "date": {
+      "value": "-0413",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The last Haryanka king was so disliked that the people rose up and made his minister Shishunaga king.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shaishunaga_dynasty"
+      }
+    ],
+    "place": "place:pataliputra"
+  },
+  {
+    "id": "event:magadha-takes-avanti",
+    "type": "event",
+    "kind": "battle",
+    "name": "Magadha takes Avanti",
+    "date": {
+      "value": "-0400",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "summary": "Shishunaga ended the Pradyota kings of Avanti and brought Ujjain and western India under Magadha.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shaishunaga_dynasty"
+      }
+    ],
+    "place": "place:ujjain",
+    "outcome": "Magadha win. Avanti became part of Magadha.",
+    "winners": [
+      "polity:magadha"
+    ],
+    "series": {
+      "title": "Magadha grows",
+      "n": 4
+    },
+    "against": "Avanti"
+  },
+  {
+    "id": "event:second-council",
+    "type": "event",
+    "kind": "other",
+    "name": "The Second Buddhist Council",
+    "date": {
+      "value": "-0383",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Buddhist monks met at Vaishali in Kalashoka's reign to settle arguments about the rules monks should follow.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Second_Buddhist_council"
+      }
+    ],
+    "place": "place:vaishali"
+  },
+  {
+    "id": "event:nanda-takeover",
+    "type": "event",
+    "kind": "other",
+    "name": "The Nandas take Magadha",
+    "date": {
+      "value": "-0345",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Mahapadma Nanda pushed aside the Shaishunagas and took the throne. The Puranas say he then wiped out the old warrior kingdoms of the north.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nanda_Empire"
+      }
+    ],
+    "place": "place:pataliputra"
+  }
+]

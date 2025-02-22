@@ -1,0 +1,315 @@
+[
+  {
+    "id": "reign:bimbisara-544",
+    "type": "reign",
+    "person": "person:bimbisara",
+    "polity": "polity:magadha",
+    "start": {
+      "value": "-0544",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0492",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q317765"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Imprisoned by his son Ajatashatru, and died in prison."
+  },
+  {
+    "id": "reign:ajatashatru-492",
+    "type": "reign",
+    "person": "person:ajatashatru",
+    "polity": "polity:magadha",
+    "start": {
+      "value": "-0492",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0460",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q379242"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:udayin-460",
+    "type": "reign",
+    "person": "person:udayin",
+    "polity": "polity:magadha",
+    "start": {
+      "value": "-0460",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0444",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q10387142"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:anuruddha-444",
+    "type": "reign",
+    "person": "person:anuruddha",
+    "polity": "polity:magadha",
+    "start": {
+      "value": "-0444",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0440",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q18237729"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:munda-440",
+    "type": "reign",
+    "person": "person:munda",
+    "polity": "polity:magadha",
+    "start": {
+      "value": "-0440",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0437",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q10333145"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:nagadasaka-437",
+    "type": "reign",
+    "person": "person:nagadasaka",
+    "polity": "polity:magadha",
+    "start": {
+      "value": "-0437",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0413",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q16887366"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:prasenajit-530",
+    "type": "reign",
+    "person": "person:prasenajit",
+    "polity": "polity:kosala",
+    "start": {
+      "value": "-0530",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0490",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3055324"
+      }
+    ],
+    "notes": "Dates are rough; he ruled Kosala in the Buddha's lifetime."
+  },
+  {
+    "id": "reign:shishunaga-413",
+    "type": "reign",
+    "person": "person:shishunaga",
+    "polity": "polity:magadha",
+    "start": {
+      "value": "-0413",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0395",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3632946"
+      }
+    ],
+    "began": "uprising",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kalashoka-395",
+    "type": "reign",
+    "person": "person:kalashoka",
+    "polity": "polity:magadha",
+    "start": {
+      "value": "-0395",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0367",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q10313627"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:nandivardhana-367",
+    "type": "reign",
+    "person": "person:nandivardhana",
+    "polity": "polity:magadha",
+    "start": {
+      "value": "-0367",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0355",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_rulers_of_Magadha"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mahanandin-355",
+    "type": "reign",
+    "person": "person:mahanandin",
+    "polity": "polity:magadha",
+    "start": {
+      "value": "-0355",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0345",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6733116"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:mahapadma-nanda-345",
+    "type": "reign",
+    "person": "person:mahapadma-nanda",
+    "polity": "polity:magadha",
+    "start": {
+      "value": "-0345",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0329",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3267658"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:dhana-nanda-329",
+    "type": "reign",
+    "person": "person:dhana-nanda",
+    "polity": "polity:magadha",
+    "start": {
+      "value": "-0329",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0321",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q10265876"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Overthrown by Chandragupta Maurya."
+  }
+]
