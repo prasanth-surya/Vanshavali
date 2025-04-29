@@ -1,0 +1,68 @@
+[
+  {
+    "id": "dynasty:maurya",
+    "type": "dynasty",
+    "name": "Maurya",
+    "founded": {
+      "value": "-0321",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "-0185",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ],
+    "wikidata": "Q62943"
+  },
+  {
+    "id": "dynasty:shunga",
+    "type": "dynasty",
+    "name": "Shunga",
+    "founded": {
+      "value": "-0185",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "-0073",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ],
+    "wikidata": "Q210108"
+  },
+  {
+    "id": "dynasty:kanva",
+    "type": "dynasty",
+    "name": "Kanva",
+    "founded": {
+      "value": "-0073",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "-0028",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ],
+    "wikidata": "Q1735290"
+  }
+]

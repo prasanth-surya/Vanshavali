@@ -1,0 +1,981 @@
+[
+  {
+    "type": "spouse_of",
+    "from": "person:chandragupta-maurya",
+    "to": "person:durdhara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_Maurya"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bindusara",
+    "to": "person:chandragupta-maurya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bindusara",
+    "to": "person:durdhara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Durdhara"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:bindusara",
+    "to": "person:subhadrangi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bindusara"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ashoka",
+    "to": "person:bindusara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ashoka"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ashoka",
+    "to": "person:subhadrangi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ashoka"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "child_of",
+    "from": "person:susima",
+    "to": "person:bindusara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bindusara"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:ashoka",
+    "to": "person:devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ashoka"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:ashoka",
+    "to": "person:karuvaki",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ashoka"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:ashoka",
+    "to": "person:padmavati",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ashoka"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:ashoka",
+    "to": "person:asandhimitra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ashoka"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:ashoka",
+    "to": "person:tishyaraksha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ashoka"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mahinda",
+    "to": "person:ashoka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahinda_(Buddhist_monk)"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mahinda",
+    "to": "person:devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Devi_(wife_of_Ashoka)"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "child_of",
+    "from": "person:sanghamitta",
+    "to": "person:ashoka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sanghamitta"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sanghamitta",
+    "to": "person:devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Devi_(wife_of_Ashoka)"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "child_of",
+    "from": "person:tivala",
+    "to": "person:ashoka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ashoka"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:tivala",
+    "to": "person:karuvaki",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ashoka"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kunala",
+    "to": "person:ashoka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kunala"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kunala",
+    "to": "person:padmavati",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kunala"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "child_of",
+    "from": "person:samprati",
+    "to": "person:kunala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Samprati"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:agnimitra",
+    "to": "person:pushyamitra-shunga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vasujyeshtha",
+    "to": "person:agnimitra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vasumitra",
+    "to": "person:agnimitra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bhumimitra",
+    "to": "person:vasudeva-kanva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:narayana-kanva",
+    "to": "person:bhumimitra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:susharman",
+    "to": "person:narayana-kanva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:chandragupta-maurya",
+    "to": "dynasty:maurya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bindusara",
+    "to": "dynasty:maurya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ashoka",
+    "to": "dynasty:maurya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:dasharatha-maurya",
+    "to": "dynasty:maurya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:samprati",
+    "to": "dynasty:maurya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shalishuka",
+    "to": "dynasty:maurya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:devavarman",
+    "to": "dynasty:maurya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shatadhanvan",
+    "to": "dynasty:maurya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:brihadratha-maurya",
+    "to": "dynasty:maurya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:pushyamitra-shunga",
+    "to": "dynasty:shunga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:agnimitra",
+    "to": "dynasty:shunga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vasujyeshtha",
+    "to": "dynasty:shunga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vasumitra",
+    "to": "dynasty:shunga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bhagabhadra",
+    "to": "dynasty:shunga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:devabhuti",
+    "to": "dynasty:shunga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vasudeva-kanva",
+    "to": "dynasty:kanva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bhumimitra",
+    "to": "dynasty:kanva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:narayana-kanva",
+    "to": "dynasty:kanva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:susharman",
+    "to": "dynasty:kanva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:chandragupta-maurya",
+    "to": "person:bindusara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bindusara",
+    "to": "person:ashoka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ashoka",
+    "to": "person:dasharatha-maurya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:dasharatha-maurya",
+    "to": "person:samprati",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:samprati",
+    "to": "person:shalishuka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shalishuka",
+    "to": "person:devavarman",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:devavarman",
+    "to": "person:shatadhanvan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shatadhanvan",
+    "to": "person:brihadratha-maurya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:brihadratha-maurya",
+    "to": "person:pushyamitra-shunga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:pushyamitra-shunga",
+    "to": "person:agnimitra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:agnimitra",
+    "to": "person:vasujyeshtha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vasujyeshtha",
+    "to": "person:vasumitra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vasumitra",
+    "to": "person:bhagabhadra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bhagabhadra",
+    "to": "person:devabhuti",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:devabhuti",
+    "to": "person:vasudeva-kanva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vasudeva-kanva",
+    "to": "person:bhumimitra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bhumimitra",
+    "to": "person:narayana-kanva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:narayana-kanva",
+    "to": "person:susharman",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:chanakya",
+    "to": "person:chandragupta-maurya",
+    "label": "teacher of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chanakya"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:hydaspes-326",
+    "to": "place:hydaspes",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q213074"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:alexander-the-great",
+    "to": "event:hydaspes-326",
+    "side": "polity:macedon",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:porus",
+    "to": "event:hydaspes-326",
+    "side": "polity:pauravas",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:nanda-maurya-war",
+    "to": "place:pataliputra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nanda_Empire"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:chandragupta-maurya",
+    "to": "event:nanda-maurya-war",
+    "side": "polity:maurya-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nanda_Empire"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:dhana-nanda",
+    "to": "event:nanda-maurya-war",
+    "side": "polity:magadha",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nanda_Empire"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:chandragupta-maurya",
+    "to": "event:seleucid-mauryan-war",
+    "side": "polity:maurya-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Seleucid–Mauryan_war"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:seleucus-i",
+    "to": "event:seleucid-mauryan-war",
+    "side": "polity:seleucid-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Seleucid–Mauryan_war"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:megasthenes",
+    "to": "place:pataliputra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Megasthenes"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chandragupta-death",
+    "to": "place:shravanabelagola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_Maurya"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ashoka-crowned",
+    "to": "place:pataliputra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ashoka"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kalinga-war",
+    "to": "place:dhauli",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q714557"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ashoka",
+    "to": "event:kalinga-war",
+    "side": "polity:maurya-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kalinga_War"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:edicts",
+    "to": "place:sarnath",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:third-council",
+    "to": "place:pataliputra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_Buddhist_council"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:sanchi-stupa",
+    "to": "place:sanchi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sanchi"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ashoka-death",
+    "to": "place:pataliputra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ashoka"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:pushyamitra-coup",
+    "to": "place:pataliputra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:pushyamitra-shunga",
+    "to": "event:shunga-greek-war",
+    "side": "polity:shunga-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:heliodorus-pillar",
+    "to": "place:vidisha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heliodorus_pillar"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kanva-coup",
+    "to": "place:vidisha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kanva-end",
+    "to": "place:pataliputra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ]
+  }
+]

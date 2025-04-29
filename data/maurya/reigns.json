@@ -1,0 +1,543 @@
+[
+  {
+    "id": "reign:chandragupta-maurya-321",
+    "type": "reign",
+    "person": "person:chandragupta-maurya",
+    "polity": "polity:maurya-empire",
+    "start": {
+      "value": "-0321",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0297",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q188541"
+      }
+    ],
+    "began": "conquest",
+    "ended": "abdicated",
+    "notes": "Gave up the throne to become a Jain monk."
+  },
+  {
+    "id": "reign:bindusara-297",
+    "type": "reign",
+    "person": "person:bindusara",
+    "polity": "polity:maurya-empire",
+    "start": {
+      "value": "-0297",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0273",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q315526"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ashoka-268",
+    "type": "reign",
+    "person": "person:ashoka",
+    "polity": "polity:maurya-empire",
+    "start": {
+      "value": "-0268",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0232",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8589"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "He won a fight for the throne after his father's death in 273 and was crowned about four years later."
+  },
+  {
+    "id": "reign:dasharatha-maurya-232",
+    "type": "reign",
+    "person": "person:dasharatha-maurya",
+    "polity": "polity:maurya-empire",
+    "start": {
+      "value": "-0232",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0224",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3516243"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:samprati-224",
+    "type": "reign",
+    "person": "person:samprati",
+    "polity": "polity:maurya-empire",
+    "start": {
+      "value": "-0224",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0215",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q12455672"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:shalishuka-215",
+    "type": "reign",
+    "person": "person:shalishuka",
+    "polity": "polity:maurya-empire",
+    "start": {
+      "value": "-0215",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0202",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7408431"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:devavarman-202",
+    "type": "reign",
+    "person": "person:devavarman",
+    "polity": "polity:maurya-empire",
+    "start": {
+      "value": "-0202",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0195",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:shatadhanvan-195",
+    "type": "reign",
+    "person": "person:shatadhanvan",
+    "polity": "polity:maurya-empire",
+    "start": {
+      "value": "-0195",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0187",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:brihadratha-maurya-187",
+    "type": "reign",
+    "person": "person:brihadratha-maurya",
+    "polity": "polity:maurya-empire",
+    "start": {
+      "value": "-0187",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0185",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2922633"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Killed by his general Pushyamitra."
+  },
+  {
+    "id": "reign:pushyamitra-shunga-185",
+    "type": "reign",
+    "person": "person:pushyamitra-shunga",
+    "polity": "polity:shunga-empire",
+    "start": {
+      "value": "-0185",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0149",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q119973"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:agnimitra-149",
+    "type": "reign",
+    "person": "person:agnimitra",
+    "polity": "polity:shunga-empire",
+    "start": {
+      "value": "-0149",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0141",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q24395"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vasujyeshtha-141",
+    "type": "reign",
+    "person": "person:vasujyeshtha",
+    "polity": "polity:shunga-empire",
+    "start": {
+      "value": "-0141",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0131",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q24329"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vasumitra-131",
+    "type": "reign",
+    "person": "person:vasumitra",
+    "polity": "polity:shunga-empire",
+    "start": {
+      "value": "-0131",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0124",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q24327"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bhagabhadra-110",
+    "type": "reign",
+    "person": "person:bhagabhadra",
+    "polity": "polity:shunga-empire",
+    "start": {
+      "value": "-0110",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0083",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q854679"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Five little-known kings ruled between Vasumitra and Bhagabhadra; dates are rough."
+  },
+  {
+    "id": "reign:devabhuti-83",
+    "type": "reign",
+    "person": "person:devabhuti",
+    "polity": "polity:shunga-empire",
+    "start": {
+      "value": "-0083",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0073",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3878846"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Killed by his minister Vasudeva Kanva."
+  },
+  {
+    "id": "reign:vasudeva-kanva-73",
+    "type": "reign",
+    "person": "person:vasudeva-kanva",
+    "polity": "polity:kanva-dynasty",
+    "start": {
+      "value": "-0073",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0064",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7917015"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bhumimitra-64",
+    "type": "reign",
+    "person": "person:bhumimitra",
+    "polity": "polity:kanva-dynasty",
+    "start": {
+      "value": "-0064",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0050",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:narayana-kanva-50",
+    "type": "reign",
+    "person": "person:narayana-kanva",
+    "polity": "polity:kanva-dynasty",
+    "start": {
+      "value": "-0050",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0038",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:susharman-38",
+    "type": "reign",
+    "person": "person:susharman",
+    "polity": "polity:kanva-dynasty",
+    "start": {
+      "value": "-0038",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0028",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Ended by the Satavahanas."
+  },
+  {
+    "id": "reign:porus-340",
+    "type": "reign",
+    "person": "person:porus",
+    "polity": "polity:pauravas",
+    "start": {
+      "value": "-0340",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "-0317",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Porus"
+      }
+    ],
+    "notes": "Rough dates; he kept his kingdom under Alexander and was killed about 317 BCE."
+  },
+  {
+    "id": "reign:alexander-the-great-336",
+    "type": "reign",
+    "person": "person:alexander-the-great",
+    "polity": "polity:macedon",
+    "start": {
+      "value": "-0336",
+      "precision": "year",
+      "certainty": "attested"
+    },
+    "end": {
+      "value": "-0323",
+      "precision": "year",
+      "certainty": "attested"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8409"
+      },
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Alexander-the-Great"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:seleucus-i-305",
+    "type": "reign",
+    "person": "person:seleucus-i",
+    "polity": "polity:seleucid-empire",
+    "start": {
+      "value": "-0305",
+      "precision": "year",
+      "certainty": "attested"
+    },
+    "end": {
+      "value": "-0281",
+      "precision": "year",
+      "certainty": "attested"
+    },
+    "sources": [
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Seleucus-I-Nicator"
+      },
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/biography/Seleucus-I-Nicator"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  }
+]

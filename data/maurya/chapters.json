@@ -1,0 +1,61 @@
+[
+  {
+    "id": "chapter:maurya",
+    "type": "chapter",
+    "title": "The Mauryas: Chandragupta to Ashoka",
+    "order": 3,
+    "from": {
+      "value": "-0326",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "-0028",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Alexander comes and goes. Chandragupta builds India's first empire, and his grandson Ashoka gives up war after Kalinga. Then the Shungas and Kanvas.",
+    "shape": "tree",
+    "roots": [
+      "person:chandragupta-maurya",
+      "person:pushyamitra-shunga",
+      "person:vasudeva-kanva"
+    ],
+    "lists": [
+      {
+        "title": "Alexander's war in Punjab",
+        "members": [
+          "person:alexander-the-great",
+          "person:porus",
+          "person:ambhi"
+        ],
+        "note": "326 BCE, seven years before the Mauryas.",
+        "word": "General"
+      },
+      {
+        "title": "Later Shunga kings",
+        "members": [
+          "person:bhagabhadra",
+          "person:devabhuti"
+        ],
+        "note": "Five more kings ruled between Vasumitra and Bhagabhadra; only their names survive."
+      },
+      {
+        "title": "The teacher and the Greek",
+        "members": [
+          "person:chanakya",
+          "person:seleucus-i"
+        ],
+        "note": "Chanakya put Chandragupta on the throne; Seleucus lost to him and sent an ambassador instead.",
+        "word": "Minister"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ],
+    "wikidata": "Q62943"
+  }
+]

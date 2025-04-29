@@ -1,0 +1,382 @@
+[
+  {
+    "id": "event:hydaspes-326",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of the Hydaspes",
+    "date": {
+      "value": "-0326-05",
+      "precision": "month",
+      "certainty": "attested"
+    },
+    "summary": "Alexander crossed the flooded Jhelum river at night in a storm and attacked King Porus. Porus fought with about a hundred war elephants and lost. Alexander admired his courage and let him keep his kingdom. Soon after, Alexander's army refused to march further into India.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q213074"
+      },
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/event/Battle-of-the-Hydaspes"
+      }
+    ],
+    "place": "place:hydaspes",
+    "outcome": "Macedonian win. Porus kept his kingdom as Alexander's ally.",
+    "wikidata": "Q213074",
+    "winners": [
+      "polity:macedon"
+    ]
+  },
+  {
+    "id": "event:nanda-maurya-war",
+    "type": "event",
+    "kind": "battle",
+    "name": "Chandragupta overthrows the Nandas",
+    "date": {
+      "value": "-0321",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Chandragupta Maurya, helped by his teacher Chanakya, raised an army and took Pataliputra from Dhana Nanda. The Maurya Empire began.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nanda_Empire"
+      }
+    ],
+    "place": "place:pataliputra",
+    "outcome": "Maurya win. The Nandas were finished and Chandragupta became king of Magadha.",
+    "winners": [
+      "polity:maurya-empire"
+    ]
+  },
+  {
+    "id": "event:seleucid-mauryan-war",
+    "type": "event",
+    "kind": "battle",
+    "name": "Seleucus meets Chandragupta",
+    "date": {
+      "value": "-0305",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Seleucus, Alexander's general, marched east to take back the Indian lands. He met Chandragupta's army and the two made a deal: Seleucus gave up the lands around Kabul and Kandahar and got 500 war elephants. Whether a real battle was fought is not known.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7447941"
+      }
+    ],
+    "end": {
+      "value": "-0303",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "outcome": "No clear winner. Peace deal: Chandragupta gained the north-west and gave 500 elephants.",
+    "wikidata": "Q7447941",
+    "winners": []
+  },
+  {
+    "id": "event:megasthenes",
+    "type": "event",
+    "kind": "other",
+    "name": "Megasthenes comes to Pataliputra",
+    "date": {
+      "value": "-0300",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Seleucus sent Megasthenes as his envoy to Chandragupta's court. His book Indika gave the Greeks their picture of India: a city of wooden walls with 570 towers and 64 gates.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Megasthenes"
+      }
+    ],
+    "place": "place:pataliputra",
+    "wikidata": "Q310908"
+  },
+  {
+    "id": "event:chandragupta-death",
+    "type": "event",
+    "kind": "death",
+    "name": "Chandragupta fasts to death",
+    "date": {
+      "value": "-0297",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Jain books say Chandragupta gave his throne to Bindusara, went south with his teacher Bhadrabahu, and fasted to death on a hill at Shravanabelagola.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_Maurya"
+      }
+    ],
+    "place": "place:shravanabelagola"
+  },
+  {
+    "id": "event:ashoka-crowned",
+    "type": "event",
+    "kind": "other",
+    "name": "Ashoka is crowned",
+    "date": {
+      "value": "-0269",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "After a fight with his brothers that lasted about four years, Ashoka was crowned emperor at Pataliputra.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ashoka"
+      }
+    ],
+    "place": "place:pataliputra"
+  },
+  {
+    "id": "event:kalinga-war",
+    "type": "event",
+    "kind": "battle",
+    "name": "The Kalinga war",
+    "date": {
+      "value": "-0261",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "In the eighth year of his reign Ashoka attacked Kalinga, on the east coast. His own words on a rock say 100,000 were killed and 150,000 carried off. The horror of it changed him: he gave up war and turned to dhamma, the way of right living.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q714557"
+      }
+    ],
+    "place": "place:dhauli",
+    "outcome": "Maurya win, but Ashoka gave up war for good.",
+    "wikidata": "Q714557",
+    "winners": [
+      "polity:maurya-empire"
+    ],
+    "against": "Kalinga"
+  },
+  {
+    "id": "event:edicts",
+    "type": "event",
+    "kind": "building",
+    "name": "Ashoka's edicts",
+    "date": {
+      "value": "-0257",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Ashoka had his messages carved on rocks and tall polished pillars across the empire, in the local languages. They ask people to be kind, honest and tolerant. Twenty pillars still stand.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka"
+      }
+    ],
+    "place": "place:sarnath",
+    "end": {
+      "value": "-0236",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "wikidata": "Q1375990"
+  },
+  {
+    "id": "event:third-council",
+    "type": "event",
+    "kind": "other",
+    "name": "The Third Buddhist Council",
+    "date": {
+      "value": "-0250",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Buddhist monks met at Pataliputra with Ashoka's support and sent teachers to other lands.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_Buddhist_council"
+      }
+    ],
+    "place": "place:pataliputra"
+  },
+  {
+    "id": "event:mahinda-sri-lanka",
+    "type": "event",
+    "kind": "other",
+    "name": "Mahinda takes Buddhism to Sri Lanka",
+    "date": {
+      "value": "-0250",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Ashoka's son Mahinda, a monk, sailed to Sri Lanka and won over its king. His sister Sanghamitta followed with a cutting of the Bodhi tree.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahinda_(Buddhist_monk)"
+      }
+    ]
+  },
+  {
+    "id": "event:sanchi-stupa",
+    "type": "event",
+    "kind": "building",
+    "name": "The Great Stupa at Sanchi",
+    "date": {
+      "value": "-0250",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Ashoka built a brick mound over relics of the Buddha at Sanchi. Later kings made it bigger and added the carved gateways you see today.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sanchi"
+      }
+    ],
+    "place": "place:sanchi",
+    "wikidata": "Q181123"
+  },
+  {
+    "id": "event:ashoka-death",
+    "type": "event",
+    "kind": "death",
+    "name": "Ashoka dies",
+    "date": {
+      "value": "-0232",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Ashoka died after 36 years as emperor. The empire began to shrink under his heirs.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ashoka"
+      }
+    ],
+    "place": "place:pataliputra"
+  },
+  {
+    "id": "event:pushyamitra-coup",
+    "type": "event",
+    "kind": "other",
+    "name": "Pushyamitra kills the last Maurya",
+    "date": {
+      "value": "-0185",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The army chief Pushyamitra Shunga killed Emperor Brihadratha at a parade of the troops and took the throne. The Maurya Empire, 136 years old, was over.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ],
+    "place": "place:pataliputra"
+  },
+  {
+    "id": "event:shunga-greek-war",
+    "type": "event",
+    "kind": "battle",
+    "name": "Greek kings attack from the north-west",
+    "date": {
+      "value": "-0180",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "summary": "Greek kings from Bactria, Demetrius and then Menander, pushed into north India. One old text even says they reached Pataliputra. The Shungas fought them off, but how far the Greeks got is not clear.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ],
+    "end": {
+      "value": "-0150",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "outcome": "Unclear. The Greeks held the Punjab; the Shungas kept the Ganges lands.",
+    "winners": []
+  },
+  {
+    "id": "event:heliodorus-pillar",
+    "type": "event",
+    "kind": "building",
+    "name": "The Heliodorus pillar",
+    "date": {
+      "value": "-0110",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Heliodorus, a Greek envoy from King Antialcidas of Taxila, raised a stone pillar to the god Vasudeva at Vidisha. A Greek honouring an Indian god: it still stands.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Heliodorus_pillar"
+      }
+    ],
+    "place": "place:vidisha",
+    "wikidata": "Q1600534"
+  },
+  {
+    "id": "event:kanva-coup",
+    "type": "event",
+    "kind": "other",
+    "name": "Vasudeva Kanva kills the last Shunga",
+    "date": {
+      "value": "-0073",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The minister Vasudeva killed King Devabhuti and started his own short line of kings.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ],
+    "place": "place:vidisha"
+  },
+  {
+    "id": "event:kanva-end",
+    "type": "event",
+    "kind": "other",
+    "name": "The Kanvas fall",
+    "date": {
+      "value": "-0028",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Satavahana kings of the Deccan ended the last Kanva king. Magadha's long run as the centre of India was over for now.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ],
+    "place": "place:pataliputra"
+  }
+]

@@ -1,0 +1,661 @@
+[
+  {
+    "id": "person:chandragupta-maurya",
+    "type": "person",
+    "name": "Chandragupta Maurya",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q188541"
+      }
+    ],
+    "wikidata": "Q188541",
+    "died": {
+      "value": "-0297",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Threw out the Nandas with the help of his teacher Chanakya and built the first empire to cover most of India. Later he gave up his throne, became a Jain monk and fasted to death at Shravanabelagola.",
+    "epithet": "The Founder",
+    "notes": "No old text gives his birth date. The story of Chanakya as his guide comes from later plays and books."
+  },
+  {
+    "id": "person:durdhara",
+    "type": "person",
+    "name": "Durdhara",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5316334"
+      }
+    ],
+    "wikidata": "Q5316334",
+    "gender": "f",
+    "hook": "Named in a late Jain book as Chandragupta's wife and Bindusara's mother. The story says poison in her food marked the baby with a spot, bindu, giving him his name.",
+    "notes": "Known only from the Jain Parishishtaparvan, written about 1,500 years later."
+  },
+  {
+    "id": "person:bindusara",
+    "type": "person",
+    "name": "Bindusara",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q315526"
+      }
+    ],
+    "wikidata": "Q315526",
+    "died": {
+      "value": "-0273",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Chandragupta's son, called Amitraghata, 'slayer of enemies', by the Greeks. He held the empire together and sent his son Ashoka to put down a revolt at Taxila.",
+    "epithet": "Slayer of enemies",
+    "famous": true,
+    "gk": true
+  },
+  {
+    "id": "person:subhadrangi",
+    "type": "person",
+    "name": "Subhadrangi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q24929787"
+      }
+    ],
+    "wikidata": "Q24929787",
+    "gender": "f",
+    "hook": "Ashoka's mother, according to Buddhist books. Some call her Dharma."
+  },
+  {
+    "id": "person:susima",
+    "type": "person",
+    "name": "Susima",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q17031639"
+      }
+    ],
+    "wikidata": "Q17031639",
+    "gender": "m",
+    "hook": "Ashoka's elder brother and rival for the throne. Buddhist books say Ashoka beat him in a fight for Pataliputra after their father died."
+  },
+  {
+    "id": "person:ashoka",
+    "type": "person",
+    "name": "Ashoka",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8589"
+      }
+    ],
+    "wikidata": "Q8589",
+    "born": {
+      "value": "-0304",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "-0232",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "After the terrible Kalinga war he gave up fighting and spread the idea of dhamma, right living, with messages carved on rocks and pillars all over India. The lion capital of his pillar at Sarnath is India's national emblem.",
+    "epithet": "The Great",
+    "notes": "His edicts call him Devanampiya Piyadasi. The stone edicts are the first Indian writing we can read and date.",
+    "otherNames": [
+      "Devanampiya Piyadasi"
+    ]
+  },
+  {
+    "id": "person:devi",
+    "type": "person",
+    "name": "Devi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q16227428"
+      }
+    ],
+    "wikidata": "Q16227428",
+    "gender": "f",
+    "hook": "A merchant's daughter from Vidisha whom Ashoka married when he was governor of Ujjain. Mother of Mahinda and Sanghamitta, who took Buddhism to Sri Lanka.",
+    "otherNames": [
+      "Vidisha Mahadevi"
+    ]
+  },
+  {
+    "id": "person:karuvaki",
+    "type": "person",
+    "name": "Karuvaki",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6378908"
+      }
+    ],
+    "wikidata": "Q6378908",
+    "gender": "f",
+    "hook": "The only queen named in Ashoka's own inscriptions. The Queen's Edict records her gifts."
+  },
+  {
+    "id": "person:padmavati",
+    "type": "person",
+    "name": "Padmavati",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q15260844"
+      }
+    ],
+    "wikidata": "Q15260844",
+    "gender": "f",
+    "hook": "A queen of Ashoka and the mother of Kunala, according to north Indian books."
+  },
+  {
+    "id": "person:asandhimitra",
+    "type": "person",
+    "name": "Asandhimitra",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19568876"
+      }
+    ],
+    "wikidata": "Q19568876",
+    "gender": "f",
+    "hook": "Ashoka's chief queen in the Sri Lankan books, remembered as kind and wise."
+  },
+  {
+    "id": "person:tishyaraksha",
+    "type": "person",
+    "name": "Tishyaraksha",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7809597"
+      }
+    ],
+    "wikidata": "Q7809597",
+    "gender": "f",
+    "hook": "Ashoka's last queen. A famous story says she had Prince Kunala blinded out of jealousy."
+  },
+  {
+    "id": "person:mahinda",
+    "type": "person",
+    "name": "Mahinda",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q587284"
+      }
+    ],
+    "wikidata": "Q587284",
+    "born": {
+      "value": "-0285",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "-0205",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ashoka's son who became a monk and carried Buddhism to Sri Lanka, where the king welcomed him.",
+    "epithet": "Took Buddhism to Sri Lanka"
+  },
+  {
+    "id": "person:sanghamitta",
+    "type": "person",
+    "name": "Sanghamitta",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2462385"
+      }
+    ],
+    "wikidata": "Q2462385",
+    "born": {
+      "value": "-0282",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "-0203",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Ashoka's daughter, a nun, who brought a cutting of the Bodhi tree to Sri Lanka. It still grows at Anuradhapura.",
+    "epithet": "Carried the Bodhi tree"
+  },
+  {
+    "id": "person:tivala",
+    "type": "person",
+    "name": "Tivala",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7810391"
+      }
+    ],
+    "wikidata": "Q7810391",
+    "gender": "m",
+    "hook": "A son of Ashoka named in the Queen's Edict, the only one of his children mentioned in his own words."
+  },
+  {
+    "id": "person:kunala",
+    "type": "person",
+    "name": "Kunala",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6444173"
+      }
+    ],
+    "wikidata": "Q6444173",
+    "gender": "m",
+    "hook": "Ashoka's son and heir, said to have been blinded by a jealous stepmother. His son Samprati later became emperor."
+  },
+  {
+    "id": "person:dasharatha-maurya",
+    "type": "person",
+    "name": "Dasharatha",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3516243"
+      }
+    ],
+    "wikidata": "Q3516243",
+    "died": {
+      "value": "-0224",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ashoka's grandson, who ruled after him and gave caves to the Ajivika monks, as Ashoka had done.",
+    "notes": "Which of Ashoka's children was his parent is not recorded."
+  },
+  {
+    "id": "person:samprati",
+    "type": "person",
+    "name": "Samprati",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q12455672"
+      }
+    ],
+    "wikidata": "Q12455672",
+    "died": {
+      "value": "-0215",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Kunala's son. Jain books say he became a great supporter of their faith and built many temples."
+  },
+  {
+    "id": "person:shalishuka",
+    "type": "person",
+    "name": "Shalishuka",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7408431"
+      }
+    ],
+    "wikidata": "Q7408431",
+    "died": {
+      "value": "-0202",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A later Maurya king, known from the Puranas and little else."
+  },
+  {
+    "id": "person:devavarman",
+    "type": "person",
+    "name": "Devavarman",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ],
+    "died": {
+      "value": "-0195",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:shatadhanvan",
+    "type": "person",
+    "name": "Shatadhanvan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maurya_Empire"
+      }
+    ],
+    "died": {
+      "value": "-0187",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:brihadratha-maurya",
+    "type": "person",
+    "name": "Brihadratha",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2922633"
+      }
+    ],
+    "wikidata": "Q2922633",
+    "died": {
+      "value": "-0185",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Maurya. His own general Pushyamitra killed him while he reviewed the army, and the empire ended.",
+    "epithet": "The last Maurya"
+  },
+  {
+    "id": "person:alexander-the-great",
+    "type": "person",
+    "name": "Alexander the Great",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8409"
+      }
+    ],
+    "wikidata": "Q8409",
+    "born": {
+      "value": "-0356-07-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "-0323-06-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The king of Macedon who conquered Persia and marched into Punjab in 326 BCE. His tired army refused to go further east, and he turned back.",
+    "epithet": "The Conqueror"
+  },
+  {
+    "id": "person:porus",
+    "type": "person",
+    "name": "Porus",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Porus"
+      }
+    ],
+    "died": {
+      "value": "-0317",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The king who fought Alexander by the Jhelum river with war elephants. Beaten, he asked to be treated 'like a king', and Alexander made him ruler of even more land.",
+    "epithet": "Fought Alexander",
+    "notes": "Known only from Greek and Roman writers; no Indian text names him."
+  },
+  {
+    "id": "person:ambhi",
+    "type": "person",
+    "name": "Ambhi (Taxiles)",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taxiles"
+      }
+    ],
+    "gender": "m",
+    "hook": "King of Taxila who welcomed Alexander and gave him soldiers rather than fight him."
+  },
+  {
+    "id": "person:seleucus-i",
+    "type": "person",
+    "name": "Seleucus I Nicator",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Seleucus_I_Nicator"
+      }
+    ],
+    "born": {
+      "value": "-0358",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "-0281",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "One of Alexander's generals who took over his eastern lands. He came up against Chandragupta, made peace, gave up lands in the north-west and got 500 war elephants.",
+    "epithet": "Alexander's general"
+  },
+  {
+    "id": "person:chanakya",
+    "type": "person",
+    "name": "Chanakya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chanakya"
+      }
+    ],
+    "gender": "m",
+    "hook": "The teacher said to have guided Chandragupta to the throne. Later tradition also makes him the author of the Arthashastra, a book on ruling.",
+    "epithet": "The teacher",
+    "notes": "His part in Chandragupta's rise comes from later plays and books; some historians doubt it.",
+    "otherNames": [
+      "Kautilya",
+      "Vishnugupta"
+    ]
+  },
+  {
+    "id": "person:pushyamitra-shunga",
+    "type": "person",
+    "name": "Pushyamitra Shunga",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q119973"
+      }
+    ],
+    "wikidata": "Q119973",
+    "died": {
+      "value": "-0149",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Maurya general who killed the last emperor and took the throne. He fought off Greek kings from the north-west and held two great horse sacrifices.",
+    "epithet": "The general who took the throne"
+  },
+  {
+    "id": "person:agnimitra",
+    "type": "person",
+    "name": "Agnimitra",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q24395"
+      }
+    ],
+    "wikidata": "Q24395",
+    "died": {
+      "value": "-0141",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Pushyamitra's son, hero of a famous play by Kalidasa about his love for a maid who turned out to be a princess."
+  },
+  {
+    "id": "person:vasujyeshtha",
+    "type": "person",
+    "name": "Vasujyeshtha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shunga_Empire"
+      }
+    ],
+    "wikidata": "Q24329",
+    "died": {
+      "value": "-0131",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:vasumitra",
+    "type": "person",
+    "name": "Vasumitra",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q24327"
+      }
+    ],
+    "wikidata": "Q24327",
+    "died": {
+      "value": "-0124",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Agnimitra's son, who as a prince guarded his grandfather's sacrificial horse and fought off Greek horsemen on the Sindhu river, says Kalidasa's play."
+  },
+  {
+    "id": "person:bhagabhadra",
+    "type": "person",
+    "name": "Bhagabhadra",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q854679"
+      }
+    ],
+    "wikidata": "Q854679",
+    "gender": "m",
+    "hook": "A later Shunga king. A Greek envoy, Heliodorus, raised a pillar to the god Vasudeva at his court in Vidisha, which still stands."
+  },
+  {
+    "id": "person:devabhuti",
+    "type": "person",
+    "name": "Devabhuti",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3878846"
+      }
+    ],
+    "wikidata": "Q3878846",
+    "died": {
+      "value": "-0073",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Shunga, killed by his own minister Vasudeva Kanva."
+  },
+  {
+    "id": "person:vasudeva-kanva",
+    "type": "person",
+    "name": "Vasudeva Kanva",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7917015"
+      }
+    ],
+    "wikidata": "Q7917015",
+    "died": {
+      "value": "-0064",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The minister who killed his king and started the short Kanva line."
+  },
+  {
+    "id": "person:bhumimitra",
+    "type": "person",
+    "name": "Bhumimitra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ],
+    "died": {
+      "value": "-0050",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:narayana-kanva",
+    "type": "person",
+    "name": "Narayana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ],
+    "died": {
+      "value": "-0038",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:susharman",
+    "type": "person",
+    "name": "Susharman",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanva_dynasty"
+      }
+    ],
+    "died": {
+      "value": "-0028",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Kanva king. The Satavahanas of the Deccan ended his line."
+  }
+]
