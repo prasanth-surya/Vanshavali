@@ -1,0 +1,600 @@
+[
+  {
+    "id": "event:kushan-tarim-90",
+    "type": "event",
+    "kind": "battle",
+    "name": "Kushans beaten in Central Asia",
+    "date": {
+      "value": "0090",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "A Kushan army of about 70,000 crossed the mountains to fight the Chinese general Ban Chao in the Tarim basin. It was beaten and had to turn back.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ],
+    "place": "place:tarim",
+    "outcome": "Han China win. The Kushans stayed south of the mountains.",
+    "winners": [
+      "Han China under Ban Chao"
+    ],
+    "against": "Han China under Ban Chao"
+  },
+  {
+    "id": "event:kanishka-accession",
+    "type": "event",
+    "kind": "other",
+    "name": "Kanishka becomes king",
+    "date": {
+      "value": "0127",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Kanishka took the Kushan throne. Many Indian dates in his time are counted in 'years of Kanishka'.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanishka"
+      }
+    ],
+    "place": "place:peshawar"
+  },
+  {
+    "id": "event:fourth-council",
+    "type": "event",
+    "kind": "other",
+    "name": "The Fourth Buddhist Council",
+    "date": {
+      "value": "0130",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Kanishka called Buddhist teachers together in Kashmir to settle their teachings. Buddhism then spread along the Silk Road to China.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanishka"
+      }
+    ],
+    "place": "place:kashmir"
+  },
+  {
+    "id": "event:kanishka-stupa",
+    "type": "event",
+    "kind": "building",
+    "name": "Kanishka's great stupa at Peshawar",
+    "date": {
+      "value": "0130",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Kanishka built a huge Buddhist tower at Peshawar, about 90 metres across at the base. A casket from it, found in 1909, carries his name.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanishka"
+      }
+    ],
+    "place": "place:peshawar"
+  },
+  {
+    "id": "event:sasanians-take-gandhara",
+    "type": "event",
+    "kind": "other",
+    "name": "Persians take the Kushan west",
+    "date": {
+      "value": "0240",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Persian Sasanian kings took Bactria and Gandhara from the Kushans. The empire shrank to a strip of north India.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ],
+    "place": "place:peshawar"
+  },
+  {
+    "id": "event:gupta-era-320",
+    "type": "event",
+    "kind": "other",
+    "name": "Chandragupta I is crowned",
+    "date": {
+      "value": "0320-02-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Chandragupta I took the title 'great king of kings'. The Gupta era, used for dates on inscriptions for centuries, counts from this day.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "place": "place:pataliputra"
+  },
+  {
+    "id": "event:samudragupta-wars",
+    "type": "event",
+    "kind": "battle",
+    "name": "Samudragupta's wars",
+    "date": {
+      "value": "0350",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "summary": "Samudragupta beat nine kings of the north and marched deep into the south, where he beat twelve more and let them keep their thrones as his servants. He also ended the Kushan remnant in Punjab. The whole list is carved on a pillar at Prayag.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Samudragupta"
+      }
+    ],
+    "place": "place:prayag",
+    "outcome": "Gupta win. Most of north India was his; the south paid tribute.",
+    "winners": [
+      "polity:gupta-empire"
+    ]
+  },
+  {
+    "id": "event:allahabad-pillar",
+    "type": "event",
+    "kind": "building",
+    "name": "The Prayag pillar inscription",
+    "date": {
+      "value": "0350",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "summary": "Samudragupta's court poet Harisena carved a long poem of praise on an old pillar of Ashoka at Prayag. It is our main record of his reign.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Samudragupta"
+      }
+    ],
+    "place": "place:prayag"
+  },
+  {
+    "id": "event:gupta-shaka-war",
+    "type": "event",
+    "kind": "battle",
+    "name": "Chandragupta II takes the west",
+    "date": {
+      "value": "0400",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "summary": "Chandragupta II fought the Shaka kings who had ruled Gujarat and Malwa for 300 years, and took their lands. The empire now reached the Arabian Sea and its trade.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_II"
+      }
+    ],
+    "place": "place:ujjain",
+    "end": {
+      "value": "0409",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "outcome": "Gupta win. The Western Satraps were finished.",
+    "winners": [
+      "polity:gupta-empire"
+    ],
+    "against": "The Western Satraps (Shakas)"
+  },
+  {
+    "id": "event:iron-pillar",
+    "type": "event",
+    "kind": "building",
+    "name": "The Iron Pillar of Delhi",
+    "date": {
+      "value": "0400",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "A seven-metre iron pillar that has not rusted in 1,600 years. Its inscription praises a king Chandra, most likely Chandragupta II.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:faxian-visit",
+    "type": "event",
+    "kind": "other",
+    "name": "Faxian travels through India",
+    "date": {
+      "value": "0405",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Chinese monk Faxian spent six years in India. He wrote that people were well off, crime was rare, and the king ruled without harsh punishments.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Faxian"
+      }
+    ],
+    "place": "place:pataliputra",
+    "end": {
+      "value": "0411",
+      "precision": "year",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:nalanda-founded",
+    "type": "event",
+    "kind": "founding",
+    "name": "Nalanda university is founded",
+    "date": {
+      "value": "0427",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Kumaragupta I built a great monastery and school at Nalanda. For 700 years students came from as far as China and Korea to study there.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "place": "place:nalanda"
+  },
+  {
+    "id": "event:skandagupta-huna-war",
+    "type": "event",
+    "kind": "battle",
+    "name": "Skandagupta drives back the Hunas",
+    "date": {
+      "value": "0456",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Hunas, horsemen from Central Asia, attacked the empire. Skandagupta beat them, his pillar at Bhitari says, after sleeping a night on the bare ground.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skandagupta"
+      }
+    ],
+    "outcome": "Gupta win. The Hunas were held off for a generation.",
+    "winners": [
+      "polity:gupta-empire"
+    ],
+    "series": {
+      "title": "The Hunas attack India",
+      "n": 1
+    },
+    "against": "The Hunas"
+  },
+  {
+    "id": "event:ajanta-paintings",
+    "type": "event",
+    "kind": "building",
+    "name": "The Ajanta cave paintings",
+    "date": {
+      "value": "0470",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "summary": "Monks and artists cut caves into a cliff and covered the walls with paintings of the Buddha's lives. Most were made under the Vakataka kings, friends of the Guptas.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "place": "place:ajanta"
+  },
+  {
+    "id": "event:deogarh-temple",
+    "type": "event",
+    "kind": "building",
+    "name": "The Dashavatara temple at Deogarh",
+    "date": {
+      "value": "0500",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "One of the first stone temples in India, with a famous carving of Vishnu asleep on the great snake.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "place": "place:deogarh"
+  },
+  {
+    "id": "event:eran-510",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Eran",
+    "date": {
+      "value": "0510",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Bhanugupta fought the Hunas under Toramana at Eran. His friend Goparaja died in the fight and Goparaja's wife burned herself on his pyre, the first such death recorded in India. Who won is not clear.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "place": "place:eran",
+    "outcome": "No clear winner. Toramana held Malwa for some years after.",
+    "winners": [],
+    "series": {
+      "title": "The Hunas attack India",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:rishthal-515",
+    "type": "event",
+    "kind": "battle",
+    "name": "Prakashadharma beats Toramana",
+    "date": {
+      "value": "0515",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "An inscription found in 1983 says the Aulikara king Prakashadharma of Malwa defeated Toramana and took his harem.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aulikara_dynasty"
+      }
+    ],
+    "place": "place:mandsaur",
+    "outcome": "Malwa win.",
+    "winners": [
+      "polity:aulikara-malwa"
+    ],
+    "series": {
+      "title": "The Hunas attack India",
+      "n": 3
+    }
+  },
+  {
+    "id": "event:sondani-528",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Sondani",
+    "date": {
+      "value": "0528",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Yashodharman of Malwa met Mihirakula's Hunas at Sondani near Mandsaur and beat them badly. His victory pillars still stand there.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q105686763"
+      }
+    ],
+    "place": "place:mandsaur",
+    "outcome": "Malwa win. Huna power in India was broken; Mihirakula fell back to Kashmir.",
+    "wikidata": "Q105686763",
+    "winners": [
+      "polity:aulikara-malwa"
+    ],
+    "series": {
+      "title": "The Hunas attack India",
+      "n": 4
+    }
+  },
+  {
+    "id": "event:gupta-end",
+    "type": "event",
+    "kind": "other",
+    "name": "The Guptas fade away",
+    "date": {
+      "value": "0550",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "After the Huna wars the Guptas were only kings of Magadha, and after about 550 even that ended. North India broke into many kingdoms.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "place": "place:pataliputra"
+  },
+  {
+    "id": "event:rajyavardhana-murder",
+    "type": "event",
+    "kind": "death",
+    "name": "Rajyavardhana is murdered",
+    "date": {
+      "value": "0606",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Shashanka of Bengal invited Rajyavardhana to a meeting as a friend and killed him. His sixteen-year-old brother Harsha became king.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ],
+    "place": "place:kannauj"
+  },
+  {
+    "id": "event:harsha-crowned",
+    "type": "event",
+    "kind": "other",
+    "name": "Harsha is crowned",
+    "date": {
+      "value": "0606-04",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "Harsha was crowned king of Thanesar at about sixteen. He soon moved his capital to Kannauj, which stayed the chief city of the north for centuries.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ],
+    "place": "place:thanesar"
+  },
+  {
+    "id": "event:harsha-shashanka-war",
+    "type": "event",
+    "kind": "battle",
+    "name": "Harsha against Shashanka",
+    "date": {
+      "value": "0606",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Harsha swore revenge for his brother and marched east with his ally Bhaskaravarman of Assam. Shashanka pulled back to Bengal, but Harsha never fully beat him.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ],
+    "end": {
+      "value": "0620",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "outcome": "No clear winner. Shashanka kept Bengal until he died.",
+    "winners": [],
+    "series": {
+      "title": "Harsha's wars",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:narmada-618",
+    "type": "event",
+    "kind": "battle",
+    "name": "Harsha stopped at the Narmada",
+    "date": {
+      "value": "0618",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Harsha marched south to add the Deccan to his lands. Pulakeshin II of the Chalukyas met him at the Narmada river and drove him back. Harsha never crossed it again.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pulakeshin_II"
+      }
+    ],
+    "place": "place:narmada",
+    "outcome": "Chalukya win. The Narmada stayed the border between Harsha's north and Pulakeshin's south.",
+    "winners": [
+      "polity:chalukya-badami"
+    ],
+    "series": {
+      "title": "Harsha's wars",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:xuanzang-visit",
+    "type": "event",
+    "kind": "other",
+    "name": "Xuanzang's years in India",
+    "date": {
+      "value": "0629",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Chinese monk Xuanzang studied at Nalanda for years and became Harsha's honoured guest. His book is the best picture we have of India at the time.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xuanzang"
+      }
+    ],
+    "place": "place:nalanda",
+    "end": {
+      "value": "0645",
+      "precision": "year",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:kannauj-assembly",
+    "type": "event",
+    "kind": "other",
+    "name": "Harsha's great assembly at Kannauj",
+    "date": {
+      "value": "0643",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Harsha held a giant festival at Kannauj for Xuanzang with twenty kings and thousands of monks, then at Prayag gave away everything he owned, even his clothes.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ],
+    "place": "place:kannauj"
+  },
+  {
+    "id": "event:harsha-death",
+    "type": "event",
+    "kind": "death",
+    "name": "Harsha dies",
+    "date": {
+      "value": "0647",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Harsha died without a son. His kingdom broke apart within a year, and north India had no great empire again for a long time.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ],
+    "place": "place:kannauj"
+  }
+]

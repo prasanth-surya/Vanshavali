@@ -1,0 +1,88 @@
+[
+  {
+    "id": "dynasty:kushan",
+    "type": "dynasty",
+    "name": "Kushan",
+    "founded": {
+      "value": "0030",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "0375",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ],
+    "wikidata": "Q130609"
+  },
+  {
+    "id": "dynasty:gupta",
+    "type": "dynasty",
+    "name": "Gupta",
+    "founded": {
+      "value": "0240",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "0550",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "wikidata": "Q11774"
+  },
+  {
+    "id": "dynasty:pushyabhuti",
+    "type": "dynasty",
+    "name": "Pushyabhuti (Vardhana)",
+    "founded": {
+      "value": "0500",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "0647",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pushyabhuti_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "dynasty:alchon",
+    "type": "dynasty",
+    "name": "Alchon Huns",
+    "founded": {
+      "value": "0370",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "0670",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alchon_Huns"
+      }
+    ]
+  }
+]

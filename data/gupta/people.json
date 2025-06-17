@@ -1,0 +1,786 @@
+[
+  {
+    "id": "person:kujula-kadphises",
+    "type": "person",
+    "name": "Kujula Kadphises",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q560157"
+      }
+    ],
+    "wikidata": "Q560157",
+    "born": {
+      "value": "0020",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "0090",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A chief of the Yuezhi people who united the tribes in Bactria and took Kabul and Gandhara. The Kushan Empire starts with him.",
+    "epithet": "The Founder"
+  },
+  {
+    "id": "person:vima-takto",
+    "type": "person",
+    "name": "Vima Takto",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1280448"
+      }
+    ],
+    "wikidata": "Q1280448",
+    "died": {
+      "value": "0113",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Kujula's son, who pushed the Kushans into north-west India."
+  },
+  {
+    "id": "person:vima-kadphises",
+    "type": "person",
+    "name": "Vima Kadphises",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1275140"
+      }
+    ],
+    "wikidata": "Q1275140",
+    "died": {
+      "value": "0127",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Struck the first Kushan gold coins and ruled from Bactria to the Ganges."
+  },
+  {
+    "id": "person:kanishka",
+    "type": "person",
+    "name": "Kanishka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanishka"
+      }
+    ],
+    "died": {
+      "value": "0151",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The greatest Kushan. He ruled from Peshawar over lands from Central Asia to Pataliputra, protected Buddhism, and called the Fourth Buddhist Council. His coins carry Greek, Persian and Indian gods side by side.",
+    "epithet": "The Great",
+    "notes": "His first year is now usually dated to 127 CE; older books said 78 CE.",
+    "otherNames": [
+      "Kanishka I"
+    ],
+    "famous": true,
+    "gk": true
+  },
+  {
+    "id": "person:huvishka",
+    "type": "person",
+    "name": "Huvishka",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1396420"
+      }
+    ],
+    "wikidata": "Q1396420",
+    "died": {
+      "value": "0190",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ruled for forty years after Kanishka, mostly in peace, from Mathura."
+  },
+  {
+    "id": "person:vasudeva-i",
+    "type": "person",
+    "name": "Vasudeva I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1282366"
+      }
+    ],
+    "wikidata": "Q1282366",
+    "died": {
+      "value": "0230",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last great Kushan. After him the Persian Sasanians took the western lands."
+  },
+  {
+    "id": "person:kanishka-ii",
+    "type": "person",
+    "name": "Kanishka II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ],
+    "wikidata": "Q977830",
+    "died": {
+      "value": "0247",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:vasishka",
+    "type": "person",
+    "name": "Vasishka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ],
+    "wikidata": "Q2511011",
+    "died": {
+      "value": "0267",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:vasudeva-ii",
+    "type": "person",
+    "name": "Vasudeva II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ],
+    "died": {
+      "value": "0300",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:kipunada",
+    "type": "person",
+    "name": "Kipunada",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ],
+    "died": {
+      "value": "0350",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Kushan king we know of, ruling a small land near Taxila. Samudragupta copied his coins."
+  },
+  {
+    "id": "person:sri-gupta",
+    "type": "person",
+    "name": "Sri Gupta",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4664626"
+      }
+    ],
+    "wikidata": "Q4664626",
+    "died": {
+      "value": "0280",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The first Gupta, a small king in the Ganges plain. His grandson made the family great.",
+    "epithet": "The first Gupta"
+  },
+  {
+    "id": "person:ghatotkacha-gupta",
+    "type": "person",
+    "name": "Ghatotkacha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "died": {
+      "value": "0319",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Sri Gupta's son, still only a local king."
+  },
+  {
+    "id": "person:chandragupta-i",
+    "type": "person",
+    "name": "Chandragupta I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q849802"
+      }
+    ],
+    "wikidata": "Q849802",
+    "died": {
+      "value": "0335",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Married Kumaradevi of the powerful Licchavi clan and made himself 'great king of kings'. The Gupta era counts from his crowning in 320.",
+    "epithet": "King of kings"
+  },
+  {
+    "id": "person:kumaradevi",
+    "type": "person",
+    "name": "Kumaradevi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q27623166"
+      }
+    ],
+    "wikidata": "Q27623166",
+    "gender": "f",
+    "hook": "A Licchavi princess whose marriage gave the Guptas their start. She appears with her husband on gold coins, a rare honour.",
+    "famous": true
+  },
+  {
+    "id": "person:samudragupta",
+    "type": "person",
+    "name": "Samudragupta",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1133363"
+      }
+    ],
+    "wikidata": "Q1133363",
+    "died": {
+      "value": "0375",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The warrior Gupta. The pillar at Prayag lists the many kings he beat; he also played the veena and is shown doing so on his coins.",
+    "epithet": "The warrior who played the veena",
+    "notes": "His reign is dated anywhere from c. 335 to c. 375; he died before about 380."
+  },
+  {
+    "id": "person:dattadevi",
+    "type": "person",
+    "name": "Dattadevi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q103852677"
+      }
+    ],
+    "wikidata": "Q103852677",
+    "gender": "f",
+    "hook": "Samudragupta's queen and the mother of Chandragupta II."
+  },
+  {
+    "id": "person:ramagupta",
+    "type": "person",
+    "name": "Ramagupta",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7288756"
+      }
+    ],
+    "wikidata": "Q7288756",
+    "gender": "m",
+    "hook": "An elder brother of Chandragupta II, known mostly from a play that says he gave his queen to the Shaka enemy. Whether he really ruled is doubted.",
+    "notes": "Known from copper coins near Vidisha and the play Devichandraguptam; many historians are unsure he existed as king."
+  },
+  {
+    "id": "person:chandragupta-ii",
+    "type": "person",
+    "name": "Chandragupta II",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q844536"
+      }
+    ],
+    "wikidata": "Q844536",
+    "died": {
+      "value": "0415",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Beat the Shaka kings of the west and made the empire its richest. The Chinese pilgrim Faxian found India peaceful and well run in his time. Also called Vikramaditya.",
+    "epithet": "Vikramaditya",
+    "otherNames": [
+      "Vikramaditya"
+    ]
+  },
+  {
+    "id": "person:dhruvadevi",
+    "type": "person",
+    "name": "Dhruvadevi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19605460"
+      }
+    ],
+    "wikidata": "Q19605460",
+    "gender": "f",
+    "hook": "Chief queen of Chandragupta II and mother of Kumaragupta I."
+  },
+  {
+    "id": "person:kuberanaga",
+    "type": "person",
+    "name": "Kuberanaga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_II"
+      }
+    ],
+    "gender": "f",
+    "hook": "A Naga princess, wife of Chandragupta II and mother of Prabhavatigupta."
+  },
+  {
+    "id": "person:prabhavatigupta",
+    "type": "person",
+    "name": "Prabhavatigupta",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7237244"
+      }
+    ],
+    "wikidata": "Q7237244",
+    "gender": "f",
+    "hook": "Chandragupta II's daughter, married to the Vakataka king of the Deccan. When he died she ruled his kingdom for about twenty years in her sons' names.",
+    "epithet": "The queen who ruled the Deccan"
+  },
+  {
+    "id": "person:kumaragupta-i",
+    "type": "person",
+    "name": "Kumaragupta I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q470715"
+      }
+    ],
+    "wikidata": "Q470715",
+    "born": {
+      "value": "0399",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "0455",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ruled for forty years of peace and set up the great university at Nalanda.",
+    "epithet": "Founder of Nalanda"
+  },
+  {
+    "id": "person:skandagupta",
+    "type": "person",
+    "name": "Skandagupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skandagupta"
+      }
+    ],
+    "died": {
+      "value": "0467",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last strong Gupta. He drove back the Huna invaders from Central Asia and rebuilt the great Sudarshana lake, but the wars emptied his treasury.",
+    "epithet": "Beat the Hunas"
+  },
+  {
+    "id": "person:purugupta",
+    "type": "person",
+    "name": "Purugupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "died": {
+      "value": "0473",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Skandagupta's half-brother, who followed him on a weakening throne."
+  },
+  {
+    "id": "person:kumaragupta-ii",
+    "type": "person",
+    "name": "Kumaragupta II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "died": {
+      "value": "0476",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:budhagupta",
+    "type": "person",
+    "name": "Budhagupta",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4689872"
+      }
+    ],
+    "wikidata": "Q4689872",
+    "died": {
+      "value": "0495",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Held the empire together for twenty years while the Hunas pressed from the north-west."
+  },
+  {
+    "id": "person:narasimhagupta",
+    "type": "person",
+    "name": "Narasimhagupta",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5152922"
+      }
+    ],
+    "wikidata": "Q5152922",
+    "died": {
+      "value": "0530",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Fought the Hunas; a Chinese pilgrim says he even captured their king Mihirakula, a story most doubt.",
+    "otherNames": [
+      "Baladitya"
+    ]
+  },
+  {
+    "id": "person:kumaragupta-iii",
+    "type": "person",
+    "name": "Kumaragupta III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "died": {
+      "value": "0540",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:vishnugupta",
+    "type": "person",
+    "name": "Vishnugupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "died": {
+      "value": "0550",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Gupta emperor we know of. After him the family vanishes from the record.",
+    "epithet": "The last Gupta"
+  },
+  {
+    "id": "person:adityavardhana",
+    "type": "person",
+    "name": "Adityavardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pushyabhuti_dynasty"
+      }
+    ],
+    "died": {
+      "value": "0580",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A king of Thanesar in the Punjab plains, father of Prabhakaravardhana."
+  },
+  {
+    "id": "person:prabhakaravardhana",
+    "type": "person",
+    "name": "Prabhakaravardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ],
+    "died": {
+      "value": "0605",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "King of Thanesar who fought the Hunas in the Punjab. His sons Rajyavardhana and Harsha and his daughter Rajyashri all played a part in the story that followed."
+  },
+  {
+    "id": "person:rajyavardhana",
+    "type": "person",
+    "name": "Rajyavardhana",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19895694"
+      }
+    ],
+    "wikidata": "Q19895694",
+    "died": {
+      "value": "0606",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Harsha's elder brother. He beat the king of Malwa who had killed his brother-in-law, and was then murdered by Shashanka of Bengal, who pretended to be his friend.",
+    "epithet": "Murdered by a false friend"
+  },
+  {
+    "id": "person:harsha",
+    "type": "person",
+    "name": "Harsha",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q216895"
+      }
+    ],
+    "wikidata": "Q216895",
+    "born": {
+      "value": "0590-06-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "0647",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Became king at sixteen after his brother was murdered, and ruled north India for forty years from Kannauj. He wrote plays, gave away his wealth at great festivals, and welcomed the Chinese pilgrim Xuanzang. He never crossed the Narmada: Pulakeshin II stopped him.",
+    "epithet": "The last great king of the north",
+    "otherNames": [
+      "Harshavardhana"
+    ]
+  },
+  {
+    "id": "person:rajyashri",
+    "type": "person",
+    "name": "Rajyashri",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ],
+    "gender": "f",
+    "hook": "Harsha's sister, married to the Maukhari king Grahavarman. When he was killed she fled to the forest, and Harsha found her just as she was about to burn herself."
+  },
+  {
+    "id": "person:toramana",
+    "type": "person",
+    "name": "Toramana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alchon_Huns"
+      }
+    ],
+    "died": {
+      "value": "0515",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Huna king who broke into India from the north-west, took Malwa and fought the Guptas. His name is carved on a stone boar at Eran.",
+    "epithet": "The Huna invader"
+  },
+  {
+    "id": "person:mihirakula",
+    "type": "person",
+    "name": "Mihirakula",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mihirakula"
+      }
+    ],
+    "died": {
+      "value": "0540",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Toramana's son, remembered as a cruel king who wrecked Buddhist monasteries. Yashodharman of Malwa beat him in 528 and he fell back to Kashmir.",
+    "epithet": "The cruel Huna",
+    "notes": "The stories of his cruelty come from Xuanzang, a century later, and may be exaggerated."
+  },
+  {
+    "id": "person:bhanugupta",
+    "type": "person",
+    "name": "Bhanugupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "gender": "m",
+    "hook": "A Gupta prince or governor who fought a great battle against the Hunas at Eran in 510. His friend Goparaja died there."
+  },
+  {
+    "id": "person:prakashadharma",
+    "type": "person",
+    "name": "Prakashadharma",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aulikara_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "An Aulikara king of Malwa who beat Toramana in 515, says an inscription found in 1983."
+  },
+  {
+    "id": "person:yashodharman",
+    "type": "person",
+    "name": "Yashodharman",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yashodharman"
+      }
+    ],
+    "gender": "m",
+    "hook": "King of Malwa who crushed Mihirakula at Sondani in 528 and 'bent the head' of the Huna king, as his victory pillar says.",
+    "epithet": "Beat Mihirakula"
+  },
+  {
+    "id": "person:shashanka",
+    "type": "person",
+    "name": "Shashanka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shashanka"
+      }
+    ],
+    "died": {
+      "value": "0625",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The first great king of Bengal. He murdered Harsha's brother Rajyavardhana and fought Harsha for years.",
+    "epithet": "First king of Bengal"
+  },
+  {
+    "id": "person:faxian",
+    "type": "person",
+    "name": "Faxian",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Faxian"
+      }
+    ],
+    "born": {
+      "value": "0337",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "0422",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A Chinese monk who walked to India in Chandragupta II's time to collect Buddhist books. His diary describes a peaceful, well-run land.",
+    "epithet": "The first Chinese pilgrim"
+  },
+  {
+    "id": "person:xuanzang",
+    "type": "person",
+    "name": "Xuanzang",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xuanzang"
+      }
+    ],
+    "born": {
+      "value": "0602",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "0664",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A Chinese monk who spent fifteen years in India in Harsha's time, studied at Nalanda and carried hundreds of books home. Much of what we know of Harsha comes from him.",
+    "epithet": "Harsha's guest from China"
+  }
+]

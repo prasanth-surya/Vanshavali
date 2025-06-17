@@ -1,0 +1,216 @@
+[
+  {
+    "id": "polity:kushan-empire",
+    "type": "polity",
+    "name": "Kushan Empire",
+    "dynasty": "dynasty:kushan",
+    "from": {
+      "value": "0030",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0375",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:peshawar"
+      },
+      {
+        "place": "place:mathura"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ],
+    "wikidata": "Q130609"
+  },
+  {
+    "id": "polity:gupta-empire",
+    "type": "polity",
+    "name": "Gupta Empire",
+    "dynasty": "dynasty:gupta",
+    "from": {
+      "value": "0240",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0550",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:pataliputra"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "wikidata": "Q11774"
+  },
+  {
+    "id": "polity:thanesar-kannauj",
+    "type": "polity",
+    "name": "Kingdom of Thanesar and Kannauj",
+    "dynasty": "dynasty:pushyabhuti",
+    "from": {
+      "value": "0500",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0647",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:thanesar"
+      },
+      {
+        "place": "place:kannauj",
+        "from": {
+          "value": "0606",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pushyabhuti_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:alchon-huns",
+    "type": "polity",
+    "name": "Alchon Huns",
+    "dynasty": "dynasty:alchon",
+    "from": {
+      "value": "0455",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0534",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alchon_Huns"
+      }
+    ]
+  },
+  {
+    "id": "polity:aulikara-malwa",
+    "type": "polity",
+    "name": "Aulikara kings of Malwa",
+    "from": {
+      "value": "0350",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0550",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:mandsaur"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aulikara_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:gauda",
+    "type": "polity",
+    "name": "Gauda (Bengal)",
+    "from": {
+      "value": "0590",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0637",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shashanka"
+      }
+    ]
+  },
+  {
+    "id": "polity:han-china",
+    "type": "polity",
+    "name": "Han China",
+    "from": {
+      "value": "0025",
+      "precision": "year",
+      "certainty": "attested"
+    },
+    "to": {
+      "value": "0220",
+      "precision": "year",
+      "certainty": "attested"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Han_dynasty"
+      },
+      {
+        "ref": "britannica",
+        "url": "https://www.britannica.com/topic/Han-dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:western-satraps",
+    "type": "polity",
+    "name": "Western Satraps",
+    "from": {
+      "value": "0035",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0415",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:ujjain"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Western_Satraps"
+      }
+    ]
+  }
+]

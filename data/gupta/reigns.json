@@ -1,0 +1,735 @@
+[
+  {
+    "id": "reign:kujula-kadphises-30",
+    "type": "reign",
+    "person": "person:kujula-kadphises",
+    "polity": "polity:kushan-empire",
+    "start": {
+      "value": "0030",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0090",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q560157"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vima-takto-90",
+    "type": "reign",
+    "person": "person:vima-takto",
+    "polity": "polity:kushan-empire",
+    "start": {
+      "value": "0090",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0113",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1280448"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vima-kadphises-113",
+    "type": "reign",
+    "person": "person:vima-kadphises",
+    "polity": "polity:kushan-empire",
+    "start": {
+      "value": "0113",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0127",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1275140"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kanishka-127",
+    "type": "reign",
+    "person": "person:kanishka",
+    "polity": "polity:kushan-empire",
+    "start": {
+      "value": "0127",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0151",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanishka"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:huvishka-151",
+    "type": "reign",
+    "person": "person:huvishka",
+    "polity": "polity:kushan-empire",
+    "start": {
+      "value": "0151",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0190",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1396420"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vasudeva-i-190",
+    "type": "reign",
+    "person": "person:vasudeva-i",
+    "polity": "polity:kushan-empire",
+    "start": {
+      "value": "0190",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0230",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1282366"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kanishka-ii-230",
+    "type": "reign",
+    "person": "person:kanishka-ii",
+    "polity": "polity:kushan-empire",
+    "start": {
+      "value": "0230",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0247",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "id": "reign:vasishka-247",
+    "type": "reign",
+    "person": "person:vasishka",
+    "polity": "polity:kushan-empire",
+    "start": {
+      "value": "0247",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0267",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "id": "reign:vasudeva-ii-270",
+    "type": "reign",
+    "person": "person:vasudeva-ii",
+    "polity": "polity:kushan-empire",
+    "start": {
+      "value": "0270",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0300",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "id": "reign:kipunada-335",
+    "type": "reign",
+    "person": "person:kipunada",
+    "polity": "polity:kushan-empire",
+    "start": {
+      "value": "0335",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0350",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ],
+    "notes": "Ruled a small remnant near Taxila; the empire proper was gone."
+  },
+  {
+    "id": "reign:sri-gupta-240",
+    "type": "reign",
+    "person": "person:sri-gupta",
+    "polity": "polity:gupta-empire",
+    "start": {
+      "value": "0240",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0280",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4664626"
+      }
+    ]
+  },
+  {
+    "id": "reign:ghatotkacha-gupta-280",
+    "type": "reign",
+    "person": "person:ghatotkacha-gupta",
+    "polity": "polity:gupta-empire",
+    "start": {
+      "value": "0280",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0319",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:chandragupta-i-319",
+    "type": "reign",
+    "person": "person:chandragupta-i",
+    "polity": "polity:gupta-empire",
+    "start": {
+      "value": "0319",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0335",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q849802"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Crowned about 26 February 320; the Gupta era counts from then."
+  },
+  {
+    "id": "reign:samudragupta-335",
+    "type": "reign",
+    "person": "person:samudragupta",
+    "polity": "polity:gupta-empire",
+    "start": {
+      "value": "0335",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0375",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1133363"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:chandragupta-ii-375",
+    "type": "reign",
+    "person": "person:chandragupta-ii",
+    "polity": "polity:gupta-empire",
+    "start": {
+      "value": "0375",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0415",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q844536"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kumaragupta-i-415",
+    "type": "reign",
+    "person": "person:kumaragupta-i",
+    "polity": "polity:gupta-empire",
+    "start": {
+      "value": "0415",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0455",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q470715"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:skandagupta-455",
+    "type": "reign",
+    "person": "person:skandagupta",
+    "polity": "polity:gupta-empire",
+    "start": {
+      "value": "0455",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0467",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skandagupta"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:purugupta-467",
+    "type": "reign",
+    "person": "person:purugupta",
+    "polity": "polity:gupta-empire",
+    "start": {
+      "value": "0467",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0473",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kumaragupta-ii-473",
+    "type": "reign",
+    "person": "person:kumaragupta-ii",
+    "polity": "polity:gupta-empire",
+    "start": {
+      "value": "0473",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0476",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:budhagupta-476",
+    "type": "reign",
+    "person": "person:budhagupta",
+    "polity": "polity:gupta-empire",
+    "start": {
+      "value": "0476",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0495",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4689872"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:narasimhagupta-495",
+    "type": "reign",
+    "person": "person:narasimhagupta",
+    "polity": "polity:gupta-empire",
+    "start": {
+      "value": "0495",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0530",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5152922"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kumaragupta-iii-530",
+    "type": "reign",
+    "person": "person:kumaragupta-iii",
+    "polity": "polity:gupta-empire",
+    "start": {
+      "value": "0530",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0540",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vishnugupta-540",
+    "type": "reign",
+    "person": "person:vishnugupta",
+    "polity": "polity:gupta-empire",
+    "start": {
+      "value": "0540",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0550",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "The last dated Gupta record is from 543."
+  },
+  {
+    "id": "reign:adityavardhana-555",
+    "type": "reign",
+    "person": "person:adityavardhana",
+    "polity": "polity:thanesar-kannauj",
+    "start": {
+      "value": "0555",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0580",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pushyabhuti_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "reign:prabhakaravardhana-580",
+    "type": "reign",
+    "person": "person:prabhakaravardhana",
+    "polity": "polity:thanesar-kannauj",
+    "start": {
+      "value": "0580",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0605",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rajyavardhana-605",
+    "type": "reign",
+    "person": "person:rajyavardhana",
+    "polity": "polity:thanesar-kannauj",
+    "start": {
+      "value": "0605",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0606",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19895694"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Murdered by Shashanka of Gauda."
+  },
+  {
+    "id": "reign:harsha-606",
+    "type": "reign",
+    "person": "person:harsha",
+    "polity": "polity:thanesar-kannauj",
+    "start": {
+      "value": "0606",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0647",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q216895"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:toramana-490",
+    "type": "reign",
+    "person": "person:toramana",
+    "polity": "polity:alchon-huns",
+    "start": {
+      "value": "0490",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0515",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alchon_Huns"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mihirakula-515",
+    "type": "reign",
+    "person": "person:mihirakula",
+    "polity": "polity:alchon-huns",
+    "start": {
+      "value": "0515",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0540",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mihirakula"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Driven back to Kashmir after 528."
+  },
+  {
+    "id": "reign:yashodharman-515",
+    "type": "reign",
+    "person": "person:yashodharman",
+    "polity": "polity:aulikara-malwa",
+    "start": {
+      "value": "0515",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0545",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yashodharman"
+      }
+    ]
+  },
+  {
+    "id": "reign:shashanka-600",
+    "type": "reign",
+    "person": "person:shashanka",
+    "polity": "polity:gauda",
+    "start": {
+      "value": "0600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0625",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shashanka"
+      }
+    ]
+  }
+]

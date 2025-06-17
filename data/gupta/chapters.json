@@ -1,0 +1,58 @@
+[
+  {
+    "id": "chapter:gupta",
+    "type": "chapter",
+    "title": "Kushans, Guptas and Harsha",
+    "order": 4,
+    "from": {
+      "value": "0030",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0647",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Kanishka's Silk Road empire, then the Gupta golden age of Samudragupta and Chandragupta II, the Huna invasions that ended it, and Harsha, the last great king of the north.",
+    "shape": "tree",
+    "roots": [
+      "person:kujula-kadphises",
+      "person:chandragupta-i",
+      "person:toramana",
+      "person:prabhakaravardhana"
+    ],
+    "lists": [
+      {
+        "title": "Kings who fought the Hunas",
+        "members": [
+          "person:bhanugupta",
+          "person:prakashadharma",
+          "person:yashodharman"
+        ]
+      },
+      {
+        "title": "Rival of Harsha",
+        "members": [
+          "person:shashanka"
+        ]
+      },
+      {
+        "title": "Travellers who wrote about India",
+        "members": [
+          "person:faxian",
+          "person:xuanzang"
+        ],
+        "note": "Chinese monks whose diaries tell us what India was like.",
+        "word": "Courtier"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ],
+    "wikidata": "Q11774"
+  }
+]

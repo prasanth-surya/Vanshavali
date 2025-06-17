@@ -1,0 +1,1375 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:vima-takto",
+    "to": "person:kujula-kadphises",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vima-kadphises",
+    "to": "person:vima-takto",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kanishka",
+    "to": "person:vima-kadphises",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanishka"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kujula-kadphises",
+    "to": "dynasty:kushan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vima-takto",
+    "to": "dynasty:kushan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vima-kadphises",
+    "to": "dynasty:kushan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kanishka",
+    "to": "dynasty:kushan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:huvishka",
+    "to": "dynasty:kushan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vasudeva-i",
+    "to": "dynasty:kushan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kanishka-ii",
+    "to": "dynasty:kushan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vasishka",
+    "to": "dynasty:kushan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vasudeva-ii",
+    "to": "dynasty:kushan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kipunada",
+    "to": "dynasty:kushan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kujula-kadphises",
+    "to": "person:vima-takto",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vima-takto",
+    "to": "person:vima-kadphises",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vima-kadphises",
+    "to": "person:kanishka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kanishka",
+    "to": "person:huvishka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:huvishka",
+    "to": "person:vasudeva-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vasudeva-i",
+    "to": "person:kanishka-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kanishka-ii",
+    "to": "person:vasishka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vasishka",
+    "to": "person:vasudeva-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vasudeva-ii",
+    "to": "person:kipunada",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ghatotkacha-gupta",
+    "to": "person:sri-gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:chandragupta-i",
+    "to": "person:ghatotkacha-gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:chandragupta-i",
+    "to": "person:kumaradevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:samudragupta",
+    "to": "person:chandragupta-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Samudragupta"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:samudragupta",
+    "to": "person:kumaradevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Samudragupta"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:samudragupta",
+    "to": "person:dattadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:chandragupta-ii",
+    "to": "person:samudragupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:chandragupta-ii",
+    "to": "person:dattadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ramagupta",
+    "to": "person:samudragupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ramagupta"
+      }
+    ],
+    "kind": "tradition"
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:chandragupta-ii",
+    "to": "person:dhruvadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_II"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:chandragupta-ii",
+    "to": "person:kuberanaga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kumaragupta-i",
+    "to": "person:chandragupta-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kumaragupta-i",
+    "to": "person:dhruvadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prabhavatigupta",
+    "to": "person:chandragupta-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prabhavatigupta",
+    "to": "person:kuberanaga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:skandagupta",
+    "to": "person:kumaragupta-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skandagupta"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:purugupta",
+    "to": "person:kumaragupta-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skandagupta"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:narasimhagupta",
+    "to": "person:purugupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kumaragupta-iii",
+    "to": "person:narasimhagupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vishnugupta",
+    "to": "person:kumaragupta-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sri-gupta",
+    "to": "dynasty:gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ghatotkacha-gupta",
+    "to": "dynasty:gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:chandragupta-i",
+    "to": "dynasty:gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:samudragupta",
+    "to": "dynasty:gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ramagupta",
+    "to": "dynasty:gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:chandragupta-ii",
+    "to": "dynasty:gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kumaragupta-i",
+    "to": "dynasty:gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:skandagupta",
+    "to": "dynasty:gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:purugupta",
+    "to": "dynasty:gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kumaragupta-ii",
+    "to": "dynasty:gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:budhagupta",
+    "to": "dynasty:gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:narasimhagupta",
+    "to": "dynasty:gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kumaragupta-iii",
+    "to": "dynasty:gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vishnugupta",
+    "to": "dynasty:gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sri-gupta",
+    "to": "person:ghatotkacha-gupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ghatotkacha-gupta",
+    "to": "person:chandragupta-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:chandragupta-i",
+    "to": "person:samudragupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:samudragupta",
+    "to": "person:chandragupta-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:chandragupta-ii",
+    "to": "person:kumaragupta-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kumaragupta-i",
+    "to": "person:skandagupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:skandagupta",
+    "to": "person:purugupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:purugupta",
+    "to": "person:kumaragupta-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kumaragupta-ii",
+    "to": "person:budhagupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:budhagupta",
+    "to": "person:narasimhagupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:narasimhagupta",
+    "to": "person:kumaragupta-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kumaragupta-iii",
+    "to": "person:vishnugupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prabhakaravardhana",
+    "to": "person:adityavardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pushyabhuti_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajyavardhana",
+    "to": "person:prabhakaravardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:harsha",
+    "to": "person:prabhakaravardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajyashri",
+    "to": "person:prabhakaravardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:adityavardhana",
+    "to": "dynasty:pushyabhuti",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:prabhakaravardhana",
+    "to": "dynasty:pushyabhuti",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajyavardhana",
+    "to": "dynasty:pushyabhuti",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:harsha",
+    "to": "dynasty:pushyabhuti",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:adityavardhana",
+    "to": "person:prabhakaravardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:prabhakaravardhana",
+    "to": "person:rajyavardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rajyavardhana",
+    "to": "person:harsha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mihirakula",
+    "to": "person:toramana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mihirakula"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:toramana",
+    "to": "dynasty:alchon",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alchon_Huns"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mihirakula",
+    "to": "dynasty:alchon",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alchon_Huns"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:toramana",
+    "to": "person:mihirakula",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alchon_Huns"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kushan-tarim-90",
+    "to": "place:tarim",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:vima-takto",
+    "to": "event:kushan-tarim-90",
+    "side": "polity:kushan-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kanishka-accession",
+    "to": "place:peshawar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanishka"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:fourth-council",
+    "to": "place:kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanishka"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kanishka-stupa",
+    "to": "place:peshawar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanishka"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:sasanians-take-gandhara",
+    "to": "place:peshawar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:gupta-era-320",
+    "to": "place:pataliputra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:samudragupta-wars",
+    "to": "place:prayag",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Samudragupta"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:samudragupta",
+    "to": "event:samudragupta-wars",
+    "side": "polity:gupta-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Samudragupta"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:kipunada",
+    "to": "event:samudragupta-wars",
+    "side": "polity:kushan-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:allahabad-pillar",
+    "to": "place:prayag",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Samudragupta"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:gupta-shaka-war",
+    "to": "place:ujjain",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_II"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:chandragupta-ii",
+    "to": "event:gupta-shaka-war",
+    "side": "polity:gupta-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandragupta_II"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:iron-pillar",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:faxian-visit",
+    "to": "place:pataliputra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Faxian"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:nalanda-founded",
+    "to": "place:nalanda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:skandagupta",
+    "to": "event:skandagupta-huna-war",
+    "side": "polity:gupta-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skandagupta"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ajanta-paintings",
+    "to": "place:ajanta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:deogarh-temple",
+    "to": "place:deogarh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:eran-510",
+    "to": "place:eran",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bhanugupta",
+    "to": "event:eran-510",
+    "side": "polity:gupta-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:toramana",
+    "to": "event:eran-510",
+    "side": "polity:alchon-huns",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alchon_Huns"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:rishthal-515",
+    "to": "place:mandsaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aulikara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:prakashadharma",
+    "to": "event:rishthal-515",
+    "side": "polity:aulikara-malwa",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aulikara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:toramana",
+    "to": "event:rishthal-515",
+    "side": "polity:alchon-huns",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alchon_Huns"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:sondani-528",
+    "to": "place:mandsaur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q105686763"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:yashodharman",
+    "to": "event:sondani-528",
+    "side": "polity:aulikara-malwa",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yashodharman"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mihirakula",
+    "to": "event:sondani-528",
+    "side": "polity:alchon-huns",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mihirakula"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:gupta-end",
+    "to": "place:pataliputra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gupta_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:rajyavardhana-murder",
+    "to": "place:kannauj",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:harsha-crowned",
+    "to": "place:thanesar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:harsha",
+    "to": "event:harsha-shashanka-war",
+    "side": "polity:thanesar-kannauj",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:shashanka",
+    "to": "event:harsha-shashanka-war",
+    "side": "polity:gauda",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shashanka"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:narmada-618",
+    "to": "place:narmada",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pulakeshin_II"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:harsha",
+    "to": "event:narmada-618",
+    "side": "polity:thanesar-kannauj",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:pulakeshin-ii",
+    "to": "event:narmada-618",
+    "side": "polity:chalukya-badami",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pulakeshin_II"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:xuanzang-visit",
+    "to": "place:nalanda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xuanzang"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kannauj-assembly",
+    "to": "place:kannauj",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:harsha-death",
+    "to": "place:kannauj",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha"
+      }
+    ]
+  }
+]
