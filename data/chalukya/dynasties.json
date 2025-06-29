@@ -1,0 +1,23 @@
+[
+  {
+    "id": "dynasty:chalukya-badami",
+    "type": "dynasty",
+    "name": "Chalukyas of Badami",
+    "founded": {
+      "value": "0543",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "0753",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  }
+]

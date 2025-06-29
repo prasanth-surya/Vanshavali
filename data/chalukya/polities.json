@@ -1,0 +1,51 @@
+[
+  {
+    "id": "polity:chalukya-badami",
+    "type": "polity",
+    "name": "Chalukyas of Badami",
+    "dynasty": "dynasty:chalukya-badami",
+    "from": {
+      "value": "0543",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0753",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:badami"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:chalukya-kalyani",
+    "type": "polity",
+    "name": "Western Chalukyas of Kalyani",
+    "from": {
+      "value": "0973",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1189",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Western_Chalukya_Empire"
+      }
+    ],
+    "wikidata": "Q14624218"
+  }
+]

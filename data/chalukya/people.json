@@ -1,0 +1,21 @@
+[
+  {
+    "id": "person:pulakeshin-ii",
+    "type": "person",
+    "name": "Pulakeshin II",
+    "died": {
+      "value": "0642",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Chalukya king of Badami who stopped Harsha at the Narmada and ruled the whole Deccan. The Pallavas killed him when they took his capital in 642.",
+    "epithet": "Stopped Harsha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pulakeshin_II"
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "reign:pulakeshin-ii-610",
+    "type": "reign",
+    "person": "person:pulakeshin-ii",
+    "polity": "polity:chalukya-badami",
+    "start": {
+      "value": "0610",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0642",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "began": "succession",
+    "ended": "death",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pulakeshin_II"
+      }
+    ]
+  }
+]

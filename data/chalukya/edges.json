@@ -1,0 +1,13 @@
+[
+  {
+    "type": "member_of",
+    "from": "person:pulakeshin-ii",
+    "to": "dynasty:chalukya-badami",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pulakeshin_II"
+      }
+    ]
+  }
+]
