@@ -1,0 +1,575 @@
+[
+  {
+    "id": "reign:vijayalaya-848",
+    "type": "reign",
+    "person": "person:vijayalaya",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "0848",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0871",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7929271"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:aditya-i-871",
+    "type": "reign",
+    "person": "person:aditya-i",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "0871",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0907",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3535800"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:parantaka-i-907",
+    "type": "reign",
+    "person": "person:parantaka-i",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "0907",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0955",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7135564"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:gandaraditya-955",
+    "type": "reign",
+    "person": "person:gandaraditya",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "0955",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0957",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:parantaka-ii-957",
+    "type": "reign",
+    "person": "person:parantaka-ii",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "0957",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0970",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parantaka_II"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Arinjaya ruled for a few months in 956–957 before him."
+  },
+  {
+    "id": "reign:uttama-chola-970",
+    "type": "reign",
+    "person": "person:uttama-chola",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "0970",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0985",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rajaraja-i-985",
+    "type": "reign",
+    "person": "person:rajaraja-i",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "0985",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1014",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2128757"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rajendra-i-1014",
+    "type": "reign",
+    "person": "person:rajendra-i",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "1014",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1044",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q211483"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Joint ruler with his father from 1012."
+  },
+  {
+    "id": "reign:rajadhiraja-i-1044",
+    "type": "reign",
+    "person": "person:rajadhiraja-i",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "1044",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1052-05-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2128678"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Killed at Koppam."
+  },
+  {
+    "id": "reign:rajendra-ii-1052",
+    "type": "reign",
+    "person": "person:rajendra-ii",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "1052",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1063",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:virarajendra-1063",
+    "type": "reign",
+    "person": "person:virarajendra",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "1063",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1070",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:athirajendra-1070",
+    "type": "reign",
+    "person": "person:athirajendra",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "1070",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1070",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Killed in a riot after a few months."
+  },
+  {
+    "id": "reign:kulottunga-i-1070",
+    "type": "reign",
+    "person": "person:kulottunga-i",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "1070",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1122",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kulottunga_I"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vikrama-chola-1122",
+    "type": "reign",
+    "person": "person:vikrama-chola",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "1122",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1135",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kulottunga-ii-1135",
+    "type": "reign",
+    "person": "person:kulottunga-ii",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "1135",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1150",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rajaraja-ii-1150",
+    "type": "reign",
+    "person": "person:rajaraja-ii",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "1150",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1173",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rajadhiraja-ii-1173",
+    "type": "reign",
+    "person": "person:rajadhiraja-ii",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "1173",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1178",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kulottunga-iii-1178",
+    "type": "reign",
+    "person": "person:kulottunga-iii",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "1178",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1216",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rajaraja-iii-1216",
+    "type": "reign",
+    "person": "person:rajaraja-iii",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "1216",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1256",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rajendra-iii-1256",
+    "type": "reign",
+    "person": "person:rajendra-iii",
+    "polity": "polity:chola-empire",
+    "start": {
+      "value": "1256",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1279",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Beaten by the Pandyas; the kingdom ended."
+  },
+  {
+    "id": "reign:krishna-iii-939",
+    "type": "reign",
+    "person": "person:krishna-iii",
+    "polity": "polity:rashtrakuta",
+    "start": {
+      "value": "0939",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0967",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishna_III"
+      }
+    ]
+  },
+  {
+    "id": "reign:someshvara-i-1042",
+    "type": "reign",
+    "person": "person:someshvara-i",
+    "polity": "polity:chalukya-kalyani",
+    "start": {
+      "value": "1042",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1068",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Someshvara_I"
+      }
+    ]
+  },
+  {
+    "id": "reign:mahinda-v-982",
+    "type": "reign",
+    "person": "person:mahinda-v",
+    "polity": "polity:anuradhapura",
+    "start": {
+      "value": "0982",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1017",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahinda_V"
+      }
+    ]
+  },
+  {
+    "id": "reign:maravarman-kulasekara-i-1268",
+    "type": "reign",
+    "person": "person:maravarman-kulasekara-i",
+    "polity": "polity:pandya",
+    "start": {
+      "value": "1268",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1308",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maravarman_Kulasekara_Pandyan_I"
+      }
+    ]
+  }
+]

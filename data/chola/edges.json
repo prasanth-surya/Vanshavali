@@ -1,0 +1,1040 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:aditya-i",
+    "to": "person:vijayalaya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aditya_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:parantaka-i",
+    "to": "person:aditya-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aditya_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajaditya",
+    "to": "person:parantaka-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Takkolam"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:gandaraditya",
+    "to": "person:parantaka-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:arinjaya",
+    "to": "person:parantaka-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:arinjaya",
+    "to": "person:kalyani-chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parantaka_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:parantaka-ii",
+    "to": "person:arinjaya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parantaka_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:parantaka-ii",
+    "to": "person:kalyani-chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parantaka_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:uttama-chola",
+    "to": "person:gandaraditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:parantaka-ii",
+    "to": "person:vanavan-mahadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parantaka_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:aditya-ii",
+    "to": "person:parantaka-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parantaka_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajaraja-i",
+    "to": "person:parantaka-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajaraja_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajaraja-i",
+    "to": "person:vanavan-mahadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajaraja_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kundavai",
+    "to": "person:parantaka-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kundavai"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kundavai",
+    "to": "person:vanavan-mahadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kundavai"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:rajaraja-i",
+    "to": "person:ulagamadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajaraja_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajendra-i",
+    "to": "person:rajaraja-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajendra_I"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:rajendra-i",
+    "to": "person:vanavan-mahadevi-rajendra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajendra_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajadhiraja-i",
+    "to": "person:rajendra-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajendra_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajendra-ii",
+    "to": "person:rajendra-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajendra_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:virarajendra",
+    "to": "person:rajendra-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajendra_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ammangadevi",
+    "to": "person:rajendra-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajendra_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:athirajendra",
+    "to": "person:virarajendra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kulottunga-i",
+    "to": "person:ammangadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kulottunga_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vikrama-chola",
+    "to": "person:kulottunga-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajaraja-ii",
+    "to": "person:kulottunga-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajaraja-iii",
+    "to": "person:kulottunga-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajendra-iii",
+    "to": "person:rajaraja-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vijayalaya",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:aditya-i",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:parantaka-i",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:gandaraditya",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:arinjaya",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:parantaka-ii",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:uttama-chola",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajaraja-i",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajendra-i",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajadhiraja-i",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajendra-ii",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:virarajendra",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:athirajendra",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kulottunga-i",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vikrama-chola",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kulottunga-ii",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajaraja-ii",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajadhiraja-ii",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kulottunga-iii",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajaraja-iii",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajendra-iii",
+    "to": "dynasty:chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vijayalaya",
+    "to": "person:aditya-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:aditya-i",
+    "to": "person:parantaka-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:parantaka-i",
+    "to": "person:gandaraditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:gandaraditya",
+    "to": "person:parantaka-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:parantaka-ii",
+    "to": "person:uttama-chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:uttama-chola",
+    "to": "person:rajaraja-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rajaraja-i",
+    "to": "person:rajendra-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rajendra-i",
+    "to": "person:rajadhiraja-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rajadhiraja-i",
+    "to": "person:rajendra-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rajendra-ii",
+    "to": "person:virarajendra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:virarajendra",
+    "to": "person:athirajendra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:athirajendra",
+    "to": "person:kulottunga-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kulottunga-i",
+    "to": "person:vikrama-chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vikrama-chola",
+    "to": "person:kulottunga-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kulottunga-ii",
+    "to": "person:rajaraja-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rajaraja-ii",
+    "to": "person:rajadhiraja-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rajadhiraja-ii",
+    "to": "person:kulottunga-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kulottunga-iii",
+    "to": "person:rajaraja-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rajaraja-iii",
+    "to": "person:rajendra-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:thanjavur-850",
+    "to": "place:thanjavur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:takkolam-949",
+    "to": "place:takkolam",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4872491"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:parantaka-i",
+    "to": "event:takkolam-949",
+    "side": "polity:chola-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Takkolam"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rajaditya",
+    "to": "event:takkolam-949",
+    "side": "polity:chola-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Takkolam"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:krishna-iii",
+    "to": "event:takkolam-949",
+    "side": "polity:rashtrakuta",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Takkolam"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:aditya-ii-murder",
+    "to": "place:thanjavur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parantaka_II"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:rajaraja-sri-lanka",
+    "to": "place:anuradhapura",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajaraja_I"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rajaraja-i",
+    "to": "event:rajaraja-sri-lanka",
+    "side": "polity:chola-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajaraja_I"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mahinda-v",
+    "to": "event:rajaraja-sri-lanka",
+    "side": "polity:anuradhapura",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahinda_V"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:brihadisvara-1010",
+    "to": "place:thanjavur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rajendra-i",
+    "to": "event:rajendra-ganges",
+    "side": "polity:chola-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajendra_I"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:gangaikonda-1025",
+    "to": "place:gangaikonda-cholapuram",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajendra_I"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:srivijaya-1025",
+    "to": "place:palembang",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q16957926"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rajendra-i",
+    "to": "event:srivijaya-1025",
+    "side": "polity:chola-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:sangrama-vijayottunggavarman",
+    "to": "event:srivijaya-1025",
+    "side": "polity:srivijaya",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:koppam-1052",
+    "to": "place:koppam",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4871479"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rajadhiraja-i",
+    "to": "event:koppam-1052",
+    "side": "polity:chola-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Koppam"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rajendra-ii",
+    "to": "event:koppam-1052",
+    "side": "polity:chola-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Koppam"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:someshvara-i",
+    "to": "event:koppam-1052",
+    "side": "polity:chalukya-kalyani",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Koppam"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:athirajendra-1070",
+    "to": "place:gangaikonda-cholapuram",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:darasuram-1160",
+    "to": "place:thanjavur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chola-end-1279",
+    "to": "place:thanjavur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rajendra-iii",
+    "to": "event:chola-end-1279",
+    "side": "polity:chola-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:maravarman-kulasekara-i",
+    "to": "event:chola-end-1279",
+    "side": "polity:pandya",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ]
+  }
+]

@@ -1,0 +1,281 @@
+[
+  {
+    "id": "event:thanjavur-850",
+    "type": "event",
+    "kind": "founding",
+    "name": "Vijayalaya takes Thanjavur",
+    "date": {
+      "value": "0850",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Vijayalaya took the town of Thanjavur from the Muttaraiyar chiefs and made it his capital. The Chola line, known since Ashoka's time, rose again.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "place": "place:thanjavur"
+  },
+  {
+    "id": "event:takkolam-949",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Takkolam",
+    "date": {
+      "value": "0949",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Rashtrakuta emperor Krishna III came south and met the Chola army at Takkolam. The Chola heir Rajaditya was killed by an arrow while sitting on his elephant, and the Cholas lost their northern lands for a generation.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4872491"
+      }
+    ],
+    "place": "place:takkolam",
+    "outcome": "Rashtrakuta win. The Cholas lost Tondaimandalam for about thirty years.",
+    "wikidata": "Q4872491",
+    "winners": [
+      "polity:rashtrakuta"
+    ]
+  },
+  {
+    "id": "event:aditya-ii-murder",
+    "type": "event",
+    "kind": "death",
+    "name": "Prince Aditya II is murdered",
+    "date": {
+      "value": "0969",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Parantaka II's elder son was killed while still the heir. The crime was never cleared up, and the throne passed to his cousin Uttama.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parantaka_II"
+      }
+    ],
+    "place": "place:thanjavur"
+  },
+  {
+    "id": "event:rajaraja-sri-lanka",
+    "type": "event",
+    "kind": "battle",
+    "name": "Rajaraja conquers northern Sri Lanka",
+    "date": {
+      "value": "0993",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Rajaraja's army crossed to Sri Lanka, burned the old capital Anuradhapura and made Polonnaruwa the Chola base on the island.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajaraja_I"
+      }
+    ],
+    "place": "place:anuradhapura",
+    "outcome": "Chola win. Northern Sri Lanka became a Chola province for 75 years.",
+    "winners": [
+      "polity:chola-empire"
+    ]
+  },
+  {
+    "id": "event:brihadisvara-1010",
+    "type": "event",
+    "kind": "building",
+    "name": "The great temple at Thanjavur",
+    "date": {
+      "value": "1010",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Rajaraja finished the Brihadisvara temple, the biggest in India at the time. Its tower is 66 metres tall and the stone on top weighs about 80 tonnes.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brihadisvara_Temple,_Thanjavur"
+      }
+    ],
+    "place": "place:thanjavur"
+  },
+  {
+    "id": "event:rajendra-ganges",
+    "type": "event",
+    "kind": "battle",
+    "name": "Rajendra's march to the Ganges",
+    "date": {
+      "value": "1019",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Rajendra sent his army up the east coast through Odisha and Bengal to the Ganges. It beat the Pala king Mahipala and brought Ganges water back to fill a holy tank in the new capital.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajendra_I"
+      }
+    ],
+    "end": {
+      "value": "1022",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "outcome": "Chola win. The Cholas did not stay in the north, but Rajendra took the title 'the Chola who took the Ganges'.",
+    "winners": [
+      "polity:chola-empire"
+    ],
+    "series": {
+      "title": "Rajendra Chola's expeditions",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:gangaikonda-1025",
+    "type": "event",
+    "kind": "founding",
+    "name": "A new capital: Gangaikonda Cholapuram",
+    "date": {
+      "value": "1025",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Rajendra built a new capital with its own great temple, named 'the city of the Chola who took the Ganges'.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajendra_I"
+      }
+    ],
+    "place": "place:gangaikonda-cholapuram"
+  },
+  {
+    "id": "event:srivijaya-1025",
+    "type": "event",
+    "kind": "battle",
+    "name": "The fleet sails to Srivijaya",
+    "date": {
+      "value": "1025",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Rajendra sent a fleet across the Bay of Bengal to Srivijaya, the trading empire of Sumatra and Malaya. It sacked the capital Palembang, captured the king and came home with a jewelled gate. No other Indian king ever sent an army so far by sea.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q16957926"
+      }
+    ],
+    "place": "place:palembang",
+    "outcome": "Chola win. A raid, not a conquest; the Cholas sailed home with the treasure.",
+    "wikidata": "Q16957926",
+    "winners": [
+      "polity:chola-empire"
+    ],
+    "series": {
+      "title": "Rajendra Chola's expeditions",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:koppam-1052",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Koppam",
+    "date": {
+      "value": "1052-05-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The Cholas met the Western Chalukyas at Koppam on the Krishna river. King Rajadhiraja was killed by arrows on his elephant. His brother Rajendra II took command, won the day and was crowned on the battlefield.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4871479"
+      }
+    ],
+    "place": "place:koppam",
+    "outcome": "Chola win, but the Chola king died in it.",
+    "wikidata": "Q4871479",
+    "winners": [
+      "polity:chola-empire"
+    ]
+  },
+  {
+    "id": "event:athirajendra-1070",
+    "type": "event",
+    "kind": "death",
+    "name": "Athirajendra is killed; Kulottunga takes the throne",
+    "date": {
+      "value": "1070",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The young king Athirajendra died in a riot a few months after being crowned. His cousin Kulottunga, prince of Vengi and Rajendra I's grandson, took the Chola throne.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "place": "place:gangaikonda-cholapuram"
+  },
+  {
+    "id": "event:darasuram-1160",
+    "type": "event",
+    "kind": "building",
+    "name": "The Airavatesvara temple at Darasuram",
+    "date": {
+      "value": "1160",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Rajaraja II built a smaller but richly carved temple at Darasuram, with steps that ring like musical notes.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "place": "place:thanjavur"
+  },
+  {
+    "id": "event:chola-end-1279",
+    "type": "event",
+    "kind": "battle",
+    "name": "The Pandyas end the Cholas",
+    "date": {
+      "value": "1279",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Pandya king Maravarman Kulasekara beat the last Chola, Rajendra III. After more than 400 years, the Chola kingdom was gone.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "place": "place:thanjavur",
+    "outcome": "Pandya win. The end of the Cholas.",
+    "winners": [
+      "polity:pandya"
+    ]
+  }
+]

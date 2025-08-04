@@ -1,0 +1,43 @@
+[
+  {
+    "id": "chapter:chola",
+    "type": "chapter",
+    "title": "The Cholas: kings of the south and the sea",
+    "order": 5,
+    "from": {
+      "value": "0848",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1279",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Rajaraja builds the great temple at Thanjavur; his son Rajendra marches to the Ganges and sends a fleet to Sumatra. Four hundred years of the strongest kingdom in south India.",
+    "shape": "tree",
+    "roots": [
+      "person:vijayalaya"
+    ],
+    "lists": [
+      {
+        "title": "Rivals of the Cholas",
+        "members": [
+          "person:krishna-iii",
+          "person:someshvara-i",
+          "person:mahinda-v",
+          "person:sangrama-vijayottunggavarman",
+          "person:maravarman-kulasekara-i"
+        ],
+        "note": "Each fought a Chola king; click a card to see the war."
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chola_dynasty"
+      }
+    ],
+    "wikidata": "Q151148"
+  }
+]

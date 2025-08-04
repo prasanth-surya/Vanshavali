@@ -1,0 +1,611 @@
+[
+  {
+    "id": "person:vijayalaya",
+    "type": "person",
+    "name": "Vijayalaya",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7929271"
+      }
+    ],
+    "wikidata": "Q7929271",
+    "died": {
+      "value": "0871",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Took Thanjavur from the local Muttaraiyar chiefs around 850 and started the great Chola line again after centuries in the shadows.",
+    "epithet": "The Founder"
+  },
+  {
+    "id": "person:aditya-i",
+    "type": "person",
+    "name": "Aditya I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3535800"
+      }
+    ],
+    "wikidata": "Q3535800",
+    "died": {
+      "value": "0907",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Vijayalaya's son. He ended the Pallavas, took their lands, and built a line of Shiva temples along the Kaveri."
+  },
+  {
+    "id": "person:parantaka-i",
+    "type": "person",
+    "name": "Parantaka I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7135564"
+      }
+    ],
+    "wikidata": "Q7135564",
+    "died": {
+      "value": "0955",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Took Madurai from the Pandyas and raided Sri Lanka, but lost his heir Rajaditya and the northern lands to the Rashtrakutas at Takkolam."
+  },
+  {
+    "id": "person:rajaditya",
+    "type": "person",
+    "name": "Rajaditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Takkolam"
+      }
+    ],
+    "died": {
+      "value": "0949",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Parantaka's eldest son and heir, killed on his elephant at the battle of Takkolam."
+  },
+  {
+    "id": "person:gandaraditya",
+    "type": "person",
+    "name": "Gandaraditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "died": {
+      "value": "0957",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A gentle king who wrote hymns to Shiva."
+  },
+  {
+    "id": "person:arinjaya",
+    "type": "person",
+    "name": "Arinjaya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "died": {
+      "value": "0957",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Parantaka's third son, who ruled for a few months."
+  },
+  {
+    "id": "person:parantaka-ii",
+    "type": "person",
+    "name": "Parantaka II (Sundara Chola)",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parantaka_II"
+      }
+    ],
+    "died": {
+      "value": "0973",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Won back Madurai from the Pandyas. His elder son Aditya II was murdered, so the throne passed first to his cousin Uttama and then to his younger son Rajaraja.",
+    "otherNames": [
+      "Sundara Chola"
+    ]
+  },
+  {
+    "id": "person:kalyani-chola",
+    "type": "person",
+    "name": "Kalyani",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parantaka_II"
+      }
+    ],
+    "gender": "f",
+    "hook": "Queen of Arinjaya and mother of Parantaka II."
+  },
+  {
+    "id": "person:vanavan-mahadevi",
+    "type": "person",
+    "name": "Vanavan Mahadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parantaka_II"
+      }
+    ],
+    "gender": "f",
+    "hook": "Queen of Parantaka II and mother of Rajaraja I and Kundavai. She died on her husband's funeral pyre."
+  },
+  {
+    "id": "person:aditya-ii",
+    "type": "person",
+    "name": "Aditya II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Parantaka_II"
+      }
+    ],
+    "died": {
+      "value": "0969",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Parantaka II's elder son, a brave soldier murdered while still a prince. Who did it was never settled.",
+    "otherNames": [
+      "Aditya Karikala"
+    ]
+  },
+  {
+    "id": "person:kundavai",
+    "type": "person",
+    "name": "Kundavai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kundavai"
+      }
+    ],
+    "gender": "f",
+    "hook": "Rajaraja I's elder sister, who helped raise his son Rajendra and gave temples and hospitals. The Cholas honoured her like a queen."
+  },
+  {
+    "id": "person:uttama-chola",
+    "type": "person",
+    "name": "Uttama Chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "died": {
+      "value": "0985",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Gandaraditya's son, who took the throne ahead of his young cousin Rajaraja and agreed that Rajaraja would follow him."
+  },
+  {
+    "id": "person:rajaraja-i",
+    "type": "person",
+    "name": "Rajaraja I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2128757"
+      }
+    ],
+    "wikidata": "Q2128757",
+    "born": {
+      "value": "0947",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1014",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The greatest Chola. He conquered the Pandyas, the Cheras and northern Sri Lanka, took the Maldives, measured every field for tax, and built the giant Brihadisvara temple at Thanjavur.",
+    "epithet": "The Great",
+    "otherNames": [
+      "Arulmozhi Varman"
+    ]
+  },
+  {
+    "id": "person:vanavan-mahadevi-rajendra",
+    "type": "person",
+    "name": "Tribhuvana Mahadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajendra_I"
+      }
+    ],
+    "gender": "f",
+    "hook": "Chief queen of Rajendra I."
+  },
+  {
+    "id": "person:ulagamadevi",
+    "type": "person",
+    "name": "Lokamahadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajaraja_I"
+      }
+    ],
+    "gender": "f",
+    "hook": "A queen of Rajaraja I who built her own temple beside her husband's at Thanjavur."
+  },
+  {
+    "id": "person:rajendra-i",
+    "type": "person",
+    "name": "Rajendra I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q211483"
+      }
+    ],
+    "wikidata": "Q211483",
+    "born": {
+      "value": "0971",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1044",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Marched to the Ganges and sent a fleet across the sea to Srivijaya in Sumatra, the only Indian king to do so. He built a new capital, Gangaikonda Cholapuram, 'the city of the Chola who took the Ganges'.",
+    "epithet": "Took the Ganges"
+  },
+  {
+    "id": "person:rajadhiraja-i",
+    "type": "person",
+    "name": "Rajadhiraja I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2128678"
+      }
+    ],
+    "wikidata": "Q2128678",
+    "died": {
+      "value": "1052-05-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Rajendra's eldest son, killed by Chalukya archers while riding his elephant at Koppam. His brother was crowned on the battlefield.",
+    "epithet": "Died on his elephant"
+  },
+  {
+    "id": "person:rajendra-ii",
+    "type": "person",
+    "name": "Rajendra II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "died": {
+      "value": "1063",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Took over in the middle of the battle of Koppam, won it, and was crowned on the field."
+  },
+  {
+    "id": "person:virarajendra",
+    "type": "person",
+    "name": "Virarajendra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "died": {
+      "value": "1070",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Rajendra I's third son to rule. He fought the Chalukyas and conquered Kedah in Malaya."
+  },
+  {
+    "id": "person:athirajendra",
+    "type": "person",
+    "name": "Athirajendra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "died": {
+      "value": "1070",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Virarajendra's son, killed in a riot within months of becoming king. He left no heir."
+  },
+  {
+    "id": "person:ammangadevi",
+    "type": "person",
+    "name": "Ammangadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "gender": "f",
+    "hook": "Rajendra I's daughter, married to the Eastern Chalukya king of Vengi. Her son Kulottunga joined the two families on the Chola throne."
+  },
+  {
+    "id": "person:kulottunga-i",
+    "type": "person",
+    "name": "Kulottunga I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kulottunga_I"
+      }
+    ],
+    "died": {
+      "value": "1122",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Rajendra I's grandson through his daughter, raised in Vengi. He took the Chola throne after Athirajendra's death and ruled for fifty years, ending wars and cutting taxes.",
+    "epithet": "The Chalukya-Chola"
+  },
+  {
+    "id": "person:vikrama-chola",
+    "type": "person",
+    "name": "Vikrama Chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "died": {
+      "value": "1135",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Kulottunga's son, who covered the Chidambaram temple roof in gold."
+  },
+  {
+    "id": "person:kulottunga-ii",
+    "type": "person",
+    "name": "Kulottunga II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "died": {
+      "value": "1150",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Vikrama's grandson. A time of peace and temple building."
+  },
+  {
+    "id": "person:rajaraja-ii",
+    "type": "person",
+    "name": "Rajaraja II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "died": {
+      "value": "1173",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Built the Airavatesvara temple at Darasuram."
+  },
+  {
+    "id": "person:rajadhiraja-ii",
+    "type": "person",
+    "name": "Rajadhiraja II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "died": {
+      "value": "1178",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A grandson of Virarajendra, chosen because Rajaraja II had no son. The Pandyas began to break free in his time."
+  },
+  {
+    "id": "person:kulottunga-iii",
+    "type": "person",
+    "name": "Kulottunga III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "died": {
+      "value": "1216",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last strong Chola, who beat the Pandyas and the Hoysalas and built the Kampaheswarar temple."
+  },
+  {
+    "id": "person:rajaraja-iii",
+    "type": "person",
+    "name": "Rajaraja III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "died": {
+      "value": "1256",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A weak king who was captured by his own vassal and had to be rescued by the Hoysalas."
+  },
+  {
+    "id": "person:rajendra-iii",
+    "type": "person",
+    "name": "Rajendra III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
+      }
+    ],
+    "died": {
+      "value": "1279",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Chola. The Pandya king Maravarman Kulasekara beat him, and the Chola kingdom was over.",
+    "epithet": "The last Chola"
+  },
+  {
+    "id": "person:krishna-iii",
+    "type": "person",
+    "name": "Krishna III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishna_III"
+      }
+    ],
+    "wikidata": "Q3536697",
+    "died": {
+      "value": "0967",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Rashtrakuta emperor of the Deccan who beat the Cholas at Takkolam and held their northern lands for thirty years."
+  },
+  {
+    "id": "person:someshvara-i",
+    "type": "person",
+    "name": "Someshvara I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Someshvara_I"
+      }
+    ],
+    "died": {
+      "value": "1068",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Western Chalukya king who fought the Cholas for twenty years. His archers killed Rajadhiraja at Koppam, but he still lost the battle."
+  },
+  {
+    "id": "person:mahinda-v",
+    "type": "person",
+    "name": "Mahinda V",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahinda_V"
+      }
+    ],
+    "died": {
+      "value": "1029",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The king of Anuradhapura in Sri Lanka, captured by Rajendra Chola and taken to India, where he died."
+  },
+  {
+    "id": "person:sangrama-vijayottunggavarman",
+    "type": "person",
+    "name": "Sangrama Vijayottunggavarman",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chola_invasion_of_Srivijaya"
+      }
+    ],
+    "gender": "m",
+    "hook": "King of Srivijaya in Sumatra, captured when Rajendra Chola's fleet sacked his capital."
+  },
+  {
+    "id": "person:maravarman-kulasekara-i",
+    "type": "person",
+    "name": "Maravarman Kulasekara Pandyan I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maravarman_Kulasekara_Pandyan_I"
+      }
+    ],
+    "died": {
+      "value": "1308",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Pandya king who finished the Cholas in 1279 and made Madurai the strongest city in the south."
+  }
+]

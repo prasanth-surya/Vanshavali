@@ -1,0 +1,36 @@
+[
+  {
+    "id": "dynasty:chola",
+    "type": "dynasty",
+    "name": "Chola",
+    "founded": {
+      "value": "0848",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1279",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chola_dynasty"
+      }
+    ],
+    "wikidata": "Q151148"
+  },
+  {
+    "id": "dynasty:pandya",
+    "type": "dynasty",
+    "name": "Pandya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pandya_dynasty"
+      }
+    ],
+    "wikidata": "Q844910"
+  }
+]

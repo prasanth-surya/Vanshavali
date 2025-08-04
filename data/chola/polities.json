@@ -1,0 +1,87 @@
+[
+  {
+    "id": "polity:chola-empire",
+    "type": "polity",
+    "name": "Chola Empire",
+    "dynasty": "dynasty:chola",
+    "from": {
+      "value": "0848",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1279",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:thanjavur"
+      },
+      {
+        "place": "place:gangaikonda-cholapuram",
+        "from": {
+          "value": "1025",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chola_dynasty"
+      }
+    ],
+    "wikidata": "Q151148"
+  },
+  {
+    "id": "polity:pandya",
+    "type": "polity",
+    "name": "Pandya kingdom",
+    "dynasty": "dynasty:pandya",
+    "capitals": [
+      {
+        "place": "place:madurai"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pandya_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:srivijaya",
+    "type": "polity",
+    "name": "Srivijaya",
+    "capitals": [
+      {
+        "place": "place:palembang"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Srivijaya"
+      }
+    ]
+  },
+  {
+    "id": "polity:anuradhapura",
+    "type": "polity",
+    "name": "Kingdom of Anuradhapura",
+    "capitals": [
+      {
+        "place": "place:anuradhapura"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anuradhapura_Kingdom"
+      }
+    ]
+  }
+]
