@@ -1,0 +1,413 @@
+[
+  {
+    "id": "event:peshawar-1001",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Peshawar",
+    "date": {
+      "value": "1001-11-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Mahmud's first great raid. Jayapala's larger army was crushed near Peshawar and the king was taken prisoner. Freed for a ransom, he handed the throne to his son and burned himself to death.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ],
+    "place": "place:peshawar",
+    "outcome": "Ghaznavid win. The Hindu Shahis lost Gandhara.",
+    "winners": [
+      "polity:ghaznavid-empire"
+    ],
+    "series": {
+      "title": "Mahmud of Ghazni's raids",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:chach-1008",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Chach",
+    "date": {
+      "value": "1008-12-31",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Anandapala gathered the kings of Ujjain, Delhi, Kalinjar, Kannauj and Ajmer against Mahmud. The allies were winning until Anandapala's elephant panicked and ran, and the army broke.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q23043477"
+      }
+    ],
+    "place": "place:chach",
+    "outcome": "Ghaznavid win. The road into India was open.",
+    "wikidata": "Q23043477",
+    "winners": [
+      "polity:ghaznavid-empire"
+    ],
+    "series": {
+      "title": "Mahmud of Ghazni's raids",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:kannauj-1018",
+    "type": "event",
+    "kind": "battle",
+    "name": "Mahmud sacks Mathura and Kannauj",
+    "date": {
+      "value": "1018-12-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Mahmud marched deep into the Ganges plain, looted the temples of Mathura and took Kannauj, the old capital of the north.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      }
+    ],
+    "place": "place:kannauj",
+    "outcome": "Ghaznavid win. Mahmud went home with the loot; he did not stay.",
+    "winners": [
+      "polity:ghaznavid-empire"
+    ],
+    "series": {
+      "title": "Mahmud of Ghazni's raids",
+      "n": 3
+    }
+  },
+  {
+    "id": "event:punjab-annexed-1021",
+    "type": "event",
+    "kind": "other",
+    "name": "Mahmud takes the Punjab",
+    "date": {
+      "value": "1021",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Mahmud took Lahore and made the Punjab part of his empire, the only Indian land he kept.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      }
+    ],
+    "place": "place:lahore"
+  },
+  {
+    "id": "event:somnath-1026",
+    "type": "event",
+    "kind": "battle",
+    "name": "Mahmud sacks Somnath",
+    "date": {
+      "value": "1026-01-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Mahmud crossed the desert to the rich Shiva temple of Somnath on the Gujarat coast, broke its idol and carried off its treasure. The Chaulukya king Bhima I fled. The temple was rebuilt within a few years.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Somnath_temple"
+      }
+    ],
+    "place": "place:somnath",
+    "outcome": "Ghaznavid win. The most famous of Mahmud's raids.",
+    "winners": [
+      "polity:ghaznavid-empire"
+    ],
+    "series": {
+      "title": "Mahmud of Ghazni's raids",
+      "n": 4
+    }
+  },
+  {
+    "id": "event:delhi-founded-1052",
+    "type": "event",
+    "kind": "founding",
+    "name": "Anangpal builds Delhi",
+    "date": {
+      "value": "1052",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Tomara king Anangpal II built Lal Kot, the first fort of Delhi, say the bards. Delhi has been a capital ever since.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tomara_dynasty"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:chauhans-take-delhi",
+    "type": "event",
+    "kind": "other",
+    "name": "The Chauhans take Delhi",
+    "date": {
+      "value": "1152",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Vigraharaja IV of Ajmer took Delhi from the Tomaras. Ajmer and Delhi were now one kingdom, the one Prithviraj would inherit.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:kasahrada-1178",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Kasahrada",
+    "date": {
+      "value": "1178",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Muhammad of Ghor's first march into India ended at the foot of Mount Abu, where a Rajput army fighting for the boy king of Gujarat beat him badly.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q111949657"
+      }
+    ],
+    "place": "place:kasahrada",
+    "outcome": "Rajput win. Muhammad turned north to the Punjab instead.",
+    "wikidata": "Q111949657",
+    "winners": [
+      "polity:gujarat-chaulukya"
+    ]
+  },
+  {
+    "id": "event:lahore-1186",
+    "type": "event",
+    "kind": "other",
+    "name": "The Ghurids end the Ghaznavids",
+    "date": {
+      "value": "1186",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Muhammad of Ghor took Lahore, the last Ghaznavid city. Mahmud's family was finished and the Punjab was Ghurid.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+      }
+    ],
+    "place": "place:lahore"
+  },
+  {
+    "id": "event:tarain-1191",
+    "type": "event",
+    "kind": "battle",
+    "name": "First Battle of Tarain",
+    "date": {
+      "value": "1191-01-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Muhammad of Ghor took the fort of Bathinda, and Prithviraj rode to meet him at Tarain north of Delhi. The Rajput charge broke the Ghurid line; Muhammad was wounded by a javelin and carried from the field by a young soldier.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q65089139"
+      }
+    ],
+    "place": "place:tarain",
+    "outcome": "Rajput win. Muhammad fled back to Ghazni.",
+    "wikidata": "Q65089139",
+    "winners": [
+      "polity:ajmer"
+    ],
+    "series": {
+      "title": "The battles of Tarain",
+      "n": 1,
+      "of": 2
+    }
+  },
+  {
+    "id": "event:tarain-1192",
+    "type": "event",
+    "kind": "battle",
+    "name": "Second Battle of Tarain",
+    "date": {
+      "value": "1192-03-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Muhammad came back with a huge army of horse archers. He attacked before dawn, wore down the Rajputs with waves of archers who pretended to run, then charged with fresh horsemen. Prithviraj fled and was captured.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2890128"
+      }
+    ],
+    "place": "place:tarain",
+    "outcome": "Ghurid win. Prithviraj was killed, and north India lay open.",
+    "wikidata": "Q2890128",
+    "winners": [
+      "polity:ghurid-sultanate"
+    ],
+    "series": {
+      "title": "The battles of Tarain",
+      "n": 2,
+      "of": 2
+    }
+  },
+  {
+    "id": "event:delhi-taken-1192",
+    "type": "event",
+    "kind": "other",
+    "name": "Aibak takes Delhi",
+    "date": {
+      "value": "1192",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "After Tarain, Muhammad's general Aibak took Delhi from its Tomara ruler and made it his base.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:chandawar-1194",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Chandawar",
+    "date": {
+      "value": "1194",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Muhammad of Ghor and Aibak marched on Kannauj. Jayachandra's huge army met them on the Yamuna at Chandawar. An arrow killed Jayachandra on his elephant, and his army fled.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4870708"
+      }
+    ],
+    "place": "place:chandawar",
+    "outcome": "Ghurid win. Kannauj and Varanasi fell; the Ganges plain was theirs.",
+    "wikidata": "Q4870708",
+    "winners": [
+      "polity:ghurid-sultanate"
+    ]
+  },
+  {
+    "id": "event:qutb-minar-1199",
+    "type": "event",
+    "kind": "building",
+    "name": "The Qutb Minar is begun",
+    "date": {
+      "value": "1199",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Aibak began the tall stone tower at Delhi, finished by his successors. At 73 metres it is still the tallest brick minaret in the world.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Minar"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:nalanda-1200",
+    "type": "event",
+    "kind": "other",
+    "name": "Nalanda is burned",
+    "date": {
+      "value": "1200",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Bakhtiyar Khalji's men swept through Bihar and burned the Buddhist monasteries. A thick layer of ash at Nalanda is thought to come from this. Buddhism in India never recovered.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bakhtiyar_Khalji"
+      }
+    ],
+    "place": "place:nalanda"
+  },
+  {
+    "id": "event:ghor-death-1206",
+    "type": "event",
+    "kind": "death",
+    "name": "Muhammad of Ghor is murdered",
+    "date": {
+      "value": "1206-03-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "On his way home from the Punjab, Muhammad of Ghor was stabbed to death in his tent by local rebels. He had no son.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+      }
+    ],
+    "place": "place:lahore"
+  },
+  {
+    "id": "event:aibak-sultan-1206",
+    "type": "event",
+    "kind": "other",
+    "name": "Aibak becomes Sultan of Delhi",
+    "date": {
+      "value": "1206-06-25",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "With his master dead, Aibak had himself crowned at Lahore. The Delhi Sultanate had begun; it would last 320 years.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak"
+      }
+    ],
+    "place": "place:lahore"
+  }
+]

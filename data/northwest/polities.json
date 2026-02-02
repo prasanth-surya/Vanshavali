@@ -1,0 +1,194 @@
+[
+  {
+    "id": "polity:kabul-shahi",
+    "type": "polity",
+    "name": "Hindu Shahi kingdom",
+    "dynasty": "dynasty:hindu-shahi",
+    "from": {
+      "value": "0822",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1026",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:kabul"
+      },
+      {
+        "place": "place:lahore"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ]
+  },
+  {
+    "id": "polity:ghaznavid-empire",
+    "type": "polity",
+    "name": "Ghaznavid Empire",
+    "rulerWord": "Sultan",
+    "dynasty": "dynasty:ghaznavid",
+    "from": {
+      "value": "0977",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1186",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:ghazni"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghaznavids"
+      }
+    ],
+    "wikidata": "Q249578"
+  },
+  {
+    "id": "polity:ajmer",
+    "type": "polity",
+    "name": "Kingdom of Ajmer and Delhi",
+    "dynasty": "dynasty:chahamana",
+    "from": {
+      "value": "1113",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1194",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:ajmer"
+      },
+      {
+        "place": "place:delhi",
+        "from": {
+          "value": "1152",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "id": "polity:ghurid-sultanate",
+    "type": "polity",
+    "name": "Ghurid Sultanate",
+    "rulerWord": "Sultan",
+    "dynasty": "dynasty:ghurid",
+    "from": {
+      "value": "1148",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1215",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghurid_dynasty"
+      }
+    ],
+    "wikidata": "Q199443"
+  },
+  {
+    "id": "polity:kannauj-gahadavala",
+    "type": "polity",
+    "name": "Kingdom of Kannauj (Gahadavalas)",
+    "from": {
+      "value": "1089",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1197",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:kannauj"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gahadavala_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:gujarat-chaulukya",
+    "type": "polity",
+    "name": "Kingdom of Gujarat (Chaulukyas)",
+    "from": {
+      "value": "0940",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1244",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chaulukya_dynasty"
+      }
+    ],
+    "wikidata": "Q18211496"
+  },
+  {
+    "id": "polity:delhi-tomara",
+    "type": "polity",
+    "name": "Delhi under the Tomaras",
+    "from": {
+      "value": "0736",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1152",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:delhi"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tomara_dynasty"
+      }
+    ]
+  }
+]

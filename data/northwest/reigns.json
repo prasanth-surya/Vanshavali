@@ -1,0 +1,486 @@
+[
+  {
+    "id": "reign:jayapala-964",
+    "type": "reign",
+    "person": "person:jayapala",
+    "polity": "polity:kabul-shahi",
+    "start": {
+      "value": "0964",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1001",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1568049"
+      }
+    ],
+    "began": "succession",
+    "ended": "abdicated"
+  },
+  {
+    "id": "reign:anandapala-1001",
+    "type": "reign",
+    "person": "person:anandapala",
+    "polity": "polity:kabul-shahi",
+    "start": {
+      "value": "1001",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1010",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4751343"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:trilochanapala-1010",
+    "type": "reign",
+    "person": "person:trilochanapala",
+    "polity": "polity:kabul-shahi",
+    "start": {
+      "value": "1010",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1021",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bhimapala-1021",
+    "type": "reign",
+    "person": "person:bhimapala",
+    "polity": "polity:kabul-shahi",
+    "start": {
+      "value": "1021",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1026",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sabuktigin-977",
+    "type": "reign",
+    "person": "person:sabuktigin",
+    "polity": "polity:ghaznavid-empire",
+    "start": {
+      "value": "0977",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0997",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q32853"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mahmud-of-ghazni-998",
+    "type": "reign",
+    "person": "person:mahmud-of-ghazni",
+    "polity": "polity:ghaznavid-empire",
+    "start": {
+      "value": "0998",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1030-04-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q189271"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:arnoraja-1135",
+    "type": "reign",
+    "person": "person:arnoraja",
+    "polity": "polity:ajmer",
+    "start": {
+      "value": "1135",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1150",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Killed by his son Jagaddeva."
+  },
+  {
+    "id": "reign:jagaddeva-1150",
+    "type": "reign",
+    "person": "person:jagaddeva",
+    "polity": "polity:ajmer",
+    "start": {
+      "value": "1150",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1150",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ],
+    "began": "coup",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:vigraharaja-iv-1150",
+    "type": "reign",
+    "person": "person:vigraharaja-iv",
+    "polity": "polity:ajmer",
+    "start": {
+      "value": "1150",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1164",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q25645331"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:someshvara-chahamana-1169",
+    "type": "reign",
+    "person": "person:someshvara-chahamana",
+    "polity": "polity:ajmer",
+    "start": {
+      "value": "1169",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1177",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Two short reigns, of Vigraharaja's son and nephew, came between."
+  },
+  {
+    "id": "reign:prithviraj-iii-1177",
+    "type": "reign",
+    "person": "person:prithviraj-iii",
+    "polity": "polity:ajmer",
+    "start": {
+      "value": "1177",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1192",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q558219"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "A boy king at first, with his mother ruling for him."
+  },
+  {
+    "id": "reign:govindaraja-iv-1192",
+    "type": "reign",
+    "person": "person:govindaraja-iv",
+    "polity": "polity:ajmer",
+    "start": {
+      "value": "1192",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1193",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "A Ghurid puppet; driven out by his uncle Hariraja."
+  },
+  {
+    "id": "reign:hariraja-1193",
+    "type": "reign",
+    "person": "person:hariraja",
+    "polity": "polity:ajmer",
+    "start": {
+      "value": "1193",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1194",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ghiyath-al-din-ghori-1163",
+    "type": "reign",
+    "person": "person:ghiyath-al-din-ghori",
+    "polity": "polity:ghurid-sultanate",
+    "start": {
+      "value": "1163",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1203",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghiyath_al-Din_Muhammad"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "coRule": true,
+    "notes": "Ruled jointly with his younger brother Muhammad, who did the fighting in India."
+  },
+  {
+    "id": "reign:muhammad-of-ghor-1173",
+    "type": "reign",
+    "person": "person:muhammad-of-ghor",
+    "polity": "polity:ghurid-sultanate",
+    "start": {
+      "value": "1173",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1206-03-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1647182"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Ruled jointly with his brother until 1203."
+  },
+  {
+    "id": "reign:qutb-ud-din-aibak-1206",
+    "type": "reign",
+    "person": "person:qutb-ud-din-aibak",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1206-06-25",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1210-11-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q311151"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Crowned at Lahore after Muhammad of Ghor's murder."
+  },
+  {
+    "id": "reign:jayachandra-1170",
+    "type": "reign",
+    "person": "person:jayachandra",
+    "polity": "polity:kannauj-gahadavala",
+    "start": {
+      "value": "1170",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1194",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jayachandra"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bhima-i-1022",
+    "type": "reign",
+    "person": "person:bhima-i",
+    "polity": "polity:gujarat-chaulukya",
+    "start": {
+      "value": "1022",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1064",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhima_I"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mularaja-ii-1175",
+    "type": "reign",
+    "person": "person:mularaja-ii",
+    "polity": "polity:gujarat-chaulukya",
+    "start": {
+      "value": "1175",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1178",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mularaja_II"
+      }
+    ]
+  },
+  {
+    "id": "reign:anangpal-ii-1051",
+    "type": "reign",
+    "person": "person:anangpal-ii",
+    "polity": "polity:delhi-tomara",
+    "start": {
+      "value": "1051",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1081",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tomara_dynasty"
+      }
+    ]
+  }
+]

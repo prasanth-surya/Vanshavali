@@ -1,0 +1,62 @@
+[
+  {
+    "id": "chapter:northwest",
+    "type": "chapter",
+    "title": "Raiders from the north-west: Mahmud to Muhammad of Ghor",
+    "order": 6,
+    "from": {
+      "value": "0986",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1206",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Mahmud of Ghazni raids India seventeen times and sacks Somnath. Two centuries later Muhammad of Ghor beats Prithviraj Chauhan at Tarain and his slave Aibak becomes the first Sultan of Delhi.",
+    "shape": "tree",
+    "roots": [
+      "person:jayapala",
+      "person:sabuktigin",
+      "person:arnoraja"
+    ],
+    "lists": [
+      {
+        "title": "The Ghurids and their general",
+        "members": [
+          "person:ghiyath-al-din-ghori",
+          "person:muhammad-of-ghor",
+          "person:qutb-ud-din-aibak"
+        ],
+        "note": "Two brothers from Ghor in Afghanistan, and the slave who became the first Sultan of Delhi.",
+        "word": "Courtier"
+      },
+      {
+        "title": "Kings who fought the raiders",
+        "members": [
+          "person:bhima-i",
+          "person:anangpal-ii",
+          "person:mularaja-ii",
+          "person:jayachandra"
+        ]
+      },
+      {
+        "title": "Burned the monasteries",
+        "members": [
+          "person:bakhtiyar-khalji"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+      }
+    ]
+  }
+]

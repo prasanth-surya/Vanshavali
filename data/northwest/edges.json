@@ -1,0 +1,862 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:anandapala",
+    "to": "person:jayapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:trilochanapala",
+    "to": "person:anandapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bhimapala",
+    "to": "person:trilochanapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jayapala",
+    "to": "dynasty:hindu-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:anandapala",
+    "to": "dynasty:hindu-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:trilochanapala",
+    "to": "dynasty:hindu-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bhimapala",
+    "to": "dynasty:hindu-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:jayapala",
+    "to": "person:anandapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:anandapala",
+    "to": "person:trilochanapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:trilochanapala",
+    "to": "person:bhimapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mahmud-of-ghazni",
+    "to": "person:sabuktigin",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sabuktigin",
+    "to": "dynasty:ghaznavid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mahmud-of-ghazni",
+    "to": "dynasty:ghaznavid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sabuktigin",
+    "to": "person:mahmud-of-ghazni",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jagaddeva",
+    "to": "person:arnoraja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vigraharaja-iv",
+    "to": "person:arnoraja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:someshvara-chahamana",
+    "to": "person:arnoraja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:someshvara-chahamana",
+    "to": "person:karpuradevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prithviraj-iii",
+    "to": "person:someshvara-chahamana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prithviraj-iii",
+    "to": "person:karpuradevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:hariraja",
+    "to": "person:someshvara-chahamana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:govindaraja-iv",
+    "to": "person:prithviraj-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:arnoraja",
+    "to": "dynasty:chahamana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jagaddeva",
+    "to": "dynasty:chahamana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vigraharaja-iv",
+    "to": "dynasty:chahamana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:someshvara-chahamana",
+    "to": "dynasty:chahamana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:prithviraj-iii",
+    "to": "dynasty:chahamana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:hariraja",
+    "to": "dynasty:chahamana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:govindaraja-iv",
+    "to": "dynasty:chahamana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:arnoraja",
+    "to": "person:jagaddeva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:jagaddeva",
+    "to": "person:vigraharaja-iv",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vigraharaja-iv",
+    "to": "person:someshvara-chahamana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:someshvara-chahamana",
+    "to": "person:prithviraj-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:prithviraj-iii",
+    "to": "person:govindaraja-iv",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:govindaraja-iv",
+    "to": "person:hariraja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ghiyath-al-din-ghori",
+    "to": "dynasty:ghurid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:muhammad-of-ghor",
+    "to": "dynasty:ghurid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:muhammad-of-ghor",
+    "to": "person:ghiyath-al-din-ghori",
+    "label": "brother of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:qutb-ud-din-aibak",
+    "to": "person:muhammad-of-ghor",
+    "label": "slave general of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:peshawar-1001",
+    "to": "place:peshawar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mahmud-of-ghazni",
+    "to": "event:peshawar-1001",
+    "side": "polity:ghaznavid-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:jayapala",
+    "to": "event:peshawar-1001",
+    "side": "polity:kabul-shahi",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chach-1008",
+    "to": "place:chach",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q23043477"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mahmud-of-ghazni",
+    "to": "event:chach-1008",
+    "side": "polity:ghaznavid-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:anandapala",
+    "to": "event:chach-1008",
+    "side": "polity:kabul-shahi",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kannauj-1018",
+    "to": "place:kannauj",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mahmud-of-ghazni",
+    "to": "event:kannauj-1018",
+    "side": "polity:ghaznavid-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:punjab-annexed-1021",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:somnath-1026",
+    "to": "place:somnath",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Somnath_temple"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mahmud-of-ghazni",
+    "to": "event:somnath-1026",
+    "side": "polity:ghaznavid-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_of_Ghazni"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bhima-i",
+    "to": "event:somnath-1026",
+    "side": "polity:gujarat-chaulukya",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhima_I"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:delhi-founded-1052",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tomara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chauhans-take-delhi",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kasahrada-1178",
+    "to": "place:kasahrada",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q111949657"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:muhammad-of-ghor",
+    "to": "event:kasahrada-1178",
+    "side": "polity:ghurid-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mularaja-ii",
+    "to": "event:kasahrada-1178",
+    "side": "polity:gujarat-chaulukya",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mularaja_II"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:lahore-1186",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:tarain-1191",
+    "to": "place:tarain",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q65089139"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:prithviraj-iii",
+    "to": "event:tarain-1191",
+    "side": "polity:ajmer",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:muhammad-of-ghor",
+    "to": "event:tarain-1191",
+    "side": "polity:ghurid-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:tarain-1192",
+    "to": "place:tarain",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2890128"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:prithviraj-iii",
+    "to": "event:tarain-1192",
+    "side": "polity:ajmer",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:muhammad-of-ghor",
+    "to": "event:tarain-1192",
+    "side": "polity:ghurid-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:qutb-ud-din-aibak",
+    "to": "event:tarain-1192",
+    "side": "polity:ghurid-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:delhi-taken-1192",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chandawar-1194",
+    "to": "place:chandawar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4870708"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:muhammad-of-ghor",
+    "to": "event:chandawar-1194",
+    "side": "polity:ghurid-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:qutb-ud-din-aibak",
+    "to": "event:chandawar-1194",
+    "side": "polity:ghurid-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:jayachandra",
+    "to": "event:chandawar-1194",
+    "side": "polity:kannauj-gahadavala",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jayachandra"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:qutb-minar-1199",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Minar"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:nalanda-1200",
+    "to": "place:nalanda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bakhtiyar_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bakhtiyar-khalji",
+    "to": "event:nalanda-1200",
+    "side": "polity:ghurid-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bakhtiyar_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ghor-death-1206",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:aibak-sultan-1206",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak"
+      }
+    ]
+  }
+]

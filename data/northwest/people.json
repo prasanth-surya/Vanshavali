@@ -1,0 +1,424 @@
+[
+  {
+    "id": "person:jayapala",
+    "type": "person",
+    "name": "Jayapala",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1568049"
+      }
+    ],
+    "wikidata": "Q1568049",
+    "died": {
+      "value": "1001",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Hindu Shahi king of the Punjab who fought the first Ghaznavid raids. Beaten and captured at Peshawar in 1001, he freed himself, gave up his throne to his son and burned himself to death.",
+    "epithet": "First to face Mahmud"
+  },
+  {
+    "id": "person:anandapala",
+    "type": "person",
+    "name": "Anandapala",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4751343"
+      }
+    ],
+    "wikidata": "Q4751343",
+    "died": {
+      "value": "1010",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Jayapala's son. He gathered the kings of north India against Mahmud and lost to him at Chach in 1008."
+  },
+  {
+    "id": "person:trilochanapala",
+    "type": "person",
+    "name": "Trilochanapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ],
+    "died": {
+      "value": "1021",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Anandapala's son, who refused to pay tribute to Mahmud and was killed by his own soldiers."
+  },
+  {
+    "id": "person:bhimapala",
+    "type": "person",
+    "name": "Bhimapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Shahis"
+      }
+    ],
+    "died": {
+      "value": "1026",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Hindu Shahi, who died fighting in 1026."
+  },
+  {
+    "id": "person:sabuktigin",
+    "type": "person",
+    "name": "Sabuktigin",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q32853"
+      }
+    ],
+    "wikidata": "Q32853",
+    "died": {
+      "value": "0997",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A Turkish slave who rose to rule Ghazni in Afghanistan and began the raids into the Punjab that his son Mahmud made famous.",
+    "epithet": "The slave who became king"
+  },
+  {
+    "id": "person:mahmud-of-ghazni",
+    "type": "person",
+    "name": "Mahmud of Ghazni",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q189271"
+      }
+    ],
+    "wikidata": "Q189271",
+    "born": {
+      "value": "0971-10-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1030-04-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Raided India seventeen times in thirty years for its gold, sacked Mathura, Kannauj and Somnath, and took the Punjab. He never tried to rule the rest of India.",
+    "epithet": "Raider of Somnath"
+  },
+  {
+    "id": "person:arnoraja",
+    "type": "person",
+    "name": "Arnoraja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ],
+    "died": {
+      "value": "1150",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A Chauhan king of Ajmer who beat a Ghaznavid raid and was killed by his own son Jagaddeva."
+  },
+  {
+    "id": "person:jagaddeva",
+    "type": "person",
+    "name": "Jagaddeva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ],
+    "died": {
+      "value": "1150",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Killed his father and ruled for a few months before his brother drove him out."
+  },
+  {
+    "id": "person:vigraharaja-iv",
+    "type": "person",
+    "name": "Vigraharaja IV",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q25645331"
+      }
+    ],
+    "wikidata": "Q25645331",
+    "died": {
+      "value": "1164",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Chauhan who took Delhi and Hansi from the Tomaras, drove off a Ghaznavid army and built the college at Ajmer later turned into a mosque.",
+    "epithet": "Took Delhi"
+  },
+  {
+    "id": "person:someshvara-chahamana",
+    "type": "person",
+    "name": "Someshvara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ],
+    "died": {
+      "value": "1177",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Vigraharaja's younger brother, father of Prithviraj. He grew up at the court of the Chaulukyas of Gujarat."
+  },
+  {
+    "id": "person:karpuradevi",
+    "type": "person",
+    "name": "Karpuradevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prithviraj_Chauhan"
+      }
+    ],
+    "gender": "f",
+    "hook": "A Kalachuri princess, Someshvara's queen, who ruled Ajmer for her son Prithviraj while he was a boy."
+  },
+  {
+    "id": "person:prithviraj-iii",
+    "type": "person",
+    "name": "Prithviraj Chauhan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q558219"
+      }
+    ],
+    "wikidata": "Q558219",
+    "born": {
+      "value": "1166",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1192",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "King of Ajmer and Delhi at eleven. He beat Muhammad of Ghor at Tarain in 1191 and lost to him on the same field a year later. He was captured and killed. The famous love story with Samyukta comes from a poem written much later.",
+    "epithet": "Hero of Tarain",
+    "notes": "Most old accounts say he was put to death at Ajmer soon after the second battle. The Prithviraj Raso, with its blinding and revenge at Ghazni, is a poem, not history.",
+    "otherNames": [
+      "Prithviraja III"
+    ]
+  },
+  {
+    "id": "person:hariraja",
+    "type": "person",
+    "name": "Hariraja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ],
+    "died": {
+      "value": "1194",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Prithviraj's brother, who took back Ajmer for two years and killed himself when the Ghurids returned."
+  },
+  {
+    "id": "person:govindaraja-iv",
+    "type": "person",
+    "name": "Govindaraja IV",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
+      }
+    ],
+    "gender": "m",
+    "hook": "Prithviraj's small son, set on the throne of Ajmer by Muhammad of Ghor as a puppet."
+  },
+  {
+    "id": "person:ghiyath-al-din-ghori",
+    "type": "person",
+    "name": "Ghiyath al-Din Muhammad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghiyath_al-Din_Muhammad"
+      }
+    ],
+    "died": {
+      "value": "1203",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The elder Ghurid brother, who ruled from Ghor in Afghanistan while his brother Muhammad conquered India for them both."
+  },
+  {
+    "id": "person:muhammad-of-ghor",
+    "type": "person",
+    "name": "Muhammad of Ghor",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1647182"
+      }
+    ],
+    "wikidata": "Q1647182",
+    "born": {
+      "value": "1144",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1206-03-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Unlike Mahmud, he came to stay. Beaten at Tarain in 1191, he came back the next year, killed Prithviraj and Jayachandra, and left his slave general Aibak to rule Delhi. Murdered on his way home in 1206.",
+    "epithet": "The conqueror who stayed",
+    "otherNames": [
+      "Mu'izz al-Din Muhammad",
+      "Shihab al-Din"
+    ]
+  },
+  {
+    "id": "person:qutb-ud-din-aibak",
+    "type": "person",
+    "name": "Qutb ud-Din Aibak",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q311151"
+      }
+    ],
+    "wikidata": "Q311151",
+    "died": {
+      "value": "1210-11-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Muhammad of Ghor's slave general, who took Delhi in 1192, began the Qutb Minar and, when his master died, became the first Sultan of Delhi. He died falling from his horse at polo.",
+    "epithet": "The first Sultan of Delhi"
+  },
+  {
+    "id": "person:jayachandra",
+    "type": "person",
+    "name": "Jayachandra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jayachandra"
+      }
+    ],
+    "died": {
+      "value": "1194",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Gahadavala king of Kannauj and Varanasi, killed by an arrow at Chandawar in 1194. Later poems made him the traitor 'Jaichand' who invited the Ghurids; there is no proof of that.",
+    "epithet": "Killed at Chandawar"
+  },
+  {
+    "id": "person:bhima-i",
+    "type": "person",
+    "name": "Bhima I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhima_I"
+      }
+    ],
+    "died": {
+      "value": "1064",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Chaulukya king of Gujarat in whose time Mahmud sacked Somnath. He fled to a fort and rebuilt the temple afterwards."
+  },
+  {
+    "id": "person:mularaja-ii",
+    "type": "person",
+    "name": "Mularaja II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mularaja_II"
+      }
+    ],
+    "died": {
+      "value": "1178",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A boy king of Gujarat in whose name a Rajput army beat Muhammad of Ghor at Kasahrada in 1178."
+  },
+  {
+    "id": "person:anangpal-ii",
+    "type": "person",
+    "name": "Anangpal II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tomara_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "The Tomara king who, the old bards say, founded the city of Delhi in 1052 and raised the iron pillar there.",
+    "notes": "Known mostly from bardic tradition; a few coins and inscriptions."
+  },
+  {
+    "id": "person:bakhtiyar-khalji",
+    "type": "person",
+    "name": "Bakhtiyar Khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bakhtiyar_Khalji"
+      }
+    ],
+    "died": {
+      "value": "1206",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A Ghurid officer who took Bihar and Bengal around 1200 and is blamed for burning the monasteries, perhaps Nalanda itself.",
+    "notes": "Whether he destroyed Nalanda is argued about."
+  }
+]
