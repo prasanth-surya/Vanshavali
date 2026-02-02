@@ -1,0 +1,738 @@
+[
+  {
+    "id": "person:pulakeshin-i",
+    "type": "person",
+    "name": "Pulakeshin I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Built the hill fort of Badami in 543 and made the Chalukyas kings. He performed the horse sacrifice to show it.",
+    "epithet": "Founder of Badami"
+  },
+  {
+    "id": "person:kirtivarman-i",
+    "type": "person",
+    "name": "Kirtivarman I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Pulakeshin I's son, who took the Konkan coast and Vengi and cut the first cave temples at Badami."
+  },
+  {
+    "id": "person:mangalesha",
+    "type": "person",
+    "name": "Mangalesha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Kirtivarman's brother, who ruled for his young nephew and then would not give up the throne. Pulakeshin II killed him in a civil war."
+  },
+  {
+    "id": "person:kubja-vishnuvardhana",
+    "type": "person",
+    "name": "Kubja Vishnuvardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Chalukyas"
+      }
+    ],
+    "gender": "m",
+    "hook": "Pulakeshin II's brother, sent to rule Vengi on the east coast. His family, the Eastern Chalukyas, ruled there for 450 years and later married into the Cholas.",
+    "epithet": "Founder of Vengi"
+  },
+  {
+    "id": "person:vikramaditya-i",
+    "type": "person",
+    "name": "Vikramaditya I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vikramaditya_I"
+      }
+    ],
+    "gender": "m",
+    "hook": "Pulakeshin II's son, who won back Badami from the Pallavas after thirteen years and put the broken kingdom together."
+  },
+  {
+    "id": "person:vinayaditya",
+    "type": "person",
+    "name": "Vinayaditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Vikramaditya's son, who ruled in peace and sent an army to the north."
+  },
+  {
+    "id": "person:vijayaditya-chalukya",
+    "type": "person",
+    "name": "Vijayaditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Ruled for 37 years and built the Sangameshwara temple at Pattadakal."
+  },
+  {
+    "id": "person:vikramaditya-ii",
+    "type": "person",
+    "name": "Vikramaditya II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vikramaditya_II"
+      }
+    ],
+    "gender": "m",
+    "hook": "Took the Pallava capital Kanchi three times and did not sack it, giving gold to its temples instead. His queens built the great Virupaksha temple at Pattadakal.",
+    "epithet": "Spared Kanchi"
+  },
+  {
+    "id": "person:kirtivarman-ii",
+    "type": "person",
+    "name": "Kirtivarman II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "The last Badami Chalukya, pushed off the throne by his own governor Dantidurga in 753."
+  },
+  {
+    "id": "person:simhavishnu",
+    "type": "person",
+    "name": "Simhavishnu",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Made the Pallavas of Kanchi a great power again and beat the Cholas. The poet Bharavi lived at his court."
+  },
+  {
+    "id": "person:mahendravarman-i",
+    "type": "person",
+    "name": "Mahendravarman I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahendravarman_I"
+      }
+    ],
+    "gender": "m",
+    "hook": "A king who wrote plays, painted, composed music and cut the first rock temples of the Tamil country. He called himself 'the curious-minded'. Pulakeshin II beat him at Pullalur.",
+    "epithet": "The curious-minded king"
+  },
+  {
+    "id": "person:narasimhavarman-i",
+    "type": "person",
+    "name": "Narasimhavarman I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narasimhavarman_I"
+      }
+    ],
+    "gender": "m",
+    "hook": "Avenged his father: with his general Paranjothi he beat Pulakeshin II and burned Badami in 642, taking the title Vatapikondan, 'taker of Vatapi'. The shore temples and rathas of Mahabalipuram are his.",
+    "epithet": "Took Vatapi"
+  },
+  {
+    "id": "person:mahendravarman-ii",
+    "type": "person",
+    "name": "Mahendravarman II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Narasimhavarman's son, king for only two years."
+  },
+  {
+    "id": "person:paramesvaravarman-i",
+    "type": "person",
+    "name": "Paramesvaravarman I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Fought the Chalukyas again and built the Ganesha ratha at Mahabalipuram."
+  },
+  {
+    "id": "person:narasimhavarman-ii",
+    "type": "person",
+    "name": "Narasimhavarman II Rajasimha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narasimhavarman_II"
+      }
+    ],
+    "gender": "m",
+    "hook": "A peaceful king who built the Shore Temple at Mahabalipuram and the Kailasanatha temple at Kanchi, and sent envoys to China.",
+    "epithet": "Built the Shore Temple"
+  },
+  {
+    "id": "person:paramesvaravarman-ii",
+    "type": "person",
+    "name": "Paramesvaravarman II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Died fighting the Chalukyas and the Gangas, leaving no son."
+  },
+  {
+    "id": "person:nandivarman-ii",
+    "type": "person",
+    "name": "Nandivarman II Pallavamalla",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nandivarman_II"
+      }
+    ],
+    "gender": "m",
+    "hook": "A twelve-year-old boy from a cousin line, chosen king by the ministers. He ruled 65 years, lost and won back Kanchi, married a Rashtrakuta princess and built the Vaikuntha Perumal temple.",
+    "epithet": "The boy chosen king"
+  },
+  {
+    "id": "person:dantivarman",
+    "type": "person",
+    "name": "Dantivarman",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Nandivarman's son, who lost land to the Rashtrakutas and the Pandyas."
+  },
+  {
+    "id": "person:aparajita",
+    "type": "person",
+    "name": "Aparajita",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aparajitavarman"
+      }
+    ],
+    "gender": "m",
+    "hook": "The last Pallava king. He won at Thirupurambiyam with the help of the Chola Aditya I, who then turned on him and killed him in battle around 897.",
+    "epithet": "The last Pallava"
+  },
+  {
+    "id": "person:dantidurga",
+    "type": "person",
+    "name": "Dantidurga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "A Chalukya governor who threw off his masters in 753 and founded the Rashtrakuta empire, which ruled the Deccan for 220 years.",
+    "epithet": "Founder of the Rashtrakutas"
+  },
+  {
+    "id": "person:krishna-i",
+    "type": "person",
+    "name": "Krishna I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Dantidurga's uncle, who finished off the Chalukyas and had the Kailasa temple at Ellora carved out of a single hill of rock.",
+    "epithet": "Carved Kailasa out of the rock"
+  },
+  {
+    "id": "person:govinda-ii",
+    "type": "person",
+    "name": "Govinda II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Krishna's elder son, who lost the throne to his brother Dhruva."
+  },
+  {
+    "id": "person:dhruva-dharavarsha",
+    "type": "person",
+    "name": "Dhruva Dharavarsha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dhruva_Dharavarsha"
+      }
+    ],
+    "gender": "m",
+    "hook": "Took the throne from his brother, then marched north and beat both the Pratihara Vatsaraja and the Pala Dharmapala in the Ganga plain. The Rashtrakutas were now India's strongest power.",
+    "epithet": "Beat the north's two great kings"
+  },
+  {
+    "id": "person:govinda-iii",
+    "type": "person",
+    "name": "Govinda III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Dhruva's son, who marched to the Himalaya, took Kannauj, and made the Pallavas, Pandyas and Gangas pay tribute. Never beaten.",
+    "epithet": "Never beaten"
+  },
+  {
+    "id": "person:amoghavarsha-i",
+    "type": "person",
+    "name": "Amoghavarsha I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amoghavarsha"
+      }
+    ],
+    "born": {
+      "value": "0800",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "0878",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "King for 64 years, a Jain who wrote the first book on Kannada poetry and built the new capital Manyakheta. Arab travellers counted him among the four great kings of the world.",
+    "epithet": "One of the four great kings of the world"
+  },
+  {
+    "id": "person:krishna-ii",
+    "type": "person",
+    "name": "Krishna II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Amoghavarsha's son, who fought the Pratiharas and the Cholas."
+  },
+  {
+    "id": "person:indra-iii",
+    "type": "person",
+    "name": "Indra III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indra_III"
+      }
+    ],
+    "gender": "m",
+    "hook": "Krishna II's grandson, who sacked Kannauj, the Pratihara capital, around 916.",
+    "epithet": "Sacked Kannauj"
+  },
+  {
+    "id": "person:amoghavarsha-iii",
+    "type": "person",
+    "name": "Amoghavarsha III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Indra III's brother, a quiet king whose son Krishna III was the real ruler."
+  },
+  {
+    "id": "person:gopala-pala",
+    "type": "person",
+    "name": "Gopala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ],
+    "gender": "m",
+    "hook": "Chosen king by the chiefs of Bengal to end years of fighting, 'the law of the fishes' where the big ate the small. He founded the Pala dynasty and the Odantapuri monastery.",
+    "epithet": "Chosen king by the chiefs"
+  },
+  {
+    "id": "person:dharmapala-pala",
+    "type": "person",
+    "name": "Dharmapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dharmapala_(emperor)"
+      }
+    ],
+    "gender": "m",
+    "hook": "Made Bengal a great power, held court at Kannauj with kings bowing to him, and founded the Vikramashila monastery. A devout Buddhist in a Hindu age.",
+    "epithet": "Founded Vikramashila"
+  },
+  {
+    "id": "person:rannadevi",
+    "type": "person",
+    "name": "Rannadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dharmapala_(emperor)"
+      }
+    ],
+    "gender": "f",
+    "hook": "A Rashtrakuta princess, Dharmapala's queen and Devapala's mother."
+  },
+  {
+    "id": "person:devapala-pala",
+    "type": "person",
+    "name": "Devapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Devapala_(Pala_dynasty)"
+      }
+    ],
+    "gender": "m",
+    "hook": "Dharmapala's son, under whom the Palas were at their strongest. The king of Srivijaya in Sumatra asked him for land to build a monastery at Nalanda."
+  },
+  {
+    "id": "person:narayanapala",
+    "type": "person",
+    "name": "Narayanapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ],
+    "gender": "m",
+    "hook": "A long reign in which the Palas lost ground to the Pratiharas and Rashtrakutas."
+  },
+  {
+    "id": "person:mahipala-i-pala",
+    "type": "person",
+    "name": "Mahipala I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahipala"
+      }
+    ],
+    "gender": "m",
+    "hook": "Rebuilt Pala power after a century of decline, and faced Rajendra Chola's army from the far south around 1021.",
+    "epithet": "Rebuilt the Palas"
+  },
+  {
+    "id": "person:ramapala",
+    "type": "person",
+    "name": "Ramapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ],
+    "gender": "m",
+    "hook": "The last strong Pala, who won back north Bengal from the Kaivarta rebels. The poem Ramacharitam tells his story. After him the Senas took Bengal."
+  },
+  {
+    "id": "person:nagabhata-i",
+    "type": "person",
+    "name": "Nagabhata I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Led the kings of the west against the Arab armies coming out of Sindh and stopped them around 738. Founder of the Pratihara dynasty.",
+    "epithet": "Stopped the Arabs"
+  },
+  {
+    "id": "person:vatsaraja",
+    "type": "person",
+    "name": "Vatsaraja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Nagabhata's great-nephew, who took Kannauj and started the three-way war for it with the Palas and Rashtrakutas."
+  },
+  {
+    "id": "person:nagabhata-ii",
+    "type": "person",
+    "name": "Nagabhata II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nagabhata_II"
+      }
+    ],
+    "gender": "m",
+    "hook": "Beat Dharmapala, took Kannauj for good around 816 and made it the Pratihara capital. He rebuilt the Somnath temple after an Arab raid.",
+    "epithet": "Took Kannauj"
+  },
+  {
+    "id": "person:ramabhadra",
+    "type": "person",
+    "name": "Ramabhadra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Nagabhata II's son, a short and weak reign."
+  },
+  {
+    "id": "person:mihira-bhoja",
+    "type": "person",
+    "name": "Mihira Bhoja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mihira_Bhoja"
+      }
+    ],
+    "gender": "m",
+    "hook": "Ruled for nearly fifty years over the whole of north India, from Gujarat to Bengal's border. Arab travellers said no king in India had a better cavalry or kept his people safer from robbers.",
+    "epithet": "The greatest Pratihara"
+  },
+  {
+    "id": "person:mahendrapala-i",
+    "type": "person",
+    "name": "Mahendrapala I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahendrapala_I"
+      }
+    ],
+    "gender": "m",
+    "hook": "Bhoja's son, who pushed east into Bengal. The playwright Rajashekhara was his teacher."
+  },
+  {
+    "id": "person:bhoja-ii-pratihara",
+    "type": "person",
+    "name": "Bhoja II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Mahendrapala's son, king for three years."
+  },
+  {
+    "id": "person:mahipala-i-pratihara",
+    "type": "person",
+    "name": "Mahipala I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Lost Kannauj to the Rashtrakuta Indra III around 916 and never fully recovered it. The Pratiharas began to shrink."
+  },
+  {
+    "id": "person:rajyapala-pratihara",
+    "type": "person",
+    "name": "Rajyapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ],
+    "gender": "m",
+    "hook": "Fled when Mahmud of Ghazni took Kannauj in 1018, and was killed by the Chandela king for his cowardice.",
+    "epithet": "Fled from Mahmud"
+  },
+  {
+    "id": "person:bhoja-paramara",
+    "type": "person",
+    "name": "Bhoja of Dhar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhoja"
+      }
+    ],
+    "gender": "m",
+    "hook": "The Paramara king of Malwa who wrote books on everything from poetry to building and astronomy, founded a Sanskrit college at Dhar, and built the huge unfinished Bhojeshwar temple. A thousand stories make him the ideal scholar-king.",
+    "epithet": "The scholar-king"
+  },
+  {
+    "id": "person:vidyadhara-chandela",
+    "type": "person",
+    "name": "Vidyadhara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vidyadhara_(Chandela_dynasty)"
+      }
+    ],
+    "gender": "m",
+    "hook": "The Chandela king of Khajuraho who killed the fleeing Pratihara king, faced Mahmud of Ghazni twice and kept his kingdom with a gift of 300 elephants. The Kandariya Mahadeva temple is his.",
+    "epithet": "Built the Kandariya Mahadeva"
+  },
+  {
+    "id": "person:mularaja-i",
+    "type": "person",
+    "name": "Mularaja I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mularaja"
+      }
+    ],
+    "gender": "m",
+    "hook": "Founder of the Chaulukya, or Solanki, kingdom of Gujarat at Patan in 940."
+  },
+  {
+    "id": "person:kumarapala-chaulukya",
+    "type": "person",
+    "name": "Kumarapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kumarapala_(Chaulukya_dynasty)"
+      }
+    ],
+    "gender": "m",
+    "hook": "The Chaulukya king of Gujarat who became a Jain under the teacher Hemachandra, banned the killing of animals, and rebuilt the Somnath temple in stone in 1169.",
+    "epithet": "Rebuilt Somnath in stone"
+  },
+  {
+    "id": "person:vishnuvardhana-hoysala",
+    "type": "person",
+    "name": "Vishnuvardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vishnuvardhana"
+      }
+    ],
+    "gender": "m",
+    "hook": "The Hoysala king who beat the Cholas at Talakad and built the Chennakesava temple at Belur, carved like lace.",
+    "epithet": "Built Belur"
+  },
+  {
+    "id": "person:ganapati-deva",
+    "type": "person",
+    "name": "Ganapati Deva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ganapati_(Kakatiya_dynasty)"
+      }
+    ],
+    "gender": "m",
+    "hook": "The greatest Kakatiya king, who ruled all of the Telugu country from Warangal for 63 years and made his daughter Rudrama his heir."
+  },
+  {
+    "id": "person:rudrama-devi",
+    "type": "person",
+    "name": "Rudrama Devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rudrama_Devi"
+      }
+    ],
+    "gender": "f",
+    "hook": "Queen of the Kakatiyas in her own right for 27 years, dressed as a man and leading armies, and the grandmother of Prataparudra. Marco Polo heard of her and praised her rule.",
+    "epithet": "The warrior queen of Warangal"
+  },
+  {
+    "id": "person:vikramaditya-vi",
+    "type": "person",
+    "name": "Vikramaditya VI",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vikramaditya_VI"
+      }
+    ],
+    "gender": "m",
+    "hook": "The greatest of the later Chalukyas of Kalyani, who ruled fifty years, beat the Cholas at Vengi and started his own era. The poet Bilhana wrote his life."
+  },
+  {
+    "id": "person:muhammad-bin-qasim",
+    "type": "person",
+    "name": "Muhammad bin Qasim",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_al-Qasim"
+      }
+    ],
+    "born": {
+      "value": "0695",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "0715",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A seventeen-year-old Arab general who took Sindh in 712, the first Muslim conquest in India. He was recalled and put to death at twenty.",
+    "epithet": "Took Sindh at seventeen"
+  }
+]

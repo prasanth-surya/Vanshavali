@@ -1,0 +1,475 @@
+[
+  {
+    "id": "event:pullalur-618",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Pullalur",
+    "date": {
+      "value": "0618",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Pulakeshin II marched south to the gates of Kanchi and fought Mahendravarman at Pullalur. Each side said it won; the Pallavas kept Kanchi but lost the land to the north.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Pullalur"
+      }
+    ],
+    "place": "place:pullalur",
+    "outcome": "Disputed. The Chalukyas took Vengi; the Pallavas kept Kanchi.",
+    "winners": [],
+    "series": {
+      "title": "Pallavas against Chalukyas",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:aihole-634",
+    "type": "event",
+    "kind": "artefact",
+    "name": "The Aihole inscription",
+    "date": {
+      "value": "0634",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The poet Ravikirti carved a long Sanskrit poem on the Meguti temple at Aihole praising Pulakeshin II's victories, including his stand against Harsha on the Narmada. It is dated, so historians trust it.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ],
+    "place": "place:aihole"
+  },
+  {
+    "id": "event:vatapi-642",
+    "type": "event",
+    "kind": "battle",
+    "name": "The Pallavas burn Vatapi",
+    "date": {
+      "value": "0642",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Narasimhavarman I avenged his father. His general Paranjothi beat the Chalukyas three times, stormed Badami and burned it. Pulakeshin II died in the fighting, and the Pallavas held Badami for thirteen years.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Vatapi"
+      }
+    ],
+    "place": "place:badami",
+    "outcome": "Pallava win. Narasimhavarman took the title Vatapikondan.",
+    "winners": [
+      "polity:pallava"
+    ],
+    "series": {
+      "title": "Pallavas against Chalukyas",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:mahabalipuram-650",
+    "type": "event",
+    "kind": "building",
+    "name": "The rathas and the Shore Temple",
+    "date": {
+      "value": "0650",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "At Mahabalipuram the Pallavas carved whole temples, the rathas, out of single boulders, cut the great relief of the Descent of the Ganga, and later built the Shore Temple facing the sea.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"
+      }
+    ],
+    "place": "place:mahabalipuram",
+    "end": {
+      "value": "0720",
+      "precision": "year",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:sindh-712",
+    "type": "event",
+    "kind": "battle",
+    "name": "The Arabs take Sindh",
+    "date": {
+      "value": "0712",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Muhammad bin Qasim's Arab army took the port of Debal and beat Raja Dahir, who died fighting. Sindh became part of the Arab empire, the first Muslim rule in India; it did not spread further for 300 years.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Umayyad_campaigns_in_India"
+      }
+    ],
+    "place": "place:debal",
+    "outcome": "Arab win. Sindh was taken.",
+    "winners": [
+      "polity:umayyad-caliphate"
+    ],
+    "series": {
+      "title": "The Arabs in the west",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:navsari-739",
+    "type": "event",
+    "kind": "battle",
+    "name": "The Arabs are stopped at Navsari",
+    "date": {
+      "value": "0739",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "An Arab army from Sindh pushed south into Gujarat and was beaten by the Chalukya prince Avanijanashraya Pulakeshin near Navsari. Nagabhata I stopped another in the north. The Arabs stayed in Sindh.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Navsari"
+      }
+    ],
+    "place": "place:navsari",
+    "outcome": "Chalukya win.",
+    "series": {
+      "title": "The Arabs in the west",
+      "n": 2
+    },
+    "against": "The Arab army from Sindh",
+    "winners": [
+      "polity:chalukya-badami"
+    ]
+  },
+  {
+    "id": "event:dantidurga-753",
+    "type": "event",
+    "kind": "other",
+    "name": "The Rashtrakutas take the Deccan",
+    "date": {
+      "value": "0753",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Dantidurga, a Chalukya governor, threw off his king Kirtivarman II and made himself emperor of the Deccan.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ],
+    "place": "place:badami"
+  },
+  {
+    "id": "event:kailasa-760",
+    "type": "event",
+    "kind": "building",
+    "name": "The Kailasa temple at Ellora",
+    "date": {
+      "value": "0760",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Krishna I's workers cut down into a hill of rock and carved a whole temple out of it, as big as the Parthenon, with elephants, towers and halls, all from one stone. Nothing like it exists anywhere.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora"
+      }
+    ],
+    "place": "place:ellora"
+  },
+  {
+    "id": "event:vikramashila-783",
+    "type": "event",
+    "kind": "founding",
+    "name": "Vikramashila is founded",
+    "date": {
+      "value": "0783",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Dharmapala founded the Vikramashila monastery on the Ganga, which with Nalanda made Bengal the centre of Buddhist learning for 400 years.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vikramashila"
+      }
+    ],
+    "place": "place:vikramashila"
+  },
+  {
+    "id": "event:kannauj-court-791",
+    "type": "event",
+    "kind": "other",
+    "name": "Dharmapala's court at Kannauj",
+    "date": {
+      "value": "0791",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Dharmapala took Kannauj, put his own man on its throne, and held a court where kings from Punjab to Malwa bowed to him, says his inscription. Three empires now fought for the city.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tripartite_Struggle"
+      }
+    ],
+    "place": "place:kannauj"
+  },
+  {
+    "id": "event:gwalior-800",
+    "type": "event",
+    "kind": "battle",
+    "name": "Govinda III beats the Pratiharas",
+    "date": {
+      "value": "0800",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Rashtrakuta Govinda III marched north and beat Nagabhata II near Gwalior. Dharmapala and his puppet king at Kannauj both bowed to him before he went home.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tripartite_Struggle"
+      }
+    ],
+    "place": "place:gwalior-battle",
+    "outcome": "Rashtrakuta win, but they did not stay.",
+    "winners": [
+      "polity:rashtrakuta"
+    ]
+  },
+  {
+    "id": "event:munger-816",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Munger",
+    "date": {
+      "value": "0816",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Nagabhata II beat Dharmapala at Munger in Bihar and took Kannauj for good. The Pratiharas made it their capital and the three-way war was over.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tripartite_Struggle"
+      }
+    ],
+    "place": "place:munger",
+    "outcome": "Pratihara win. Kannauj was theirs for a century.",
+    "winners": [
+      "polity:gurjara-pratihara"
+    ]
+  },
+  {
+    "id": "event:manyakheta-818",
+    "type": "event",
+    "kind": "founding",
+    "name": "Manyakheta, the Rashtrakuta capital",
+    "date": {
+      "value": "0818",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Amoghavarsha I built a new capital at Manyakheta, which an Arab traveller called one of the great cities of the world.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amoghavarsha"
+      }
+    ],
+    "place": "place:manyakheta"
+  },
+  {
+    "id": "event:kannauj-sack-916",
+    "type": "event",
+    "kind": "siege",
+    "name": "Indra III sacks Kannauj",
+    "date": {
+      "value": "0916",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Rashtrakuta Indra III rode north, crossed the Yamuna and sacked Kannauj. The Pratihara king Mahipala fled. The Pratiharas never fully recovered.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indra_III"
+      }
+    ],
+    "place": "place:kannauj",
+    "outcome": "Rashtrakuta win.",
+    "winners": [
+      "polity:rashtrakuta"
+    ]
+  },
+  {
+    "id": "event:khajuraho-950",
+    "type": "event",
+    "kind": "building",
+    "name": "The temples of Khajuraho",
+    "date": {
+      "value": "0950",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Chandela kings built some 85 temples at Khajuraho, covered in carvings of gods, dancers and lovers. Twenty-five still stand.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments"
+      }
+    ],
+    "place": "place:khajuraho",
+    "end": {
+      "value": "1050",
+      "precision": "year",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:rashtrakuta-end-972",
+    "type": "event",
+    "kind": "other",
+    "name": "The Rashtrakutas fall",
+    "date": {
+      "value": "0972",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Paramara king Siyaka sacked Manyakheta, and the next year the Chalukya Tailapa II took the Deccan. The last Rashtrakuta, Indra IV, starved himself to death as a Jain at Shravanabelagola in 982.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ],
+    "place": "place:manyakheta"
+  },
+  {
+    "id": "event:bhojeshwar-1030",
+    "type": "event",
+    "kind": "building",
+    "name": "Bhoja's temple and college",
+    "date": {
+      "value": "1030",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Bhoja of Dhar built a huge Shiva temple at Bhojpur, never finished, and a Sanskrit college at Dhar. His own books cover poetry, grammar, medicine, building and the stars.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhoja"
+      }
+    ],
+    "place": "place:dhar"
+  },
+  {
+    "id": "event:rani-ki-vav-1063",
+    "type": "event",
+    "kind": "building",
+    "name": "Rani ki Vav, the queen's stepwell",
+    "date": {
+      "value": "1063",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Queen Udayamati built a stepwell at Patan in memory of her husband Bhima I, seven storeys deep and lined with 500 carved figures.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_ki_Vav"
+      }
+    ],
+    "place": "place:patan"
+  },
+  {
+    "id": "event:belur-1117",
+    "type": "event",
+    "kind": "building",
+    "name": "The Chennakesava temple at Belur",
+    "date": {
+      "value": "1117",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Vishnuvardhana built the temple at Belur to mark his victory over the Cholas. Its soapstone carvings of dancing girls are so fine they look like lace.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur"
+      }
+    ],
+    "place": "place:belur"
+  },
+  {
+    "id": "event:somnath-rebuilt-1169",
+    "type": "event",
+    "kind": "building",
+    "name": "Kumarapala rebuilds Somnath",
+    "date": {
+      "value": "1169",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Kumarapala rebuilt the Somnath temple in stone, 140 years after Mahmud's raid.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Somnath_temple"
+      }
+    ],
+    "place": "place:somnath"
+  },
+  {
+    "id": "event:kakatiya-1163",
+    "type": "event",
+    "kind": "founding",
+    "name": "The Kakatiyas stand alone",
+    "date": {
+      "value": "1163",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Prataparudra I declared the Kakatiyas free of the Chalukyas and built the Thousand Pillar Temple at Hanamkonda. Warangal became their capital.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ],
+    "place": "place:warangal"
+  }
+]

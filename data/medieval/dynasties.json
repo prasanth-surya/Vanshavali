@@ -1,0 +1,86 @@
+[
+  {
+    "id": "dynasty:pallava",
+    "type": "dynasty",
+    "name": "Pallava",
+    "founded": {
+      "value": "0275",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "0897",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "dynasty:rashtrakuta",
+    "type": "dynasty",
+    "name": "Rashtrakuta",
+    "founded": {
+      "value": "0753",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "0982",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "dynasty:pala",
+    "type": "dynasty",
+    "name": "Pala",
+    "founded": {
+      "value": "0750",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1161",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ]
+  },
+  {
+    "id": "dynasty:gurjara-pratihara",
+    "type": "dynasty",
+    "name": "Gurjara-Pratihara",
+    "founded": {
+      "value": "0730",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1036",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  }
+]

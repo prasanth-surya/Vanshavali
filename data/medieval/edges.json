@@ -1,0 +1,1713 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:kirtivarman-i",
+    "to": "person:pulakeshin-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mangalesha",
+    "to": "person:pulakeshin-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:pulakeshin-ii",
+    "to": "person:kirtivarman-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kubja-vishnuvardhana",
+    "to": "person:kirtivarman-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vikramaditya-i",
+    "to": "person:pulakeshin-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vikramaditya_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vinayaditya",
+    "to": "person:vikramaditya-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vijayaditya-chalukya",
+    "to": "person:vinayaditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vikramaditya-ii",
+    "to": "person:vijayaditya-chalukya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vikramaditya_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kirtivarman-ii",
+    "to": "person:vikramaditya-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:pulakeshin-i",
+    "to": "dynasty:chalukya-badami",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kirtivarman-i",
+    "to": "dynasty:chalukya-badami",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mangalesha",
+    "to": "dynasty:chalukya-badami",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kubja-vishnuvardhana",
+    "to": "dynasty:chalukya-badami",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vikramaditya-i",
+    "to": "dynasty:chalukya-badami",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vinayaditya",
+    "to": "dynasty:chalukya-badami",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vijayaditya-chalukya",
+    "to": "dynasty:chalukya-badami",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vikramaditya-ii",
+    "to": "dynasty:chalukya-badami",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kirtivarman-ii",
+    "to": "dynasty:chalukya-badami",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:pulakeshin-i",
+    "to": "person:kirtivarman-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kirtivarman-i",
+    "to": "person:mangalesha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mangalesha",
+    "to": "person:pulakeshin-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:pulakeshin-ii",
+    "to": "person:vikramaditya-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vikramaditya-i",
+    "to": "person:vinayaditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vinayaditya",
+    "to": "person:vijayaditya-chalukya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vijayaditya-chalukya",
+    "to": "person:vikramaditya-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vikramaditya-ii",
+    "to": "person:kirtivarman-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mahendravarman-i",
+    "to": "person:simhavishnu",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:narasimhavarman-i",
+    "to": "person:mahendravarman-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narasimhavarman_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mahendravarman-ii",
+    "to": "person:narasimhavarman-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:paramesvaravarman-i",
+    "to": "person:mahendravarman-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:narasimhavarman-ii",
+    "to": "person:paramesvaravarman-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:paramesvaravarman-ii",
+    "to": "person:narasimhavarman-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:nandivarman-ii",
+    "to": "person:simhavishnu",
+    "label": "from a cousin branch of the family of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nandivarman_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:dantivarman",
+    "to": "person:nandivarman-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nandivarman_II"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:simhavishnu",
+    "to": "dynasty:pallava",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mahendravarman-i",
+    "to": "dynasty:pallava",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:narasimhavarman-i",
+    "to": "dynasty:pallava",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mahendravarman-ii",
+    "to": "dynasty:pallava",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:paramesvaravarman-i",
+    "to": "dynasty:pallava",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:narasimhavarman-ii",
+    "to": "dynasty:pallava",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:paramesvaravarman-ii",
+    "to": "dynasty:pallava",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:nandivarman-ii",
+    "to": "dynasty:pallava",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:dantivarman",
+    "to": "dynasty:pallava",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:aparajita",
+    "to": "dynasty:pallava",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:simhavishnu",
+    "to": "person:mahendravarman-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mahendravarman-i",
+    "to": "person:narasimhavarman-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:narasimhavarman-i",
+    "to": "person:mahendravarman-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mahendravarman-ii",
+    "to": "person:paramesvaravarman-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:paramesvaravarman-i",
+    "to": "person:narasimhavarman-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:narasimhavarman-ii",
+    "to": "person:paramesvaravarman-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:paramesvaravarman-ii",
+    "to": "person:nandivarman-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:nandivarman-ii",
+    "to": "person:dantivarman",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:dantivarman",
+    "to": "person:aparajita",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:krishna-i",
+    "to": "person:dantidurga",
+    "label": "uncle of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:govinda-ii",
+    "to": "person:krishna-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:dhruva-dharavarsha",
+    "to": "person:krishna-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dhruva_Dharavarsha"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:govinda-iii",
+    "to": "person:dhruva-dharavarsha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dhruva_Dharavarsha"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:amoghavarsha-i",
+    "to": "person:govinda-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amoghavarsha"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:krishna-ii",
+    "to": "person:amoghavarsha-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amoghavarsha"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:indra-iii",
+    "to": "person:krishna-ii",
+    "label": "grandson of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indra_III"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:amoghavarsha-iii",
+    "to": "person:indra-iii",
+    "label": "brother of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:krishna-iii",
+    "to": "person:amoghavarsha-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:dantidurga",
+    "to": "dynasty:rashtrakuta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:krishna-i",
+    "to": "dynasty:rashtrakuta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:govinda-ii",
+    "to": "dynasty:rashtrakuta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:dhruva-dharavarsha",
+    "to": "dynasty:rashtrakuta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:govinda-iii",
+    "to": "dynasty:rashtrakuta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:amoghavarsha-i",
+    "to": "dynasty:rashtrakuta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:krishna-ii",
+    "to": "dynasty:rashtrakuta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:indra-iii",
+    "to": "dynasty:rashtrakuta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:amoghavarsha-iii",
+    "to": "dynasty:rashtrakuta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:dantidurga",
+    "to": "person:krishna-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:krishna-i",
+    "to": "person:govinda-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:govinda-ii",
+    "to": "person:dhruva-dharavarsha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:dhruva-dharavarsha",
+    "to": "person:govinda-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:govinda-iii",
+    "to": "person:amoghavarsha-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:amoghavarsha-i",
+    "to": "person:krishna-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:krishna-ii",
+    "to": "person:indra-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:indra-iii",
+    "to": "person:amoghavarsha-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:amoghavarsha-iii",
+    "to": "person:krishna-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:dharmapala-pala",
+    "to": "person:gopala-pala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dharmapala_(emperor)"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:dharmapala-pala",
+    "to": "person:rannadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dharmapala_(emperor)"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:devapala-pala",
+    "to": "person:dharmapala-pala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Devapala_(Pala_dynasty)"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:devapala-pala",
+    "to": "person:rannadevi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dharmapala_(emperor)"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:gopala-pala",
+    "to": "dynasty:pala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:dharmapala-pala",
+    "to": "dynasty:pala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:devapala-pala",
+    "to": "dynasty:pala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:narayanapala",
+    "to": "dynasty:pala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mahipala-i-pala",
+    "to": "dynasty:pala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ramapala",
+    "to": "dynasty:pala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:gopala-pala",
+    "to": "person:dharmapala-pala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:dharmapala-pala",
+    "to": "person:devapala-pala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:devapala-pala",
+    "to": "person:narayanapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:narayanapala",
+    "to": "person:mahipala-i-pala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mahipala-i-pala",
+    "to": "person:ramapala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:vatsaraja",
+    "to": "person:nagabhata-i",
+    "label": "great-nephew of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:nagabhata-ii",
+    "to": "person:vatsaraja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nagabhata_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ramabhadra",
+    "to": "person:nagabhata-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mihira-bhoja",
+    "to": "person:ramabhadra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mihira_Bhoja"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mahendrapala-i",
+    "to": "person:mihira-bhoja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahendrapala_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bhoja-ii-pratihara",
+    "to": "person:mahendrapala-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahendrapala_I"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:nagabhata-i",
+    "to": "dynasty:gurjara-pratihara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vatsaraja",
+    "to": "dynasty:gurjara-pratihara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:nagabhata-ii",
+    "to": "dynasty:gurjara-pratihara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ramabhadra",
+    "to": "dynasty:gurjara-pratihara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mihira-bhoja",
+    "to": "dynasty:gurjara-pratihara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mahendrapala-i",
+    "to": "dynasty:gurjara-pratihara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bhoja-ii-pratihara",
+    "to": "dynasty:gurjara-pratihara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mahipala-i-pratihara",
+    "to": "dynasty:gurjara-pratihara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajyapala-pratihara",
+    "to": "dynasty:gurjara-pratihara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:nagabhata-i",
+    "to": "person:vatsaraja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vatsaraja",
+    "to": "person:nagabhata-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:nagabhata-ii",
+    "to": "person:ramabhadra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ramabhadra",
+    "to": "person:mihira-bhoja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mihira-bhoja",
+    "to": "person:mahendrapala-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mahendrapala-i",
+    "to": "person:bhoja-ii-pratihara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bhoja-ii-pratihara",
+    "to": "person:mahipala-i-pratihara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mahipala-i-pratihara",
+    "to": "person:rajyapala-pratihara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rudrama-devi",
+    "to": "person:ganapati-deva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rudrama_Devi"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:prataparudra",
+    "to": "person:rudrama-devi",
+    "label": "grandson of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rudrama_Devi"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ganapati-deva",
+    "to": "person:rudrama-devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rudrama_Devi"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:pullalur-618",
+    "to": "place:pullalur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Pullalur"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:pulakeshin-ii",
+    "to": "event:pullalur-618",
+    "side": "polity:chalukya-badami",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Pullalur"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mahendravarman-i",
+    "to": "event:pullalur-618",
+    "side": "polity:pallava",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Pullalur"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:aihole-634",
+    "to": "place:aihole",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:vatapi-642",
+    "to": "place:badami",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Vatapi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:narasimhavarman-i",
+    "to": "event:vatapi-642",
+    "side": "polity:pallava",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Vatapi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:pulakeshin-ii",
+    "to": "event:vatapi-642",
+    "side": "polity:chalukya-badami",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Vatapi"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:mahabalipuram-650",
+    "to": "place:mahabalipuram",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:sindh-712",
+    "to": "place:debal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Umayyad_campaigns_in_India"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:muhammad-bin-qasim",
+    "to": "event:sindh-712",
+    "side": "polity:umayyad-caliphate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_ibn_al-Qasim"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:navsari-739",
+    "to": "place:navsari",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Navsari"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:dantidurga-753",
+    "to": "place:badami",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kailasa-760",
+    "to": "place:ellora",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:vikramashila-783",
+    "to": "place:vikramashila",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vikramashila"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kannauj-court-791",
+    "to": "place:kannauj",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tripartite_Struggle"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:gwalior-800",
+    "to": "place:gwalior-battle",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tripartite_Struggle"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:govinda-iii",
+    "to": "event:gwalior-800",
+    "side": "polity:rashtrakuta",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tripartite_Struggle"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:nagabhata-ii",
+    "to": "event:gwalior-800",
+    "side": "polity:gurjara-pratihara",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tripartite_Struggle"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:munger-816",
+    "to": "place:munger",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tripartite_Struggle"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:nagabhata-ii",
+    "to": "event:munger-816",
+    "side": "polity:gurjara-pratihara",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tripartite_Struggle"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:dharmapala-pala",
+    "to": "event:munger-816",
+    "side": "polity:pala",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tripartite_Struggle"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:manyakheta-818",
+    "to": "place:manyakheta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amoghavarsha"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kannauj-sack-916",
+    "to": "place:kannauj",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indra_III"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:indra-iii",
+    "to": "event:kannauj-sack-916",
+    "side": "polity:rashtrakuta",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indra_III"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mahipala-i-pratihara",
+    "to": "event:kannauj-sack-916",
+    "side": "polity:gurjara-pratihara",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indra_III"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:khajuraho-950",
+    "to": "place:khajuraho",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:rashtrakuta-end-972",
+    "to": "place:manyakheta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:bhojeshwar-1030",
+    "to": "place:dhar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhoja"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:rani-ki-vav-1063",
+    "to": "place:patan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_ki_Vav"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:belur-1117",
+    "to": "place:belur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chennakeshava_Temple,_Belur"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:somnath-rebuilt-1169",
+    "to": "place:somnath",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Somnath_temple"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kakatiya-1163",
+    "to": "place:warangal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ]
+  }
+]

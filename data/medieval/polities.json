@@ -1,0 +1,174 @@
+[
+  {
+    "id": "polity:chalukya-vengi",
+    "type": "polity",
+    "name": "Eastern Chalukyas of Vengi",
+    "from": {
+      "value": "0624",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1075",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Chalukyas"
+      }
+    ]
+  },
+  {
+    "id": "polity:pallava",
+    "type": "polity",
+    "name": "Pallava kingdom",
+    "from": {
+      "value": "0275",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0897",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:kanchipuram"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:pala",
+    "type": "polity",
+    "name": "Pala kingdom of Bengal",
+    "from": {
+      "value": "0750",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1161",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ]
+  },
+  {
+    "id": "polity:gurjara-pratihara",
+    "type": "polity",
+    "name": "Gurjara-Pratihara kingdom",
+    "from": {
+      "value": "0730",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1036",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:kannauj",
+        "from": {
+          "value": "0816",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:paramara-malwa",
+    "type": "polity",
+    "name": "Paramaras of Malwa",
+    "from": {
+      "value": "0948",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1305",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:dhar"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paramara_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:chandela",
+    "type": "polity",
+    "name": "Chandelas of Khajuraho",
+    "from": {
+      "value": "0831",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1315",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:khajuraho"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandela_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:umayyad-caliphate",
+    "type": "polity",
+    "name": "Arab Caliphate",
+    "from": {
+      "value": "0661",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0750",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Umayyad_Caliphate"
+      }
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "chapter:medieval",
+    "type": "chapter",
+    "title": "Kings of the middle ages: Chalukyas, Pallavas, Rashtrakutas, Palas and Pratiharas",
+    "order": 4.5,
+    "from": {
+      "value": "0543",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1200",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "For six hundred years no one ruled all of India. In the south the Chalukyas and Pallavas burned each other's capitals and carved temples out of living rock. In the north three empires fought for the city of Kannauj. Arabs took Sindh, Rajput kings built Khajuraho, and the Rashtrakutas cut a whole temple out of one hill.",
+    "shape": "tree",
+    "roots": [
+      "person:pulakeshin-i",
+      "person:simhavishnu",
+      "person:dantidurga",
+      "person:gopala-pala",
+      "person:nagabhata-i"
+    ],
+    "lists": [
+      {
+        "title": "Rajput kings of the north",
+        "members": [
+          "person:bhoja-paramara",
+          "person:vidyadhara-chandela",
+          "person:mularaja-i",
+          "person:kumarapala-chaulukya"
+        ],
+        "note": "Paramaras of Malwa, Chandelas of Khajuraho, Chaulukyas of Gujarat. The Chauhans of Ajmer sit in the next chapter."
+      },
+      {
+        "title": "The later Chalukyas, Hoysalas and Kakatiyas",
+        "members": [
+          "person:vikramaditya-vi",
+          "person:vishnuvardhana-hoysala",
+          "person:ganapati-deva",
+          "person:rudrama-devi"
+        ]
+      },
+      {
+        "title": "Sindh, 712: the Arab and the Raja",
+        "members": [
+          "person:muhammad-bin-qasim",
+          "person:raja-dahir"
+        ],
+        "word": "General"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  }
+]

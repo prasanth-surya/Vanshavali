@@ -1,0 +1,1235 @@
+[
+  {
+    "id": "reign:pulakeshin-i-543",
+    "type": "reign",
+    "person": "person:pulakeshin-i",
+    "polity": "polity:chalukya-badami",
+    "start": {
+      "value": "0543",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0566",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kirtivarman-i-566",
+    "type": "reign",
+    "person": "person:kirtivarman-i",
+    "polity": "polity:chalukya-badami",
+    "start": {
+      "value": "0566",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0597",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mangalesha-597",
+    "type": "reign",
+    "person": "person:mangalesha",
+    "polity": "polity:chalukya-badami",
+    "start": {
+      "value": "0597",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0609",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Killed by his nephew Pulakeshin II."
+  },
+  {
+    "id": "reign:kubja-vishnuvardhana-624",
+    "type": "reign",
+    "person": "person:kubja-vishnuvardhana",
+    "polity": "polity:chalukya-vengi",
+    "start": {
+      "value": "0624",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0641",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Chalukyas"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vikramaditya-i-655",
+    "type": "reign",
+    "person": "person:vikramaditya-i",
+    "polity": "polity:chalukya-badami",
+    "start": {
+      "value": "0655",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0680",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vikramaditya_I"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death",
+    "notes": "Thirteen years of Pallava rule and confusion came between his father and him."
+  },
+  {
+    "id": "reign:vinayaditya-680",
+    "type": "reign",
+    "person": "person:vinayaditya",
+    "polity": "polity:chalukya-badami",
+    "start": {
+      "value": "0680",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0696",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vijayaditya-chalukya-696",
+    "type": "reign",
+    "person": "person:vijayaditya-chalukya",
+    "polity": "polity:chalukya-badami",
+    "start": {
+      "value": "0696",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0733",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vikramaditya-ii-733",
+    "type": "reign",
+    "person": "person:vikramaditya-ii",
+    "polity": "polity:chalukya-badami",
+    "start": {
+      "value": "0733",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0744",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vikramaditya_II"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kirtivarman-ii-744",
+    "type": "reign",
+    "person": "person:kirtivarman-ii",
+    "polity": "polity:chalukya-badami",
+    "start": {
+      "value": "0744",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0753",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chalukya_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:simhavishnu-575",
+    "type": "reign",
+    "person": "person:simhavishnu",
+    "polity": "polity:pallava",
+    "start": {
+      "value": "0575",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mahendravarman-i-600",
+    "type": "reign",
+    "person": "person:mahendravarman-i",
+    "polity": "polity:pallava",
+    "start": {
+      "value": "0600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0630",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahendravarman_I"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:narasimhavarman-i-630",
+    "type": "reign",
+    "person": "person:narasimhavarman-i",
+    "polity": "polity:pallava",
+    "start": {
+      "value": "0630",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0668",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narasimhavarman_I"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mahendravarman-ii-668",
+    "type": "reign",
+    "person": "person:mahendravarman-ii",
+    "polity": "polity:pallava",
+    "start": {
+      "value": "0668",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0670",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:paramesvaravarman-i-670",
+    "type": "reign",
+    "person": "person:paramesvaravarman-i",
+    "polity": "polity:pallava",
+    "start": {
+      "value": "0670",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0695",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:narasimhavarman-ii-695",
+    "type": "reign",
+    "person": "person:narasimhavarman-ii",
+    "polity": "polity:pallava",
+    "start": {
+      "value": "0695",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0722",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narasimhavarman_II"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:paramesvaravarman-ii-722",
+    "type": "reign",
+    "person": "person:paramesvaravarman-ii",
+    "polity": "polity:pallava",
+    "start": {
+      "value": "0722",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0731",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:nandivarman-ii-731",
+    "type": "reign",
+    "person": "person:nandivarman-ii",
+    "polity": "polity:pallava",
+    "start": {
+      "value": "0731",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0796",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nandivarman_II"
+      }
+    ],
+    "began": "appointment",
+    "ended": "death"
+  },
+  {
+    "id": "reign:dantivarman-796",
+    "type": "reign",
+    "person": "person:dantivarman",
+    "polity": "polity:pallava",
+    "start": {
+      "value": "0796",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0847",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:aparajita-880",
+    "type": "reign",
+    "person": "person:aparajita",
+    "polity": "polity:pallava",
+    "start": {
+      "value": "0880",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0897",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aparajitavarman"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Nandivarman III and Nripatunga ruled between Dantivarman and him."
+  },
+  {
+    "id": "reign:dantidurga-753",
+    "type": "reign",
+    "person": "person:dantidurga",
+    "polity": "polity:rashtrakuta",
+    "start": {
+      "value": "0753",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0756",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:krishna-i-756",
+    "type": "reign",
+    "person": "person:krishna-i",
+    "polity": "polity:rashtrakuta",
+    "start": {
+      "value": "0756",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0774",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:govinda-ii-774",
+    "type": "reign",
+    "person": "person:govinda-ii",
+    "polity": "polity:rashtrakuta",
+    "start": {
+      "value": "0774",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0780",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:dhruva-dharavarsha-780",
+    "type": "reign",
+    "person": "person:dhruva-dharavarsha",
+    "polity": "polity:rashtrakuta",
+    "start": {
+      "value": "0780",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0793",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dhruva_Dharavarsha"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:govinda-iii-793",
+    "type": "reign",
+    "person": "person:govinda-iii",
+    "polity": "polity:rashtrakuta",
+    "start": {
+      "value": "0793",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0814",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:amoghavarsha-i-814",
+    "type": "reign",
+    "person": "person:amoghavarsha-i",
+    "polity": "polity:rashtrakuta",
+    "start": {
+      "value": "0814",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0878",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amoghavarsha"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:krishna-ii-878",
+    "type": "reign",
+    "person": "person:krishna-ii",
+    "polity": "polity:rashtrakuta",
+    "start": {
+      "value": "0878",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0914",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:indra-iii-914",
+    "type": "reign",
+    "person": "person:indra-iii",
+    "polity": "polity:rashtrakuta",
+    "start": {
+      "value": "0914",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0929",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indra_III"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:amoghavarsha-iii-936",
+    "type": "reign",
+    "person": "person:amoghavarsha-iii",
+    "polity": "polity:rashtrakuta",
+    "start": {
+      "value": "0936",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0939",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Amoghavarsha II and Govinda IV ruled between Indra III and him."
+  },
+  {
+    "id": "reign:gopala-pala-750",
+    "type": "reign",
+    "person": "person:gopala-pala",
+    "polity": "polity:pala",
+    "start": {
+      "value": "0750",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0770",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ],
+    "began": "election",
+    "ended": "death"
+  },
+  {
+    "id": "reign:dharmapala-pala-770",
+    "type": "reign",
+    "person": "person:dharmapala-pala",
+    "polity": "polity:pala",
+    "start": {
+      "value": "0770",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0810",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dharmapala_(emperor)"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Scholars' dates differ by up to 30 years."
+  },
+  {
+    "id": "reign:devapala-pala-810",
+    "type": "reign",
+    "person": "person:devapala-pala",
+    "polity": "polity:pala",
+    "start": {
+      "value": "0810",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0850",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Devapala_(Pala_dynasty)"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:narayanapala-854",
+    "type": "reign",
+    "person": "person:narayanapala",
+    "polity": "polity:pala",
+    "start": {
+      "value": "0854",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0908",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mahipala-i-pala-988",
+    "type": "reign",
+    "person": "person:mahipala-i-pala",
+    "polity": "polity:pala",
+    "start": {
+      "value": "0988",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1038",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahipala"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Five kings ruled between Narayanapala and him."
+  },
+  {
+    "id": "reign:ramapala-1077",
+    "type": "reign",
+    "person": "person:ramapala",
+    "polity": "polity:pala",
+    "start": {
+      "value": "1077",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1130",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Nayapala, Vigrahapala III, Mahipala II and Shurapala II came between."
+  },
+  {
+    "id": "reign:nagabhata-i-730",
+    "type": "reign",
+    "person": "person:nagabhata-i",
+    "polity": "polity:gurjara-pratihara",
+    "start": {
+      "value": "0730",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0760",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vatsaraja-780",
+    "type": "reign",
+    "person": "person:vatsaraja",
+    "polity": "polity:gurjara-pratihara",
+    "start": {
+      "value": "0780",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0800",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "His cousins Kakustha and Devaraja ruled between."
+  },
+  {
+    "id": "reign:nagabhata-ii-800",
+    "type": "reign",
+    "person": "person:nagabhata-ii",
+    "polity": "polity:gurjara-pratihara",
+    "start": {
+      "value": "0800",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0833",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nagabhata_II"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ramabhadra-833",
+    "type": "reign",
+    "person": "person:ramabhadra",
+    "polity": "polity:gurjara-pratihara",
+    "start": {
+      "value": "0833",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0836",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mihira-bhoja-836",
+    "type": "reign",
+    "person": "person:mihira-bhoja",
+    "polity": "polity:gurjara-pratihara",
+    "start": {
+      "value": "0836",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0885",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mihira_Bhoja"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mahendrapala-i-885",
+    "type": "reign",
+    "person": "person:mahendrapala-i",
+    "polity": "polity:gurjara-pratihara",
+    "start": {
+      "value": "0885",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0910",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahendrapala_I"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bhoja-ii-pratihara-910",
+    "type": "reign",
+    "person": "person:bhoja-ii-pratihara",
+    "polity": "polity:gurjara-pratihara",
+    "start": {
+      "value": "0910",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0913",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mahipala-i-pratihara-913",
+    "type": "reign",
+    "person": "person:mahipala-i-pratihara",
+    "polity": "polity:gurjara-pratihara",
+    "start": {
+      "value": "0913",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0944",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rajyapala-pratihara-960",
+    "type": "reign",
+    "person": "person:rajyapala-pratihara",
+    "polity": "polity:gurjara-pratihara",
+    "start": {
+      "value": "0960",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1018",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Several short reigns came between Mahipala I and him."
+  },
+  {
+    "id": "reign:bhoja-paramara-1010",
+    "type": "reign",
+    "person": "person:bhoja-paramara",
+    "polity": "polity:paramara-malwa",
+    "start": {
+      "value": "1010",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1055",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhoja"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vidyadhara-chandela-1003",
+    "type": "reign",
+    "person": "person:vidyadhara-chandela",
+    "polity": "polity:chandela",
+    "start": {
+      "value": "1003",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1035",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vidyadhara_(Chandela_dynasty)"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mularaja-i-940",
+    "type": "reign",
+    "person": "person:mularaja-i",
+    "polity": "polity:gujarat-chaulukya",
+    "start": {
+      "value": "0940",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0995",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mularaja"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kumarapala-chaulukya-1143",
+    "type": "reign",
+    "person": "person:kumarapala-chaulukya",
+    "polity": "polity:gujarat-chaulukya",
+    "start": {
+      "value": "1143",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1172",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kumarapala_(Chaulukya_dynasty)"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vishnuvardhana-hoysala-1108",
+    "type": "reign",
+    "person": "person:vishnuvardhana-hoysala",
+    "polity": "polity:hoysala",
+    "start": {
+      "value": "1108",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1152",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vishnuvardhana"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ganapati-deva-1199",
+    "type": "reign",
+    "person": "person:ganapati-deva",
+    "polity": "polity:kakatiya",
+    "start": {
+      "value": "1199",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1262",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ganapati_(Kakatiya_dynasty)"
+      }
+    ],
+    "began": "succession",
+    "ended": "abdicated"
+  },
+  {
+    "id": "reign:rudrama-devi-1262",
+    "type": "reign",
+    "person": "person:rudrama-devi",
+    "polity": "polity:kakatiya",
+    "start": {
+      "value": "1262",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1289",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rudrama_Devi"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vikramaditya-vi-1076",
+    "type": "reign",
+    "person": "person:vikramaditya-vi",
+    "polity": "polity:chalukya-kalyani",
+    "start": {
+      "value": "1076",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1126",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vikramaditya_VI"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  }
+]
