@@ -1,0 +1,770 @@
+[
+  {
+    "id": "event:aibak-death-1210",
+    "type": "event",
+    "kind": "death",
+    "name": "Aibak dies playing polo",
+    "date": {
+      "value": "1210",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The first Sultan of Delhi fell from his horse during a game of polo at Lahore and was killed by his saddle. He had ruled only four years.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak"
+      }
+    ],
+    "place": "place:lahore"
+  },
+  {
+    "id": "event:iltutmish-1211",
+    "type": "event",
+    "kind": "other",
+    "name": "The nobles choose Iltutmish",
+    "date": {
+      "value": "1211",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Turkish nobles pushed aside Aibak's heir and made his son-in-law Iltutmish sultan. He ruled for 25 years and made Delhi the capital.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:qutb-minar-done-1220",
+    "type": "event",
+    "kind": "building",
+    "name": "The Qutb Minar is finished",
+    "date": {
+      "value": "1220",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Iltutmish finished the tower Aibak had begun, adding three more storeys.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Minar"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:razia-crowned-1236",
+    "type": "event",
+    "kind": "other",
+    "name": "Razia becomes Sultan",
+    "date": {
+      "value": "1236-11",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "After the nobles killed her brother, the people of Delhi put Iltutmish's daughter Razia on the throne, the first and only woman to rule Delhi.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Razia_Sultana"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:razia-death-1240",
+    "type": "event",
+    "kind": "battle",
+    "name": "Razia's last fight",
+    "date": {
+      "value": "1240-10-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Thrown out by the nobles, Razia married her captor Altunia and marched on Delhi. Her brother Bahram's army beat them near Kaithal, and robbers killed the pair as they fled.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Razia_Sultana"
+      }
+    ],
+    "place": "place:kaithal",
+    "outcome": "Bahram's win. Razia and Altunia were killed.",
+    "winners": [
+      "Bahram Shah's army"
+    ]
+  },
+  {
+    "id": "event:mongols-lahore-1241",
+    "type": "event",
+    "kind": "battle",
+    "name": "The Mongols sack Lahore",
+    "date": {
+      "value": "1241",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "A Mongol army took and sacked Lahore. For the next century the Mongols were the Sultanate's greatest fear.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "place": "place:lahore",
+    "outcome": "Mongol win. Lahore was ruined.",
+    "series": {
+      "title": "The Mongols against Delhi",
+      "n": 1
+    },
+    "against": "Delhi Sultanate",
+    "winners": [
+      "The Mongols"
+    ]
+  },
+  {
+    "id": "event:beas-1285",
+    "type": "event",
+    "kind": "battle",
+    "name": "Prince Muhammad dies on the Beas",
+    "date": {
+      "value": "1285",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Balban's heir Prince Muhammad was ambushed and killed by Mongols near the Beas river. The old sultan is said to have died of grief two years later.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghiyas_ud_din_Balban"
+      }
+    ],
+    "place": "place:beas",
+    "outcome": "Mongol win. The heir to Delhi was killed.",
+    "winners": [
+      "The Mongols"
+    ],
+    "series": {
+      "title": "The Mongols against Delhi",
+      "n": 2
+    },
+    "against": "The Mongols"
+  },
+  {
+    "id": "event:khalji-coup-1290",
+    "type": "event",
+    "kind": "other",
+    "name": "The Khaljis take the throne",
+    "date": {
+      "value": "1290",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Jalal-ud-din Khalji, an old Afghan general, killed the last Mamluk boy-sultan and took Delhi. The nobles grumbled that he was not a Turk.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:kara-1296",
+    "type": "event",
+    "kind": "death",
+    "name": "Alauddin murders his uncle",
+    "date": {
+      "value": "1296-07-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Alauddin came back from looting Devagiri with a fortune and invited his uncle the sultan to Kara to receive it. As they embraced, Alauddin's men cut the old man down.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ],
+    "place": "place:kara"
+  },
+  {
+    "id": "event:kili-1299",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Kili",
+    "date": {
+      "value": "1299",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "A Mongol army of perhaps 100,000 under Qutlugh Khwaja reached the edge of Delhi. Alauddin met them at Kili. His general Zafar Khan was killed chasing them, but the Mongols pulled back.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19840229"
+      }
+    ],
+    "place": "place:delhi",
+    "outcome": "Delhi win. The Mongols went home.",
+    "wikidata": "Q19840229",
+    "winners": [
+      "polity:delhi-sultanate"
+    ],
+    "series": {
+      "title": "The Mongols against Delhi",
+      "n": 3
+    }
+  },
+  {
+    "id": "event:ranthambore-1301",
+    "type": "event",
+    "kind": "siege",
+    "name": "Siege of Ranthambore",
+    "date": {
+      "value": "1301-07",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "Alauddin besieged the great fort of Ranthambore for months. When it fell, Hammiradeva died fighting and the women burned themselves.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ],
+    "place": "place:ranthambore",
+    "outcome": "Delhi win. Ranthambore fell; Hammiradeva was killed.",
+    "winners": [
+      "polity:delhi-sultanate"
+    ],
+    "series": {
+      "title": "Alauddin's conquests",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:chittor-1303",
+    "type": "event",
+    "kind": "siege",
+    "name": "Siege of Chittor",
+    "date": {
+      "value": "1303-08",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "After eight months Alauddin took Chittor, the great fort of Mewar, and gave it to his son Khizr Khan. The story of Queen Padmini was written 240 years later.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ],
+    "place": "place:chittorgarh",
+    "outcome": "Delhi win. Chittor fell.",
+    "winners": [
+      "polity:delhi-sultanate"
+    ],
+    "series": {
+      "title": "Alauddin's conquests",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:delhi-siege-1303",
+    "type": "event",
+    "kind": "siege",
+    "name": "The Mongols at the gates of Delhi",
+    "date": {
+      "value": "1303-08",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "With the army away at Chittor, a Mongol force camped outside Delhi for two months. Alauddin held out in his new fort of Siri, and the Mongols left.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ],
+    "place": "place:delhi",
+    "outcome": "Delhi held. Alauddin then built a huge army to keep the Mongols out for good.",
+    "winners": [
+      "polity:delhi-sultanate"
+    ],
+    "series": {
+      "title": "The Mongols against Delhi",
+      "n": 4
+    },
+    "against": "The Mongols"
+  },
+  {
+    "id": "event:amroha-1305",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Amroha",
+    "date": {
+      "value": "1305-12-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Alauddin's generals crushed a Mongol raiding army near Amroha. Thousands of prisoners were trampled by elephants in Delhi.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4870295"
+      }
+    ],
+    "place": "place:delhi",
+    "outcome": "Delhi win. The Mongol raids began to stop.",
+    "wikidata": "Q4870295",
+    "winners": [
+      "polity:delhi-sultanate"
+    ],
+    "series": {
+      "title": "The Mongols against Delhi",
+      "n": 5
+    },
+    "against": "The Mongols"
+  },
+  {
+    "id": "event:market-control-1300",
+    "type": "event",
+    "kind": "other",
+    "name": "Alauddin fixes the prices",
+    "date": {
+      "value": "1300",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "summary": "To pay his huge army cheaply, Alauddin fixed the price of grain, cloth, horses and slaves in Delhi, set up government shops and sent spies to catch cheats. He also took half the harvest as tax.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:warangal-1310",
+    "type": "event",
+    "kind": "siege",
+    "name": "Malik Kafur at Warangal",
+    "date": {
+      "value": "1310",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Kafur marched south and besieged Warangal. King Prataparudra gave in and handed over a huge treasure, said to include the Koh-i-Noor diamond.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ],
+    "place": "place:warangal",
+    "outcome": "Delhi win. Warangal paid tribute and kept its king.",
+    "winners": [
+      "polity:delhi-sultanate"
+    ],
+    "series": {
+      "title": "Alauddin's conquests",
+      "n": 3
+    }
+  },
+  {
+    "id": "event:madurai-1311",
+    "type": "event",
+    "kind": "battle",
+    "name": "Malik Kafur reaches Madurai",
+    "date": {
+      "value": "1311",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Kafur went further south than any army from Delhi ever had, took the Hoysala capital, then raided the Pandya country and the temples of Madurai and Srirangam.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ],
+    "place": "place:madurai",
+    "outcome": "Delhi win. Kafur came home with 612 elephants and twenty tonnes of gold, say the chronicles.",
+    "winners": [
+      "polity:delhi-sultanate"
+    ],
+    "series": {
+      "title": "Alauddin's conquests",
+      "n": 4
+    }
+  },
+  {
+    "id": "event:alai-darwaza-1311",
+    "type": "event",
+    "kind": "building",
+    "name": "The Alai Darwaza",
+    "date": {
+      "value": "1311",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Alauddin added a red sandstone gateway to the Qutb mosque, the first true dome built in India.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:alauddin-death-1316",
+    "type": "event",
+    "kind": "death",
+    "name": "Alauddin dies",
+    "date": {
+      "value": "1316-01-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Alauddin died after a long illness. Some said Malik Kafur poisoned him. Within four years his family had lost the throne.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:lahrawat-1320",
+    "type": "event",
+    "kind": "battle",
+    "name": "Ghazi Malik takes the throne",
+    "date": {
+      "value": "1320-09-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Ghazi Malik, governor of the Punjab, marched on Delhi to avenge the murdered Mubarak Shah. He beat Khusrau Khan at Lahrawat, beheaded him and took the throne as Ghiyath al-Din Tughluq.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q96373251"
+      }
+    ],
+    "place": "place:delhi",
+    "outcome": "Tughlaq win. The Khaljis were finished.",
+    "wikidata": "Q96373251",
+    "winners": [
+      "polity:delhi-sultanate"
+    ]
+  },
+  {
+    "id": "event:tughlaqabad-1321",
+    "type": "event",
+    "kind": "building",
+    "name": "Tughlaqabad is built",
+    "date": {
+      "value": "1321",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Ghiyath al-Din built a huge new fortress city east of Delhi with walls up to 15 metres thick. It was abandoned within a few years.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:warangal-1323",
+    "type": "event",
+    "kind": "siege",
+    "name": "The Tughlaqs take Warangal",
+    "date": {
+      "value": "1323",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Prince Jauna Khan, later Muhammad bin Tughluq, captured Warangal after a failed first try. The Kakatiya kingdom ended and its king was sent to Delhi.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+      }
+    ],
+    "place": "place:warangal",
+    "outcome": "Delhi win. The Kakatiyas were finished.",
+    "winners": [
+      "polity:delhi-sultanate"
+    ]
+  },
+  {
+    "id": "event:ghiyath-death-1325",
+    "type": "event",
+    "kind": "death",
+    "name": "A pavilion falls on the sultan",
+    "date": {
+      "value": "1325",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Coming home from Bengal, Ghiyath al-Din was welcomed in a wooden pavilion built by his son. It collapsed and killed him. Many believed the son had planned it.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:daulatabad-1327",
+    "type": "event",
+    "kind": "other",
+    "name": "The capital moves to Daulatabad",
+    "date": {
+      "value": "1327",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Muhammad bin Tughluq ordered everyone in Delhi to move 1,100 km south to Daulatabad, to rule the empire from its middle. Many died on the road. Eight years later he moved everyone back.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+      }
+    ],
+    "place": "place:daulatabad"
+  },
+  {
+    "id": "event:token-coins-1330",
+    "type": "event",
+    "kind": "other",
+    "name": "Copper coins worth silver",
+    "date": {
+      "value": "1330",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Muhammad bin Tughluq issued brass and copper coins and ordered them taken at the value of silver. People made their own at home, the money became worthless, and the sultan had to buy the coins back.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:ibn-battuta-1334",
+    "type": "event",
+    "kind": "other",
+    "name": "Ibn Battuta comes to Delhi",
+    "date": {
+      "value": "1334",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The Moroccan traveller Ibn Battuta arrived in Delhi and was made a judge. He stayed eight years and wrote down what he saw of the strange, generous and cruel sultan.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Battuta"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:south-breaks-away-1336",
+    "type": "event",
+    "kind": "other",
+    "name": "The south breaks away",
+    "date": {
+      "value": "1336",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "While the sultan chased rebels, the Vijayanagara kingdom rose in the south in 1336 and the Bahmani sultans broke away in 1347. The Sultanate never got the Deccan back.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+      }
+    ],
+    "place": "place:daulatabad",
+    "end": {
+      "value": "1347",
+      "precision": "year",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:firuz-canals-1355",
+    "type": "event",
+    "kind": "building",
+    "name": "Firuz Shah's canals and towns",
+    "date": {
+      "value": "1355",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Firuz Shah dug long canals from the Yamuna and Sutlej, founded the towns of Hisar, Firozabad and Jaunpur, and set up hospitals and a bureau to find jobs for the poor.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Firuz_Shah_Tughlaq"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:timur-delhi-1398",
+    "type": "event",
+    "kind": "battle",
+    "name": "Timur sacks Delhi",
+    "date": {
+      "value": "1398-12-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Timur, the conqueror of Central Asia, crossed the Indus with 90,000 men. Outside Delhi he beat Sultan Mahmud's army, driving the sultan's elephants mad with camels loaded with burning straw. His men then killed and looted in Delhi for days.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1398)"
+      }
+    ],
+    "place": "place:delhi",
+    "outcome": "Timur's win. Delhi was ruined for years; Timur went home with its wealth and craftsmen.",
+    "winners": [
+      "polity:timurid-empire"
+    ]
+  },
+  {
+    "id": "event:khizr-khan-1414",
+    "type": "event",
+    "kind": "other",
+    "name": "The Sayyids take Delhi",
+    "date": {
+      "value": "1414-06-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Khizr Khan, Timur's governor of Multan, marched into Delhi and ruled it in Timur's name. The Sultanate was now a small kingdom around the city.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:bahlul-1451",
+    "type": "event",
+    "kind": "other",
+    "name": "The Afghans take Delhi",
+    "date": {
+      "value": "1451-04",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "The last Sayyid handed Delhi to Bahlul Lodi, an Afghan governor. For the first time Afghans, not Turks, ruled from Delhi.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:agra-1504",
+    "type": "event",
+    "kind": "founding",
+    "name": "Sikandar Lodi founds Agra",
+    "date": {
+      "value": "1504",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Sikandar Lodi built a new capital at Agra on the Yamuna. The Mughals later made it famous.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ],
+    "place": "place:agra"
+  },
+  {
+    "id": "event:khatoli-1517",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Khatoli",
+    "date": {
+      "value": "1517",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Rana Sanga of Mewar beat Ibrahim Lodi's army at Khatoli. Sanga lost an arm and was lamed for life, but captured a Lodi prince.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Sanga"
+      }
+    ],
+    "place": "place:khatoli",
+    "outcome": "Mewar win. The Lodis were weakening, and Babur was watching.",
+    "winners": [
+      "polity:mewar"
+    ],
+    "series": {
+      "title": "Rana Sanga's wars",
+      "n": 1
+    }
+  }
+]

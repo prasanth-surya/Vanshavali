@@ -1,0 +1,803 @@
+[
+  {
+    "id": "person:aram-shah",
+    "type": "person",
+    "name": "Aram Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "died": {
+      "value": "1211",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ruled for a few months after Aibak until the nobles called in Iltutmish and pushed him aside."
+  },
+  {
+    "id": "person:iltutmish",
+    "type": "person",
+    "name": "Iltutmish",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q336312"
+      }
+    ],
+    "wikidata": "Q336312",
+    "died": {
+      "value": "1236-05-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Aibak's slave and son-in-law, the real founder of the Sultanate. He finished the Qutb Minar, kept the Mongols out of India and chose his daughter Razia to rule after him.",
+    "epithet": "The real founder",
+    "famous": true,
+    "gk": true
+  },
+  {
+    "id": "person:shah-turkan",
+    "type": "person",
+    "name": "Shah Turkan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "gender": "f",
+    "hook": "Iltutmish's wife and the mother of Rukn ud-Din. She ran the court for her son and was killed with him."
+  },
+  {
+    "id": "person:rukn-ud-din-firuz",
+    "type": "person",
+    "name": "Rukn ud-Din Firuz",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "died": {
+      "value": "1236-11-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Iltutmish's son, who cared only for pleasure while his mother ruled. The nobles killed them both within seven months."
+  },
+  {
+    "id": "person:razia-sultana",
+    "type": "person",
+    "name": "Razia Sultana",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q465076"
+      }
+    ],
+    "wikidata": "Q465076",
+    "died": {
+      "value": "1240-10-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "The only woman to sit on the throne of Delhi. She dressed as a man, led her army and ruled well, but the Turkish nobles would not accept her. Thrown out after four years, she died fighting to win back her throne.",
+    "epithet": "The woman who ruled Delhi",
+    "otherNames": [
+      "Raziya al-Din"
+    ]
+  },
+  {
+    "id": "person:altunia",
+    "type": "person",
+    "name": "Ikhtiyaruddin Altunia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Razia_Sultana"
+      }
+    ],
+    "died": {
+      "value": "1240-10-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The governor who rebelled against Razia, then married her and died with her trying to retake Delhi."
+  },
+  {
+    "id": "person:muiz-ud-din-bahram",
+    "type": "person",
+    "name": "Muiz ud-Din Bahram",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "died": {
+      "value": "1242",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Razia's half-brother, put on the throne by the nobles and killed by them two years later. The Mongols sacked Lahore in his time."
+  },
+  {
+    "id": "person:ala-ud-din-masud",
+    "type": "person",
+    "name": "Ala ud-Din Masud",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "died": {
+      "value": "1246",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Iltutmish's grandson, a puppet of the Forty, the band of Turkish nobles who made and unmade sultans."
+  },
+  {
+    "id": "person:nasir-ud-din-mahmud",
+    "type": "person",
+    "name": "Nasir ud-Din Mahmud",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "died": {
+      "value": "1266",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A quiet, pious sultan who copied the Quran for a living, says the story, while his father-in-law Balban ran the state for twenty years.",
+    "epithet": "The sultan who copied Qurans"
+  },
+  {
+    "id": "person:balban",
+    "type": "person",
+    "name": "Ghiyas ud-Din Balban",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghiyas_ud_din_Balban"
+      }
+    ],
+    "died": {
+      "value": "1287",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Once a slave bought in the market, he became the strongest sultan of the age. He crushed the Forty, kept spies on his nobles, and made men kiss the ground before the throne.",
+    "epithet": "The iron sultan",
+    "famous": true,
+    "gk": true
+  },
+  {
+    "id": "person:muhammad-khan-balban",
+    "type": "person",
+    "name": "Prince Muhammad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghiyas_ud_din_Balban"
+      }
+    ],
+    "died": {
+      "value": "1285",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Balban's eldest son and heir, killed fighting the Mongols on the Beas river. Balban never recovered from the grief."
+  },
+  {
+    "id": "person:qaiqabad",
+    "type": "person",
+    "name": "Muiz ud-Din Qaiqabad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "died": {
+      "value": "1290",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Balban's grandson, a boy of seventeen who gave himself to pleasure. A stroke left him helpless and a Khalji chief had him killed."
+  },
+  {
+    "id": "person:kayumars",
+    "type": "person",
+    "name": "Shamsuddin Kayumars",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "died": {
+      "value": "1290",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Qaiqabad's three-year-old son, sultan for a few weeks until Jalal-ud-din Khalji had him killed."
+  },
+  {
+    "id": "person:jalal-ud-din-khalji",
+    "type": "person",
+    "name": "Jalal-ud-din Khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1296-07-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "An old general who took the throne from the last Mamluk boy-sultan. Kind to a fault, he was murdered by his own nephew Alauddin while embracing him.",
+    "epithet": "The kind sultan",
+    "otherNames": [
+      "Jalal-ud-din Khilji"
+    ]
+  },
+  {
+    "id": "person:alauddin-khalji",
+    "type": "person",
+    "name": "Alauddin Khalji",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q335362"
+      }
+    ],
+    "wikidata": "Q335362",
+    "born": {
+      "value": "1266",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1316-01-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Killed his uncle to become sultan, then beat off the Mongols five times, took Ranthambore, Chittor and Gujarat, and sent Malik Kafur to loot the far south. He fixed prices in the markets of Delhi and paid a huge army from the savings.",
+    "epithet": "The conqueror of the south",
+    "otherNames": [
+      "Alauddin Khilji"
+    ]
+  },
+  {
+    "id": "person:malika-i-jahan",
+    "type": "person",
+    "name": "Malika-i-Jahan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ],
+    "gender": "f",
+    "hook": "Jalal-ud-din's daughter and Alauddin's first wife. The marriage made Alauddin the sultan's nephew and son-in-law at once."
+  },
+  {
+    "id": "person:kamala-devi",
+    "type": "person",
+    "name": "Kamala Devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ],
+    "gender": "f",
+    "hook": "The queen of Gujarat, captured in 1299 and married to Alauddin. Her daughter Deval Devi later married his son Khizr Khan."
+  },
+  {
+    "id": "person:khizr-khan-khalji",
+    "type": "person",
+    "name": "Khizr Khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ],
+    "died": {
+      "value": "1318",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Alauddin's eldest son and heir, blinded and later killed in the fight for the throne after his father died."
+  },
+  {
+    "id": "person:shihab-ud-din-omar",
+    "type": "person",
+    "name": "Shihab-ud-din Omar Khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1316",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A child put on the throne by Malik Kafur after Alauddin's death. His brother Mubarak had him blinded within months.",
+    "otherNames": [
+      "Shihab-ud-din Omar Khilji"
+    ]
+  },
+  {
+    "id": "person:mubarak-shah-khalji",
+    "type": "person",
+    "name": "Qutb-ud-din Mubarak Shah Khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1320",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Alauddin's son, who undid his father's strict rules and gave himself to pleasure. His favourite, Khusrau Khan, murdered him.",
+    "otherNames": [
+      "Qutb-ud-din Mubarak Shah Khilji"
+    ]
+  },
+  {
+    "id": "person:khusrau-khan",
+    "type": "person",
+    "name": "Khusrau Khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1320-09-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A soldier from Gujarat who murdered his master Mubarak Shah and ruled Delhi for a few months before Ghazi Malik beat and beheaded him. He was not a Khalji by blood: a Hindu convert from Gujarat who rose as the sultan's favourite, killed him and took the throne for four months.",
+    "otherNames": [
+      "Nasir-ud-din Khusrau Shah"
+    ]
+  },
+  {
+    "id": "person:malik-kafur",
+    "type": "person",
+    "name": "Malik Kafur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malik_Kafur"
+      }
+    ],
+    "died": {
+      "value": "1316",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A slave bought for a thousand dinars who became Alauddin's greatest general. He led the armies to Devagiri, Warangal, Dwarasamudra and Madurai and came back with elephants and gold beyond counting.",
+    "epithet": "The slave general"
+  },
+  {
+    "id": "person:amir-khusrau",
+    "type": "person",
+    "name": "Amir Khusrau",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amir_Khusrau"
+      }
+    ],
+    "born": {
+      "value": "1253",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1325",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The poet of the Sultanate, who served seven sultans and wrote in Persian and early Hindi. Tradition calls him the father of qawwali.",
+    "epithet": "The parrot of India"
+  },
+  {
+    "id": "person:ghiyath-al-din-tughluq",
+    "type": "person",
+    "name": "Ghiyath al-Din Tughluq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1325",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ghazi Malik, the frontier governor who beat Khusrau Khan and took the throne. He built the fort city of Tughlaqabad and died when a pavilion fell on him, perhaps by his son's design.",
+    "epithet": "Builder of Tughlaqabad",
+    "otherNames": [
+      "Ghazi Malik"
+    ]
+  },
+  {
+    "id": "person:muhammad-bin-tughluq",
+    "type": "person",
+    "name": "Muhammad bin Tughluq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+      }
+    ],
+    "born": {
+      "value": "1290",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1351-03-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The cleverest and strangest sultan. He moved the whole capital to Daulatabad and back, issued copper coins worth their weight in silver, and planned to conquer China. Every plan failed, and the empire began to break up.",
+    "epithet": "The sultan of big ideas",
+    "otherNames": [
+      "Jauna Khan"
+    ]
+  },
+  {
+    "id": "person:firuz-shah-tughlaq",
+    "type": "person",
+    "name": "Firuz Shah Tughlaq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Firuz_Shah_Tughlaq"
+      }
+    ],
+    "born": {
+      "value": "1309",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1388-09-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Muhammad's cousin, who gave up conquest and built instead: canals, towns like Hisar and Jaunpur, hospitals, and a new Delhi. He brought two of Ashoka's pillars to the city.",
+    "epithet": "The builder sultan"
+  },
+  {
+    "id": "person:muhammad-shah-tughlaq",
+    "type": "person",
+    "name": "Nasir-ud-Din Muhammad Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1394",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Firuz's son, who fought his nephews for the throne in years of civil war."
+  },
+  {
+    "id": "person:mahmud-shah-tughlaq",
+    "type": "person",
+    "name": "Nasir-ud-Din Mahmud Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1413",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Tughlaq, who fled when Timur took Delhi in 1398 and came back to rule a shrunken city.",
+    "epithet": "Fled from Timur"
+  },
+  {
+    "id": "person:nusrat-shah-tughlaq",
+    "type": "person",
+    "name": "Nusrat Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1399",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Firuz's grandson, a rival sultan who ruled from Firozabad while Mahmud held Delhi, a few miles apart."
+  },
+  {
+    "id": "person:ibn-battuta",
+    "type": "person",
+    "name": "Ibn Battuta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Battuta"
+      }
+    ],
+    "born": {
+      "value": "1304",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1369",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A traveller from Morocco who spent eight years at Muhammad bin Tughluq's court as a judge, then went on to China. His book tells us what Delhi was like.",
+    "epithet": "The traveller from Morocco"
+  },
+  {
+    "id": "person:khizr-khan-sayyid",
+    "type": "person",
+    "name": "Khizr Khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1421",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Timur's governor of Multan, who took Delhi in 1414 and ruled it in Timur's name. His family claimed descent from the Prophet, which few believe."
+  },
+  {
+    "id": "person:mubarak-shah-sayyid",
+    "type": "person",
+    "name": "Mubarak Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1434",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Khizr Khan's son, the first Sayyid to call himself Shah. He was murdered by his own minister."
+  },
+  {
+    "id": "person:muhammad-shah-sayyid",
+    "type": "person",
+    "name": "Muhammad Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1445",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Mubarak's nephew, a weak ruler who lost Multan."
+  },
+  {
+    "id": "person:alam-shah-sayyid",
+    "type": "person",
+    "name": "Alam Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1478",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Sayyid, who handed Delhi to Bahlul Lodi in 1451 and went off to live quietly in Badaun for nearly thirty years.",
+    "epithet": "Gave Delhi away"
+  },
+  {
+    "id": "person:bahlul-lodi",
+    "type": "person",
+    "name": "Bahlul Lodi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1489",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "An Afghan horse trader's grandson and governor of Sirhind, who took Delhi when the last Sayyid gave it up. He won Jaunpur after a long war.",
+    "epithet": "The first Afghan sultan"
+  },
+  {
+    "id": "person:sikandar-lodi",
+    "type": "person",
+    "name": "Sikandar Lodi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1517",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Bahlul's son, who built Agra in 1504 and moved the capital there. A strict ruler who loved poetry.",
+    "epithet": "Founder of Agra"
+  },
+  {
+    "id": "person:hammiradeva",
+    "type": "person",
+    "name": "Hammiradeva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hammiradeva"
+      }
+    ],
+    "died": {
+      "value": "1301",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Chauhan king of Ranthambore who sheltered rebels from Alauddin and died defending his fort in 1301. Poets made him the model of Rajput honour.",
+    "epithet": "Died for his guests"
+  },
+  {
+    "id": "person:ratnasimha",
+    "type": "person",
+    "name": "Ratnasimha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ratnasimha"
+      }
+    ],
+    "died": {
+      "value": "1303",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The ruler of Chittor when Alauddin took it in 1303. The tale that Alauddin came for his queen Padmini is a poem written 240 years later.",
+    "notes": "The Padmavat story is from 1540, not history.",
+    "otherNames": [
+      "Ratan Singh"
+    ]
+  },
+  {
+    "id": "person:prataparudra",
+    "type": "person",
+    "name": "Prataparudra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prataparudra"
+      }
+    ],
+    "died": {
+      "value": "1323",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Kakatiya king of Warangal. He paid off Malik Kafur in 1310, was captured by the Tughlaqs in 1323, and is said to have drowned himself in the Narmada on the way to Delhi.",
+    "epithet": "The last Kakatiya"
+  },
+  {
+    "id": "person:ballala-iii",
+    "type": "person",
+    "name": "Veera Ballala III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Veera_Ballala_III"
+      }
+    ],
+    "died": {
+      "value": "1343",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Hoysala king who gave in to Malik Kafur in 1311 and later died fighting the Madurai sultans."
+  },
+  {
+    "id": "person:qutlugh-khwaja",
+    "type": "person",
+    "name": "Qutlugh Khwaja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Kili"
+      }
+    ],
+    "died": {
+      "value": "1300",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Mongol prince who led a huge army to the gates of Delhi in 1299 and was beaten at Kili."
+  }
+]

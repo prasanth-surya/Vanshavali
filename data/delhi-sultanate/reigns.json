@@ -1,0 +1,773 @@
+[
+  {
+    "id": "reign:aram-shah-1210",
+    "type": "reign",
+    "person": "person:aram-shah",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1210",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1211",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:iltutmish-1211",
+    "type": "reign",
+    "person": "person:iltutmish",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1211",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1236-05-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q336312"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rukn-ud-din-firuz-1236",
+    "type": "reign",
+    "person": "person:rukn-ud-din-firuz",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1236-05",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1236-11-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Killed with his mother by the nobles."
+  },
+  {
+    "id": "reign:razia-sultana-1236",
+    "type": "reign",
+    "person": "person:razia-sultana",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1236-11",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1240-04",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q465076"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Thrown out by the Turkish nobles in April 1240; killed in October."
+  },
+  {
+    "id": "reign:muiz-ud-din-bahram-1240",
+    "type": "reign",
+    "person": "person:muiz-ud-din-bahram",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1240",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1242",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:ala-ud-din-masud-1242",
+    "type": "reign",
+    "person": "person:ala-ud-din-masud",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1242",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1246",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:nasir-ud-din-mahmud-1246",
+    "type": "reign",
+    "person": "person:nasir-ud-din-mahmud",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1246",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1266",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:balban-1266",
+    "type": "reign",
+    "person": "person:balban",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1266",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1287",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghiyas_ud_din_Balban"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:qaiqabad-1287",
+    "type": "reign",
+    "person": "person:qaiqabad",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1287",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1290",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Murdered by a Khalji chief."
+  },
+  {
+    "id": "reign:kayumars-1290",
+    "type": "reign",
+    "person": "person:kayumars",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1290",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1290",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:jalal-ud-din-khalji-1290",
+    "type": "reign",
+    "person": "person:jalal-ud-din-khalji",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1290",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1296-07-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ],
+    "began": "coup",
+    "ended": "death",
+    "notes": "Murdered by his nephew Alauddin at Kara."
+  },
+  {
+    "id": "reign:alauddin-khalji-1296",
+    "type": "reign",
+    "person": "person:alauddin-khalji",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1296-10-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1316-01-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q335362"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:shihab-ud-din-omar-1316",
+    "type": "reign",
+    "person": "person:shihab-ud-din-omar",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1316",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1316",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:mubarak-shah-khalji-1316",
+    "type": "reign",
+    "person": "person:mubarak-shah-khalji",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1316",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1320",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ],
+    "began": "coup",
+    "ended": "death",
+    "notes": "Murdered by Khusrau Khan."
+  },
+  {
+    "id": "reign:khusrau-khan-1320",
+    "type": "reign",
+    "person": "person:khusrau-khan",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1320",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1320-09-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ghiyath-al-din-tughluq-1320",
+    "type": "reign",
+    "person": "person:ghiyath-al-din-tughluq",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1320-09-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1325",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death",
+    "notes": "Killed when a wooden pavilion collapsed."
+  },
+  {
+    "id": "reign:muhammad-bin-tughluq-1325",
+    "type": "reign",
+    "person": "person:muhammad-bin-tughluq",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1325-02-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1351-03-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:firuz-shah-tughlaq-1351",
+    "type": "reign",
+    "person": "person:firuz-shah-tughlaq",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1351",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1388-09-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Firuz_Shah_Tughlaq"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:muhammad-shah-tughlaq-1390",
+    "type": "reign",
+    "person": "person:muhammad-shah-tughlaq",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1390",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1394",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ],
+    "began": "coup",
+    "ended": "death",
+    "notes": "Two of Firuz's grandsons ruled briefly before him."
+  },
+  {
+    "id": "reign:mahmud-shah-tughlaq-1394",
+    "type": "reign",
+    "person": "person:mahmud-shah-tughlaq",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1394",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1413",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:nusrat-shah-tughlaq-1394",
+    "type": "reign",
+    "person": "person:nusrat-shah-tughlaq",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1394",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1398",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ],
+    "began": "coup",
+    "ended": "deposed",
+    "notes": "Rival sultan at Firozabad.",
+    "coRule": true
+  },
+  {
+    "id": "reign:khizr-khan-sayyid-1414",
+    "type": "reign",
+    "person": "person:khizr-khan-sayyid",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1414-06-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1421",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mubarak-shah-sayyid-1421",
+    "type": "reign",
+    "person": "person:mubarak-shah-sayyid",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1421",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1434",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Murdered by his minister."
+  },
+  {
+    "id": "reign:muhammad-shah-sayyid-1434",
+    "type": "reign",
+    "person": "person:muhammad-shah-sayyid",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1434",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1445",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:alam-shah-sayyid-1445",
+    "type": "reign",
+    "person": "person:alam-shah-sayyid",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1445",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1451-04",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "abdicated"
+  },
+  {
+    "id": "reign:bahlul-lodi-1451",
+    "type": "reign",
+    "person": "person:bahlul-lodi",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1451-04-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1489",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sikandar-lodi-1489",
+    "type": "reign",
+    "person": "person:sikandar-lodi",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1489",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1517",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ibrahim-lodi-1517",
+    "type": "reign",
+    "person": "person:ibrahim-lodi",
+    "polity": "polity:delhi-sultanate",
+    "start": {
+      "value": "1517",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1526-04-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Killed at Panipat by Babur."
+  },
+  {
+    "id": "reign:hammiradeva-1283",
+    "type": "reign",
+    "person": "person:hammiradeva",
+    "polity": "polity:ranthambore",
+    "start": {
+      "value": "1283",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1301",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hammiradeva"
+      }
+    ]
+  },
+  {
+    "id": "reign:ratnasimha-1302",
+    "type": "reign",
+    "person": "person:ratnasimha",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1302",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1303",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ratnasimha"
+      }
+    ]
+  },
+  {
+    "id": "reign:prataparudra-1289",
+    "type": "reign",
+    "person": "person:prataparudra",
+    "polity": "polity:kakatiya",
+    "start": {
+      "value": "1289",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1323",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prataparudra"
+      }
+    ]
+  },
+  {
+    "id": "reign:ballala-iii-1292",
+    "type": "reign",
+    "person": "person:ballala-iii",
+    "polity": "polity:hoysala",
+    "start": {
+      "value": "1292",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1343",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Veera_Ballala_III"
+      }
+    ]
+  }
+]

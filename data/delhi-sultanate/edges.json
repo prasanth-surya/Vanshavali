@@ -1,0 +1,1610 @@
+[
+  {
+    "type": "related_to",
+    "from": "person:iltutmish",
+    "to": "person:qutb-ud-din-aibak",
+    "label": "slave and son-in-law of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:iltutmish",
+    "to": "person:shah-turkan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rukn-ud-din-firuz",
+    "to": "person:iltutmish",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rukn-ud-din-firuz",
+    "to": "person:shah-turkan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:razia-sultana",
+    "to": "person:iltutmish",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Razia_Sultana"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:razia-sultana",
+    "to": "person:altunia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Razia_Sultana"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muiz-ud-din-bahram",
+    "to": "person:iltutmish",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ala-ud-din-masud",
+    "to": "person:rukn-ud-din-firuz",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:nasir-ud-din-mahmud",
+    "to": "person:iltutmish",
+    "label": "descendant of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:balban",
+    "to": "person:iltutmish",
+    "label": "slave of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:balban",
+    "to": "person:nasir-ud-din-mahmud",
+    "label": "father-in-law of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muhammad-khan-balban",
+    "to": "person:balban",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghiyas_ud_din_Balban"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:qaiqabad",
+    "to": "person:balban",
+    "label": "grandson of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kayumars",
+    "to": "person:qaiqabad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:qutb-ud-din-aibak",
+    "to": "dynasty:mamluk-delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:aram-shah",
+    "to": "dynasty:mamluk-delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:iltutmish",
+    "to": "dynasty:mamluk-delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rukn-ud-din-firuz",
+    "to": "dynasty:mamluk-delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:razia-sultana",
+    "to": "dynasty:mamluk-delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:muiz-ud-din-bahram",
+    "to": "dynasty:mamluk-delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ala-ud-din-masud",
+    "to": "dynasty:mamluk-delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:nasir-ud-din-mahmud",
+    "to": "dynasty:mamluk-delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:balban",
+    "to": "dynasty:mamluk-delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:qaiqabad",
+    "to": "dynasty:mamluk-delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kayumars",
+    "to": "dynasty:mamluk-delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:qutb-ud-din-aibak",
+    "to": "person:aram-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:aram-shah",
+    "to": "person:iltutmish",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:iltutmish",
+    "to": "person:rukn-ud-din-firuz",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rukn-ud-din-firuz",
+    "to": "person:razia-sultana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:razia-sultana",
+    "to": "person:muiz-ud-din-bahram",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:muiz-ud-din-bahram",
+    "to": "person:ala-ud-din-masud",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ala-ud-din-masud",
+    "to": "person:nasir-ud-din-mahmud",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:nasir-ud-din-mahmud",
+    "to": "person:balban",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:balban",
+    "to": "person:qaiqabad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:qaiqabad",
+    "to": "person:kayumars",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:alauddin-khalji",
+    "to": "person:jalal-ud-din-khalji",
+    "label": "nephew and son-in-law of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:malika-i-jahan",
+    "to": "person:jalal-ud-din-khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:alauddin-khalji",
+    "to": "person:malika-i-jahan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:alauddin-khalji",
+    "to": "person:kamala-devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:khizr-khan-khalji",
+    "to": "person:alauddin-khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shihab-ud-din-omar",
+    "to": "person:alauddin-khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mubarak-shah-khalji",
+    "to": "person:alauddin-khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:khusrau-khan",
+    "to": "person:mubarak-shah-khalji",
+    "label": "murdered",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:malik-kafur",
+    "to": "person:alauddin-khalji",
+    "label": "general of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malik_Kafur"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jalal-ud-din-khalji",
+    "to": "dynasty:khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:alauddin-khalji",
+    "to": "dynasty:khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shihab-ud-din-omar",
+    "to": "dynasty:khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mubarak-shah-khalji",
+    "to": "dynasty:khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:khusrau-khan",
+    "to": "dynasty:khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:jalal-ud-din-khalji",
+    "to": "person:alauddin-khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:alauddin-khalji",
+    "to": "person:shihab-ud-din-omar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shihab-ud-din-omar",
+    "to": "person:mubarak-shah-khalji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mubarak-shah-khalji",
+    "to": "person:khusrau-khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muhammad-bin-tughluq",
+    "to": "person:ghiyath-al-din-tughluq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:firuz-shah-tughlaq",
+    "to": "person:ghiyath-al-din-tughluq",
+    "label": "nephew of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Firuz_Shah_Tughlaq"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muhammad-shah-tughlaq",
+    "to": "person:firuz-shah-tughlaq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mahmud-shah-tughlaq",
+    "to": "person:muhammad-shah-tughlaq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:nusrat-shah-tughlaq",
+    "to": "person:firuz-shah-tughlaq",
+    "label": "grandson of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ghiyath-al-din-tughluq",
+    "to": "dynasty:tughlaq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:muhammad-bin-tughluq",
+    "to": "dynasty:tughlaq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:firuz-shah-tughlaq",
+    "to": "dynasty:tughlaq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:muhammad-shah-tughlaq",
+    "to": "dynasty:tughlaq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mahmud-shah-tughlaq",
+    "to": "dynasty:tughlaq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:nusrat-shah-tughlaq",
+    "to": "dynasty:tughlaq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ghiyath-al-din-tughluq",
+    "to": "person:muhammad-bin-tughluq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:muhammad-bin-tughluq",
+    "to": "person:firuz-shah-tughlaq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:firuz-shah-tughlaq",
+    "to": "person:muhammad-shah-tughlaq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:muhammad-shah-tughlaq",
+    "to": "person:mahmud-shah-tughlaq",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mubarak-shah-sayyid",
+    "to": "person:khizr-khan-sayyid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:muhammad-shah-sayyid",
+    "to": "person:mubarak-shah-sayyid",
+    "label": "nephew of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:alam-shah-sayyid",
+    "to": "person:muhammad-shah-sayyid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:khizr-khan-sayyid",
+    "to": "dynasty:sayyid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mubarak-shah-sayyid",
+    "to": "dynasty:sayyid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:muhammad-shah-sayyid",
+    "to": "dynasty:sayyid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:alam-shah-sayyid",
+    "to": "dynasty:sayyid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:khizr-khan-sayyid",
+    "to": "person:mubarak-shah-sayyid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mubarak-shah-sayyid",
+    "to": "person:muhammad-shah-sayyid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:muhammad-shah-sayyid",
+    "to": "person:alam-shah-sayyid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sikandar-lodi",
+    "to": "person:bahlul-lodi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ibrahim-lodi",
+    "to": "person:sikandar-lodi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bahlul-lodi",
+    "to": "dynasty:lodi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sikandar-lodi",
+    "to": "dynasty:lodi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ibrahim-lodi",
+    "to": "dynasty:lodi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bahlul-lodi",
+    "to": "person:sikandar-lodi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sikandar-lodi",
+    "to": "person:ibrahim-lodi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:aibak-death-1210",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_ud-Din_Aibak"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:iltutmish-1211",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:qutb-minar-done-1220",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Minar"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:razia-crowned-1236",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Razia_Sultana"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:razia-death-1240",
+    "to": "place:kaithal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Razia_Sultana"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:razia-sultana",
+    "to": "event:razia-death-1240",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Razia_Sultana"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:altunia",
+    "to": "event:razia-death-1240",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Razia_Sultana"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:mongols-lahore-1241",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:beas-1285",
+    "to": "place:beas",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghiyas_ud_din_Balban"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:muhammad-khan-balban",
+    "to": "event:beas-1285",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghiyas_ud_din_Balban"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:khalji-coup-1290",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kara-1296",
+    "to": "place:kara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kili-1299",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q19840229"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:alauddin-khalji",
+    "to": "event:kili-1299",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:qutlugh-khwaja",
+    "to": "event:kili-1299",
+    "side": "polity:mongols",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Kili"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ranthambore-1301",
+    "to": "place:ranthambore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:alauddin-khalji",
+    "to": "event:ranthambore-1301",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hammiradeva",
+    "to": "event:ranthambore-1301",
+    "side": "polity:ranthambore",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hammiradeva"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chittor-1303",
+    "to": "place:chittorgarh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:alauddin-khalji",
+    "to": "event:chittor-1303",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ratnasimha",
+    "to": "event:chittor-1303",
+    "side": "polity:mewar",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ratnasimha"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:delhi-siege-1303",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:alauddin-khalji",
+    "to": "event:delhi-siege-1303",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:amroha-1305",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4870295"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:alauddin-khalji",
+    "to": "event:amroha-1305",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:market-control-1300",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:warangal-1310",
+    "to": "place:warangal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:malik-kafur",
+    "to": "event:warangal-1310",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malik_Kafur"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:prataparudra",
+    "to": "event:warangal-1310",
+    "side": "polity:kakatiya",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prataparudra"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:madurai-1311",
+    "to": "place:madurai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:malik-kafur",
+    "to": "event:madurai-1311",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malik_Kafur"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ballala-iii",
+    "to": "event:madurai-1311",
+    "side": "polity:hoysala",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Veera_Ballala_III"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:alai-darwaza-1311",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:alauddin-death-1316",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_Khalji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:lahrawat-1320",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q96373251"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ghiyath-al-din-tughluq",
+    "to": "event:lahrawat-1320",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:khusrau-khan",
+    "to": "event:lahrawat-1320",
+    "side": "Khusrau Khan",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:tughlaqabad-1321",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:warangal-1323",
+    "to": "place:warangal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:muhammad-bin-tughluq",
+    "to": "event:warangal-1323",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:prataparudra",
+    "to": "event:warangal-1323",
+    "side": "polity:kakatiya",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prataparudra"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ghiyath-death-1325",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:daulatabad-1327",
+    "to": "place:daulatabad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:token-coins-1330",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ibn-battuta-1334",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ibn_Battuta"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:south-breaks-away-1336",
+    "to": "place:daulatabad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:firuz-canals-1355",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Firuz_Shah_Tughlaq"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:timur-delhi-1398",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1398)"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mahmud-shah-tughlaq",
+    "to": "event:timur-delhi-1398",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:timur",
+    "to": "event:timur-delhi-1398",
+    "side": "polity:timurid-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1398)"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:khizr-khan-1414",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:bahlul-1451",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:agra-1504",
+    "to": "place:agra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:khatoli-1517",
+    "to": "place:khatoli",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Sanga"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rana-sanga",
+    "to": "event:khatoli-1517",
+    "side": "polity:mewar",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Sanga"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ibrahim-lodi",
+    "to": "event:khatoli-1517",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ]
+  }
+]

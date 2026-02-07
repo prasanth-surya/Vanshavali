@@ -1,0 +1,56 @@
+[
+  {
+    "id": "chapter:delhi-sultanate",
+    "type": "chapter",
+    "title": "The Delhi Sultanate",
+    "order": 7,
+    "from": {
+      "value": "1206",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1526",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Five families of sultans rule from Delhi for 320 years: Razia the only woman, Alauddin who beat the Mongols and fixed the prices, Muhammad bin Tughluq and his wild plans, Timur's sack of the city, and the Lodis who lost to Babur.",
+    "shape": "tree",
+    "roots": [
+      "person:qutb-ud-din-aibak",
+      "person:jalal-ud-din-khalji",
+      "person:ghiyath-al-din-tughluq",
+      "person:khizr-khan-sayyid",
+      "person:bahlul-lodi"
+    ],
+    "lists": [
+      {
+        "title": "Generals, poets and travellers",
+        "members": [
+          "person:malik-kafur",
+          "person:amir-khusrau",
+          "person:ibn-battuta"
+        ],
+        "word": "Courtier"
+      },
+      {
+        "title": "Kings who fought the sultans",
+        "members": [
+          "person:hammiradeva",
+          "person:ratnasimha",
+          "person:prataparudra",
+          "person:ballala-iii",
+          "person:qutlugh-khwaja"
+        ],
+        "note": "Click a card to see the siege or battle."
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Delhi_Sultanate"
+      }
+    ],
+    "wikidata": "Q209357"
+  }
+]

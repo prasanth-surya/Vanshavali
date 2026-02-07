@@ -1,0 +1,107 @@
+[
+  {
+    "id": "dynasty:mamluk-delhi",
+    "type": "dynasty",
+    "name": "Mamluk (Slave) dynasty",
+    "founded": {
+      "value": "1206",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1290",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
+  },
+  {
+    "id": "dynasty:khalji",
+    "type": "dynasty",
+    "name": "Khalji",
+    "founded": {
+      "value": "1290",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1320",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khalji_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "dynasty:tughlaq",
+    "type": "dynasty",
+    "name": "Tughlaq",
+    "founded": {
+      "value": "1320",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1414",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tughlaq_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "dynasty:sayyid",
+    "type": "dynasty",
+    "name": "Sayyid",
+    "founded": {
+      "value": "1414",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1451",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sayyid_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "dynasty:lodi",
+    "type": "dynasty",
+    "name": "Lodi",
+    "founded": {
+      "value": "1451",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1526",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
+      }
+    ]
+  }
+]

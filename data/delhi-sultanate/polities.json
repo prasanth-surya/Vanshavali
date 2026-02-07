@@ -1,0 +1,153 @@
+[
+  {
+    "id": "polity:delhi-sultanate",
+    "type": "polity",
+    "name": "Delhi Sultanate",
+    "rulerWord": "Sultan",
+    "from": {
+      "value": "1206",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1526",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:delhi"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Delhi_Sultanate"
+      }
+    ],
+    "wikidata": "Q209357"
+  },
+  {
+    "id": "polity:mongols",
+    "type": "polity",
+    "name": "The Mongols (Chagatai)",
+    "from": {
+      "value": "1225",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1350",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_India"
+      }
+    ]
+  },
+  {
+    "id": "polity:ranthambore",
+    "type": "polity",
+    "name": "Ranthambore (Chauhans)",
+    "from": {
+      "value": "1236",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1301",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:ranthambore"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hammiradeva"
+      }
+    ]
+  },
+  {
+    "id": "polity:mewar",
+    "type": "polity",
+    "name": "Mewar",
+    "from": {
+      "value": "0728",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1949",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:chittorgarh"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "numbered": false
+  },
+  {
+    "id": "polity:kakatiya",
+    "type": "polity",
+    "name": "Kakatiya kingdom",
+    "from": {
+      "value": "1163",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1323",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:warangal"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ],
+    "wikidata": "Q2086556"
+  },
+  {
+    "id": "polity:hoysala",
+    "type": "polity",
+    "name": "Hoysala kingdom",
+    "from": {
+      "value": "1026",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1343",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hoysala_Empire"
+      }
+    ],
+    "wikidata": "Q466581"
+  }
+]
