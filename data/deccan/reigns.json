@@ -1,0 +1,513 @@
+[
+  {
+    "id": "reign:yusuf-adil-shah-1490",
+    "type": "reign",
+    "person": "person:yusuf-adil-shah",
+    "polity": "polity:bijapur",
+    "start": {
+      "value": "1490",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1510",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q961890"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ismail-adil-shah-1510",
+    "type": "reign",
+    "person": "person:ismail-adil-shah",
+    "polity": "polity:bijapur",
+    "start": {
+      "value": "1510",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1534",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ibrahim-adil-shah-i-1535",
+    "type": "reign",
+    "person": "person:ibrahim-adil-shah-i",
+    "polity": "polity:bijapur",
+    "start": {
+      "value": "1535",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1558",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "His brother Mallu ruled for a few months before him."
+  },
+  {
+    "id": "reign:ali-adil-shah-i-1558",
+    "type": "reign",
+    "person": "person:ali-adil-shah-i",
+    "polity": "polity:bijapur",
+    "start": {
+      "value": "1558",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1580",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ibrahim-adil-shah-ii-1580",
+    "type": "reign",
+    "person": "person:ibrahim-adil-shah-ii",
+    "polity": "polity:bijapur",
+    "start": {
+      "value": "1580",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1627-09-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3631019"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mohammed-adil-shah-1627",
+    "type": "reign",
+    "person": "person:mohammed-adil-shah",
+    "polity": "polity:bijapur",
+    "start": {
+      "value": "1627",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1656-11-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2646551"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ali-adil-shah-ii-1656",
+    "type": "reign",
+    "person": "person:ali-adil-shah-ii",
+    "polity": "polity:bijapur",
+    "start": {
+      "value": "1656",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1672",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sikandar-adil-shah-1672",
+    "type": "reign",
+    "person": "person:sikandar-adil-shah",
+    "polity": "polity:bijapur",
+    "start": {
+      "value": "1672",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1686",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Bijapur fell to Aurangzeb on 12 September 1686."
+  },
+  {
+    "id": "reign:sultan-quli-qutb-shah-1518",
+    "type": "reign",
+    "person": "person:sultan-quli-qutb-shah",
+    "polity": "polity:golconda",
+    "start": {
+      "value": "1518",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1543-09-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:jamsheed-quli-qutb-shah-1543",
+    "type": "reign",
+    "person": "person:jamsheed-quli-qutb-shah",
+    "polity": "polity:golconda",
+    "start": {
+      "value": "1543",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1550-01-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ibrahim-quli-qutb-shah-1550",
+    "type": "reign",
+    "person": "person:ibrahim-quli-qutb-shah",
+    "polity": "polity:golconda",
+    "start": {
+      "value": "1550",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1580-06-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "His infant nephew Subhan Quli was set aside."
+  },
+  {
+    "id": "reign:muhammad-quli-qutb-shah-1580",
+    "type": "reign",
+    "person": "person:muhammad-quli-qutb-shah",
+    "polity": "polity:golconda",
+    "start": {
+      "value": "1580",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1612-01-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2467539"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sultan-muhammad-qutb-shah-1612",
+    "type": "reign",
+    "person": "person:sultan-muhammad-qutb-shah",
+    "polity": "polity:golconda",
+    "start": {
+      "value": "1612",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1626",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:abdullah-qutb-shah-1626",
+    "type": "reign",
+    "person": "person:abdullah-qutb-shah",
+    "polity": "polity:golconda",
+    "start": {
+      "value": "1626",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1672-04-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3595554"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:abul-hasan-qutb-shah-1672",
+    "type": "reign",
+    "person": "person:abul-hasan-qutb-shah",
+    "polity": "polity:golconda",
+    "start": {
+      "value": "1672",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1687-09-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2822075"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Golconda fell to Aurangzeb on 22 September 1687."
+  },
+  {
+    "id": "reign:ahmad-nizam-shah-i-1490",
+    "type": "reign",
+    "person": "person:ahmad-nizam-shah-i",
+    "polity": "polity:ahmadnagar",
+    "start": {
+      "value": "1490-05-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1510",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:burhan-nizam-shah-i-1510",
+    "type": "reign",
+    "person": "person:burhan-nizam-shah-i",
+    "polity": "polity:ahmadnagar",
+    "start": {
+      "value": "1510",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1553",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:hussain-nizam-shah-i-1553",
+    "type": "reign",
+    "person": "person:hussain-nizam-shah-i",
+    "polity": "polity:ahmadnagar",
+    "start": {
+      "value": "1553",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1565-06-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q20639228"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:murtaza-nizam-shah-i-1565",
+    "type": "reign",
+    "person": "person:murtaza-nizam-shah-i",
+    "polity": "polity:ahmadnagar",
+    "start": {
+      "value": "1565",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1588",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Killed by his son."
+  },
+  {
+    "id": "reign:bahadur-nizam-shah-1595",
+    "type": "reign",
+    "person": "person:bahadur-nizam-shah",
+    "polity": "polity:ahmadnagar",
+    "start": {
+      "value": "1595",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Three short reigns came between Murtaza I and him; Chand Bibi ruled for him."
+  },
+  {
+    "id": "reign:murtaza-nizam-shah-ii-1600",
+    "type": "reign",
+    "person": "person:murtaza-nizam-shah-ii",
+    "polity": "polity:ahmadnagar",
+    "start": {
+      "value": "1600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1610",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Malik Ambar ruled in his name."
+  }
+]

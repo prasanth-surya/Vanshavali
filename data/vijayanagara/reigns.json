@@ -1,0 +1,295 @@
+[
+  {
+    "id": "reign:harihara-i-1336",
+    "type": "reign",
+    "person": "person:harihara-i",
+    "polity": "polity:vijayanagara",
+    "start": {
+      "value": "1336",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1356",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harihara_I"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bukka-raya-i-1356",
+    "type": "reign",
+    "person": "person:bukka-raya-i",
+    "polity": "polity:vijayanagara",
+    "start": {
+      "value": "1356",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1377",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bukka_Raya_I"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:deva-raya-ii-1424",
+    "type": "reign",
+    "person": "person:deva-raya-ii",
+    "polity": "polity:vijayanagara",
+    "start": {
+      "value": "1424",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1446",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deva_Raya_II"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Six Sangama kings ruled between Bukka I and Deva Raya II."
+  },
+  {
+    "id": "reign:vira-narasimha-raya-1503",
+    "type": "reign",
+    "person": "person:vira-narasimha-raya",
+    "polity": "polity:vijayanagara",
+    "start": {
+      "value": "1503",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1509",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:krishnadevaraya-1509",
+    "type": "reign",
+    "person": "person:krishnadevaraya",
+    "polity": "polity:vijayanagara",
+    "start": {
+      "value": "1509-07-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1529-10-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:achyuta-deva-raya-1529",
+    "type": "reign",
+    "person": "person:achyuta-deva-raya",
+    "polity": "polity:vijayanagara",
+    "start": {
+      "value": "1529",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1542",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2336272"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sadasiva-raya-1542",
+    "type": "reign",
+    "person": "person:sadasiva-raya",
+    "polity": "polity:vijayanagara",
+    "start": {
+      "value": "1542",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1570",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1452340"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Rama Raya ruled in his name."
+  },
+  {
+    "id": "reign:rama-raya-1542",
+    "type": "reign",
+    "person": "person:rama-raya",
+    "polity": "polity:vijayanagara",
+    "start": {
+      "value": "1542",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1565-01-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q592872"
+      }
+    ],
+    "began": "coup",
+    "ended": "death",
+    "notes": "Regent with all the power; killed at Talikota.",
+    "coRule": true
+  },
+  {
+    "id": "reign:tirumala-deva-raya-1570",
+    "type": "reign",
+    "person": "person:tirumala-deva-raya",
+    "polity": "polity:vijayanagara",
+    "start": {
+      "value": "1570",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1572",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1452380"
+      }
+    ],
+    "began": "succession",
+    "ended": "abdicated",
+    "notes": "Held the real power from 1565; crowned in 1570."
+  },
+  {
+    "id": "reign:ala-ud-din-bahman-shah-1347",
+    "type": "reign",
+    "person": "person:ala-ud-din-bahman-shah",
+    "polity": "polity:bahmani-sultanate",
+    "start": {
+      "value": "1347-08-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1358-02-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2749271"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:taj-ud-din-firuz-shah-1397",
+    "type": "reign",
+    "person": "person:taj-ud-din-firuz-shah",
+    "polity": "polity:bahmani-sultanate",
+    "start": {
+      "value": "1397",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1422",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taj_ud-Din_Firuz_Shah"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:muhammad-shah-iii-bahmani-1463",
+    "type": "reign",
+    "person": "person:muhammad-shah-iii-bahmani",
+    "polity": "polity:bahmani-sultanate",
+    "start": {
+      "value": "1463",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1482",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_Shah_III_Lashkari"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  }
+]

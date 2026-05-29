@@ -1,0 +1,271 @@
+[
+  {
+    "id": "event:vijayanagara-founded-1336",
+    "type": "event",
+    "kind": "founding",
+    "name": "Vijayanagara is founded",
+    "date": {
+      "value": "1336",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The brothers Harihara and Bukka built a new capital on the Tungabhadra river and called it Vijayanagara, 'the city of victory'. It grew into one of the largest cities in the world.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ],
+    "place": "place:hampi"
+  },
+  {
+    "id": "event:bahmani-founded-1347",
+    "type": "event",
+    "kind": "founding",
+    "name": "The Bahmani Sultanate breaks away",
+    "date": {
+      "value": "1347-08-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Hasan Gangu, a rebel officer of the Delhi Sultanate, was crowned at Daulatabad and ruled the Deccan from Gulbarga. For 150 years the Bahmanis and Vijayanagara fought over the land between the rivers.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bahmani_Sultanate"
+      }
+    ],
+    "place": "place:gulbarga"
+  },
+  {
+    "id": "event:adoni-1368",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Adoni",
+    "date": {
+      "value": "1368",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Bukka's army met the Bahmanis near Adoni. It was the first battle in India where guns were used, say the chronicles.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bahmani_Sultanate"
+      }
+    ],
+    "place": "place:raichur",
+    "outcome": "Bahmani win.",
+    "winners": [
+      "Bahmani Sultanate"
+    ],
+    "series": {
+      "title": "Vijayanagara against the sultans",
+      "n": 1
+    },
+    "against": "Bahmani Sultanate"
+  },
+  {
+    "id": "event:abdur-razzak-1443",
+    "type": "event",
+    "kind": "other",
+    "name": "A Persian envoy sees Vijayanagara",
+    "date": {
+      "value": "1443",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Abdur Razzak, an envoy from Persia, came to Deva Raya II's court and wrote that the city had no equal in the world, with bazaars of jewels and seven rings of walls.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deva_Raya_II"
+      }
+    ],
+    "place": "place:hampi"
+  },
+  {
+    "id": "event:gawan-executed-1481",
+    "type": "event",
+    "kind": "death",
+    "name": "Mahmud Gawan is beheaded",
+    "date": {
+      "value": "1481",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Nobles jealous of the chief minister forged a letter to the king of Odisha in his name. The drunken sultan had him beheaded. The Bahmani Sultanate fell apart within ten years.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bahmani_Sultanate"
+      }
+    ],
+    "place": "place:bidar"
+  },
+  {
+    "id": "event:deccan-split-1490",
+    "type": "event",
+    "kind": "other",
+    "name": "The Bahmani kingdom splits in five",
+    "date": {
+      "value": "1490",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The governors of Bijapur, Ahmadnagar and Berar declared themselves sultans in 1490; Bidar and Golconda followed. These five Deccan sultanates fought each other and Vijayanagara for a century.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deccan_sultanates"
+      }
+    ],
+    "place": "place:bidar"
+  },
+  {
+    "id": "event:krishnadevaraya-crowned-1510",
+    "type": "event",
+    "kind": "other",
+    "name": "Krishnadevaraya is crowned",
+    "date": {
+      "value": "1510-01-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Krishnadevaraya was crowned at Vijayanagara. The twenty years that followed were the empire's best.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ],
+    "place": "place:hampi"
+  },
+  {
+    "id": "event:raichur-1520",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Raichur",
+    "date": {
+      "value": "1520-05-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Krishnadevaraya marched on the fort of Raichur, which Bijapur held. His huge army beat the sultan's forces, and Portuguese gunners helped take the fort. He then rode into Bijapur itself.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4872151"
+      }
+    ],
+    "place": "place:raichur",
+    "outcome": "Vijayanagara win. Raichur was taken; the sultans never forgot the humiliation.",
+    "wikidata": "Q4872151",
+    "winners": [
+      "polity:vijayanagara"
+    ],
+    "series": {
+      "title": "Vijayanagara against the sultans",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:hampi-temples-1513",
+    "type": "event",
+    "kind": "building",
+    "name": "Krishnadevaraya builds at Hampi",
+    "date": {
+      "value": "1513",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "He built the Krishna temple, added the great tower to the Virupaksha temple and gave the Vitthala temple its stone chariot and musical pillars.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ],
+    "place": "place:hampi"
+  },
+  {
+    "id": "event:paes-visit-1520",
+    "type": "event",
+    "kind": "other",
+    "name": "A Portuguese traveller describes Hampi",
+    "date": {
+      "value": "1520",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Domingo Paes from Goa wrote that Vijayanagara was as large as Rome and the best-provided city in the world, with a king who was cheerful, just and feared.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ],
+    "place": "place:hampi"
+  },
+  {
+    "id": "event:talikota-1565",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Talikota",
+    "date": {
+      "value": "1565-01-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Four Deccan sultans buried their quarrels and marched together against Rama Raya. Their cannon broke his army, and Rama Raya, over seventy, was captured and beheaded. The victors looted Vijayanagara for months and left it in ruins.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1362188"
+      }
+    ],
+    "place": "place:talikota",
+    "outcome": "Sultans' win. The great city was destroyed and never rebuilt.",
+    "wikidata": "Q1362188",
+    "winners": [
+      "polity:ahmadnagar",
+      "polity:bijapur",
+      "polity:golconda"
+    ],
+    "series": {
+      "title": "Vijayanagara against the sultans",
+      "n": 3
+    }
+  },
+  {
+    "id": "event:penukonda-1565",
+    "type": "event",
+    "kind": "founding",
+    "name": "The court moves to Penukonda",
+    "date": {
+      "value": "1565",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Tirumala Deva Raya fled with the royal treasure on 1,500 elephants and set up a smaller kingdom at Penukonda. It lingered until 1646.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ],
+    "place": "place:penukonda"
+  }
+]

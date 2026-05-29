@@ -1,0 +1,615 @@
+[
+  {
+    "type": "member_of",
+    "from": "person:harihara-i",
+    "to": "dynasty:sangama",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bukka-raya-i",
+    "to": "dynasty:sangama",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:deva-raya-ii",
+    "to": "dynasty:sangama",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:harihara-i",
+    "to": "person:bukka-raya-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bukka-raya-i",
+    "to": "person:deva-raya-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vira-narasimha-raya",
+    "to": "person:tuluva-narasa-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:krishnadevaraya",
+    "to": "person:tuluva-narasa-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:tuluva-narasa-nayaka",
+    "to": "person:nagala-devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:krishnadevaraya",
+    "to": "person:nagala-devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:achyuta-deva-raya",
+    "to": "person:tuluva-narasa-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:krishnadevaraya",
+    "to": "person:tirumala-devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:krishnadevaraya",
+    "to": "person:chinna-devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:tirumalamba",
+    "to": "person:krishnadevaraya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:tirumalamba",
+    "to": "person:tirumala-devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:rama-raya",
+    "to": "person:tirumalamba",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:sadasiva-raya",
+    "to": "person:achyuta-deva-raya",
+    "label": "nephew of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:tirumala-deva-raya",
+    "to": "person:rama-raya",
+    "label": "brother of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:tuluva-narasa-nayaka",
+    "to": "dynasty:tuluva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vira-narasimha-raya",
+    "to": "dynasty:tuluva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:krishnadevaraya",
+    "to": "dynasty:tuluva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:achyuta-deva-raya",
+    "to": "dynasty:tuluva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sadasiva-raya",
+    "to": "dynasty:tuluva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rama-raya",
+    "to": "dynasty:aravidu",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:tirumala-deva-raya",
+    "to": "dynasty:aravidu",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:deva-raya-ii",
+    "to": "person:tuluva-narasa-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:tuluva-narasa-nayaka",
+    "to": "person:vira-narasimha-raya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vira-narasimha-raya",
+    "to": "person:krishnadevaraya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:krishnadevaraya",
+    "to": "person:achyuta-deva-raya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:achyuta-deva-raya",
+    "to": "person:sadasiva-raya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sadasiva-raya",
+    "to": "person:rama-raya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rama-raya",
+    "to": "person:tirumala-deva-raya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ala-ud-din-bahman-shah",
+    "to": "person:taj-ud-din-firuz-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:taj-ud-din-firuz-shah",
+    "to": "person:muhammad-shah-iii-bahmani",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:mahmud-gawan",
+    "to": "person:muhammad-shah-iii-bahmani",
+    "label": "chief minister of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:vijayanagara-founded-1336",
+    "to": "place:hampi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:bahmani-founded-1347",
+    "to": "place:gulbarga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bahmani_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:adoni-1368",
+    "to": "place:raichur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bahmani_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bukka-raya-i",
+    "to": "event:adoni-1368",
+    "side": "polity:vijayanagara",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:abdur-razzak-1443",
+    "to": "place:hampi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deva_Raya_II"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:gawan-executed-1481",
+    "to": "place:bidar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bahmani_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:deccan-split-1490",
+    "to": "place:bidar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deccan_sultanates"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:krishnadevaraya-crowned-1510",
+    "to": "place:hampi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:raichur-1520",
+    "to": "place:raichur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4872151"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:krishnadevaraya",
+    "to": "event:raichur-1520",
+    "side": "polity:vijayanagara",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Raichur"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ismail-adil-shah",
+    "to": "event:raichur-1520",
+    "side": "polity:bijapur",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Raichur"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:hampi-temples-1513",
+    "to": "place:hampi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:paes-visit-1520",
+    "to": "place:hampi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:talikota-1565",
+    "to": "place:talikota",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1362188"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rama-raya",
+    "to": "event:talikota-1565",
+    "side": "polity:vijayanagara",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:tirumala-deva-raya",
+    "to": "event:talikota-1565",
+    "side": "polity:vijayanagara",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hussain-nizam-shah-i",
+    "to": "event:talikota-1565",
+    "side": "polity:ahmadnagar",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ali-adil-shah-i",
+    "to": "event:talikota-1565",
+    "side": "polity:bijapur",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ibrahim-quli-qutb-shah",
+    "to": "event:talikota-1565",
+    "side": "polity:golconda",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Talikota"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:penukonda-1565",
+    "to": "place:penukonda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  }
+]

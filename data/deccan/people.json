@@ -1,0 +1,455 @@
+[
+  {
+    "id": "person:yusuf-adil-shah",
+    "type": "person",
+    "name": "Yusuf Adil Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q961890"
+      }
+    ],
+    "wikidata": "Q961890",
+    "died": {
+      "value": "1510",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The governor who made Bijapur his own kingdom in 1490. Stories say he was a Turkish prince smuggled out as a boy to escape being killed.",
+    "epithet": "Founder of Bijapur"
+  },
+  {
+    "id": "person:ismail-adil-shah",
+    "type": "person",
+    "name": "Ismail Adil Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1534",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Yusuf's son, a boy when he became sultan. He lost Raichur to Krishnadevaraya and took it back after the great king died."
+  },
+  {
+    "id": "person:ibrahim-adil-shah-i",
+    "type": "person",
+    "name": "Ibrahim Adil Shah I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1558",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ismail's son, who built up Bijapur's army with Deccani and Maratha soldiers."
+  },
+  {
+    "id": "person:ali-adil-shah-i",
+    "type": "person",
+    "name": "Ali Adil Shah I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1580",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The sultan who joined the alliance at Talikota and shared the loot of Vijayanagara. He married Chand Bibi and built Bijapur's great mosque."
+  },
+  {
+    "id": "person:ibrahim-adil-shah-ii",
+    "type": "person",
+    "name": "Ibrahim Adil Shah II",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3631019"
+      }
+    ],
+    "wikidata": "Q3631019",
+    "died": {
+      "value": "1627-09-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ali's nephew, a boy of nine when he became sultan. He loved music, wrote songs to Hindu gods and Muslim saints alike, and his people called him Jagadguru, teacher of the world.",
+    "epithet": "The singing sultan"
+  },
+  {
+    "id": "person:mohammed-adil-shah",
+    "type": "person",
+    "name": "Mohammed Adil Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2646551"
+      }
+    ],
+    "wikidata": "Q2646551",
+    "died": {
+      "value": "1656-11-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ibrahim's son, who built himself the Gol Gumbaz, one of the biggest domes in the world, where a whisper carries across the hall.",
+    "epithet": "Builder of the Gol Gumbaz"
+  },
+  {
+    "id": "person:ali-adil-shah-ii",
+    "type": "person",
+    "name": "Ali Adil Shah II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1672",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Mohammed's son, in whose time Shivaji rose against Bijapur and killed its general Afzal Khan."
+  },
+  {
+    "id": "person:sikandar-adil-shah",
+    "type": "person",
+    "name": "Sikandar Adil Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1700",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A boy of four when he became sultan, and the last of Bijapur. Aurangzeb took his city in 1686 and kept him a prisoner for life.",
+    "epithet": "The last of Bijapur"
+  },
+  {
+    "id": "person:sultan-quli-qutb-shah",
+    "type": "person",
+    "name": "Sultan Quli Qutb-ul-Mulk",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1543-09-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A Persian noble who made Golconda his own kingdom. At over ninety he was murdered at prayer by his own son Jamsheed.",
+    "epithet": "Founder of Golconda"
+  },
+  {
+    "id": "person:jamsheed-quli-qutb-shah",
+    "type": "person",
+    "name": "Jamsheed Quli Qutb Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1550-01-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Killed his father to become sultan, and died of cancer seven years later."
+  },
+  {
+    "id": "person:ibrahim-quli-qutb-shah",
+    "type": "person",
+    "name": "Ibrahim Quli Qutb Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1580-06-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Jamsheed's brother, who had lived for years as a guest at Vijayanagara, then joined the alliance that destroyed it at Talikota. He loved Telugu poetry."
+  },
+  {
+    "id": "person:muhammad-quli-qutb-shah",
+    "type": "person",
+    "name": "Muhammad Quli Qutb Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2467539"
+      }
+    ],
+    "wikidata": "Q2467539",
+    "died": {
+      "value": "1612-01-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Founded the city of Hyderabad in 1591 and built the Charminar at its heart. A poet in Telugu, Persian and Dakhni.",
+    "epithet": "Founder of Hyderabad"
+  },
+  {
+    "id": "person:sultan-muhammad-qutb-shah",
+    "type": "person",
+    "name": "Sultan Muhammad Qutb Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ],
+    "died": {
+      "value": "1626",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ibrahim's grandson and Muhammad Quli's son-in-law, who began the Mecca Masjid."
+  },
+  {
+    "id": "person:abdullah-qutb-shah",
+    "type": "person",
+    "name": "Abdullah Qutb Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3595554"
+      }
+    ],
+    "wikidata": "Q3595554",
+    "born": {
+      "value": "1614-11-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1672-04-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ruled for 46 years, paid tribute to Shah Jahan, and left no son."
+  },
+  {
+    "id": "person:abul-hasan-qutb-shah",
+    "type": "person",
+    "name": "Abul Hasan Qutb Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2822075"
+      }
+    ],
+    "wikidata": "Q2822075",
+    "born": {
+      "value": "1600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1699",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Tana Shah, the last sultan of Golconda, a kindly man who had grown up a dervish. Aurangzeb besieged his fort for eight months in 1687 and kept him prisoner until he died.",
+    "epithet": "Tana Shah, the last of Golconda",
+    "otherNames": [
+      "Tana Shah"
+    ]
+  },
+  {
+    "id": "person:ahmad-nizam-shah-i",
+    "type": "person",
+    "name": "Ahmad Nizam Shah I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ],
+    "died": {
+      "value": "1510",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A Bahmani governor who beat the sultan's army and set up his own kingdom in 1490, building the city of Ahmadnagar and naming it after himself.",
+    "epithet": "Founder of Ahmadnagar"
+  },
+  {
+    "id": "person:burhan-nizam-shah-i",
+    "type": "person",
+    "name": "Burhan Nizam Shah I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ],
+    "died": {
+      "value": "1553",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ahmad's son, who ruled for forty years and made Ahmadnagar Shia."
+  },
+  {
+    "id": "person:hussain-nizam-shah-i",
+    "type": "person",
+    "name": "Hussain Nizam Shah I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q20639228"
+      }
+    ],
+    "wikidata": "Q20639228",
+    "died": {
+      "value": "1565-06-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The sultan who led the alliance at Talikota and died a few months after the victory."
+  },
+  {
+    "id": "person:murtaza-nizam-shah-i",
+    "type": "person",
+    "name": "Murtaza Nizam Shah I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ],
+    "died": {
+      "value": "1588",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Took Berar in 1574. His own son had him suffocated in a hot bath."
+  },
+  {
+    "id": "person:chand-bibi",
+    "type": "person",
+    "name": "Chand Bibi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q468192"
+      }
+    ],
+    "wikidata": "Q468192",
+    "born": {
+      "value": "1550",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Hussain's daughter, married to the sultan of Bijapur. Widowed, she came home and ruled Ahmadnagar for her young grand-nephew. When Akbar's son Murad besieged the fort in 1595 she led the defence herself, in armour on the walls. Her own soldiers killed her in 1600, and the fort fell.",
+    "epithet": "The queen who held the walls",
+    "famous": true,
+    "gk": true
+  },
+  {
+    "id": "person:bahadur-nizam-shah",
+    "type": "person",
+    "name": "Bahadur Nizam Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ],
+    "gender": "m",
+    "hook": "The boy sultan Chand Bibi fought for. Captured by the Mughals in 1600 and sent to Gwalior fort."
+  },
+  {
+    "id": "person:malik-ambar",
+    "type": "person",
+    "name": "Malik Ambar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1854686"
+      }
+    ],
+    "wikidata": "Q1854686",
+    "born": {
+      "value": "1548",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1626-05-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Born in Ethiopia and sold as a slave, he rose to run the Ahmadnagar kingdom. His hit-and-run Maratha horsemen beat the Mughals for twenty years, and he built the city later called Aurangabad.",
+    "epithet": "The slave who stopped the Mughals"
+  },
+  {
+    "id": "person:murtaza-nizam-shah-ii",
+    "type": "person",
+    "name": "Murtaza Nizam Shah II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ],
+    "died": {
+      "value": "1610",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The sultan Malik Ambar put on the throne and ruled for."
+  }
+]

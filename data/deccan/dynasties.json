@@ -1,0 +1,66 @@
+[
+  {
+    "id": "dynasty:adil-shahi",
+    "type": "dynasty",
+    "name": "Adil Shahi",
+    "founded": {
+      "value": "1490",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1686",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "dynasty:qutb-shahi",
+    "type": "dynasty",
+    "name": "Qutb Shahi",
+    "founded": {
+      "value": "1518",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1687",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ],
+    "wikidata": "Q1148042"
+  },
+  {
+    "id": "dynasty:nizam-shahi",
+    "type": "dynasty",
+    "name": "Nizam Shahi",
+    "founded": {
+      "value": "1490",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1636",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  }
+]

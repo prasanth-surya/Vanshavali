@@ -1,0 +1,94 @@
+[
+  {
+    "id": "polity:bijapur",
+    "type": "polity",
+    "name": "Bijapur Sultanate",
+    "rulerWord": "Sultan",
+    "dynasty": "dynasty:adil-shahi",
+    "from": {
+      "value": "1490",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1686",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:bijapur"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:golconda",
+    "type": "polity",
+    "name": "Golconda Sultanate",
+    "rulerWord": "Sultan",
+    "dynasty": "dynasty:qutb-shahi",
+    "from": {
+      "value": "1518",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1687",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:golconda"
+      },
+      {
+        "place": "place:hyderabad",
+        "from": {
+          "value": "1591",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:ahmadnagar",
+    "type": "polity",
+    "name": "Ahmadnagar Sultanate",
+    "rulerWord": "Sultan",
+    "dynasty": "dynasty:nizam-shahi",
+    "from": {
+      "value": "1490",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1636",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:ahmadnagar"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  }
+]

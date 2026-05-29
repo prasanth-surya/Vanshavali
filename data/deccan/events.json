@@ -1,0 +1,150 @@
+[
+  {
+    "id": "event:hyderabad-founded-1591",
+    "type": "event",
+    "kind": "founding",
+    "name": "Hyderabad is founded",
+    "date": {
+      "value": "1591",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Muhammad Quli Qutb Shah built a new city beside the Musi river, with the Charminar, four minarets over four arches, at its centre.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ],
+    "place": "place:hyderabad"
+  },
+  {
+    "id": "event:ahmadnagar-siege-1595",
+    "type": "event",
+    "kind": "siege",
+    "name": "Chand Bibi defends Ahmadnagar",
+    "date": {
+      "value": "1595-11",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "Akbar's son Prince Murad besieged Ahmadnagar. Chand Bibi, regent for a child sultan, led the defence in armour, had a breach in the wall rebuilt overnight, and made the Mughals settle for the province of Berar instead of the fort.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chand_Bibi"
+      }
+    ],
+    "place": "place:ahmadnagar",
+    "end": {
+      "value": "1596-02",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "outcome": "A draw. The Mughals left with Berar; Ahmadnagar held, for now.",
+    "winners": [],
+    "series": {
+      "title": "The Mughals take Ahmadnagar",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:ahmadnagar-fall-1600",
+    "type": "event",
+    "kind": "siege",
+    "name": "Ahmadnagar falls",
+    "date": {
+      "value": "1600-08",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "The Mughals came back under Prince Daniyal. Rumours that Chand Bibi was ready to surrender turned her own soldiers against her and they killed her. Days later the fort fell.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chand_Bibi"
+      }
+    ],
+    "place": "place:ahmadnagar",
+    "outcome": "Mughal win. The fort and the boy sultan were taken.",
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "series": {
+      "title": "The Mughals take Ahmadnagar",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:bhatvadi-1624",
+    "type": "event",
+    "kind": "battle",
+    "name": "Malik Ambar beats the Mughals at Bhatvadi",
+    "date": {
+      "value": "1624-09",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "Malik Ambar flooded the plain by breaking a dam and trapped a combined Mughal and Bijapur army, winning his greatest victory at over seventy.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q96373240"
+      }
+    ],
+    "place": "place:bhatvadi",
+    "outcome": "Ahmadnagar win. Ambar's last great victory.",
+    "wikidata": "Q96373240",
+    "winners": [
+      "polity:ahmadnagar"
+    ],
+    "series": {
+      "title": "The Mughals take Ahmadnagar",
+      "n": 3
+    }
+  },
+  {
+    "id": "event:gol-gumbaz-1656",
+    "type": "event",
+    "kind": "building",
+    "name": "The Gol Gumbaz",
+    "date": {
+      "value": "1656",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Mohammed Adil Shah's tomb at Bijapur has a dome 44 metres across, one of the largest in the world, with a gallery where a whisper carries round the wall.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ],
+    "place": "place:bijapur"
+  },
+  {
+    "id": "event:ahmadnagar-end-1636",
+    "type": "event",
+    "kind": "other",
+    "name": "The Mughals end Ahmadnagar",
+    "date": {
+      "value": "1636",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Shah Jahan finished the Ahmadnagar kingdom and shared its lands with Bijapur. Bijapur and Golconda agreed to pay the Mughals tribute.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ],
+    "place": "place:ahmadnagar"
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "person:harihara-i",
+    "type": "person",
+    "name": "Harihara I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harihara_I"
+      }
+    ],
+    "died": {
+      "value": "1356",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "One of two brothers who founded Vijayanagara on the Tungabhadra in 1336. Tradition says the sage Vidyaranya guided them.",
+    "epithet": "Founder of Vijayanagara",
+    "wikidata": "Q2726068"
+  },
+  {
+    "id": "person:bukka-raya-i",
+    "type": "person",
+    "name": "Bukka Raya I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bukka_Raya_I"
+      }
+    ],
+    "died": {
+      "value": "1377",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Harihara's brother and the second king, who pushed the empire south to the sea and fought the Bahmanis.",
+    "wikidata": "Q2484694"
+  },
+  {
+    "id": "person:deva-raya-ii",
+    "type": "person",
+    "name": "Deva Raya II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deva_Raya_II"
+      }
+    ],
+    "died": {
+      "value": "1446",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The greatest Sangama king, who hired Muslim archers and horsemen to match the Bahmanis and welcomed the Persian envoy Abdur Razzak.",
+    "wikidata": "Q2336381"
+  },
+  {
+    "id": "person:tuluva-narasa-nayaka",
+    "type": "person",
+    "name": "Tuluva Narasa Nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ],
+    "died": {
+      "value": "1503",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A general who ran the empire for the weak Saluva kings. His sons took the throne for themselves."
+  },
+  {
+    "id": "person:vira-narasimha-raya",
+    "type": "person",
+    "name": "Vira Narasimha Raya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ],
+    "died": {
+      "value": "1509",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Narasa Nayaka's eldest son, who had the last Saluva boy-king killed and made his own family kings."
+  },
+  {
+    "id": "person:krishnadevaraya",
+    "type": "person",
+    "name": "Krishnadevaraya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ],
+    "born": {
+      "value": "1471-01-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1529-10-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The greatest king of the south. He beat Bijapur at Raichur, took Odisha's forts, made Hampi a city of wonders and wrote poetry in Telugu. Eight great poets, the Ashtadiggajas, sat in his court; Tenali Rama's jokes are still told.",
+    "epithet": "The Great",
+    "wikidata": "Q121235"
+  },
+  {
+    "id": "person:nagala-devi",
+    "type": "person",
+    "name": "Nagala Devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ],
+    "gender": "f",
+    "hook": "Mother of Krishnadevaraya, a wife of Narasa Nayaka."
+  },
+  {
+    "id": "person:tirumala-devi",
+    "type": "person",
+    "name": "Tirumala Devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ],
+    "gender": "f",
+    "hook": "Krishnadevaraya's chief queen. Her bronze statue stands beside his at Tirupati."
+  },
+  {
+    "id": "person:chinna-devi",
+    "type": "person",
+    "name": "Chinna Devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ],
+    "gender": "f",
+    "hook": "Krishnadevaraya's second queen, a dancer he married for love, says tradition."
+  },
+  {
+    "id": "person:achyuta-deva-raya",
+    "type": "person",
+    "name": "Achyuta Deva Raya",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2336272"
+      }
+    ],
+    "wikidata": "Q2336272",
+    "died": {
+      "value": "1542",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Krishnadevaraya's half-brother, kept in a fort for years, then king for thirteen. He let Rama Raya grow too strong."
+  },
+  {
+    "id": "person:tirumalamba",
+    "type": "person",
+    "name": "Tirumalamba",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ],
+    "gender": "f",
+    "hook": "Krishnadevaraya's daughter, married to Rama Raya. Through her the Aravidu family came to power."
+  },
+  {
+    "id": "person:sadasiva-raya",
+    "type": "person",
+    "name": "Sadasiva Raya",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1452340"
+      }
+    ],
+    "wikidata": "Q1452340",
+    "died": {
+      "value": "1570",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Achyuta's nephew, king in name while his brother-in-law Rama Raya held all the power.",
+    "epithet": "King in name only"
+  },
+  {
+    "id": "person:rama-raya",
+    "type": "person",
+    "name": "Aliya Rama Raya",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q592872"
+      }
+    ],
+    "wikidata": "Q592872",
+    "died": {
+      "value": "1565-01-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Krishnadevaraya's son-in-law, who ruled for the puppet king Sadasiva and played the Deccan sultans against each other, until they united and killed him at Talikota.",
+    "epithet": "Killed at Talikota"
+  },
+  {
+    "id": "person:tirumala-deva-raya",
+    "type": "person",
+    "name": "Tirumala Deva Raya",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1452380"
+      }
+    ],
+    "wikidata": "Q1452380",
+    "died": {
+      "value": "1578",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Rama Raya's brother, who fled Talikota with the treasure and started the Aravidu line at Penukonda.",
+    "epithet": "Founder of the Aravidu line"
+  },
+  {
+    "id": "person:ala-ud-din-bahman-shah",
+    "type": "person",
+    "name": "Ala-ud-Din Bahman Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2749271"
+      }
+    ],
+    "wikidata": "Q2749271",
+    "died": {
+      "value": "1358-02-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Hasan Gangu, an officer who broke away from Delhi in 1347 and founded the Bahmani Sultanate at Gulbarga, the great rival of Vijayanagara.",
+    "epithet": "Founder of the Bahmanis",
+    "otherNames": [
+      "Hasan Gangu"
+    ]
+  },
+  {
+    "id": "person:mahmud-gawan",
+    "type": "person",
+    "name": "Mahmud Gawan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2151490"
+      }
+    ],
+    "wikidata": "Q2151490",
+    "born": {
+      "value": "1411",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1481",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A Persian merchant who became the Bahmani chief minister and made the sultanate its strongest. Jealous nobles forged a letter and had him beheaded at seventy.",
+    "epithet": "The minister who was framed"
+  },
+  {
+    "id": "person:taj-ud-din-firuz-shah",
+    "type": "person",
+    "name": "Taj ud-Din Firuz Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Taj_ud-Din_Firuz_Shah"
+      }
+    ],
+    "died": {
+      "value": "1422",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A learned Bahmani sultan who married a Vijayanagara princess after one war and lost another.",
+    "wikidata": "Q7676751"
+  },
+  {
+    "id": "person:muhammad-shah-iii-bahmani",
+    "type": "person",
+    "name": "Muhammad Shah III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muhammad_Shah_III_Lashkari"
+      }
+    ],
+    "died": {
+      "value": "1482",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The sultan who let Mahmud Gawan rule for him, then had him killed and died of drink within a year.",
+    "wikidata": "Q4519937"
+  }
+]

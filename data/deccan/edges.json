@@ -1,0 +1,815 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:ismail-adil-shah",
+    "to": "person:yusuf-adil-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ibrahim-adil-shah-i",
+    "to": "person:ismail-adil-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:ibrahim-adil-shah-ii",
+    "to": "person:ali-adil-shah-i",
+    "label": "nephew of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mohammed-adil-shah",
+    "to": "person:ibrahim-adil-shah-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ali-adil-shah-ii",
+    "to": "person:mohammed-adil-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sikandar-adil-shah",
+    "to": "person:ali-adil-shah-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:yusuf-adil-shah",
+    "to": "dynasty:adil-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ismail-adil-shah",
+    "to": "dynasty:adil-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ibrahim-adil-shah-i",
+    "to": "dynasty:adil-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ali-adil-shah-i",
+    "to": "dynasty:adil-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ibrahim-adil-shah-ii",
+    "to": "dynasty:adil-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mohammed-adil-shah",
+    "to": "dynasty:adil-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ali-adil-shah-ii",
+    "to": "dynasty:adil-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sikandar-adil-shah",
+    "to": "dynasty:adil-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:yusuf-adil-shah",
+    "to": "person:ismail-adil-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ismail-adil-shah",
+    "to": "person:ibrahim-adil-shah-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ibrahim-adil-shah-i",
+    "to": "person:ali-adil-shah-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ali-adil-shah-i",
+    "to": "person:ibrahim-adil-shah-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ibrahim-adil-shah-ii",
+    "to": "person:mohammed-adil-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mohammed-adil-shah",
+    "to": "person:ali-adil-shah-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ali-adil-shah-ii",
+    "to": "person:sikandar-adil-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jamsheed-quli-qutb-shah",
+    "to": "person:sultan-quli-qutb-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ibrahim-quli-qutb-shah",
+    "to": "person:sultan-quli-qutb-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muhammad-quli-qutb-shah",
+    "to": "person:ibrahim-quli-qutb-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:sultan-muhammad-qutb-shah",
+    "to": "person:ibrahim-quli-qutb-shah",
+    "label": "grandson of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:sultan-muhammad-qutb-shah",
+    "to": "person:muhammad-quli-qutb-shah",
+    "label": "son-in-law of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:abdullah-qutb-shah",
+    "to": "person:sultan-muhammad-qutb-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:abul-hasan-qutb-shah",
+    "to": "person:abdullah-qutb-shah",
+    "label": "son-in-law of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sultan-quli-qutb-shah",
+    "to": "dynasty:qutb-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jamsheed-quli-qutb-shah",
+    "to": "dynasty:qutb-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ibrahim-quli-qutb-shah",
+    "to": "dynasty:qutb-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:muhammad-quli-qutb-shah",
+    "to": "dynasty:qutb-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sultan-muhammad-qutb-shah",
+    "to": "dynasty:qutb-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:abdullah-qutb-shah",
+    "to": "dynasty:qutb-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:abul-hasan-qutb-shah",
+    "to": "dynasty:qutb-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sultan-quli-qutb-shah",
+    "to": "person:jamsheed-quli-qutb-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:jamsheed-quli-qutb-shah",
+    "to": "person:ibrahim-quli-qutb-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ibrahim-quli-qutb-shah",
+    "to": "person:muhammad-quli-qutb-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:muhammad-quli-qutb-shah",
+    "to": "person:sultan-muhammad-qutb-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sultan-muhammad-qutb-shah",
+    "to": "person:abdullah-qutb-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:abdullah-qutb-shah",
+    "to": "person:abul-hasan-qutb-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:burhan-nizam-shah-i",
+    "to": "person:ahmad-nizam-shah-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:hussain-nizam-shah-i",
+    "to": "person:burhan-nizam-shah-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:murtaza-nizam-shah-i",
+    "to": "person:hussain-nizam-shah-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:chand-bibi",
+    "to": "person:hussain-nizam-shah-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chand_Bibi"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:chand-bibi",
+    "to": "person:ali-adil-shah-i",
+    "label": "wife of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chand_Bibi"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:bahadur-nizam-shah",
+    "to": "person:chand-bibi",
+    "label": "grand-nephew of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chand_Bibi"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:malik-ambar",
+    "to": "person:murtaza-nizam-shah-ii",
+    "label": "ruled for",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malik_Ambar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ahmad-nizam-shah-i",
+    "to": "dynasty:nizam-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:burhan-nizam-shah-i",
+    "to": "dynasty:nizam-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:hussain-nizam-shah-i",
+    "to": "dynasty:nizam-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:murtaza-nizam-shah-i",
+    "to": "dynasty:nizam-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bahadur-nizam-shah",
+    "to": "dynasty:nizam-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:murtaza-nizam-shah-ii",
+    "to": "dynasty:nizam-shahi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ahmad-nizam-shah-i",
+    "to": "person:burhan-nizam-shah-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:burhan-nizam-shah-i",
+    "to": "person:hussain-nizam-shah-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:hussain-nizam-shah-i",
+    "to": "person:murtaza-nizam-shah-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:murtaza-nizam-shah-i",
+    "to": "person:bahadur-nizam-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bahadur-nizam-shah",
+    "to": "person:murtaza-nizam-shah-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:hyderabad-founded-1591",
+    "to": "place:hyderabad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ahmadnagar-siege-1595",
+    "to": "place:ahmadnagar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chand_Bibi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:chand-bibi",
+    "to": "event:ahmadnagar-siege-1595",
+    "side": "polity:ahmadnagar",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chand_Bibi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:prince-murad",
+    "to": "event:ahmadnagar-siege-1595",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chand_Bibi"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ahmadnagar-fall-1600",
+    "to": "place:ahmadnagar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chand_Bibi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:chand-bibi",
+    "to": "event:ahmadnagar-fall-1600",
+    "side": "polity:ahmadnagar",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chand_Bibi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:prince-daniyal",
+    "to": "event:ahmadnagar-fall-1600",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chand_Bibi"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:bhatvadi-1624",
+    "to": "place:bhatvadi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q96373240"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:malik-ambar",
+    "to": "event:bhatvadi-1624",
+    "side": "polity:ahmadnagar",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malik_Ambar"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:gol-gumbaz-1656",
+    "to": "place:bijapur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ahmadnagar-end-1636",
+    "to": "place:ahmadnagar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:sikandar-adil-shah",
+    "to": "event:bijapur-1685",
+    "side": "polity:bijapur",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adil_Shahi_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:abul-hasan-qutb-shah",
+    "to": "event:golconda-1687",
+    "side": "polity:golconda",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutb_Shahi_dynasty"
+      }
+    ]
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "polity:vijayanagara",
+    "type": "polity",
+    "name": "Vijayanagara Empire",
+    "from": {
+      "value": "1336",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1646",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:hampi"
+      },
+      {
+        "place": "place:penukonda",
+        "from": {
+          "value": "1565",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "id": "polity:bahmani-sultanate",
+    "type": "polity",
+    "name": "Bahmani Sultanate",
+    "rulerWord": "Sultan",
+    "from": {
+      "value": "1347",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1527",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:gulbarga"
+      },
+      {
+        "place": "place:bidar",
+        "from": {
+          "value": "1429",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bahmani_Sultanate"
+      }
+    ],
+    "wikidata": "Q374521"
+  },
+  {
+    "id": "polity:portuguese-india",
+    "type": "polity",
+    "name": "Portuguese India",
+    "from": {
+      "value": "1505",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1961",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Portuguese_India"
+      }
+    ]
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "chapter:deccan",
+    "type": "chapter",
+    "title": "Vijayanagara and the Deccan sultans",
+    "order": 8,
+    "from": {
+      "value": "1336",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1687",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "The city of victory on the Tungabhadra, Krishnadevaraya's golden years, and the five sultans who joined to destroy it at Talikota. Then Bijapur and Golconda, Chand Bibi on the walls, and Malik Ambar's long fight with the Mughals.",
+    "shape": "tree",
+    "roots": [
+      "person:tuluva-narasa-nayaka",
+      "person:yusuf-adil-shah",
+      "person:sultan-quli-qutb-shah",
+      "person:ahmad-nizam-shah-i"
+    ],
+    "lists": [
+      {
+        "title": "Vijayanagara's first kings",
+        "members": [
+          "person:harihara-i",
+          "person:bukka-raya-i",
+          "person:deva-raya-ii"
+        ],
+        "note": "The Sangama family, 1336 to 1485. Only the first two are known to be brothers."
+      },
+      {
+        "title": "The Bahmani sultans and their minister",
+        "members": [
+          "person:ala-ud-din-bahman-shah",
+          "person:taj-ud-din-firuz-shah",
+          "person:muhammad-shah-iii-bahmani",
+          "person:mahmud-gawan"
+        ],
+        "note": "Vijayanagara's rival, 1347 to 1527.",
+        "word": "Minister"
+      },
+      {
+        "title": "The slave who ran Ahmadnagar",
+        "members": [
+          "person:malik-ambar"
+        ],
+        "word": "Minister"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deccan_sultanates"
+      }
+    ]
+  }
+]

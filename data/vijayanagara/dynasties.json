@@ -1,0 +1,67 @@
+[
+  {
+    "id": "dynasty:sangama",
+    "type": "dynasty",
+    "name": "Sangama",
+    "founded": {
+      "value": "1336",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1485",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sangama_dynasty"
+      }
+    ],
+    "wikidata": "Q3535839"
+  },
+  {
+    "id": "dynasty:tuluva",
+    "type": "dynasty",
+    "name": "Tuluva",
+    "founded": {
+      "value": "1491",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1570",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ]
+  },
+  {
+    "id": "dynasty:aravidu",
+    "type": "dynasty",
+    "name": "Aravidu",
+    "founded": {
+      "value": "1542",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1646",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
+      }
+    ],
+    "wikidata": "Q747828"
+  }
+]
