@@ -1,0 +1,278 @@
+[
+  {
+    "id": "event:singoli-1336",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Singoli",
+    "date": {
+      "value": "1336",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Hammir Singh beat a Tughlaq army sent to retake Chittor and, tradition says, captured the sultan himself for a ransom.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hammir_Singh"
+      }
+    ],
+    "place": "place:singoli",
+    "outcome": "Mewar win. Chittor stayed with the Sisodias.",
+    "winners": [
+      "polity:mewar"
+    ]
+  },
+  {
+    "id": "event:kumbhalgarh-1443",
+    "type": "event",
+    "kind": "building",
+    "name": "Kumbhalgarh is built",
+    "date": {
+      "value": "1443",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Rana Kumbha built the mountain fort of Kumbhalgarh with a wall 36 km long, the second longest in the world after the Great Wall of China.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Kumbha"
+      }
+    ],
+    "place": "place:kumbhalgarh"
+  },
+  {
+    "id": "event:vijay-stambha-1448",
+    "type": "event",
+    "kind": "building",
+    "name": "The Victory Tower at Chittor",
+    "date": {
+      "value": "1448",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Kumbha raised a nine-storey carved tower at Chittor to mark his victory over Malwa.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Kumbha"
+      }
+    ],
+    "place": "place:chittorgarh"
+  },
+  {
+    "id": "event:kumbha-murder-1468",
+    "type": "event",
+    "kind": "death",
+    "name": "Rana Kumbha is murdered",
+    "date": {
+      "value": "1468",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Kumbha's own son Udai Singh killed him at Kumbhalgarh to take the throne.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Kumbha"
+      }
+    ],
+    "place": "place:kumbhalgarh"
+  },
+  {
+    "id": "event:gagron-1519",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Gagron",
+    "date": {
+      "value": "1519",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Rana Sanga beat the sultan of Malwa and his Gujarat allies at Gagron, captured the sultan and took most of Malwa. Mewar was now the strongest kingdom in the north.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q22935893"
+      }
+    ],
+    "place": "place:gagron",
+    "outcome": "Mewar win. Sanga ruled from the Punjab border to Malwa.",
+    "wikidata": "Q22935893",
+    "winners": [
+      "polity:mewar"
+    ],
+    "series": {
+      "title": "Rana Sanga's wars",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:chittor-1535",
+    "type": "event",
+    "kind": "siege",
+    "name": "Bahadur Shah takes Chittor",
+    "date": {
+      "value": "1535",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "The sultan of Gujarat besieged Chittor with cannon. Queen Karnavati led the women into the fire of jauhar and the men rode out to die. The young prince Udai Singh was smuggled away.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "place": "place:chittorgarh",
+    "outcome": "Gujarat win. Chittor was sacked, but Humayun soon drove Bahadur Shah out of Malwa.",
+    "winners": [
+      "polity:gujarat-sultanate"
+    ]
+  },
+  {
+    "id": "event:udaipur-founded-1559",
+    "type": "event",
+    "kind": "founding",
+    "name": "Udai Singh founds Udaipur",
+    "date": {
+      "value": "1559",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Udai Singh II built a new capital among the lakes and hills of Udaipur, safer than Chittor on its plain.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7876882"
+      }
+    ],
+    "place": "place:udaipur",
+    "wikidata": "Q7876882"
+  },
+  {
+    "id": "event:dewair-1582",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Dewair",
+    "date": {
+      "value": "1582",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Pratap came down from the hills and smashed the Mughal post at Dewair. One by one the Mughal garrisons in Mewar gave up, and he won back most of his kingdom except Chittor.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q97602657"
+      }
+    ],
+    "place": "place:dewair",
+    "outcome": "Mewar win. Pratap took back 36 Mughal posts.",
+    "wikidata": "Q97602657",
+    "winners": [
+      "polity:mewar"
+    ],
+    "series": {
+      "title": "Mewar against the Mughals",
+      "n": 2
+    },
+    "against": "The Mughal garrison"
+  },
+  {
+    "id": "event:pratap-death-1597",
+    "type": "event",
+    "kind": "death",
+    "name": "Maharana Pratap dies",
+    "date": {
+      "value": "1597-01-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Pratap died at Chavand of injuries from a hunting accident, still free, having never bowed to Akbar.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maharana_Pratap"
+      }
+    ],
+    "place": "place:gogunda"
+  },
+  {
+    "id": "event:dewair-1606",
+    "type": "event",
+    "kind": "battle",
+    "name": "Amar Singh beats the Mughals at Dewair",
+    "date": {
+      "value": "1606",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Amar Singh beat a Mughal army under Prince Parviz at Dewair, keeping Mewar free for another nine years.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "place": "place:dewair",
+    "outcome": "Mewar win.",
+    "winners": [
+      "polity:mewar"
+    ],
+    "series": {
+      "title": "Mewar against the Mughals",
+      "n": 3
+    }
+  },
+  {
+    "id": "event:gogunda-treaty-1615",
+    "type": "event",
+    "kind": "treaty",
+    "name": "Peace with the Mughals",
+    "date": {
+      "value": "1615-02",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "After forty years of war, Amar Singh made peace with Jahangir's son Khurram. Mewar kept its land and its pride: the Rana never had to attend court or give a daughter in marriage.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "place": "place:gogunda"
+  },
+  {
+    "id": "event:rajsamand-1676",
+    "type": "event",
+    "kind": "building",
+    "name": "The Rajsamand lake",
+    "date": {
+      "value": "1676",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Raj Singh built a great lake with marble steps near Udaipur to save his people from famine.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "place": "place:udaipur"
+  }
+]

@@ -1,0 +1,434 @@
+[
+  {
+    "id": "reign:hammir-singh-1326",
+    "type": "reign",
+    "person": "person:hammir-singh",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1326",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1364",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hammir_Singh"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kheta-1364",
+    "type": "reign",
+    "person": "person:kheta",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1364",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1382",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:lakha-1382",
+    "type": "reign",
+    "person": "person:lakha",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1382",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1421",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mokal-1421",
+    "type": "reign",
+    "person": "person:mokal",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1421",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1433",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Murdered by his uncles."
+  },
+  {
+    "id": "reign:rana-kumbha-1433",
+    "type": "reign",
+    "person": "person:rana-kumbha",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1433",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1468",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q12449441"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Killed by his son Udai Singh I."
+  },
+  {
+    "id": "reign:udai-singh-i-1468",
+    "type": "reign",
+    "person": "person:udai-singh-i",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1468",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1473",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:raimal-1473",
+    "type": "reign",
+    "person": "person:raimal",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1473",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1509",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rana-sanga-1509",
+    "type": "reign",
+    "person": "person:rana-sanga",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1509-05-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1528",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2590601"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Poisoned by his own nobles after Khanwa, say the chronicles."
+  },
+  {
+    "id": "reign:ratan-singh-ii-1528",
+    "type": "reign",
+    "person": "person:ratan-singh-ii",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1528",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1531",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vikramaditya-singh-1531",
+    "type": "reign",
+    "person": "person:vikramaditya-singh",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1531",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1536",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "Murdered by his cousin Banvir, who then ruled for four years."
+  },
+  {
+    "id": "reign:udai-singh-ii-1540",
+    "type": "reign",
+    "person": "person:udai-singh-ii",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1540",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1572-03-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7876882"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:maharana-pratap-1572",
+    "type": "reign",
+    "person": "person:maharana-pratap",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1572",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1597-01-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maharana_Pratap"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:amar-singh-i-1597",
+    "type": "reign",
+    "person": "person:amar-singh-i",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1597",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1620",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q12449434"
+      }
+    ],
+    "began": "succession",
+    "ended": "abdicated"
+  },
+  {
+    "id": "reign:karan-singh-ii-1620",
+    "type": "reign",
+    "person": "person:karan-singh-ii",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1620",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1628",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:jagat-singh-i-1628",
+    "type": "reign",
+    "person": "person:jagat-singh-i",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1628",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1652",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:raj-singh-i-1652",
+    "type": "reign",
+    "person": "person:raj-singh-i",
+    "polity": "polity:mewar",
+    "start": {
+      "value": "1652",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1680",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q12449452"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bahadur-shah-of-gujarat-1526",
+    "type": "reign",
+    "person": "person:bahadur-shah-of-gujarat",
+    "polity": "polity:gujarat-sultanate",
+    "start": {
+      "value": "1526",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1537",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bahadur_Shah_of_Gujarat"
+      }
+    ]
+  },
+  {
+    "id": "reign:mahmud-shah-ii-malwa-1511",
+    "type": "reign",
+    "person": "person:mahmud-shah-ii-malwa",
+    "polity": "polity:malwa-sultanate",
+    "start": {
+      "value": "1511",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1531",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_Shah_II_(Malwa)"
+      }
+    ]
+  }
+]

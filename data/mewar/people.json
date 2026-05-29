@@ -1,0 +1,355 @@
+[
+  {
+    "id": "person:hammir-singh",
+    "type": "person",
+    "name": "Hammir Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hammir_Singh"
+      }
+    ],
+    "died": {
+      "value": "1364",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Won back Chittor from the Delhi sultans a generation after Alauddin took it, and beat a Tughlaq army at Singoli. The Sisodia line of Mewar begins with him.",
+    "epithet": "Won back Chittor",
+    "wikidata": "Q12449459"
+  },
+  {
+    "id": "person:kheta",
+    "type": "person",
+    "name": "Kheta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "died": {
+      "value": "1382",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:lakha",
+    "type": "person",
+    "name": "Lakha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "died": {
+      "value": "1421",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A rich king whose mines and buildings paid for Mewar's rise. His eldest son Chunda gave up the throne for a half-brother."
+  },
+  {
+    "id": "person:mokal",
+    "type": "person",
+    "name": "Mokal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "died": {
+      "value": "1433",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Lakha's younger son, king as a boy; murdered by his uncles."
+  },
+  {
+    "id": "person:rana-kumbha",
+    "type": "person",
+    "name": "Rana Kumbha",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q12449441"
+      }
+    ],
+    "wikidata": "Q12449441",
+    "born": {
+      "value": "1417",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1468",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Fought Malwa and Gujarat and never lost, says tradition. He built Kumbhalgarh with its 36 km wall and the Victory Tower at Chittor, and wrote books on music. His own son killed him.",
+    "epithet": "Builder of Kumbhalgarh"
+  },
+  {
+    "id": "person:udai-singh-i",
+    "type": "person",
+    "name": "Udai Singh I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "died": {
+      "value": "1473",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Killed his father Kumbha to take the throne. He was struck by lightning five years later, say the bards."
+  },
+  {
+    "id": "person:raimal",
+    "type": "person",
+    "name": "Raimal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "died": {
+      "value": "1509",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Kumbha's younger son, who took the throne from his brother the father-killer and ruled for 36 years."
+  },
+  {
+    "id": "person:rani-karnavati",
+    "type": "person",
+    "name": "Rani Karnavati",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_Karnavati"
+      }
+    ],
+    "died": {
+      "value": "1535",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Rana Sanga's widow, who ruled for her sons and died in the jauhar when Bahadur Shah of Gujarat took Chittor in 1535. The story says she sent a rakhi to Humayun asking for help.",
+    "epithet": "The queen who sent a rakhi"
+  },
+  {
+    "id": "person:ratan-singh-ii",
+    "type": "person",
+    "name": "Ratan Singh II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "died": {
+      "value": "1531",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Sanga's son, killed in a duel after three years."
+  },
+  {
+    "id": "person:vikramaditya-singh",
+    "type": "person",
+    "name": "Vikramaditya Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "died": {
+      "value": "1536",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Sanga's son, who lost Chittor to Gujarat in 1535 and was murdered by his cousin Banvir."
+  },
+  {
+    "id": "person:udai-singh-ii",
+    "type": "person",
+    "name": "Udai Singh II",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7876882"
+      }
+    ],
+    "wikidata": "Q7876882",
+    "born": {
+      "value": "1522-08-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1572-03-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Smuggled out as a baby by his nurse Panna Dai, who gave up her own son to save him. He lost Chittor to Akbar in 1568 and built a new capital at Udaipur.",
+    "epithet": "Founder of Udaipur"
+  },
+  {
+    "id": "person:jaiwanta-bai",
+    "type": "person",
+    "name": "Jaiwanta Bai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maharana_Pratap"
+      }
+    ],
+    "gender": "f",
+    "hook": "Udai Singh's queen and Maharana Pratap's mother."
+  },
+  {
+    "id": "person:jagmal",
+    "type": "person",
+    "name": "Jagmal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maharana_Pratap"
+      }
+    ],
+    "gender": "m",
+    "hook": "Pratap's brother, whom their father wanted as heir. The nobles chose Pratap, and Jagmal joined Akbar."
+  },
+  {
+    "id": "person:amar-singh-i",
+    "type": "person",
+    "name": "Amar Singh I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q12449434"
+      }
+    ],
+    "wikidata": "Q12449434",
+    "died": {
+      "value": "1620",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Pratap's son, who fought the Mughals for eighteen more years and beat them at Dewair in 1606, then made peace with Jahangir on honourable terms in 1615.",
+    "epithet": "Made peace with Jahangir"
+  },
+  {
+    "id": "person:karan-singh-ii",
+    "type": "person",
+    "name": "Karan Singh II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "died": {
+      "value": "1628",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Amar Singh's son, who kept the peace with the Mughals and built palaces at Udaipur."
+  },
+  {
+    "id": "person:jagat-singh-i",
+    "type": "person",
+    "name": "Jagat Singh I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "died": {
+      "value": "1652",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Built the Jagdish temple at Udaipur and the palace on Lake Pichola."
+  },
+  {
+    "id": "person:raj-singh-i",
+    "type": "person",
+    "name": "Raj Singh I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q12449452"
+      }
+    ],
+    "wikidata": "Q12449452",
+    "died": {
+      "value": "1680",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Fought Aurangzeb's armies for years, sheltered the Rathore prince Ajit Singh, and built the great Rajsamand lake.",
+    "epithet": "Fought Aurangzeb"
+  },
+  {
+    "id": "person:bahadur-shah-of-gujarat",
+    "type": "person",
+    "name": "Bahadur Shah of Gujarat",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bahadur_Shah_of_Gujarat"
+      }
+    ],
+    "died": {
+      "value": "1537",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The sultan of Gujarat who took Chittor in 1535 and lost his kingdom to Humayun the same year. He drowned fleeing a Portuguese ship in 1537.",
+    "wikidata": "Q2879342"
+  },
+  {
+    "id": "person:mahmud-shah-ii-malwa",
+    "type": "person",
+    "name": "Mahmud Shah II of Malwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_Shah_II_(Malwa)"
+      }
+    ],
+    "died": {
+      "value": "1531",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The sultan of Malwa beaten and captured by Rana Sanga at Gagron in 1519. Sanga nursed his wounds and let him go home."
+  }
+]

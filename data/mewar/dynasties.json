@@ -1,0 +1,19 @@
+[
+  {
+    "id": "dynasty:sisodia",
+    "type": "dynasty",
+    "name": "Sisodia",
+    "founded": {
+      "value": "1326",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ],
+    "wikidata": "Q2723590"
+  }
+]

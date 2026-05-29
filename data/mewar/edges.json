@@ -1,0 +1,799 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:kheta",
+    "to": "person:hammir-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:lakha",
+    "to": "person:kheta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mokal",
+    "to": "person:lakha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rana-kumbha",
+    "to": "person:mokal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Kumbha"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:udai-singh-i",
+    "to": "person:rana-kumbha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Kumbha"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:raimal",
+    "to": "person:rana-kumbha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rana-sanga",
+    "to": "person:raimal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Sanga"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:rana-sanga",
+    "to": "person:rani-karnavati",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Sanga"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ratan-singh-ii",
+    "to": "person:rana-sanga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Sanga"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vikramaditya-singh",
+    "to": "person:rana-sanga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Sanga"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:udai-singh-ii",
+    "to": "person:rana-sanga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Sanga"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:udai-singh-ii",
+    "to": "person:rani-karnavati",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_Karnavati"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:udai-singh-ii",
+    "to": "person:jaiwanta-bai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maharana_Pratap"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:maharana-pratap",
+    "to": "person:udai-singh-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maharana_Pratap"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:maharana-pratap",
+    "to": "person:jaiwanta-bai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maharana_Pratap"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jagmal",
+    "to": "person:udai-singh-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maharana_Pratap"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:amar-singh-i",
+    "to": "person:maharana-pratap",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maharana_Pratap"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:karan-singh-ii",
+    "to": "person:amar-singh-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jagat-singh-i",
+    "to": "person:karan-singh-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:raj-singh-i",
+    "to": "person:jagat-singh-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:hammir-singh",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kheta",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:lakha",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mokal",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rana-kumbha",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:udai-singh-i",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:raimal",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rana-sanga",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ratan-singh-ii",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vikramaditya-singh",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:udai-singh-ii",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:maharana-pratap",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:amar-singh-i",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:karan-singh-ii",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jagat-singh-i",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:raj-singh-i",
+    "to": "dynasty:sisodia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:hammir-singh",
+    "to": "person:kheta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kheta",
+    "to": "person:lakha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lakha",
+    "to": "person:mokal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mokal",
+    "to": "person:rana-kumbha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rana-kumbha",
+    "to": "person:udai-singh-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:udai-singh-i",
+    "to": "person:raimal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:raimal",
+    "to": "person:rana-sanga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rana-sanga",
+    "to": "person:ratan-singh-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ratan-singh-ii",
+    "to": "person:vikramaditya-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vikramaditya-singh",
+    "to": "person:udai-singh-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:udai-singh-ii",
+    "to": "person:maharana-pratap",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:maharana-pratap",
+    "to": "person:amar-singh-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:amar-singh-i",
+    "to": "person:karan-singh-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:karan-singh-ii",
+    "to": "person:jagat-singh-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:jagat-singh-i",
+    "to": "person:raj-singh-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:singoli-1336",
+    "to": "place:singoli",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hammir_Singh"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hammir-singh",
+    "to": "event:singoli-1336",
+    "side": "polity:mewar",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hammir_Singh"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kumbhalgarh-1443",
+    "to": "place:kumbhalgarh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Kumbha"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:vijay-stambha-1448",
+    "to": "place:chittorgarh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Kumbha"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kumbha-murder-1468",
+    "to": "place:kumbhalgarh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Kumbha"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:gagron-1519",
+    "to": "place:gagron",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q22935893"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rana-sanga",
+    "to": "event:gagron-1519",
+    "side": "polity:mewar",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rana_Sanga"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mahmud-shah-ii-malwa",
+    "to": "event:gagron-1519",
+    "side": "polity:malwa-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahmud_Shah_II_(Malwa)"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chittor-1535",
+    "to": "place:chittorgarh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bahadur-shah-of-gujarat",
+    "to": "event:chittor-1535",
+    "side": "polity:gujarat-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bahadur_Shah_of_Gujarat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rani-karnavati",
+    "to": "event:chittor-1535",
+    "side": "polity:mewar",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_Karnavati"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:udaipur-founded-1559",
+    "to": "place:udaipur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7876882"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:dewair-1582",
+    "to": "place:dewair",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q97602657"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:maharana-pratap",
+    "to": "event:dewair-1582",
+    "side": "polity:mewar",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Dewair"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:pratap-death-1597",
+    "to": "place:gogunda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maharana_Pratap"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:dewair-1606",
+    "to": "place:dewair",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:amar-singh-i",
+    "to": "event:dewair-1606",
+    "side": "polity:mewar",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:parviz",
+    "to": "event:dewair-1606",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:gogunda-treaty-1615",
+    "to": "place:gogunda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:rajsamand-1676",
+    "to": "place:udaipur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  }
+]

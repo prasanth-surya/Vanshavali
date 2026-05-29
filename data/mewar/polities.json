@@ -1,0 +1,46 @@
+[
+  {
+    "id": "polity:malwa-sultanate",
+    "type": "polity",
+    "name": "Malwa Sultanate",
+    "rulerWord": "Sultan",
+    "from": {
+      "value": "1401",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1562",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Malwa_Sultanate"
+      }
+    ]
+  },
+  {
+    "id": "polity:gujarat-sultanate",
+    "type": "polity",
+    "name": "Gujarat Sultanate",
+    "rulerWord": "Sultan",
+    "from": {
+      "value": "1407",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1573",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gujarat_Sultanate"
+      }
+    ]
+  }
+]

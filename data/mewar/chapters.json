@@ -1,0 +1,38 @@
+[
+  {
+    "id": "chapter:mewar",
+    "type": "chapter",
+    "title": "Mewar: the Rajputs who never gave in",
+    "order": 9,
+    "from": {
+      "value": "1326",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1680",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Rana Kumbha's forts, Rana Sanga's one eye and eighty wounds, Chittor lost three times, Udaipur built among the lakes, and Maharana Pratap fighting Akbar from the hills until he died free.",
+    "shape": "tree",
+    "roots": [
+      "person:hammir-singh"
+    ],
+    "lists": [
+      {
+        "title": "Sultans who attacked Mewar",
+        "members": [
+          "person:mahmud-shah-ii-malwa",
+          "person:bahadur-shah-of-gujarat"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mewar"
+      }
+    ]
+  }
+]
