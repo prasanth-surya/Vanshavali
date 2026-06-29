@@ -1,0 +1,250 @@
+[
+  {
+    "id": "polity:maratha-empire",
+    "type": "polity",
+    "name": "Maratha kingdom",
+    "rulerWord": "Chhatrapati",
+    "dynasty": "dynasty:bhonsle",
+    "from": {
+      "value": "1674",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1818",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:raigad"
+      },
+      {
+        "place": "place:satara",
+        "from": {
+          "value": "1708",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maratha_Empire"
+      }
+    ],
+    "wikidata": "Q209051"
+  },
+  {
+    "id": "polity:peshwa",
+    "type": "polity",
+    "name": "The Peshwas at Pune",
+    "rulerWord": "Peshwa",
+    "dynasty": "dynasty:bhat-peshwa",
+    "from": {
+      "value": "1713",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1818",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:pune"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ]
+  },
+  {
+    "id": "polity:kolhapur",
+    "type": "polity",
+    "name": "Kolhapur",
+    "rulerWord": "Raja",
+    "from": {
+      "value": "1710",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1949",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:kolhapur"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "id": "polity:gwalior",
+    "type": "polity",
+    "name": "Gwalior (the Scindias)",
+    "rulerWord": "Maharaja",
+    "from": {
+      "value": "1731",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1948",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:gwalior"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scindia"
+      }
+    ]
+  },
+  {
+    "id": "polity:indore",
+    "type": "polity",
+    "name": "Indore (the Holkars)",
+    "rulerWord": "Maharaja",
+    "from": {
+      "value": "1731",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1948",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:indore"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Holkar"
+      }
+    ]
+  },
+  {
+    "id": "polity:baroda",
+    "type": "polity",
+    "name": "Baroda (the Gaekwads)",
+    "rulerWord": "Maharaja",
+    "from": {
+      "value": "1721",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1949",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:baroda"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gaekwad_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:nagpur-kingdom",
+    "type": "polity",
+    "name": "Nagpur (the Bhonsles)",
+    "rulerWord": "Raja",
+    "from": {
+      "value": "1739",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1853",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:nagpur"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nagpur_kingdom"
+      }
+    ]
+  },
+  {
+    "id": "polity:durrani-empire",
+    "type": "polity",
+    "name": "Durrani Empire (the Afghans)",
+    "rulerWord": "Shah",
+    "from": {
+      "value": "1747",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1823",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Durrani_Empire"
+      }
+    ]
+  },
+  {
+    "id": "polity:east-india-company",
+    "type": "polity",
+    "name": "East India Company",
+    "from": {
+      "value": "1600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1874",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:calcutta"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/East_India_Company"
+      }
+    ]
+  }
+]

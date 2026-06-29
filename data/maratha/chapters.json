@@ -1,0 +1,75 @@
+[
+  {
+    "id": "chapter:maratha",
+    "type": "chapter",
+    "title": "The Marathas: Shivaji's kingdom and the Peshwas",
+    "order": 11,
+    "from": {
+      "value": "1630",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1818",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "A boy with one hill fort built a kingdom that outlasted Aurangzeb. His Peshwas rode from Pune to Delhi and Attock, lost a generation at Panipat in 1761, and fell to the British in 1818.",
+    "shape": "tree",
+    "roots": [
+      "person:shivaji",
+      "person:balaji-vishwanath"
+    ],
+    "lists": [
+      {
+        "title": "Shivaji's men",
+        "members": [
+          "person:tanaji-malusare",
+          "person:baji-prabhu-deshpande"
+        ],
+        "word": "General"
+      },
+      {
+        "title": "Who fought Shivaji",
+        "members": [
+          "person:afzal-khan",
+          "person:shaista-khan",
+          "person:mirza-raja-jai-singh"
+        ],
+        "word": "General"
+      },
+      {
+        "title": "The great Maratha chiefs",
+        "members": [
+          "person:ranoji-scindia",
+          "person:mahadaji-scindia",
+          "person:daulat-rao-scindia",
+          "person:malhar-rao-holkar",
+          "person:ahilyabai-holkar",
+          "person:yashwantrao-holkar",
+          "person:pilaji-rao-gaekwad",
+          "person:raghoji-bhonsle-i",
+          "person:nana-fadnavis"
+        ],
+        "note": "Scindia of Gwalior, Holkar of Indore, Gaekwad of Baroda, Bhonsle of Nagpur, and the minister who held it all together.",
+        "word": "Minister"
+      },
+      {
+        "title": "Who beat the Marathas",
+        "members": [
+          "person:ahmad-shah-durrani",
+          "person:najib-ud-daula",
+          "person:arthur-wellesley",
+          "person:gerard-lake"
+        ],
+        "word": "General"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maratha_Empire"
+      }
+    ]
+  }
+]

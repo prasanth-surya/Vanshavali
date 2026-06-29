@@ -1,0 +1,857 @@
+[
+  {
+    "id": "event:torna-1646",
+    "type": "event",
+    "kind": "other",
+    "name": "Shivaji takes his first fort",
+    "date": {
+      "value": "1646",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "At sixteen Shivaji took the hill fort of Torna from Bijapur. It was the start of his kingdom.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ],
+    "place": "place:pune"
+  },
+  {
+    "id": "event:pratapgad-1659",
+    "type": "event",
+    "kind": "battle",
+    "name": "Shivaji kills Afzal Khan",
+    "date": {
+      "value": "1659-11-10",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Bijapur sent its general Afzal Khan to catch Shivaji. The two met alone in a tent below Pratapgad. Afzal Khan tried to stab him; Shivaji tore him open with tiger claws, and his hidden army fell on the Bijapur camp.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Pratapgarh"
+      }
+    ],
+    "place": "place:pratapgad",
+    "outcome": "Maratha win. Afzal Khan was killed and his army scattered.",
+    "winners": [
+      "polity:maratha-empire"
+    ],
+    "series": {
+      "title": "Shivaji's early wars",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:pavan-khind-1660",
+    "type": "event",
+    "kind": "battle",
+    "name": "The pass of Pavan Khind",
+    "date": {
+      "value": "1660-07-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Shivaji slipped out of besieged Panhala on a rainy night. Baji Prabhu Deshpande held the narrow pass behind him with 300 men until cannon fire from Vishalgad told him Shivaji was safe.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Pavan_Khind"
+      }
+    ],
+    "place": "place:pavan-khind",
+    "outcome": "Shivaji escaped. Baji Prabhu died of his wounds.",
+    "winners": [
+      "polity:maratha-empire"
+    ],
+    "series": {
+      "title": "Shivaji's early wars",
+      "n": 2
+    },
+    "against": "Siddi Jauhar's Bijapur army"
+  },
+  {
+    "id": "event:lal-mahal-1663",
+    "type": "event",
+    "kind": "battle",
+    "name": "The night raid on Shaista Khan",
+    "date": {
+      "value": "1663-04-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Shaista Khan lived in Shivaji's own boyhood home at Pune with a huge army around him. Shivaji crept in at night with a few hundred men. The general jumped from a window and lost three fingers to Shivaji's sword.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ],
+    "place": "place:pune",
+    "outcome": "Maratha win. Aurangzeb sent his uncle away to Bengal in shame.",
+    "winners": [
+      "polity:maratha-empire"
+    ],
+    "series": {
+      "title": "Shivaji's early wars",
+      "n": 3
+    }
+  },
+  {
+    "id": "event:surat-1664",
+    "type": "event",
+    "kind": "other",
+    "name": "Shivaji loots Surat",
+    "date": {
+      "value": "1664-01",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "Shivaji marched to Surat, the richest port of the Mughals, and carried off its treasure in six days to pay his army.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ],
+    "place": "place:surat"
+  },
+  {
+    "id": "event:purandar-1665",
+    "type": "event",
+    "kind": "treaty",
+    "name": "Treaty of Purandar",
+    "date": {
+      "value": "1665-06-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Aurangzeb sent the Rajput general Jai Singh with a huge army. Shivaji had to give up 23 of his 35 forts and agree to visit the emperor at Agra.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ],
+    "place": "place:purandar",
+    "outcome": "Mughal win on paper. Shivaji kept 12 forts and bided his time.",
+    "winners": [
+      "polity:mughal-empire"
+    ]
+  },
+  {
+    "id": "event:agra-escape-1666",
+    "type": "event",
+    "kind": "other",
+    "name": "Shivaji escapes from Agra",
+    "date": {
+      "value": "1666-08-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "At Aurangzeb's court Shivaji was insulted and put under guard. He sent out baskets of sweets for the poor every day, then hid in one himself and was back home in Raigad within weeks.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ],
+    "place": "place:agra"
+  },
+  {
+    "id": "event:sinhagad-1670",
+    "type": "event",
+    "kind": "battle",
+    "name": "Tanaji takes Sinhagad",
+    "date": {
+      "value": "1670-02-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Tanaji Malusare climbed the cliff of Kondhana fort by night with his men and took it, but died in the fight. Shivaji renamed the fort Sinhagad, the lion's fort, for him.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sinhagad"
+      }
+    ],
+    "place": "place:sinhagad",
+    "outcome": "Maratha win. Tanaji was killed.",
+    "winners": [
+      "polity:maratha-empire"
+    ],
+    "series": {
+      "title": "Shivaji's early wars",
+      "n": 4
+    },
+    "against": "The Mughal garrison under Udaybhan"
+  },
+  {
+    "id": "event:raigad-coronation-1674",
+    "type": "event",
+    "kind": "other",
+    "name": "Shivaji is crowned Chhatrapati",
+    "date": {
+      "value": "1674-06-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "At Raigad fort Shivaji was crowned king with the title Chhatrapati, 'lord of the umbrella'. It made the Marathas a kingdom, not a band of rebels.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ],
+    "place": "place:raigad"
+  },
+  {
+    "id": "event:shivaji-death-1680",
+    "type": "event",
+    "kind": "death",
+    "name": "Shivaji dies",
+    "date": {
+      "value": "1680-04-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Shivaji died at Raigad at fifty after a fever. His sons fought over the throne.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ],
+    "place": "place:raigad"
+  },
+  {
+    "id": "event:sambhaji-death-1689",
+    "type": "event",
+    "kind": "death",
+    "name": "Sambhaji is put to death",
+    "date": {
+      "value": "1689-03-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Captured by surprise at Sangameshwar, Sambhaji was taken to Aurangzeb's camp, tortured for days and put to death at Tulapur. The Marathas fought on harder than ever.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "place": "place:tulapur"
+  },
+  {
+    "id": "event:jinji-1690",
+    "type": "event",
+    "kind": "siege",
+    "name": "The siege of Jinji",
+    "date": {
+      "value": "1690",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Rajaram fled 1,000 km south to the rock fort of Jinji. Aurangzeb's army sat outside it for eight years. When the fort finally fell in 1698, Rajaram had already slipped away.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Jinji"
+      }
+    ],
+    "place": "place:jinji",
+    "end": {
+      "value": "1698",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "outcome": "Mughal win at last, but the king escaped and the war went on.",
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "series": {
+      "title": "Aurangzeb in the Deccan",
+      "n": 3
+    }
+  },
+  {
+    "id": "event:tarabai-1700",
+    "type": "event",
+    "kind": "other",
+    "name": "Tarabai takes charge",
+    "date": {
+      "value": "1700",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "When Rajaram died, his 25-year-old widow Tarabai took command. For seven years she sent Maratha riders deep into Mughal lands until Aurangzeb, nearly ninety, died in 1707 still fighting.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tarabai"
+      }
+    ],
+    "place": "place:satara"
+  },
+  {
+    "id": "event:khed-1707",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Khed",
+    "date": {
+      "value": "1707-10-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Freed by the Mughals, Shahu came home to claim the throne. Tarabai's army met him at Khed and lost when her general changed sides. Shahu was crowned at Satara; Tarabai set up a rival court at Kolhapur.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "place": "place:khed",
+    "outcome": "Shahu's win. Two Maratha thrones, Satara and Kolhapur.",
+    "winners": [
+      "Shahu"
+    ]
+  },
+  {
+    "id": "event:delhi-1719",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Marathas win the right to tax the Deccan",
+    "date": {
+      "value": "1719",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Balaji Vishwanath marched to Delhi with the Sayyid brothers, helped them change emperors, and came home with papers giving the Marathas a quarter of the taxes of the Deccan, and with Shahu's mother Yesubai, free after thirty years.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:palkhed-1728",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Palkhed",
+    "date": {
+      "value": "1728-02-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Bajirao ran rings round the Nizam's slow army, cut it off from water and food, and made him sign a treaty without a real battle. Generals still study it.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Palkhed"
+      }
+    ],
+    "place": "place:palkhed",
+    "outcome": "Maratha win. The Nizam agreed to the Maratha tax claim on the Deccan.",
+    "winners": [
+      "polity:maratha-empire"
+    ],
+    "series": {
+      "title": "Bajirao's campaigns",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:delhi-raid-1737",
+    "type": "event",
+    "kind": "battle",
+    "name": "Bajirao's raid on Delhi",
+    "date": {
+      "value": "1737-03-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Bajirao rode 500 km in ten days, beat a Mughal force outside Delhi and camped in sight of the Red Fort before vanishing south. The emperor saw how weak he had become.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1737)"
+      }
+    ],
+    "place": "place:delhi",
+    "outcome": "Maratha win. Delhi itself was not safe any more.",
+    "winners": [
+      "polity:maratha-empire"
+    ],
+    "series": {
+      "title": "Bajirao's campaigns",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:bhopal-1737",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Bhopal",
+    "date": {
+      "value": "1737-12-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The Nizam came north to stop Bajirao and was trapped near Bhopal. Starved out, he signed over Malwa and a huge sum.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Bhopal"
+      }
+    ],
+    "place": "place:bhopal",
+    "outcome": "Maratha win. Malwa became Maratha land.",
+    "winners": [
+      "polity:maratha-empire"
+    ],
+    "series": {
+      "title": "Bajirao's campaigns",
+      "n": 3
+    }
+  },
+  {
+    "id": "event:vasai-1739",
+    "type": "event",
+    "kind": "siege",
+    "name": "Chimaji Appa takes Vasai",
+    "date": {
+      "value": "1739-05-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "After a two-year siege Chimaji Appa's army stormed the Portuguese fort of Vasai north of Bombay. The Portuguese lost their northern lands for good.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Vasai"
+      }
+    ],
+    "place": "place:vasai",
+    "outcome": "Maratha win.",
+    "winners": [
+      "polity:maratha-empire"
+    ],
+    "series": {
+      "title": "Bajirao's campaigns",
+      "n": 4
+    },
+    "against": "The Portuguese"
+  },
+  {
+    "id": "event:bajirao-death-1740",
+    "type": "event",
+    "kind": "death",
+    "name": "Bajirao dies on the march",
+    "date": {
+      "value": "1740-04-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Bajirao died of a sudden fever at Raverkhedi on the Narmada, aged 39, on his way north. Mastani died soon after.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2514706"
+      }
+    ],
+    "place": "place:raverkhedi",
+    "wikidata": "Q2514706"
+  },
+  {
+    "id": "event:attock-1758",
+    "type": "event",
+    "kind": "other",
+    "name": "The Maratha flag at Attock",
+    "date": {
+      "value": "1758-05",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "Raghunathrao's army chased the Afghans out of the Punjab and planted the Maratha flag at Attock on the Indus, the farthest north Marathas ever reached.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ],
+    "place": "place:attock"
+  },
+  {
+    "id": "event:panipat-1761",
+    "type": "event",
+    "kind": "battle",
+    "name": "Third Battle of Panipat",
+    "date": {
+      "value": "1761-01-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Ahmad Shah Abdali came back to drive the Marathas out of the north. After two months of standoff the starving Maratha army attacked at dawn. By afternoon Vishwasrao was dead, Sadashivrao Bhau vanished into the fight, and the line broke. Tens of thousands died.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1082617"
+      }
+    ],
+    "place": "place:panipat",
+    "outcome": "Afghan win. 'Two pearls dissolved, 27 gold coins lost, and of the silver and copper the total cannot be counted,' said the letter home.",
+    "wikidata": "Q1259218",
+    "winners": [
+      "polity:durrani-empire"
+    ],
+    "series": {
+      "title": "The battles of Panipat",
+      "n": 3,
+      "of": 3
+    }
+  },
+  {
+    "id": "event:delhi-1771",
+    "type": "event",
+    "kind": "other",
+    "name": "Mahadaji puts the emperor back on his throne",
+    "date": {
+      "value": "1771",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Ten years after Panipat, Mahadaji Scindia marched into Delhi and brought the Mughal emperor Shah Alam II home from British protection. The Marathas now ran the north.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahadaji_Shinde"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:narayanrao-1773",
+    "type": "event",
+    "kind": "death",
+    "name": "Narayanrao is murdered",
+    "date": {
+      "value": "1773-08-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Palace guards killed the eighteen-year-old Peshwa in his own palace in Pune. He died in his uncle Raghunathrao's arms, crying 'Uncle, save me!'",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ],
+    "place": "place:pune"
+  },
+  {
+    "id": "event:wadgaon-1779",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Wadgaon",
+    "date": {
+      "value": "1779-01-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "A British army marched from Bombay to make Raghunathrao Peshwa. Mahadaji Scindia's horsemen cut it off in the hills and made it surrender and give back all it had taken.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Wadgaon"
+      }
+    ],
+    "place": "place:wadgaon",
+    "outcome": "Maratha win. The British signed the treaty of Wadgaon, then tore it up.",
+    "winners": [
+      "polity:maratha-empire"
+    ],
+    "series": {
+      "title": "The Anglo-Maratha wars",
+      "n": 1,
+      "of": 3
+    },
+    "against": "East India Company"
+  },
+  {
+    "id": "event:salbai-1782",
+    "type": "event",
+    "kind": "treaty",
+    "name": "Treaty of Salbai",
+    "date": {
+      "value": "1782-05-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "After seven years of war, the British and Mahadaji Scindia made peace. The British gave up Raghunathrao and recognised the boy Madhavrao II as Peshwa. Peace held for twenty years.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Salbai"
+      }
+    ],
+    "place": "place:salbai"
+  },
+  {
+    "id": "event:kashi-vishwanath-1780",
+    "type": "event",
+    "kind": "building",
+    "name": "Ahilyabai rebuilds Kashi Vishwanath",
+    "date": {
+      "value": "1780",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Ahilyabai Holkar paid for a new Kashi Vishwanath temple at Varanasi beside the mosque Aurangzeb had built on the old one. She also rebuilt Somnath and many ghats along the Ganga.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahilyabai_Holkar"
+      }
+    ],
+    "place": "place:varanasi"
+  },
+  {
+    "id": "event:kharda-1795",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Kharda",
+    "date": {
+      "value": "1795-03-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The last time all the Maratha chiefs fought together. They beat the Nizam of Hyderabad and took land and money from him.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Kharda"
+      }
+    ],
+    "place": "place:kharda",
+    "outcome": "Maratha win.",
+    "winners": [
+      "polity:maratha-empire"
+    ]
+  },
+  {
+    "id": "event:poona-1802",
+    "type": "event",
+    "kind": "battle",
+    "name": "Holkar takes Pune",
+    "date": {
+      "value": "1802-10-25",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Yashwantrao Holkar beat the joint army of the Peshwa and Scindia outside Pune. Bajirao II fled to the British at Bassein.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Poona"
+      }
+    ],
+    "place": "place:pune",
+    "outcome": "Holkar's win. The Peshwa ran to the British.",
+    "winners": [
+      "Holkar"
+    ]
+  },
+  {
+    "id": "event:bassein-1802",
+    "type": "event",
+    "kind": "treaty",
+    "name": "Treaty of Bassein",
+    "date": {
+      "value": "1802-12-31",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "To get his throne back, Bajirao II agreed to keep a British army at Pune and let the British handle his dealings with other states. The Marathas were no longer free.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Bassein_(1802)"
+      }
+    ],
+    "place": "place:vasai"
+  },
+  {
+    "id": "event:assaye-1803",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Assaye",
+    "date": {
+      "value": "1803-09-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Arthur Wellesley with 9,000 men attacked the much larger army of Scindia and Bhonsle across a river. He lost a third of his men but won. He later said it was the best thing he ever did, better than Waterloo.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Assaye"
+      }
+    ],
+    "place": "place:assaye",
+    "outcome": "British win.",
+    "wikidata": "Q2095678",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The Anglo-Maratha wars",
+      "n": 2,
+      "of": 3
+    }
+  },
+  {
+    "id": "event:laswari-1803",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Laswari",
+    "date": {
+      "value": "1803-11-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "General Lake destroyed Scindia's best French-trained battalions near Alwar. Scindia gave up Delhi, Agra and the land between the rivers.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Laswari"
+      }
+    ],
+    "place": "place:laswari",
+    "outcome": "British win. Delhi passed to the British.",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The Anglo-Maratha wars",
+      "n": 2,
+      "of": 3
+    }
+  },
+  {
+    "id": "event:khadki-1817",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Khadki",
+    "date": {
+      "value": "1817-11-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Bajirao II turned on the British at last. His army attacked the small British force at Khadki near Pune and was beaten in a few hours.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Khadki"
+      }
+    ],
+    "place": "place:khadki",
+    "outcome": "British win. Pune fell twelve days later.",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The Anglo-Maratha wars",
+      "n": 3,
+      "of": 3
+    }
+  },
+  {
+    "id": "event:koregaon-1818",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Koregaon",
+    "date": {
+      "value": "1818-01-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Some 800 Company soldiers, many of them Mahar, held the village of Koregaon all day against the Peshwa's army of 28,000. The Marathas left in the night.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Koregaon"
+      }
+    ],
+    "place": "place:koregaon",
+    "outcome": "A draw that felt like a British win. A pillar marks the fight.",
+    "winners": [
+      "East India Company"
+    ],
+    "series": {
+      "title": "The Anglo-Maratha wars",
+      "n": 3,
+      "of": 3
+    },
+    "against": "East India Company"
+  },
+  {
+    "id": "event:peshwa-end-1818",
+    "type": "event",
+    "kind": "other",
+    "name": "The last Peshwa gives up",
+    "date": {
+      "value": "1818-06-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Bajirao II surrendered to the British and was sent to Bithur near Kanpur with a large pension. The Peshwa's lands became British; Pratap Singh was made Raja of Satara under them.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_Anglo-Maratha_War"
+      }
+    ],
+    "place": "place:bithur"
+  }
+]

@@ -1,0 +1,1960 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:shahaji",
+    "to": "person:maloji-bhosale",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:shahaji",
+    "to": "person:jijabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shivaji",
+    "to": "person:shahaji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shivaji",
+    "to": "person:jijabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:shivaji",
+    "to": "person:sai-bhonsale",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:shivaji",
+    "to": "person:soyarabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sambhaji",
+    "to": "person:shivaji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sambhaji",
+    "to": "person:sai-bhonsale",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajaram-i",
+    "to": "person:shivaji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajaram-i",
+    "to": "person:soyarabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:sambhaji",
+    "to": "person:yesubai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shahu-i",
+    "to": "person:sambhaji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shahu-i",
+    "to": "person:yesubai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:rajaram-i",
+    "to": "person:tarabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:rajaram-i",
+    "to": "person:rajasbai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shivaji-ii",
+    "to": "person:rajaram-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shivaji-ii",
+    "to": "person:tarabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sambhaji-ii",
+    "to": "person:rajaram-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sambhaji-ii",
+    "to": "person:rajasbai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajaram-ii",
+    "to": "person:shahu-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "kind": "adopted"
+  },
+  {
+    "type": "related_to",
+    "from": "person:rajaram-ii",
+    "to": "person:tarabai",
+    "label": "said to be grandson of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shahu-ii",
+    "to": "person:rajaram-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:pratap-singh-of-satara",
+    "to": "person:shahu-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:maloji-bhosale",
+    "to": "dynasty:bhonsle",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shahaji",
+    "to": "dynasty:bhonsle",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shivaji",
+    "to": "dynasty:bhonsle",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sambhaji",
+    "to": "dynasty:bhonsle",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajaram-i",
+    "to": "dynasty:bhonsle",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shahu-i",
+    "to": "dynasty:bhonsle",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shivaji-ii",
+    "to": "dynasty:bhonsle",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sambhaji-ii",
+    "to": "dynasty:bhonsle",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajaram-ii",
+    "to": "dynasty:bhonsle",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shahu-ii",
+    "to": "dynasty:bhonsle",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:pratap-singh-of-satara",
+    "to": "dynasty:bhonsle",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shivaji",
+    "to": "person:sambhaji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sambhaji",
+    "to": "person:rajaram-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rajaram-i",
+    "to": "person:shahu-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shahu-i",
+    "to": "person:rajaram-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rajaram-ii",
+    "to": "person:shahu-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shahu-ii",
+    "to": "person:pratap-singh-of-satara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:balaji-vishwanath",
+    "to": "person:radhabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bajirao-i",
+    "to": "person:balaji-vishwanath",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bajirao-i",
+    "to": "person:radhabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:chimaji-appa",
+    "to": "person:balaji-vishwanath",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:chimaji-appa",
+    "to": "person:radhabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:bajirao-i",
+    "to": "person:kashibai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:bajirao-i",
+    "to": "person:mastani",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:balaji-bajirao",
+    "to": "person:bajirao-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:balaji-bajirao",
+    "to": "person:kashibai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:raghunathrao",
+    "to": "person:bajirao-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:raghunathrao",
+    "to": "person:kashibai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shamsher-bahadur-i",
+    "to": "person:bajirao-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shamsher-bahadur-i",
+    "to": "person:mastani",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sadashivrao-bhau",
+    "to": "person:chimaji-appa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:balaji-bajirao",
+    "to": "person:gopikabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vishwasrao",
+    "to": "person:balaji-bajirao",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vishwasrao",
+    "to": "person:gopikabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:madhavrao-i",
+    "to": "person:balaji-bajirao",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:madhavrao-i",
+    "to": "person:gopikabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:narayanrao",
+    "to": "person:balaji-bajirao",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:narayanrao",
+    "to": "person:gopikabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:raghunathrao",
+    "to": "person:anandibai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bajirao-ii",
+    "to": "person:raghunathrao",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bajirao-ii",
+    "to": "person:anandibai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:amrutrao",
+    "to": "person:raghunathrao",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ],
+    "kind": "adopted"
+  },
+  {
+    "type": "child_of",
+    "from": "person:madhavrao-ii",
+    "to": "person:narayanrao",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:nana-sahib",
+    "to": "person:bajirao-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ],
+    "kind": "adopted"
+  },
+  {
+    "type": "member_of",
+    "from": "person:balaji-vishwanath",
+    "to": "dynasty:bhat-peshwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bajirao-i",
+    "to": "dynasty:bhat-peshwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:chimaji-appa",
+    "to": "dynasty:bhat-peshwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:balaji-bajirao",
+    "to": "dynasty:bhat-peshwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:raghunathrao",
+    "to": "dynasty:bhat-peshwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shamsher-bahadur-i",
+    "to": "dynasty:bhat-peshwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sadashivrao-bhau",
+    "to": "dynasty:bhat-peshwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vishwasrao",
+    "to": "dynasty:bhat-peshwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:madhavrao-i",
+    "to": "dynasty:bhat-peshwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:narayanrao",
+    "to": "dynasty:bhat-peshwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:madhavrao-ii",
+    "to": "dynasty:bhat-peshwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bajirao-ii",
+    "to": "dynasty:bhat-peshwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:amrutrao",
+    "to": "dynasty:bhat-peshwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:nana-sahib",
+    "to": "dynasty:bhat-peshwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:balaji-vishwanath",
+    "to": "person:bajirao-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bajirao-i",
+    "to": "person:balaji-bajirao",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:balaji-bajirao",
+    "to": "person:madhavrao-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:madhavrao-i",
+    "to": "person:narayanrao",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:narayanrao",
+    "to": "person:raghunathrao",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:raghunathrao",
+    "to": "person:madhavrao-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:madhavrao-ii",
+    "to": "person:bajirao-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mahadaji-scindia",
+    "to": "person:ranoji-scindia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scindia"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:jankoji-rao-scindia-i",
+    "to": "person:ranoji-scindia",
+    "label": "grandson of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scindia"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:daulat-rao-scindia",
+    "to": "person:mahadaji-scindia",
+    "label": "adopted heir of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scindia"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:khanderao-holkar",
+    "to": "person:malhar-rao-holkar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Holkar"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:khanderao-holkar",
+    "to": "person:ahilyabai-holkar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Holkar"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:yashwantrao-holkar",
+    "to": "person:malhar-rao-holkar",
+    "label": "grandson of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Holkar"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:nana-fadnavis",
+    "to": "person:madhavrao-ii",
+    "label": "minister of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nana_Fadnavis"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:torna-1646",
+    "to": "place:pune",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:pratapgad-1659",
+    "to": "place:pratapgad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Pratapgarh"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:shivaji",
+    "to": "event:pratapgad-1659",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:afzal-khan",
+    "to": "event:pratapgad-1659",
+    "side": "polity:bijapur",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:pavan-khind-1660",
+    "to": "place:pavan-khind",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Pavan_Khind"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:baji-prabhu-deshpande",
+    "to": "event:pavan-khind-1660",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:lal-mahal-1663",
+    "to": "place:pune",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:shivaji",
+    "to": "event:lal-mahal-1663",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:shaista-khan",
+    "to": "event:lal-mahal-1663",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:surat-1664",
+    "to": "place:surat",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:purandar-1665",
+    "to": "place:purandar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:shivaji",
+    "to": "event:purandar-1665",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mirza-raja-jai-singh",
+    "to": "event:purandar-1665",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:agra-escape-1666",
+    "to": "place:agra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:sinhagad-1670",
+    "to": "place:sinhagad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sinhagad"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:tanaji-malusare",
+    "to": "event:sinhagad-1670",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tanaji_Malusare"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:raigad-coronation-1674",
+    "to": "place:raigad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:shivaji-death-1680",
+    "to": "place:raigad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:sambhaji-death-1689",
+    "to": "place:tulapur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:jinji-1690",
+    "to": "place:jinji",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Jinji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rajaram-i",
+    "to": "event:jinji-1690",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Jinji"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:tarabai-1700",
+    "to": "place:satara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tarabai"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:khed-1707",
+    "to": "place:khed",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:shahu-i",
+    "to": "event:khed-1707",
+    "side": "Shahu",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:tarabai",
+    "to": "event:khed-1707",
+    "side": "Tarabai",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:delhi-1719",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:palkhed-1728",
+    "to": "place:palkhed",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Palkhed"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bajirao-i",
+    "to": "event:palkhed-1728",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Palkhed"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:asaf-jah-i",
+    "to": "event:palkhed-1728",
+    "side": "polity:hyderabad",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Palkhed"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:delhi-raid-1737",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1737)"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bajirao-i",
+    "to": "event:delhi-raid-1737",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1737)"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:muhammad-shah",
+    "to": "event:delhi-raid-1737",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1737)"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:bhopal-1737",
+    "to": "place:bhopal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Bhopal"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bajirao-i",
+    "to": "event:bhopal-1737",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Bhopal"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:asaf-jah-i",
+    "to": "event:bhopal-1737",
+    "side": "polity:hyderabad",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Bhopal"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:vasai-1739",
+    "to": "place:vasai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Vasai"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:chimaji-appa",
+    "to": "event:vasai-1739",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Vasai"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:bajirao-death-1740",
+    "to": "place:raverkhedi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2514706"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:attock-1758",
+    "to": "place:attock",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:panipat-1761",
+    "to": "place:panipat",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1082617"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:sadashivrao-bhau",
+    "to": "event:panipat-1761",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:vishwasrao",
+    "to": "event:panipat-1761",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mahadaji-scindia",
+    "to": "event:panipat-1761",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:malhar-rao-holkar",
+    "to": "event:panipat-1761",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:jankoji-rao-scindia-i",
+    "to": "event:panipat-1761",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ibrahim-khan-gardi",
+    "to": "event:panipat-1761",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:shamsher-bahadur-i",
+    "to": "event:panipat-1761",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ahmad-shah-durrani",
+    "to": "event:panipat-1761",
+    "side": "polity:durrani-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:najib-ud-daula",
+    "to": "event:panipat-1761",
+    "side": "polity:durrani-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:shuja-ud-daula",
+    "to": "event:panipat-1761",
+    "side": "polity:awadh",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_Battle_of_Panipat"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:delhi-1771",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahadaji_Shinde"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:narayanrao-1773",
+    "to": "place:pune",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:wadgaon-1779",
+    "to": "place:wadgaon",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Wadgaon"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mahadaji-scindia",
+    "to": "event:wadgaon-1779",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Wadgaon"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:salbai-1782",
+    "to": "place:salbai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Salbai"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kashi-vishwanath-1780",
+    "to": "place:varanasi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahilyabai_Holkar"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kharda-1795",
+    "to": "place:kharda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Kharda"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:daulat-rao-scindia",
+    "to": "event:kharda-1795",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Kharda"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:poona-1802",
+    "to": "place:pune",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Poona"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:yashwantrao-holkar",
+    "to": "event:poona-1802",
+    "side": "Holkar",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Poona"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bajirao-ii",
+    "to": "event:poona-1802",
+    "side": "Peshwa and Scindia",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Poona"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:daulat-rao-scindia",
+    "to": "event:poona-1802",
+    "side": "Peshwa and Scindia",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Poona"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:bassein-1802",
+    "to": "place:vasai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Bassein_(1802)"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:assaye-1803",
+    "to": "place:assaye",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Assaye"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:arthur-wellesley",
+    "to": "event:assaye-1803",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Assaye"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:daulat-rao-scindia",
+    "to": "event:assaye-1803",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Assaye"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:raghoji-bhonsle-ii",
+    "to": "event:assaye-1803",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Assaye"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:laswari-1803",
+    "to": "place:laswari",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Laswari"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:gerard-lake",
+    "to": "event:laswari-1803",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Laswari"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:daulat-rao-scindia",
+    "to": "event:laswari-1803",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Laswari"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:khadki-1817",
+    "to": "place:khadki",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Khadki"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bajirao-ii",
+    "to": "event:khadki-1817",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Khadki"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:koregaon-1818",
+    "to": "place:koregaon",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Koregaon"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bajirao-ii",
+    "to": "event:koregaon-1818",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Koregaon"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:peshwa-end-1818",
+    "to": "place:bithur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Third_Anglo-Maratha_War"
+      }
+    ]
+  }
+]

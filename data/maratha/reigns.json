@@ -1,0 +1,678 @@
+[
+  {
+    "id": "reign:shivaji-1674",
+    "type": "reign",
+    "person": "person:shivaji",
+    "polity": "polity:maratha-empire",
+    "start": {
+      "value": "1674-06-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1680-04-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q239505"
+      }
+    ],
+    "began": "coronation",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sambhaji-1681",
+    "type": "reign",
+    "person": "person:sambhaji",
+    "polity": "polity:maratha-empire",
+    "start": {
+      "value": "1681",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1689-03-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2737041"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rajaram-i-1689",
+    "type": "reign",
+    "person": "person:rajaram-i",
+    "polity": "polity:maratha-empire",
+    "start": {
+      "value": "1689",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1700-03-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7285778"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:tarabai-1700",
+    "type": "reign",
+    "person": "person:tarabai",
+    "polity": "polity:maratha-empire",
+    "start": {
+      "value": "1700",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1707",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3595159"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Ruled for her small son Shivaji II.",
+    "coRule": true
+  },
+  {
+    "id": "reign:shahu-i-1708",
+    "type": "reign",
+    "person": "person:shahu-i",
+    "polity": "polity:maratha-empire",
+    "start": {
+      "value": "1708-01-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1749-12-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3633171"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rajaram-ii-1749",
+    "type": "reign",
+    "person": "person:rajaram-ii",
+    "polity": "polity:maratha-empire",
+    "start": {
+      "value": "1749",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1777-12-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:shahu-ii-1777",
+    "type": "reign",
+    "person": "person:shahu-ii",
+    "polity": "polity:maratha-empire",
+    "start": {
+      "value": "1777",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1808-05-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:pratap-singh-of-satara-1808",
+    "type": "reign",
+    "person": "person:pratap-singh-of-satara",
+    "polity": "polity:maratha-empire",
+    "start": {
+      "value": "1808",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1839-09-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "A prisoner of the Peshwa until 1818; removed by the British in 1839."
+  },
+  {
+    "id": "reign:shivaji-ii-1710",
+    "type": "reign",
+    "person": "person:shivaji-ii",
+    "polity": "polity:kolhapur",
+    "start": {
+      "value": "1710",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1714",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "began": "founding",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:sambhaji-ii-1714",
+    "type": "reign",
+    "person": "person:sambhaji-ii",
+    "polity": "polity:kolhapur",
+    "start": {
+      "value": "1714",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1760-12-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:balaji-vishwanath-1713",
+    "type": "reign",
+    "person": "person:balaji-vishwanath",
+    "polity": "polity:peshwa",
+    "start": {
+      "value": "1713-11-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1720-04-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ],
+    "began": "appointment",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bajirao-i-1720",
+    "type": "reign",
+    "person": "person:bajirao-i",
+    "polity": "polity:peshwa",
+    "start": {
+      "value": "1720-04-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1740-04-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2514706"
+      }
+    ],
+    "began": "appointment",
+    "ended": "death"
+  },
+  {
+    "id": "reign:balaji-bajirao-1740",
+    "type": "reign",
+    "person": "person:balaji-bajirao",
+    "polity": "polity:peshwa",
+    "start": {
+      "value": "1740-07-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1761-06-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3629888"
+      }
+    ],
+    "began": "appointment",
+    "ended": "death"
+  },
+  {
+    "id": "reign:madhavrao-i-1761",
+    "type": "reign",
+    "person": "person:madhavrao-i",
+    "polity": "polity:peshwa",
+    "start": {
+      "value": "1761",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1772-11-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5971343"
+      }
+    ],
+    "began": "appointment",
+    "ended": "death"
+  },
+  {
+    "id": "reign:narayanrao-1772",
+    "type": "reign",
+    "person": "person:narayanrao",
+    "polity": "polity:peshwa",
+    "start": {
+      "value": "1772-12-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1773-08-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ],
+    "began": "appointment",
+    "ended": "death"
+  },
+  {
+    "id": "reign:raghunathrao-1773",
+    "type": "reign",
+    "person": "person:raghunathrao",
+    "polity": "polity:peshwa",
+    "start": {
+      "value": "1773-12-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1774",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7283047"
+      }
+    ],
+    "began": "coup",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:madhavrao-ii-1774",
+    "type": "reign",
+    "person": "person:madhavrao-ii",
+    "polity": "polity:peshwa",
+    "start": {
+      "value": "1774-05-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1795-10-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6727333"
+      }
+    ],
+    "began": "appointment",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bajirao-ii-1796",
+    "type": "reign",
+    "person": "person:bajirao-ii",
+    "polity": "polity:peshwa",
+    "start": {
+      "value": "1796-12-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1818-06-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4848887"
+      }
+    ],
+    "began": "appointment",
+    "ended": "deposed",
+    "notes": "Pushed out for a few months in 1802–03, when Holkar made Amrutrao Peshwa."
+  },
+  {
+    "id": "reign:ranoji-scindia-1731",
+    "type": "reign",
+    "person": "person:ranoji-scindia",
+    "polity": "polity:gwalior",
+    "start": {
+      "value": "1731",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1745-07-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scindia"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mahadaji-scindia-1768",
+    "type": "reign",
+    "person": "person:mahadaji-scindia",
+    "polity": "polity:gwalior",
+    "start": {
+      "value": "1768",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1794-02-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahadaji_Shinde"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:daulat-rao-scindia-1794",
+    "type": "reign",
+    "person": "person:daulat-rao-scindia",
+    "polity": "polity:gwalior",
+    "start": {
+      "value": "1794",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1827-03-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Daulat_Rao_Sindhia"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:malhar-rao-holkar-1731",
+    "type": "reign",
+    "person": "person:malhar-rao-holkar",
+    "polity": "polity:indore",
+    "start": {
+      "value": "1731-11-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1766-05-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3827791"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ahilyabai-holkar-1767",
+    "type": "reign",
+    "person": "person:ahilyabai-holkar",
+    "polity": "polity:indore",
+    "start": {
+      "value": "1767-03-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1795-08-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2722727"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:yashwantrao-holkar-1799",
+    "type": "reign",
+    "person": "person:yashwantrao-holkar",
+    "polity": "polity:indore",
+    "start": {
+      "value": "1799",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1811-10-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3630499"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:pilaji-rao-gaekwad-1721",
+    "type": "reign",
+    "person": "person:pilaji-rao-gaekwad",
+    "polity": "polity:baroda",
+    "start": {
+      "value": "1721",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1732-05-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7193748"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:raghoji-bhonsle-i-1739",
+    "type": "reign",
+    "person": "person:raghoji-bhonsle-i",
+    "polity": "polity:nagpur-kingdom",
+    "start": {
+      "value": "1739",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1755-02-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7282975"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:raghoji-bhonsle-ii-1788",
+    "type": "reign",
+    "person": "person:raghoji-bhonsle-ii",
+    "polity": "polity:nagpur-kingdom",
+    "start": {
+      "value": "1788",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1816-03-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nagpur_kingdom"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ahmad-shah-durrani-1747",
+    "type": "reign",
+    "person": "person:ahmad-shah-durrani",
+    "polity": "polity:durrani-empire",
+    "start": {
+      "value": "1747",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1772-10-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmad_Shah_Durrani"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "id": "dynasty:bhonsle",
+    "type": "dynasty",
+    "name": "Bhonsle",
+    "founded": {
+      "value": "1674",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "wikidata": "Q82681022"
+  },
+  {
+    "id": "dynasty:bhat-peshwa",
+    "type": "dynasty",
+    "name": "Bhat (the Peshwas)",
+    "founded": {
+      "value": "1713",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1818",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ]
+  }
+]

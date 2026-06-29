@@ -1,0 +1,1299 @@
+[
+  {
+    "id": "person:maloji-bhosale",
+    "type": "person",
+    "name": "Maloji Bhosale",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "died": {
+      "value": "1620",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A soldier of Ahmadnagar who rose to hold forts and villages. Shivaji's grandfather."
+  },
+  {
+    "id": "person:shahaji",
+    "type": "person",
+    "name": "Shahaji Bhonsale",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q12454032"
+      }
+    ],
+    "wikidata": "Q12454032",
+    "born": {
+      "value": "1594",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1664",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Shivaji's father, a general who served Ahmadnagar, then the Mughals, then Bijapur, and held lands near Pune and Bangalore. His other son Venkoji ruled Thanjavur."
+  },
+  {
+    "id": "person:jijabai",
+    "type": "person",
+    "name": "Jijabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ],
+    "born": {
+      "value": "1598",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1674",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Shivaji's mother, who raised him at Pune while his father was away, and taught him the stories of Rama and Krishna.",
+    "epithet": "Shivaji's mother",
+    "wikidata": "Q6192525",
+    "famous": true
+  },
+  {
+    "id": "person:shivaji",
+    "type": "person",
+    "name": "Shivaji",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q239505"
+      }
+    ],
+    "wikidata": "Q239505",
+    "born": {
+      "value": "1630-02-19",
+      "precision": "day",
+      "certainty": "disputed"
+    },
+    "died": {
+      "value": "1680-04-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Started with one hill fort at sixteen and built a kingdom. He killed Afzal Khan with a tiger claw, cut off Shaista Khan's fingers in a night raid, escaped Aurangzeb's prison in Agra in a fruit basket, and was crowned Chhatrapati at Raigad in 1674.",
+    "epithet": "Chhatrapati, founder of the Maratha kingdom",
+    "notes": "Most books give 19 February 1630 for his birth; some say 1627."
+  },
+  {
+    "id": "person:sai-bhonsale",
+    "type": "person",
+    "name": "Saibai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ],
+    "died": {
+      "value": "1659",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Shivaji's first wife and Sambhaji's mother. She died when the boy was two."
+  },
+  {
+    "id": "person:soyarabai",
+    "type": "person",
+    "name": "Soyarabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shivaji"
+      }
+    ],
+    "died": {
+      "value": "1681",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Shivaji's wife and Rajaram's mother. After Shivaji died she tried to make her own son king instead of Sambhaji."
+  },
+  {
+    "id": "person:sambhaji",
+    "type": "person",
+    "name": "Sambhaji",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2737041"
+      }
+    ],
+    "wikidata": "Q2737041",
+    "born": {
+      "value": "1657-05-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1689-03-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Shivaji's elder son, who fought Aurangzeb's huge army for eight years. Betrayed and captured, he refused to give in and was put to death. Marathas call him Dharmaveer, the brave one of the faith.",
+    "epithet": "Dharmaveer"
+  },
+  {
+    "id": "person:yesubai",
+    "type": "person",
+    "name": "Yesubai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "died": {
+      "value": "1730",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Sambhaji's wife, held prisoner by the Mughals for thirty years with her son Shahu, and freed in 1719."
+  },
+  {
+    "id": "person:rajaram-i",
+    "type": "person",
+    "name": "Rajaram I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7285778"
+      }
+    ],
+    "wikidata": "Q7285778",
+    "born": {
+      "value": "1670-02-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1700-03-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Shivaji's younger son, who slipped away to the far southern fort of Jinji and kept the fight alive while Aurangzeb besieged it for eight years."
+  },
+  {
+    "id": "person:tarabai",
+    "type": "person",
+    "name": "Tarabai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3595159"
+      }
+    ],
+    "wikidata": "Q3595159",
+    "born": {
+      "value": "1675",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1761-12-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Rajaram's widow, who led the Maratha armies against Aurangzeb for seven years after her husband died, when she was only 25. Later she set up a rival throne at Kolhapur.",
+    "epithet": "The queen who fought Aurangzeb",
+    "famous": true
+  },
+  {
+    "id": "person:rajasbai",
+    "type": "person",
+    "name": "Rajasbai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "gender": "f",
+    "hook": "Rajaram's other wife, mother of Sambhaji II of Kolhapur."
+  },
+  {
+    "id": "person:shahu-i",
+    "type": "person",
+    "name": "Shahu I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3633171"
+      }
+    ],
+    "wikidata": "Q3633171",
+    "born": {
+      "value": "1682-05-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1749-12-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Sambhaji's son, raised a prisoner in Aurangzeb's camp. Freed in 1707, he beat Tarabai for the throne and let his Peshwas run the state from Pune. Under him the Marathas spread across India."
+  },
+  {
+    "id": "person:shivaji-ii",
+    "type": "person",
+    "name": "Shivaji II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "born": {
+      "value": "1696-06-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1726-03-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Tarabai's son, made king at Kolhapur, then set aside by his step-mother's party."
+  },
+  {
+    "id": "person:sambhaji-ii",
+    "type": "person",
+    "name": "Sambhaji II of Kolhapur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "born": {
+      "value": "1698",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1760-12-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Rajaram's son by Rajasbai, Raja of Kolhapur for 46 years. The treaty of Warna in 1731 fixed the border with Satara."
+  },
+  {
+    "id": "person:rajaram-ii",
+    "type": "person",
+    "name": "Rajaram II of Satara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "born": {
+      "value": "1726",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1777-12-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Adopted by Shahu as his heir. Tarabai said he was her grandson, then said he was an impostor. The Peshwas kept him a figurehead at Satara."
+  },
+  {
+    "id": "person:shahu-ii",
+    "type": "person",
+    "name": "Shahu II of Satara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "born": {
+      "value": "1763",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1808-05-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Raja of Satara in name while the Peshwas held the power."
+  },
+  {
+    "id": "person:pratap-singh-of-satara",
+    "type": "person",
+    "name": "Pratap Singh of Satara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/House_of_Bhonsle"
+      }
+    ],
+    "born": {
+      "value": "1793-01-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1847-10-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The British made him Raja of Satara in 1818 after beating the Peshwa, then removed him in 1839.",
+    "wikidata": "Q13117237"
+  },
+  {
+    "id": "person:balaji-vishwanath",
+    "type": "person",
+    "name": "Balaji Vishwanath",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4849857"
+      }
+    ],
+    "wikidata": "Q4849857",
+    "born": {
+      "value": "1662",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1720-04-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The clerk who became Shahu's Peshwa, chief minister, and made the job pass from father to son. In 1719 he marched to Delhi and came back with the right to collect taxes across the Deccan.",
+    "epithet": "First of the Peshwa line"
+  },
+  {
+    "id": "person:radhabai",
+    "type": "person",
+    "name": "Radhabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ],
+    "gender": "f",
+    "hook": "Balaji Vishwanath's wife, mother of Bajirao and Chimaji Appa."
+  },
+  {
+    "id": "person:bajirao-i",
+    "type": "person",
+    "name": "Bajirao I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2514706"
+      }
+    ],
+    "wikidata": "Q2514706",
+    "born": {
+      "value": "1700-08-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1740-04-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Peshwa at twenty, and never lost a battle in forty-one. His fast horsemen beat the Nizam at Palkhed, raided Delhi, and took Malwa and Gujarat. He loved Mastani, a Muslim princess, and his family never forgave him.",
+    "epithet": "Never lost a battle"
+  },
+  {
+    "id": "person:kashibai",
+    "type": "person",
+    "name": "Kashibai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ],
+    "born": {
+      "value": "1703",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1758",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Bajirao's first wife, mother of the next Peshwa Balaji Bajirao and of Raghunathrao."
+  },
+  {
+    "id": "person:mastani",
+    "type": "person",
+    "name": "Mastani",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ],
+    "died": {
+      "value": "1740",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Daughter of the king of Bundelkhand, who gave her to Bajirao in thanks for saving his kingdom. She died within weeks of Bajirao.",
+    "wikidata": "Q3785174"
+  },
+  {
+    "id": "person:chimaji-appa",
+    "type": "person",
+    "name": "Chimaji Appa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ],
+    "born": {
+      "value": "1707",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1740-12-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Bajirao's brother and general, who took Vasai from the Portuguese in 1739.",
+    "wikidata": "Q5099387"
+  },
+  {
+    "id": "person:balaji-bajirao",
+    "type": "person",
+    "name": "Balaji Bajirao",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3629888"
+      }
+    ],
+    "wikidata": "Q3629888",
+    "born": {
+      "value": "1720-12-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1761-06-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Nana Saheb, Peshwa for 21 years, under whom Maratha power reached its widest, from Attock to Thanjavur. He died broken six months after Panipat.",
+    "epithet": "Nana Saheb"
+  },
+  {
+    "id": "person:gopikabai",
+    "type": "person",
+    "name": "Gopikabai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ],
+    "born": {
+      "value": "1724",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1778",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Balaji Bajirao's wife; she lost her husband and two sons within two years."
+  },
+  {
+    "id": "person:raghunathrao",
+    "type": "person",
+    "name": "Raghunathrao",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7283047"
+      }
+    ],
+    "wikidata": "Q7283047",
+    "born": {
+      "value": "1734-08-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1783-12-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Bajirao's younger son, who planted the Maratha flag at Attock in 1758, then plotted his nephew's murder and brought in the British to make himself Peshwa.",
+    "epithet": "Raghoba"
+  },
+  {
+    "id": "person:anandibai",
+    "type": "person",
+    "name": "Anandibai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ],
+    "born": {
+      "value": "1730",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1794",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Raghunathrao's wife. The story says she changed one letter in an order, so 'hold' Narayanrao became 'kill' him."
+  },
+  {
+    "id": "person:shamsher-bahadur-i",
+    "type": "person",
+    "name": "Shamsher Bahadur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ],
+    "born": {
+      "value": "1734",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1761",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Bajirao and Mastani's son, given Banda in Bundelkhand. He was killed at Panipat."
+  },
+  {
+    "id": "person:sadashivrao-bhau",
+    "type": "person",
+    "name": "Sadashivrao Bhau",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3632646"
+      }
+    ],
+    "wikidata": "Q3632646",
+    "born": {
+      "value": "1730-08-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1761-01-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Chimaji Appa's son, who led the great Maratha army north in 1760 and died at Panipat.",
+    "epithet": "Died at Panipat"
+  },
+  {
+    "id": "person:vishwasrao",
+    "type": "person",
+    "name": "Vishwasrao",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ],
+    "born": {
+      "value": "1742",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1761-01-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Peshwa's eldest son, seventeen at Panipat, shot in the head in the afternoon. His death broke the Maratha line.",
+    "wikidata": "Q16660626"
+  },
+  {
+    "id": "person:madhavrao-i",
+    "type": "person",
+    "name": "Madhavrao I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q5971343"
+      }
+    ],
+    "wikidata": "Q5971343",
+    "born": {
+      "value": "1745-02-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1772-11-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Peshwa at sixteen after Panipat. In eleven years he beat the Nizam and Hyder Ali, and his generals took Delhi back in 1771. He died of tuberculosis at 27.",
+    "epithet": "Rebuilt Maratha power"
+  },
+  {
+    "id": "person:narayanrao",
+    "type": "person",
+    "name": "Narayanrao",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhat_family"
+      }
+    ],
+    "born": {
+      "value": "1755-08-10",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1773-08-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Peshwa at seventeen, murdered by palace guards after nine months. His uncle Raghunathrao was blamed.",
+    "wikidata": "Q6002978"
+  },
+  {
+    "id": "person:madhavrao-ii",
+    "type": "person",
+    "name": "Madhavrao II",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6727333"
+      }
+    ],
+    "wikidata": "Q6727333",
+    "born": {
+      "value": "1774-04-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1795-10-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Narayanrao's son, born after his father's death and made Peshwa as a baby. The minister Nana Fadnavis ruled for him. At 21 he jumped from a palace balcony."
+  },
+  {
+    "id": "person:bajirao-ii",
+    "type": "person",
+    "name": "Bajirao II",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q4848887"
+      }
+    ],
+    "wikidata": "Q4848887",
+    "born": {
+      "value": "1775-01-10",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1851-01-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Raghunathrao's son and the last Peshwa. He signed away Maratha freedom to the British in 1802, fought them in 1817, lost, and lived 33 more years on a British pension at Bithur.",
+    "epithet": "The last Peshwa"
+  },
+  {
+    "id": "person:amrutrao",
+    "type": "person",
+    "name": "Amrutrao",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ],
+    "born": {
+      "value": "1770",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1824",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Raghunathrao's adopted son, made Peshwa for a few months in 1802 by Holkar.",
+    "wikidata": "Q23581312"
+  },
+  {
+    "id": "person:nana-sahib",
+    "type": "person",
+    "name": "Nana Sahib",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Peshwa"
+      }
+    ],
+    "born": {
+      "value": "1824",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Bajirao II's adopted son. When the British refused him his father's pension he joined the 1857 rising at Kanpur and then vanished.",
+    "epithet": "Leader of 1857 at Kanpur",
+    "notes": "Died after 1857; the year is not known.",
+    "wikidata": "Q951444"
+  },
+  {
+    "id": "person:ranoji-scindia",
+    "type": "person",
+    "name": "Ranoji Scindia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scindia"
+      }
+    ],
+    "died": {
+      "value": "1745-07-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Bajirao's slipper-bearer, says the story, who became a general and founded the Scindia house of Gwalior.",
+    "epithet": "Founder of the Scindias",
+    "wikidata": "Q7293420"
+  },
+  {
+    "id": "person:jankoji-rao-scindia-i",
+    "type": "person",
+    "name": "Jankoji Rao Scindia I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Scindia"
+      }
+    ],
+    "born": {
+      "value": "1745",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1761-01-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ranoji's grandson, captured at Panipat and put to death the next day. He was sixteen."
+  },
+  {
+    "id": "person:mahadaji-scindia",
+    "type": "person",
+    "name": "Mahadaji Scindia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahadaji_Shinde"
+      }
+    ],
+    "born": {
+      "value": "1730-12-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1794-02-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ranoji's son, wounded at Panipat and lame for life. He rebuilt the Maratha army with European-trained guns, put the Mughal emperor back on his throne in 1771 and ran north India for twenty years.",
+    "epithet": "The Great Maratha",
+    "wikidata": "Q3275992"
+  },
+  {
+    "id": "person:daulat-rao-scindia",
+    "type": "person",
+    "name": "Daulat Rao Scindia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Daulat_Rao_Sindhia"
+      }
+    ],
+    "born": {
+      "value": "1779",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1827-03-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Mahadaji's heir, who lost Assaye, Delhi and Laswari to the British in 1803.",
+    "wikidata": "Q5228002"
+  },
+  {
+    "id": "person:malhar-rao-holkar",
+    "type": "person",
+    "name": "Malhar Rao Holkar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3827791"
+      }
+    ],
+    "wikidata": "Q3827791",
+    "born": {
+      "value": "1693-03-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1766-05-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A shepherd's son who rose under Bajirao to rule Malwa from Indore, and founded the Holkar house.",
+    "epithet": "Founder of the Holkars"
+  },
+  {
+    "id": "person:ahilyabai-holkar",
+    "type": "person",
+    "name": "Ahilyabai Holkar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2722727"
+      }
+    ],
+    "wikidata": "Q2722727",
+    "born": {
+      "value": "1725-05-31",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1795-08-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Malhar Rao's daughter-in-law, who ruled Indore for 28 years from Maheshwar and was loved for her fairness. She rebuilt temples all over India, including Kashi Vishwanath at Varanasi and Somnath.",
+    "epithet": "The queen who rebuilt the temples"
+  },
+  {
+    "id": "person:khanderao-holkar",
+    "type": "person",
+    "name": "Khanderao Holkar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Holkar"
+      }
+    ],
+    "born": {
+      "value": "1723",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1754",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Malhar Rao's son and Ahilyabai's husband, killed by a cannon ball at the siege of Kumbher."
+  },
+  {
+    "id": "person:yashwantrao-holkar",
+    "type": "person",
+    "name": "Yashwantrao Holkar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3630499"
+      }
+    ],
+    "wikidata": "Q3630499",
+    "born": {
+      "value": "1776-12-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1811-10-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Beat the Peshwa and Scindia at Pune in 1802, then fought the British alone with hit-and-run raids until they made peace with him in 1805.",
+    "epithet": "Fought the British alone"
+  },
+  {
+    "id": "person:pilaji-rao-gaekwad",
+    "type": "person",
+    "name": "Pilaji Rao Gaekwad",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7193748"
+      }
+    ],
+    "wikidata": "Q7193748",
+    "died": {
+      "value": "1732-05-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Took Baroda from the Mughals in 1721 and founded the Gaekwad house of Baroda.",
+    "epithet": "Founder of the Gaekwads"
+  },
+  {
+    "id": "person:raghoji-bhonsle-i",
+    "type": "person",
+    "name": "Raghoji Bhonsle I",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7282975"
+      }
+    ],
+    "wikidata": "Q7282975",
+    "born": {
+      "value": "1695",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1755-02-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A cousin of the Chhatrapatis who made Nagpur his own kingdom and raided Bengal every year until its nawab paid him off with Odisha.",
+    "epithet": "Founder of the Nagpur kingdom"
+  },
+  {
+    "id": "person:raghoji-bhonsle-ii",
+    "type": "person",
+    "name": "Raghoji Bhonsle II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nagpur_kingdom"
+      }
+    ],
+    "died": {
+      "value": "1816-03-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Raja of Nagpur, beaten with Scindia at Assaye in 1803 and made to give up Cuttack.",
+    "wikidata": "Q7282977"
+  },
+  {
+    "id": "person:nana-fadnavis",
+    "type": "person",
+    "name": "Nana Fadnavis",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nana_Fadnavis"
+      }
+    ],
+    "born": {
+      "value": "1742-02-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1800-03-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The minister who ran the Maratha state for the boy Peshwa Madhavrao II for twenty years and kept the British out. Called 'the Maratha Machiavelli'.",
+    "epithet": "The clever minister",
+    "wikidata": "Q6569426"
+  },
+  {
+    "id": "person:tanaji-malusare",
+    "type": "person",
+    "name": "Tanaji Malusare",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tanaji_Malusare"
+      }
+    ],
+    "died": {
+      "value": "1670-02-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Shivaji's childhood friend, who left his son's wedding to climb the cliff of Sinhagad by night and died taking the fort. 'The fort is won, but the lion is gone,' said Shivaji.",
+    "epithet": "The lion of Sinhagad",
+    "wikidata": "Q7682239"
+  },
+  {
+    "id": "person:baji-prabhu-deshpande",
+    "type": "person",
+    "name": "Baji Prabhu Deshpande",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Baji_Prabhu_Deshpande"
+      }
+    ],
+    "born": {
+      "value": "1615",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1660",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Held the narrow pass of Pavan Khind with 300 men against thousands until he heard the cannon that meant Shivaji had reached safety, then died of his wounds.",
+    "epithet": "Held the pass",
+    "wikidata": "Q4848886"
+  },
+  {
+    "id": "person:afzal-khan",
+    "type": "person",
+    "name": "Afzal Khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Afzal_Khan_(general)"
+      }
+    ],
+    "died": {
+      "value": "1659-11-10",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Bijapur's general, a giant of a man sent to catch Shivaji. At their meeting he tried to stab Shivaji, who tore him open with iron tiger claws hidden in his hand.",
+    "wikidata": "Q3595203"
+  },
+  {
+    "id": "person:shaista-khan",
+    "type": "person",
+    "name": "Shaista Khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shaista_Khan"
+      }
+    ],
+    "born": {
+      "value": "1600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1694",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Aurangzeb's uncle and general, who camped in Shivaji's own house at Pune. Shivaji's night raid cost him three fingers, and Aurangzeb sent him off to Bengal in disgrace.",
+    "wikidata": "Q7462487"
+  },
+  {
+    "id": "person:mirza-raja-jai-singh",
+    "type": "person",
+    "name": "Mirza Raja Jai Singh I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jai_Singh_I"
+      }
+    ],
+    "born": {
+      "value": "1611",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1667",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Rajput general of Amber who made Shivaji sign away 23 forts at Purandar and took him to Agra.",
+    "wikidata": "Q6123471"
+  },
+  {
+    "id": "person:ahmad-shah-durrani",
+    "type": "person",
+    "name": "Ahmad Shah Durrani",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahmad_Shah_Durrani"
+      }
+    ],
+    "born": {
+      "value": "1722",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1772-10-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Founder of Afghanistan, who raided India eight times and smashed the Marathas at the third battle of Panipat in 1761.",
+    "epithet": "Abdali",
+    "wikidata": "Q46798",
+    "famous": true,
+    "gk": true
+  },
+  {
+    "id": "person:najib-ud-daula",
+    "type": "person",
+    "name": "Najib-ud-Daula",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Najib_ad-Dawlah"
+      }
+    ],
+    "died": {
+      "value": "1770",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Rohilla chief who called Abdali into India and fought beside him at Panipat.",
+    "wikidata": "Q3462476"
+  },
+  {
+    "id": "person:ibrahim-khan-gardi",
+    "type": "person",
+    "name": "Ibrahim Khan Gardi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ibrahim_Khan_Gardi"
+      }
+    ],
+    "died": {
+      "value": "1761",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Commander of the Maratha cannon at Panipat, trained by the French. Captured and put to death.",
+    "wikidata": "Q3696255"
+  },
+  {
+    "id": "person:arthur-wellesley",
+    "type": "person",
+    "name": "Arthur Wellesley",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q131691"
+      }
+    ],
+    "wikidata": "Q131691",
+    "born": {
+      "value": "1769-05-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1852-09-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The British general who beat Scindia and Bhonsle at Assaye in 1803. He later beat Napoleon at Waterloo as the Duke of Wellington.",
+    "epithet": "Later the Duke of Wellington"
+  }
+]
