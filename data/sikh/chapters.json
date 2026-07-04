@@ -1,0 +1,69 @@
+[
+  {
+    "id": "chapter:sikh",
+    "type": "chapter",
+    "title": "The Sikhs: ten Gurus, the Khalsa and Ranjit Singh",
+    "order": 12,
+    "from": {
+      "value": "1469",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1849",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Guru Nanak taught one God for all. Two Gurus died rather than give up their faith, the tenth made the Khalsa, and a one-eyed boy from Gujranwala built a kingdom from Kashmir to the Khyber that only the British could break.",
+    "shape": "tree",
+    "roots": [
+      "person:guru-nanak",
+      "person:ranjit-singh"
+    ],
+    "lists": [
+      {
+        "title": "After the Gurus: the fighters",
+        "members": [
+          "person:banda-singh-bahadur",
+          "person:baba-deep-singh",
+          "person:jassa-singh-ahluwalia",
+          "person:jassa-singh-ramgarhia"
+        ],
+        "note": "Banda's short-lived state, then the misls, the Sikh bands that held Punjab against the Afghans.",
+        "word": "Warrior"
+      },
+      {
+        "title": "Ranjit Singh's generals and ministers",
+        "members": [
+          "person:hari-singh-nalwa",
+          "person:dhian-singh-dogra",
+          "person:gulab-singh",
+          "person:lal-singh",
+          "person:sham-singh-attariwala",
+          "person:sher-singh-attariwala"
+        ],
+        "word": "General"
+      },
+      {
+        "title": "Who fought the Sikhs",
+        "members": [
+          "person:wazir-khan-sirhind",
+          "person:dost-mohammad-khan",
+          "person:hugh-gough"
+        ],
+        "note": "Ahmad Shah Abdali, who killed thousands of Sikhs in 1762, sits in the Maratha chapter.",
+        "word": "General"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ]
+  }
+]

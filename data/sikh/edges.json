@@ -1,0 +1,1357 @@
+[
+  {
+    "type": "spouse_of",
+    "from": "person:guru-nanak",
+    "to": "person:mata-sulakhani",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bibi-bhani",
+    "to": "person:guru-amar-das",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:guru-ram-das",
+    "to": "person:bibi-bhani",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:guru-arjan",
+    "to": "person:guru-ram-das",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:guru-arjan",
+    "to": "person:bibi-bhani",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:guru-arjan",
+    "to": "person:mata-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:guru-hargobind",
+    "to": "person:guru-arjan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:guru-hargobind",
+    "to": "person:mata-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:baba-gurditta",
+    "to": "person:guru-hargobind",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:guru-har-rai",
+    "to": "person:baba-gurditta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:guru-har-krishan",
+    "to": "person:guru-har-rai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:guru-tegh-bahadur",
+    "to": "person:guru-hargobind",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:guru-tegh-bahadur",
+    "to": "person:mata-gujri",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:guru-gobind-singh",
+    "to": "person:guru-tegh-bahadur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:guru-gobind-singh",
+    "to": "person:mata-gujri",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:guru-gobind-singh",
+    "to": "person:mata-sundari",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ajit-singh-sahibzada",
+    "to": "person:guru-gobind-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jujhar-singh-sahibzada",
+    "to": "person:guru-gobind-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:zorawar-singh-sahibzada",
+    "to": "person:guru-gobind-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:fateh-singh-sahibzada",
+    "to": "person:guru-gobind-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ajit-singh-sahibzada",
+    "to": "person:mata-sundari",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:guru-ram-das",
+    "to": "dynasty:sodhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:guru-arjan",
+    "to": "dynasty:sodhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:guru-hargobind",
+    "to": "dynasty:sodhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:baba-gurditta",
+    "to": "dynasty:sodhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:guru-har-rai",
+    "to": "dynasty:sodhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:guru-har-krishan",
+    "to": "dynasty:sodhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:guru-tegh-bahadur",
+    "to": "dynasty:sodhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:guru-gobind-singh",
+    "to": "dynasty:sodhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ajit-singh-sahibzada",
+    "to": "dynasty:sodhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jujhar-singh-sahibzada",
+    "to": "dynasty:sodhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:zorawar-singh-sahibzada",
+    "to": "dynasty:sodhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:fateh-singh-sahibzada",
+    "to": "dynasty:sodhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:guru-nanak",
+    "to": "person:guru-angad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:guru-angad",
+    "to": "person:guru-amar-das",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:guru-amar-das",
+    "to": "person:guru-ram-das",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:guru-ram-das",
+    "to": "person:guru-arjan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:guru-arjan",
+    "to": "person:guru-hargobind",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:guru-hargobind",
+    "to": "person:guru-har-rai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:guru-har-rai",
+    "to": "person:guru-har-krishan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:guru-har-krishan",
+    "to": "person:guru-tegh-bahadur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:guru-tegh-bahadur",
+    "to": "person:guru-gobind-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:maha-singh",
+    "to": "person:charat-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:maha-singh",
+    "to": "person:raj-kaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ranjit-singh",
+    "to": "person:maha-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ranjit-singh",
+    "to": "person:raj-kaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:ranjit-singh",
+    "to": "person:mehtab-kaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:ranjit-singh",
+    "to": "person:datar-kaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:ranjit-singh",
+    "to": "person:jind-kaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kharak-singh",
+    "to": "person:ranjit-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kharak-singh",
+    "to": "person:datar-kaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sher-singh",
+    "to": "person:ranjit-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sher-singh",
+    "to": "person:mehtab-kaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:duleep-singh",
+    "to": "person:ranjit-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:duleep-singh",
+    "to": "person:jind-kaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:kharak-singh",
+    "to": "person:chand-kaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:nau-nihal-singh",
+    "to": "person:kharak-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:nau-nihal-singh",
+    "to": "person:chand-kaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:charat-singh",
+    "to": "dynasty:sukerchakia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:maha-singh",
+    "to": "dynasty:sukerchakia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ranjit-singh",
+    "to": "dynasty:sukerchakia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kharak-singh",
+    "to": "dynasty:sukerchakia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:nau-nihal-singh",
+    "to": "dynasty:sukerchakia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sher-singh",
+    "to": "dynasty:sukerchakia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:duleep-singh",
+    "to": "dynasty:sukerchakia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ranjit-singh",
+    "to": "person:kharak-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kharak-singh",
+    "to": "person:nau-nihal-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:nau-nihal-singh",
+    "to": "person:sher-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sher-singh",
+    "to": "person:duleep-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:nanak-born-1469",
+    "to": "place:nankana-sahib",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:amritsar-founded-1577",
+    "to": "place:amritsar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:harmandir-1604",
+    "to": "place:amritsar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:arjan-death-1606",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:tegh-bahadur-death-1675",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:khalsa-1699",
+    "to": "place:anandpur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chamkaur-1705",
+    "to": "place:chamkaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Chamkaur_(1705)"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:guru-gobind-singh",
+    "to": "event:chamkaur-1705",
+    "side": "Khalsa",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ajit-singh-sahibzada",
+    "to": "event:chamkaur-1705",
+    "side": "Khalsa",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:jujhar-singh-sahibzada",
+    "to": "event:chamkaur-1705",
+    "side": "Khalsa",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:sirhind-1705",
+    "to": "place:sirhind",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:gobind-death-1708",
+    "to": "place:nanded",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chappar-chiri-1710",
+    "to": "place:chappar-chiri",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Chappar_Chiri"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:banda-singh-bahadur",
+    "to": "event:chappar-chiri-1710",
+    "side": "Khalsa",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banda_Singh_Bahadur"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:wazir-khan-sirhind",
+    "to": "event:chappar-chiri-1710",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banda_Singh_Bahadur"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:banda-death-1716",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banda_Singh_Bahadur"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:vadda-ghalughara-1762",
+    "to": "place:kup-rahira",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vadda_Ghalughara"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ahmad-shah-durrani",
+    "to": "event:vadda-ghalughara-1762",
+    "side": "polity:durrani-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vadda_Ghalughara"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:jassa-singh-ahluwalia",
+    "to": "event:vadda-ghalughara-1762",
+    "side": "Dal Khalsa",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vadda_Ghalughara"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:delhi-1783",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jassa_Singh_Ahluwalia"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:lahore-1799",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ranjit-singh",
+    "to": "event:lahore-1799",
+    "side": "polity:sikh-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ranjit-crowned-1801",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:attock-1813",
+    "to": "place:attock",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Attock"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ranjit-singh",
+    "to": "event:attock-1813",
+    "side": "polity:sikh-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:shopian-1819",
+    "to": "place:srinagar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ranjit-singh",
+    "to": "event:shopian-1819",
+    "side": "polity:sikh-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hari-singh-nalwa",
+    "to": "event:shopian-1819",
+    "side": "polity:sikh-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hari_Singh_Nalwa"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:nowshera-1823",
+    "to": "place:nowshera",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Nowshera"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ranjit-singh",
+    "to": "event:nowshera-1823",
+    "side": "polity:sikh-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hari-singh-nalwa",
+    "to": "event:nowshera-1823",
+    "side": "polity:sikh-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hari_Singh_Nalwa"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:jamrud-1837",
+    "to": "place:jamrud",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Jamrud"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hari-singh-nalwa",
+    "to": "event:jamrud-1837",
+    "side": "polity:sikh-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Jamrud"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ranjit-death-1839",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:mudki-1845",
+    "to": "place:mudki",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Mudki"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hugh-gough",
+    "to": "event:mudki-1845",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Mudki"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:lal-singh",
+    "to": "event:mudki-1845",
+    "side": "polity:sikh-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Mudki"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ferozeshah-1845",
+    "to": "place:ferozeshah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Ferozeshah"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hugh-gough",
+    "to": "event:ferozeshah-1845",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Ferozeshah"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:lal-singh",
+    "to": "event:ferozeshah-1845",
+    "side": "polity:sikh-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Ferozeshah"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:sobraon-1846",
+    "to": "place:sobraon",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sobraon"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hugh-gough",
+    "to": "event:sobraon-1846",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sobraon"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:sham-singh-attariwala",
+    "to": "event:sobraon-1846",
+    "side": "polity:sikh-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sobraon"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:lal-singh",
+    "to": "event:sobraon-1846",
+    "side": "polity:sikh-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sobraon"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:lahore-treaty-1846",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Lahore"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chillianwala-1849",
+    "to": "place:chillianwala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Chillianwala"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hugh-gough",
+    "to": "event:chillianwala-1849",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Chillianwala"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:gujrat-1849",
+    "to": "place:gujrat-punjab",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Gujrat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hugh-gough",
+    "to": "event:gujrat-1849",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Gujrat"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:punjab-annexed-1849",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ]
+  }
+]

@@ -1,0 +1,464 @@
+[
+  {
+    "id": "reign:guru-nanak-1500",
+    "type": "reign",
+    "person": "person:guru-nanak",
+    "polity": "polity:sikh-gurus",
+    "start": {
+      "value": "1500",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1539-09-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83322"
+      }
+    ],
+    "began": "founding",
+    "ended": "abdicated",
+    "notes": "He began teaching about 1500 and handed the Guruship to Angad two weeks before he died."
+  },
+  {
+    "id": "reign:guru-angad-1539",
+    "type": "reign",
+    "person": "person:guru-angad",
+    "polity": "polity:sikh-gurus",
+    "start": {
+      "value": "1539-09-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1552-03-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:guru-amar-das-1552",
+    "type": "reign",
+    "person": "person:guru-amar-das",
+    "polity": "polity:sikh-gurus",
+    "start": {
+      "value": "1552-04-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1574-09-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:guru-ram-das-1574",
+    "type": "reign",
+    "person": "person:guru-ram-das",
+    "polity": "polity:sikh-gurus",
+    "start": {
+      "value": "1574-09-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1581-09-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:guru-arjan-1581",
+    "type": "reign",
+    "person": "person:guru-arjan",
+    "polity": "polity:sikh-gurus",
+    "start": {
+      "value": "1581-09-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1606-05-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:guru-hargobind-1606",
+    "type": "reign",
+    "person": "person:guru-hargobind",
+    "polity": "polity:sikh-gurus",
+    "start": {
+      "value": "1606-05-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1644-02-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:guru-har-rai-1644",
+    "type": "reign",
+    "person": "person:guru-har-rai",
+    "polity": "polity:sikh-gurus",
+    "start": {
+      "value": "1644-03-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1661-10-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:guru-har-krishan-1661",
+    "type": "reign",
+    "person": "person:guru-har-krishan",
+    "polity": "polity:sikh-gurus",
+    "start": {
+      "value": "1661-10-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1664-03-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:guru-tegh-bahadur-1664",
+    "type": "reign",
+    "person": "person:guru-tegh-bahadur",
+    "polity": "polity:sikh-gurus",
+    "start": {
+      "value": "1664-03-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1675-11-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:guru-gobind-singh-1675",
+    "type": "reign",
+    "person": "person:guru-gobind-singh",
+    "polity": "polity:sikh-gurus",
+    "start": {
+      "value": "1675-11-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1708-10-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q312967"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:charat-singh-1752",
+    "type": "reign",
+    "person": "person:charat-singh",
+    "polity": "polity:sukerchakia-misl",
+    "start": {
+      "value": "1752",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1774",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:maha-singh-1774",
+    "type": "reign",
+    "person": "person:maha-singh",
+    "polity": "polity:sukerchakia-misl",
+    "start": {
+      "value": "1774",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1792",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ranjit-singh-1801",
+    "type": "reign",
+    "person": "person:ranjit-singh",
+    "polity": "polity:sikh-empire",
+    "start": {
+      "value": "1801-04-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1839-06-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q332620"
+      }
+    ],
+    "began": "coronation",
+    "ended": "death",
+    "notes": "He took Lahore on 7 July 1799 and was crowned Maharaja in 1801."
+  },
+  {
+    "id": "reign:kharak-singh-1839",
+    "type": "reign",
+    "person": "person:kharak-singh",
+    "polity": "polity:sikh-empire",
+    "start": {
+      "value": "1839-06-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1839-10-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6400556"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:nau-nihal-singh-1839",
+    "type": "reign",
+    "person": "person:nau-nihal-singh",
+    "polity": "polity:sikh-empire",
+    "start": {
+      "value": "1839-10-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1840-11-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6981064"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:chand-kaur-1840",
+    "type": "reign",
+    "person": "person:chand-kaur",
+    "polity": "polity:sikh-empire",
+    "start": {
+      "value": "1840-11-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1841-01-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Ruled as regent for two months.",
+    "coRule": true
+  },
+  {
+    "id": "reign:sher-singh-1841",
+    "type": "reign",
+    "person": "person:sher-singh",
+    "polity": "polity:sikh-empire",
+    "start": {
+      "value": "1841-01-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1843-09-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7494639"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:duleep-singh-1843",
+    "type": "reign",
+    "person": "person:duleep-singh",
+    "polity": "polity:sikh-empire",
+    "start": {
+      "value": "1843-09-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1849-03-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Duleep_Singh"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:jind-kaur-1843",
+    "type": "reign",
+    "person": "person:jind-kaur",
+    "polity": "polity:sikh-empire",
+    "start": {
+      "value": "1843",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1846",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2753670"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed",
+    "notes": "Ruled for her son until the British took over in 1846.",
+    "coRule": true
+  }
+]

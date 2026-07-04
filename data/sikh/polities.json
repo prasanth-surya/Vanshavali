@@ -1,0 +1,93 @@
+[
+  {
+    "id": "polity:sikh-gurus",
+    "type": "polity",
+    "name": "The Sikh Gurus",
+    "rulerWord": "Guru",
+    "from": {
+      "value": "1500",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1708",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:amritsar"
+      },
+      {
+        "place": "place:anandpur",
+        "from": {
+          "value": "1665",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ]
+  },
+  {
+    "id": "polity:sukerchakia-misl",
+    "type": "polity",
+    "name": "Sukerchakia misl",
+    "rulerWord": "Sardar",
+    "from": {
+      "value": "1752",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1801",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:gujranwala"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ]
+  },
+  {
+    "id": "polity:sikh-empire",
+    "type": "polity",
+    "name": "Sikh kingdom of Punjab",
+    "rulerWord": "Maharaja",
+    "dynasty": "dynasty:sukerchakia",
+    "from": {
+      "value": "1799",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1849",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:lahore"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ],
+    "wikidata": "Q1063706"
+  }
+]

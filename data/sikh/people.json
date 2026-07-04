@@ -1,0 +1,997 @@
+[
+  {
+    "id": "person:guru-nanak",
+    "type": "person",
+    "name": "Guru Nanak",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q83322"
+      }
+    ],
+    "wikidata": "Q83322",
+    "born": {
+      "value": "1469-04-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1539-09-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Founder of the Sikh faith. He taught that there is one God for all, that caste does not matter, and that honest work and sharing matter more than ritual. He walked across India, Tibet and Arabia teaching, then farmed at Kartarpur.",
+    "epithet": "Founder of the Sikh faith"
+  },
+  {
+    "id": "person:mata-sulakhani",
+    "type": "person",
+    "name": "Mata Sulakhani",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "gender": "f",
+    "hook": "Guru Nanak's wife, mother of his two sons."
+  },
+  {
+    "id": "person:guru-angad",
+    "type": "person",
+    "name": "Guru Angad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1504-03-31",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1552-03-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Nanak chose his devoted follower Lehna over his own sons. He shaped the Gurmukhi script in which the Sikh scriptures are written.",
+    "wikidata": "Q370204"
+  },
+  {
+    "id": "person:guru-amar-das",
+    "type": "person",
+    "name": "Guru Amar Das",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1479-05-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1574-09-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Became Guru at 73. He set up the langar, the free kitchen where everyone eats together whatever their caste, and spoke against sati and purdah.",
+    "epithet": "Set up the free kitchen",
+    "wikidata": "Q454703"
+  },
+  {
+    "id": "person:bibi-bhani",
+    "type": "person",
+    "name": "Bibi Bhani",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1535",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1598",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Guru Amar Das's daughter, wife of Guru Ram Das and mother of Guru Arjan. The only woman who was daughter, wife and mother of Gurus."
+  },
+  {
+    "id": "person:guru-ram-das",
+    "type": "person",
+    "name": "Guru Ram Das",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1534-09-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1581-09-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Amar Das's son-in-law, who founded the city of Amritsar and began digging its holy pool.",
+    "epithet": "Founder of Amritsar",
+    "wikidata": "Q335353"
+  },
+  {
+    "id": "person:guru-arjan",
+    "type": "person",
+    "name": "Guru Arjan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1563-04-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1606-05-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Built the Harmandir Sahib, the Golden Temple, and put together the Adi Granth, the Sikh holy book. Emperor Jahangir had him tortured and put to death at Lahore, the first Sikh martyr.",
+    "epithet": "Built the Golden Temple; the first martyr",
+    "wikidata": "Q369920"
+  },
+  {
+    "id": "person:mata-ganga",
+    "type": "person",
+    "name": "Mata Ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "gender": "f",
+    "hook": "Guru Arjan's wife and Guru Hargobind's mother."
+  },
+  {
+    "id": "person:guru-hargobind",
+    "type": "person",
+    "name": "Guru Hargobind",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1595-06-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1644-02-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "After his father was killed he wore two swords, one for the spirit and one for the world, built the Akal Takht and raised the first Sikh army.",
+    "epithet": "Wore two swords",
+    "wikidata": "Q381425"
+  },
+  {
+    "id": "person:baba-gurditta",
+    "type": "person",
+    "name": "Baba Gurditta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1613",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1638",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Guru Hargobind's eldest son, who died young. His son became the seventh Guru."
+  },
+  {
+    "id": "person:guru-har-rai",
+    "type": "person",
+    "name": "Guru Har Rai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1630-01-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1661-10-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A gentle Guru who kept a hospital and a zoo, and gave medicine that saved the life of Dara Shikoh, Aurangzeb's brother.",
+    "wikidata": "Q630106"
+  },
+  {
+    "id": "person:guru-har-krishan",
+    "type": "person",
+    "name": "Guru Har Krishan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1656-07-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1664-03-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Guru at five. He nursed the sick during a smallpox outbreak in Delhi, caught it himself and died at seven.",
+    "epithet": "The child Guru",
+    "wikidata": "Q467662"
+  },
+  {
+    "id": "person:guru-tegh-bahadur",
+    "type": "person",
+    "name": "Guru Tegh Bahadur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1621-04-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1675-11-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Hargobind's youngest son. When Kashmiri Hindus asked for help against being forced to change their faith, he stood up for them and was beheaded in Delhi on Aurangzeb's order. Sikhs call him the shield of India.",
+    "epithet": "Hind di Chadar, the shield of India",
+    "wikidata": "Q2019145"
+  },
+  {
+    "id": "person:mata-gujri",
+    "type": "person",
+    "name": "Mata Gujri",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1624",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1705-12-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Guru Tegh Bahadur's wife, who died in a cold tower at Sirhind the day her two small grandsons were put to death.",
+    "wikidata": "Q6785874"
+  },
+  {
+    "id": "person:guru-gobind-singh",
+    "type": "person",
+    "name": "Guru Gobind Singh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q312967"
+      }
+    ],
+    "wikidata": "Q312967",
+    "born": {
+      "value": "1666-12-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1708-10-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Guru at nine, after his father's death. In 1699 he created the Khalsa, the brotherhood of the pure, gave Sikhs the five Ks and the name Singh, and lost all four sons in the fight with the Mughals. He made the holy book the Guru after him.",
+    "epithet": "Created the Khalsa"
+  },
+  {
+    "id": "person:mata-sundari",
+    "type": "person",
+    "name": "Mata Sundari",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "died": {
+      "value": "1747",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Guru Gobind Singh's wife, mother of Ajit Singh, who led the Sikhs for forty years after the Guru died.",
+    "wikidata": "Q6785898"
+  },
+  {
+    "id": "person:ajit-singh-sahibzada",
+    "type": "person",
+    "name": "Ajit Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1687",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1705-12-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Guru's eldest son, killed at 18 fighting at Chamkaur.",
+    "wikidata": "Q1432076"
+  },
+  {
+    "id": "person:jujhar-singh-sahibzada",
+    "type": "person",
+    "name": "Jujhar Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1691",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1705-12-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Killed at Chamkaur at 14, following his brother into the fight."
+  },
+  {
+    "id": "person:zorawar-singh-sahibzada",
+    "type": "person",
+    "name": "Zorawar Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1696",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1705-12-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Nine years old when the governor of Sirhind had him and his brother bricked up alive for refusing to change their faith."
+  },
+  {
+    "id": "person:fateh-singh-sahibzada",
+    "type": "person",
+    "name": "Fateh Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "born": {
+      "value": "1699",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1705-12-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The youngest, six years old, put to death at Sirhind with his brother."
+  },
+  {
+    "id": "person:charat-singh",
+    "type": "person",
+    "name": "Charat Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ],
+    "born": {
+      "value": "1733",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1774",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ranjit Singh's grandfather, who led the Sukerchakia band of Sikh horsemen and fought the Afghans.",
+    "wikidata": "Q5073949"
+  },
+  {
+    "id": "person:maha-singh",
+    "type": "person",
+    "name": "Maha Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ],
+    "born": {
+      "value": "1760",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1792",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ranjit Singh's father, chief of the Sukerchakia misl, who died when his son was twelve."
+  },
+  {
+    "id": "person:raj-kaur",
+    "type": "person",
+    "name": "Raj Kaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ],
+    "died": {
+      "value": "1798",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Ranjit Singh's mother, daughter of the Raja of Jind. She ran the misl while her son was a boy."
+  },
+  {
+    "id": "person:ranjit-singh",
+    "type": "person",
+    "name": "Ranjit Singh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q332620"
+      }
+    ],
+    "wikidata": "Q332620",
+    "born": {
+      "value": "1780-11-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1839-06-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Blind in one eye from smallpox, he united the Sikh bands, took Lahore at 19 and built a kingdom from the Khyber Pass to Kashmir. His army, trained by French officers, kept the British east of the Sutlej for forty years. He covered the Harmandir Sahib in gold.",
+    "epithet": "The Lion of Punjab"
+  },
+  {
+    "id": "person:mehtab-kaur",
+    "type": "person",
+    "name": "Mehtab Kaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ],
+    "born": {
+      "value": "1782",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1813",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Ranjit Singh's first wife, of the Kanhaiya misl; mother of Sher Singh.",
+    "wikidata": "Q15991513"
+  },
+  {
+    "id": "person:datar-kaur",
+    "type": "person",
+    "name": "Datar Kaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ],
+    "died": {
+      "value": "1838",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Ranjit Singh's favourite wife, of the Nakai misl; mother of Kharak Singh.",
+    "wikidata": "Q5227484"
+  },
+  {
+    "id": "person:jind-kaur",
+    "type": "person",
+    "name": "Jind Kaur",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2753670"
+      }
+    ],
+    "wikidata": "Q2753670",
+    "born": {
+      "value": "1817",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1863-08-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Ranjit Singh's youngest wife and mother of Duleep Singh. She ruled for her boy, fought the British, was locked up, escaped to Nepal dressed as a servant and met her son again only in 1861.",
+    "epithet": "The last queen of Punjab"
+  },
+  {
+    "id": "person:kharak-singh",
+    "type": "person",
+    "name": "Kharak Singh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6400556"
+      }
+    ],
+    "wikidata": "Q6400556",
+    "born": {
+      "value": "1801-02-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1840-11-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ranjit Singh's eldest son, Maharaja for a year, then pushed aside by his own son and slowly poisoned, say the chronicles."
+  },
+  {
+    "id": "person:chand-kaur",
+    "type": "person",
+    "name": "Chand Kaur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ],
+    "born": {
+      "value": "1802",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1842-06-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Kharak Singh's widow, who ruled for two months after her son died, and was murdered by her maids.",
+    "wikidata": "Q5070876"
+  },
+  {
+    "id": "person:nau-nihal-singh",
+    "type": "person",
+    "name": "Nau Nihal Singh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6981064"
+      }
+    ],
+    "wikidata": "Q6981064",
+    "born": {
+      "value": "1820-02-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1840-11-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Kharak Singh's son, a promising young ruler. Coming back from his father's funeral, a gateway fell on him and he died the same day.",
+    "epithet": "Killed by a falling gate"
+  },
+  {
+    "id": "person:sher-singh",
+    "type": "person",
+    "name": "Sher Singh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7494639"
+      }
+    ],
+    "wikidata": "Q7494639",
+    "born": {
+      "value": "1807-12-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1843-09-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ranjit Singh's son, Maharaja for two years until a Sandhanwalia cousin shot him while showing him a new gun."
+  },
+  {
+    "id": "person:duleep-singh",
+    "type": "person",
+    "name": "Duleep Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Duleep_Singh"
+      }
+    ],
+    "born": {
+      "value": "1838-09-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1893-10-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Maharaja at five, the last king of Punjab. After the British won in 1849 he was taken to England, made a Christian and a country gentleman, and gave the Koh-i-Noor diamond to Queen Victoria. He tried to return as a Sikh and died poor in Paris.",
+    "epithet": "The boy king who lost the Koh-i-Noor",
+    "wikidata": "Q333140"
+  },
+  {
+    "id": "person:banda-singh-bahadur",
+    "type": "person",
+    "name": "Banda Singh Bahadur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banda_Singh_Bahadur"
+      }
+    ],
+    "born": {
+      "value": "1670-10-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1716-06-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A hermit whom Guru Gobind Singh sent north with five arrows. He crushed the governor of Sirhind who had killed the Guru's sons, set up the first Sikh state and gave land to the farmers. Captured after an eight-month siege, he was put to death in Delhi with 700 of his men.",
+    "epithet": "Avenged the Guru's sons",
+    "wikidata": "Q3630410",
+    "famous": true,
+    "gk": true
+  },
+  {
+    "id": "person:baba-deep-singh",
+    "type": "person",
+    "name": "Baba Deep Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Baba_Deep_Singh"
+      }
+    ],
+    "born": {
+      "value": "1682-01-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1757-11-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "At 75 he marched to free the Harmandir Sahib from the Afghans and, says the tradition, fought on after his head was cut, holding it in one hand.",
+    "wikidata": "Q1182405"
+  },
+  {
+    "id": "person:jassa-singh-ahluwalia",
+    "type": "person",
+    "name": "Jassa Singh Ahluwalia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jassa_Singh_Ahluwalia"
+      }
+    ],
+    "born": {
+      "value": "1718-05-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1783",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Leader of the united Sikh army, the Dal Khalsa, who took Lahore in 1761 and the Red Fort in Delhi in 1783.",
+    "wikidata": "Q1639665"
+  },
+  {
+    "id": "person:jassa-singh-ramgarhia",
+    "type": "person",
+    "name": "Jassa Singh Ramgarhia",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jassa_Singh_Ramgarhia"
+      }
+    ],
+    "born": {
+      "value": "1723-05-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1803",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A carpenter's son who built the Ramgarh fort at Amritsar and carried the Mughal emperor's throne slab home from Delhi.",
+    "wikidata": "Q6164141"
+  },
+  {
+    "id": "person:hari-singh-nalwa",
+    "type": "person",
+    "name": "Hari Singh Nalwa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hari_Singh_Nalwa"
+      }
+    ],
+    "born": {
+      "value": "1791",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1837-04-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ranjit Singh's greatest general, who took Kashmir, Peshawar and the Khyber Pass from the Afghans. Afghan mothers hushed children with his name. He died defending Jamrud.",
+    "epithet": "Guarded the Khyber",
+    "wikidata": "Q3631373"
+  },
+  {
+    "id": "person:dhian-singh-dogra",
+    "type": "person",
+    "name": "Dhian Singh Dogra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dhian_Singh"
+      }
+    ],
+    "born": {
+      "value": "1796",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1843-09-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ranjit Singh's chief minister for 25 years, killed the same day as Maharaja Sher Singh.",
+    "wikidata": "Q64506849"
+  },
+  {
+    "id": "person:gulab-singh",
+    "type": "person",
+    "name": "Gulab Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gulab_Singh"
+      }
+    ],
+    "born": {
+      "value": "1792",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1857-06-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Dhian Singh's brother, Raja of Jammu under Ranjit Singh. In 1846 he bought Kashmir from the British for 7.5 million rupees and founded the state of Jammu and Kashmir.",
+    "epithet": "Bought Kashmir",
+    "wikidata": "Q12446041"
+  },
+  {
+    "id": "person:lal-singh",
+    "type": "person",
+    "name": "Lal Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lal_Singh"
+      }
+    ],
+    "died": {
+      "value": "1866",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Chief minister during the first war with the British. He led the Sikh army and secretly told the British its plans.",
+    "wikidata": "Q6480102"
+  },
+  {
+    "id": "person:sham-singh-attariwala",
+    "type": "person",
+    "name": "Sham Singh Attariwala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sham_Singh_Attariwala"
+      }
+    ],
+    "born": {
+      "value": "1790",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1846-02-10",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The old general who dressed in white and rode into the British lines at Sobraon to die rather than retreat.",
+    "wikidata": "Q7487364"
+  },
+  {
+    "id": "person:wazir-khan-sirhind",
+    "type": "person",
+    "name": "Wazir Khan of Sirhind",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wazir_Khan_(Sirhind)"
+      }
+    ],
+    "died": {
+      "value": "1710-05-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Mughal governor who had Guru Gobind Singh's two small sons put to death. Banda Singh Bahadur killed him at Chappar Chiri.",
+    "wikidata": "Q7976936"
+  },
+  {
+    "id": "person:hugh-gough",
+    "type": "person",
+    "name": "Hugh Gough",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hugh_Gough,_1st_Viscount_Gough"
+      }
+    ],
+    "born": {
+      "value": "1779-11-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1869-03-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The British commander in both wars against the Sikhs, who liked a frontal charge and lost many men at Ferozeshah and Chillianwala before winning at Gujrat.",
+    "wikidata": "Q335994"
+  }
+]

@@ -1,0 +1,654 @@
+[
+  {
+    "id": "event:nanak-born-1469",
+    "type": "event",
+    "kind": "other",
+    "name": "Guru Nanak is born",
+    "date": {
+      "value": "1469-04-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Nanak was born at Talwandi, now Nankana Sahib, near Lahore. Sikhs celebrate his birthday as Guru Nanak Jayanti.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "place": "place:nankana-sahib"
+  },
+  {
+    "id": "event:amritsar-founded-1577",
+    "type": "event",
+    "kind": "founding",
+    "name": "Amritsar is founded",
+    "date": {
+      "value": "1577",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Guru Ram Das began a town around a pool of water, the Amrit Sarovar, 'pool of nectar'. It became the holiest city of the Sikhs.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "place": "place:amritsar"
+  },
+  {
+    "id": "event:harmandir-1604",
+    "type": "event",
+    "kind": "building",
+    "name": "The Golden Temple and the holy book",
+    "date": {
+      "value": "1604",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Guru Arjan finished the Harmandir Sahib, with doors on all four sides to welcome everyone, and placed the first copy of the Adi Granth inside it.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "place": "place:amritsar"
+  },
+  {
+    "id": "event:arjan-death-1606",
+    "type": "event",
+    "kind": "death",
+    "name": "Guru Arjan is put to death",
+    "date": {
+      "value": "1606-05-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Emperor Jahangir had Guru Arjan tortured for five days at Lahore and he died. He was the first Sikh martyr, and Sikhs began to arm themselves.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "place": "place:lahore"
+  },
+  {
+    "id": "event:tegh-bahadur-death-1675",
+    "type": "event",
+    "kind": "death",
+    "name": "Guru Tegh Bahadur is beheaded",
+    "date": {
+      "value": "1675-11-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Guru Tegh Bahadur refused to change his faith and was beheaded in Chandni Chowk, Delhi, on Aurangzeb's order. The Gurdwara Sis Ganj stands on the spot.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:khalsa-1699",
+    "type": "event",
+    "kind": "founding",
+    "name": "The Khalsa is born",
+    "date": {
+      "value": "1699-04-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "On Vaisakhi day at Anandpur, Guru Gobind Singh asked for five men ready to give their heads. He made them the first Khalsa, gave them nectar from a steel bowl, the name Singh and the five Ks: uncut hair, comb, steel bracelet, short sword and shorts.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "place": "place:anandpur"
+  },
+  {
+    "id": "event:chamkaur-1705",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Chamkaur",
+    "date": {
+      "value": "1705-12-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Forty Sikhs with the Guru held a mud fort against a Mughal army. His two elder sons went out and died fighting. The Guru escaped at night on his men's orders.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Chamkaur_(1705)"
+      }
+    ],
+    "place": "place:chamkaur",
+    "outcome": "Mughal win, but the Guru got away.",
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "series": {
+      "title": "The Khalsa fights for its life",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:sirhind-1705",
+    "type": "event",
+    "kind": "death",
+    "name": "The young sons are put to death",
+    "date": {
+      "value": "1705-12-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Wazir Khan of Sirhind gave Guru Gobind Singh's two youngest sons, nine and six, the choice of changing their faith or death. They chose death and were bricked up alive. Their grandmother died the same day.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "place": "place:sirhind"
+  },
+  {
+    "id": "event:gobind-death-1708",
+    "type": "event",
+    "kind": "death",
+    "name": "Guru Gobind Singh dies",
+    "date": {
+      "value": "1708-10-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Stabbed by an Afghan at Nanded, the Guru died of his wound. Before he died he named the holy book, the Guru Granth Sahib, as the Guru for ever after.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_gurus"
+      }
+    ],
+    "place": "place:nanded"
+  },
+  {
+    "id": "event:chappar-chiri-1710",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Chappar Chiri",
+    "date": {
+      "value": "1710-05-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Banda Singh Bahadur's peasants and horsemen beat the Mughal army of Sirhind. Wazir Khan was killed and Sirhind was taken two days later.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Chappar_Chiri"
+      }
+    ],
+    "place": "place:chappar-chiri",
+    "outcome": "Sikh win. The first Sikh state began.",
+    "winners": [
+      "Khalsa"
+    ],
+    "series": {
+      "title": "The Khalsa fights for its life",
+      "n": 2
+    }
+  },
+  {
+    "id": "event:banda-death-1716",
+    "type": "event",
+    "kind": "death",
+    "name": "Banda Singh Bahadur is put to death",
+    "date": {
+      "value": "1716-06-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Starved out of Gurdas Nangal after eight months, Banda was paraded through Delhi in an iron cage and put to death with his men after refusing to change his faith.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Banda_Singh_Bahadur"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:vadda-ghalughara-1762",
+    "type": "event",
+    "kind": "battle",
+    "name": "The great killing of 1762",
+    "date": {
+      "value": "1762-02-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Ahmad Shah Abdali caught the Sikhs on the move with their families near Kup and killed thousands in a day. Two months later he blew up the Harmandir Sahib. The Sikhs rebuilt it and beat him the same year.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vadda_Ghalughara"
+      }
+    ],
+    "place": "place:kup-rahira",
+    "outcome": "Afghan win. The Sikhs lost up to a third of their people and still fought on.",
+    "winners": [
+      "polity:durrani-empire"
+    ],
+    "series": {
+      "title": "The Khalsa fights for its life",
+      "n": 3
+    }
+  },
+  {
+    "id": "event:delhi-1783",
+    "type": "event",
+    "kind": "other",
+    "name": "The Sikhs take the Red Fort",
+    "date": {
+      "value": "1783-03-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Jassa Singh Ahluwalia and Baghel Singh rode into Delhi and sat on the Mughal throne for a day. They left after the emperor let them build gurdwaras at the Sikh holy spots in the city.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jassa_Singh_Ahluwalia"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:lahore-1799",
+    "type": "event",
+    "kind": "siege",
+    "name": "Ranjit Singh takes Lahore",
+    "date": {
+      "value": "1799-07-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Nineteen-year-old Ranjit Singh marched on Lahore at the invitation of its people and took the city from the Bhangi chiefs almost without a fight.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ],
+    "place": "place:lahore",
+    "outcome": "Ranjit Singh's win. Lahore was his capital for forty years.",
+    "winners": [
+      "polity:sikh-empire"
+    ],
+    "series": {
+      "title": "Ranjit Singh's conquests",
+      "n": 1
+    },
+    "against": "The Bhangi chiefs of Lahore"
+  },
+  {
+    "id": "event:ranjit-crowned-1801",
+    "type": "event",
+    "kind": "other",
+    "name": "Ranjit Singh is crowned Maharaja",
+    "date": {
+      "value": "1801-04-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "On Vaisakhi day Ranjit Singh was crowned Maharaja of Punjab at Lahore. He struck coins in the name of the Gurus, not his own.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ],
+    "place": "place:lahore"
+  },
+  {
+    "id": "event:attock-1813",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Attock",
+    "date": {
+      "value": "1813-07-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The Sikh army beat the Afghans at Attock on the Indus, their first big win over the Durranis, and kept the fort.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Attock"
+      }
+    ],
+    "place": "place:attock",
+    "outcome": "Sikh win.",
+    "winners": [
+      "polity:sikh-empire"
+    ],
+    "series": {
+      "title": "Ranjit Singh's conquests",
+      "n": 2
+    },
+    "against": "The Afghans (Durrani)"
+  },
+  {
+    "id": "event:shopian-1819",
+    "type": "event",
+    "kind": "battle",
+    "name": "The Sikhs take Kashmir",
+    "date": {
+      "value": "1819-07-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Ranjit Singh's army beat the Afghan governor at Shopian and took the valley of Kashmir, ending five centuries of Muslim rule there.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ],
+    "place": "place:srinagar",
+    "outcome": "Sikh win. Kashmir joined the Sikh kingdom.",
+    "winners": [
+      "polity:sikh-empire"
+    ],
+    "series": {
+      "title": "Ranjit Singh's conquests",
+      "n": 3
+    },
+    "against": "The Afghan governor of Kashmir"
+  },
+  {
+    "id": "event:nowshera-1823",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Nowshera",
+    "date": {
+      "value": "1823-03-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Ranjit Singh and his generals beat a huge Afghan army on the Kabul river and opened the way to Peshawar.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Nowshera"
+      }
+    ],
+    "place": "place:nowshera",
+    "outcome": "Sikh win.",
+    "winners": [
+      "polity:sikh-empire"
+    ],
+    "series": {
+      "title": "Ranjit Singh's conquests",
+      "n": 4
+    }
+  },
+  {
+    "id": "event:jamrud-1837",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Jamrud",
+    "date": {
+      "value": "1837-04-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The Afghans attacked the new Sikh fort of Jamrud at the mouth of the Khyber Pass. Hari Singh Nalwa was fatally wounded but his men hid his death and held the fort until help came.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Jamrud"
+      }
+    ],
+    "place": "place:jamrud",
+    "outcome": "The fort held. Nalwa died.",
+    "winners": [
+      "polity:sikh-empire"
+    ],
+    "series": {
+      "title": "Ranjit Singh's conquests",
+      "n": 5
+    }
+  },
+  {
+    "id": "event:ranjit-death-1839",
+    "type": "event",
+    "kind": "death",
+    "name": "Ranjit Singh dies",
+    "date": {
+      "value": "1839-06-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The Maharaja died at Lahore after a stroke. In the next four years three of his heirs were killed and the court tore itself apart.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ranjit_Singh"
+      }
+    ],
+    "place": "place:lahore"
+  },
+  {
+    "id": "event:mudki-1845",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Mudki",
+    "date": {
+      "value": "1845-12-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The Sikh army crossed the Sutlej and met the British at Mudki in a dusk fight in the dust. Both sides lost heavily.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Mudki"
+      }
+    ],
+    "place": "place:mudki",
+    "outcome": "British win, narrowly.",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The Anglo-Sikh wars",
+      "n": 1,
+      "of": 2
+    }
+  },
+  {
+    "id": "event:ferozeshah-1845",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Ferozeshah",
+    "date": {
+      "value": "1845-12-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The hardest battle the British ever fought in India. On the first night they nearly lost; on the second day the Sikh commanders, who were secretly dealing with the British, marched away.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Ferozeshah"
+      }
+    ],
+    "place": "place:ferozeshah",
+    "outcome": "British win. Many believe Lal Singh and Tej Singh betrayed their own army.",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The Anglo-Sikh wars",
+      "n": 1,
+      "of": 2
+    }
+  },
+  {
+    "id": "event:sobraon-1846",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Sobraon",
+    "date": {
+      "value": "1846-02-10",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The Sikh army stood with its back to the flooded Sutlej. The British broke in, the bridge of boats collapsed, and thousands drowned. Sham Singh Attariwala died fighting in white.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sobraon"
+      }
+    ],
+    "place": "place:sobraon",
+    "outcome": "British win. The first war was over.",
+    "wikidata": "Q1573825",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The Anglo-Sikh wars",
+      "n": 1,
+      "of": 2
+    }
+  },
+  {
+    "id": "event:lahore-treaty-1846",
+    "type": "event",
+    "kind": "treaty",
+    "name": "Treaty of Lahore",
+    "date": {
+      "value": "1846-03-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The Sikhs gave up the land between the Sutlej and Beas, cut their army and paid a huge fine. Unable to pay, they handed Kashmir to the British, who sold it a week later to Gulab Singh of Jammu for 7.5 million rupees.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Lahore"
+      }
+    ],
+    "place": "place:lahore"
+  },
+  {
+    "id": "event:chillianwala-1849",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Chillianwala",
+    "date": {
+      "value": "1849-01-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Gough attacked the Sikh army in thick jungle late in the day. The British lost 2,800 men, four guns and the colours of three regiments. London replaced Gough, but he fought one more battle before his successor arrived.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Chillianwala"
+      }
+    ],
+    "place": "place:chillianwala",
+    "outcome": "A draw. One of the bloodiest days in British Indian history.",
+    "wikidata": "Q4870727",
+    "winners": [],
+    "series": {
+      "title": "The Anglo-Sikh wars",
+      "n": 2,
+      "of": 2
+    }
+  },
+  {
+    "id": "event:gujrat-1849",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Gujrat",
+    "date": {
+      "value": "1849-02-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "This time Gough let his guns do the work for three hours before his men advanced. The Sikh army broke and surrendered three weeks later.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Gujrat"
+      }
+    ],
+    "place": "place:gujrat-punjab",
+    "outcome": "British win. The Sikh kingdom was finished.",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The Anglo-Sikh wars",
+      "n": 2,
+      "of": 2
+    }
+  },
+  {
+    "id": "event:punjab-annexed-1849",
+    "type": "event",
+    "kind": "other",
+    "name": "Punjab becomes British",
+    "date": {
+      "value": "1849-03-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Ten-year-old Duleep Singh signed away his kingdom at a durbar in Lahore fort. The Koh-i-Noor diamond went to Queen Victoria, and the boy was sent to England.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikh_Empire"
+      }
+    ],
+    "place": "place:lahore"
+  }
+]
