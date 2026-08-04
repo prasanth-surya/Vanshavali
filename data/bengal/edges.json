@@ -1,0 +1,341 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:zinat-un-nisa-bengal",
+    "to": "person:murshid-quli-khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:shuja-ud-din-muhammad-khan",
+    "to": "person:zinat-un-nisa-bengal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sarfaraz-khan",
+    "to": "person:shuja-ud-din-muhammad-khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sarfaraz-khan",
+    "to": "person:zinat-un-nisa-bengal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:amina-begum",
+    "to": "person:alivardi-khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siraj_ud-Daulah"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:zain-ud-din-ahmed-khan",
+    "to": "person:amina-begum",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siraj_ud-Daulah"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:siraj-ud-daulah",
+    "to": "person:zain-ud-din-ahmed-khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siraj_ud-Daulah"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:siraj-ud-daulah",
+    "to": "person:amina-begum",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siraj_ud-Daulah"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:zain-ud-din-ahmed-khan",
+    "to": "person:alivardi-khan",
+    "label": "nephew of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siraj_ud-Daulah"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:fatima-begum-bengal",
+    "to": "person:mir-jafar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:mir-qasim",
+    "to": "person:fatima-begum-bengal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:najm-ud-daulah",
+    "to": "person:mir-jafar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mubarak-ud-daulah",
+    "to": "person:mir-jafar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:murshid-quli-khan",
+    "to": "person:shuja-ud-din-muhammad-khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shuja-ud-din-muhammad-khan",
+    "to": "person:sarfaraz-khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sarfaraz-khan",
+    "to": "person:alivardi-khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:alivardi-khan",
+    "to": "person:siraj-ud-daulah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:siraj-ud-daulah",
+    "to": "person:mir-jafar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mir-jafar",
+    "to": "person:mir-qasim",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mir-qasim",
+    "to": "person:najm-ud-daulah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:najm-ud-daulah",
+    "to": "person:mubarak-ud-daulah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mir-jafar",
+    "to": "event:plassey-1757",
+    "side": "Bengal",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:murshidabad-1717",
+    "to": "place:murshidabad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:giria-1740",
+    "to": "place:giria",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:alivardi-khan",
+    "to": "event:giria-1740",
+    "side": "Alivardi",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:sarfaraz-khan",
+    "to": "event:giria-1740",
+    "side": "Nawab Sarfaraz",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:calcutta-1756",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siraj_ud-Daulah"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:siraj-ud-daulah",
+    "to": "event:calcutta-1756",
+    "side": "Bengal",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siraj_ud-Daulah"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:siraj-death-1757",
+    "to": "place:murshidabad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siraj_ud-Daulah"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:diwani-1765",
+    "to": "place:allahabad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Allahabad"
+      }
+    ]
+  }
+]

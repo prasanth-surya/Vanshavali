@@ -1,0 +1,246 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:nasir-jung",
+    "to": "person:asaf-jah-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:khair-un-nisa-begum-hyderabad",
+    "to": "person:asaf-jah-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muzaffar-jung",
+    "to": "person:khair-un-nisa-begum-hyderabad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:salabat-jung",
+    "to": "person:asaf-jah-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:asaf-jah-ii",
+    "to": "person:asaf-jah-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sikandar-jah",
+    "to": "person:asaf-jah-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:nasir-ud-daula",
+    "to": "person:sikandar-jah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:afzal-ud-daula",
+    "to": "person:nasir-ud-daula",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mahbub-ali-khan",
+    "to": "person:afzal-ud-daula",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:osman-ali-khan",
+    "to": "person:mahbub-ali-khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:asaf-jah-i",
+    "to": "person:nasir-jung",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:nasir-jung",
+    "to": "person:muzaffar-jung",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:muzaffar-jung",
+    "to": "person:salabat-jung",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:salabat-jung",
+    "to": "person:asaf-jah-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:asaf-jah-ii",
+    "to": "person:sikandar-jah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sikandar-jah",
+    "to": "person:nasir-ud-daula",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:nasir-ud-daula",
+    "to": "person:afzal-ud-daula",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:afzal-ud-daula",
+    "to": "person:mahbub-ali-khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mahbub-ali-khan",
+    "to": "person:osman-ali-khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:shakar-kheda-1724",
+    "to": "place:shakar-kheda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Shakar_Kheda"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:asaf-jah-i",
+    "to": "event:shakar-kheda-1724",
+    "side": "polity:hyderabad",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Asaf_Jah_I"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:subsidiary-alliance-1798",
+    "to": "place:hyderabad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ]
+  }
+]

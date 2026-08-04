@@ -1,0 +1,294 @@
+[
+  {
+    "id": "reign:shuja-ud-daula-1754",
+    "type": "reign",
+    "person": "person:shuja-ud-daula",
+    "polity": "polity:awadh",
+    "start": {
+      "value": "1754-10-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1775-01-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shuja-ud-Daula"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:saadat-ali-khan-i-1722",
+    "type": "reign",
+    "person": "person:saadat-ali-khan-i",
+    "polity": "polity:awadh",
+    "start": {
+      "value": "1722-01-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1739-03-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "began": "appointment",
+    "ended": "death"
+  },
+  {
+    "id": "reign:safdarjung-1739",
+    "type": "reign",
+    "person": "person:safdarjung",
+    "polity": "polity:awadh",
+    "start": {
+      "value": "1739",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1754-10-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q391381"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:asaf-ud-daula-1775",
+    "type": "reign",
+    "person": "person:asaf-ud-daula",
+    "polity": "polity:awadh",
+    "start": {
+      "value": "1775-01-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1797-09-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q719552"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:saadat-ali-khan-ii-1798",
+    "type": "reign",
+    "person": "person:saadat-ali-khan-ii",
+    "polity": "polity:awadh",
+    "start": {
+      "value": "1798-01-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1814-07-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "began": "appointment",
+    "ended": "death",
+    "notes": "Asaf's son Wazir Ali ruled four months between them and was removed by the British."
+  },
+  {
+    "id": "reign:ghazi-ud-din-haidar-1814",
+    "type": "reign",
+    "person": "person:ghazi-ud-din-haidar",
+    "polity": "polity:awadh",
+    "start": {
+      "value": "1814-07-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1827-10-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:nasir-ud-din-haidar-1827",
+    "type": "reign",
+    "person": "person:nasir-ud-din-haidar",
+    "polity": "polity:awadh",
+    "start": {
+      "value": "1827-10-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1837-07-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6967203"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:muhammad-ali-shah-1837",
+    "type": "reign",
+    "person": "person:muhammad-ali-shah",
+    "polity": "polity:awadh",
+    "start": {
+      "value": "1837-07-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1842-05-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "began": "appointment",
+    "ended": "death"
+  },
+  {
+    "id": "reign:amjad-ali-shah-1842",
+    "type": "reign",
+    "person": "person:amjad-ali-shah",
+    "polity": "polity:awadh",
+    "start": {
+      "value": "1842-05-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1847-02-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:wajid-ali-shah-1847",
+    "type": "reign",
+    "person": "person:wajid-ali-shah",
+    "polity": "polity:awadh",
+    "start": {
+      "value": "1847-02-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1856-02-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3635804"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:begum-hazrat-mahal-1857",
+    "type": "reign",
+    "person": "person:begum-hazrat-mahal",
+    "polity": "polity:awadh",
+    "start": {
+      "value": "1857-07-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1858-03-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q717960"
+      }
+    ],
+    "began": "coup",
+    "ended": "deposed",
+    "notes": "Ruled for her son during the 1857 rising.",
+    "coRule": true
+  },
+  {
+    "id": "reign:birjis-qadr-1857",
+    "type": "reign",
+    "person": "person:birjis-qadr",
+    "polity": "polity:awadh",
+    "start": {
+      "value": "1857-07-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1858-03-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "began": "coup",
+    "ended": "deposed",
+    "notes": "King of the rebels of Lucknow for eight months."
+  }
+]

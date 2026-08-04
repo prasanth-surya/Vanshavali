@@ -1,0 +1,83 @@
+[
+  {
+    "id": "event:safdarjung-tomb-1754",
+    "type": "event",
+    "kind": "building",
+    "name": "Safdarjung's tomb",
+    "date": {
+      "value": "1754",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Safdarjung's son built him a great garden tomb in Delhi, the last of the Mughal-style tombs.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q391381"
+      }
+    ],
+    "place": "place:delhi",
+    "wikidata": "Q391381"
+  },
+  {
+    "id": "event:lucknow-capital-1775",
+    "type": "event",
+    "kind": "founding",
+    "name": "Lucknow becomes the capital of Awadh",
+    "date": {
+      "value": "1775",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Asaf-ud-Daula moved his court from Faizabad to Lucknow, which grew into India's most elegant city of poets, cooks and kite-flyers.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "place": "place:lucknow"
+  },
+  {
+    "id": "event:bara-imambara-1784",
+    "type": "event",
+    "kind": "building",
+    "name": "The Bara Imambara",
+    "date": {
+      "value": "1784",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "In a famine year Asaf-ud-Daula paid thousands to build the Bara Imambara, with a vaulted hall 50 metres long that has no pillars, and a maze called the Bhulbhulaiya above it.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "place": "place:lucknow"
+  },
+  {
+    "id": "event:awadh-taken-1856",
+    "type": "event",
+    "kind": "other",
+    "name": "The Company takes Awadh",
+    "date": {
+      "value": "1856-02-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Lord Dalhousie removed Wajid Ali Shah for 'misrule' and made Awadh a British province. The anger this caused in Awadh's soldiers, who filled the Company's army, helped start the rising of 1857.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "place": "place:lucknow"
+  }
+]

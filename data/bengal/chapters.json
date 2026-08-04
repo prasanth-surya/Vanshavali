@@ -1,0 +1,63 @@
+[
+  {
+    "id": "chapter:company-kingdoms",
+    "type": "chapter",
+    "title": "The kingdoms the Company swallowed",
+    "order": 13,
+    "from": {
+      "value": "1717",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1856",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "When the Mughals weakened, their governors made their own kingdoms: Bengal, Awadh, Hyderabad. Hyder Ali and Tipu built Mysore into the Company's toughest enemy, and tiny Travancore beat the Dutch. One by one, by battle, treaty or 'misrule', the Company took them.",
+    "shape": "tree",
+    "roots": [
+      "person:murshid-quli-khan",
+      "person:saadat-ali-khan-i",
+      "person:asaf-jah-i",
+      "person:hyder-ali"
+    ],
+    "lists": [
+      {
+        "title": "The Wodeyars of Mysore",
+        "members": [
+          "person:chikka-devaraja-wodeyar",
+          "person:krishnaraja-wodeyar-iii",
+          "person:chamarajendra-wodeyar-x",
+          "person:krishnaraja-wodeyar-iv"
+        ],
+        "note": "Mysore's old royal family, set aside by Hyder Ali and put back by the British in 1799."
+      },
+      {
+        "title": "Travancore",
+        "members": [
+          "person:marthanda-varma",
+          "person:dharma-raja",
+          "person:swathi-thirunal",
+          "person:chithira-thirunal",
+          "person:eustachius-de-lannoy"
+        ],
+        "note": "The kingdom passed from a king to his sister's son, so it does not draw as a father-to-son tree.",
+        "word": "General"
+      },
+      {
+        "title": "Who fought Mysore",
+        "members": [
+          "person:eyre-coote"
+        ],
+        "word": "General"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
+      }
+    ]
+  }
+]

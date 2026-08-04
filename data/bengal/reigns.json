@@ -1,0 +1,244 @@
+[
+  {
+    "id": "reign:murshid-quli-khan-1717",
+    "type": "reign",
+    "person": "person:murshid-quli-khan",
+    "polity": "polity:bengal-nawabs",
+    "start": {
+      "value": "1717",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1727-06-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3634642"
+      }
+    ],
+    "began": "appointment",
+    "ended": "death"
+  },
+  {
+    "id": "reign:shuja-ud-din-muhammad-khan-1727",
+    "type": "reign",
+    "person": "person:shuja-ud-din-muhammad-khan",
+    "polity": "polity:bengal-nawabs",
+    "start": {
+      "value": "1727-07-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1739-08-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sarfaraz-khan-1739",
+    "type": "reign",
+    "person": "person:sarfaraz-khan",
+    "polity": "polity:bengal-nawabs",
+    "start": {
+      "value": "1739-08-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1740-04-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:alivardi-khan-1740",
+    "type": "reign",
+    "person": "person:alivardi-khan",
+    "polity": "polity:bengal-nawabs",
+    "start": {
+      "value": "1740-04-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1756-04-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2606620"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:siraj-ud-daulah-1756",
+    "type": "reign",
+    "person": "person:siraj-ud-daulah",
+    "polity": "polity:bengal-nawabs",
+    "start": {
+      "value": "1756-04-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1757-06-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1998495"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:mir-jafar-1757",
+    "type": "reign",
+    "person": "person:mir-jafar",
+    "polity": "polity:bengal-nawabs",
+    "start": {
+      "value": "1757-06-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1760-10-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3241725"
+      }
+    ],
+    "began": "coup",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:mir-qasim-1760",
+    "type": "reign",
+    "person": "person:mir-qasim",
+    "polity": "polity:bengal-nawabs",
+    "start": {
+      "value": "1760-10-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1763-07-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ],
+    "began": "appointment",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:mir-jafar-1763",
+    "type": "reign",
+    "person": "person:mir-jafar",
+    "polity": "polity:bengal-nawabs",
+    "start": {
+      "value": "1763-07-25",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1765-01-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3241725"
+      }
+    ],
+    "began": "appointment",
+    "ended": "death",
+    "notes": "Brought back by the Company after Mir Qasim turned on it."
+  },
+  {
+    "id": "reign:najm-ud-daulah-1765",
+    "type": "reign",
+    "person": "person:najm-ud-daulah",
+    "polity": "polity:bengal-nawabs",
+    "start": {
+      "value": "1765-02-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1766-05-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mubarak-ud-daulah-1770",
+    "type": "reign",
+    "person": "person:mubarak-ud-daulah",
+    "polity": "polity:bengal-nawabs",
+    "start": {
+      "value": "1770-03-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1793-09-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "His brother Saif-ud-Daulah ruled 1766–1770 between them."
+  }
+]

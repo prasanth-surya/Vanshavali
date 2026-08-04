@@ -1,0 +1,47 @@
+[
+  {
+    "id": "event:shakar-kheda-1724",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Shakar Kheda",
+    "date": {
+      "value": "1724-10-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Asaf Jah beat the Mughal governor sent to replace him and made the Deccan his own. He still called himself the emperor's servant, but Hyderabad was now a kingdom.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Shakar_Kheda"
+      }
+    ],
+    "place": "place:shakar-kheda",
+    "outcome": "Asaf Jah's win. The Nizams' kingdom began.",
+    "winners": [
+      "polity:hyderabad"
+    ],
+    "against": "Mubariz Khan, the Mughal governor"
+  },
+  {
+    "id": "event:subsidiary-alliance-1798",
+    "type": "event",
+    "kind": "treaty",
+    "name": "Hyderabad signs the first subsidiary alliance",
+    "date": {
+      "value": "1798",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Lord Wellesley's new deal: the Nizam sent away his French officers, kept a British army in Hyderabad and paid for it, and let the British handle his dealings with other states. Many rulers signed the same deal in the next twenty years.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "place": "place:hyderabad"
+  }
+]

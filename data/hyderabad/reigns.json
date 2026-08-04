@@ -1,0 +1,242 @@
+[
+  {
+    "id": "reign:asaf-jah-i-1724",
+    "type": "reign",
+    "person": "person:asaf-jah-i",
+    "polity": "polity:hyderabad",
+    "start": {
+      "value": "1724",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1748-06-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Asaf_Jah_I"
+      }
+    ],
+    "began": "founding",
+    "ended": "death"
+  },
+  {
+    "id": "reign:nasir-jung-1748",
+    "type": "reign",
+    "person": "person:nasir-jung",
+    "polity": "polity:hyderabad",
+    "start": {
+      "value": "1748-06-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1750-12-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:muzaffar-jung-1750",
+    "type": "reign",
+    "person": "person:muzaffar-jung",
+    "polity": "polity:hyderabad",
+    "start": {
+      "value": "1750-12-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1751-02-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:salabat-jung-1751",
+    "type": "reign",
+    "person": "person:salabat-jung",
+    "polity": "polity:hyderabad",
+    "start": {
+      "value": "1751-02-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1762-07-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:asaf-jah-ii-1762",
+    "type": "reign",
+    "person": "person:asaf-jah-ii",
+    "polity": "polity:hyderabad",
+    "start": {
+      "value": "1762-07-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1803-08-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sikandar-jah-1803",
+    "type": "reign",
+    "person": "person:sikandar-jah",
+    "polity": "polity:hyderabad",
+    "start": {
+      "value": "1803-08-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1829-05-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:nasir-ud-daula-1829",
+    "type": "reign",
+    "person": "person:nasir-ud-daula",
+    "polity": "polity:hyderabad",
+    "start": {
+      "value": "1829-05-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1857-05-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:afzal-ud-daula-1857",
+    "type": "reign",
+    "person": "person:afzal-ud-daula",
+    "polity": "polity:hyderabad",
+    "start": {
+      "value": "1857-05-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1869-02-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mahbub-ali-khan-1869",
+    "type": "reign",
+    "person": "person:mahbub-ali-khan",
+    "polity": "polity:hyderabad",
+    "start": {
+      "value": "1869-02-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1911-08-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:osman-ali-khan-1911",
+    "type": "reign",
+    "person": "person:osman-ali-khan",
+    "polity": "polity:hyderabad",
+    "start": {
+      "value": "1911-08-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1948-09-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  }
+]

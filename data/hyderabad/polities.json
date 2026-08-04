@@ -1,0 +1,29 @@
+[
+  {
+    "id": "polity:hyderabad",
+    "type": "polity",
+    "name": "Hyderabad (the Nizams)",
+    "rulerWord": "Nizam",
+    "from": {
+      "value": "1724",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1948",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:hyderabad"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyderabad_State"
+      }
+    ]
+  }
+]

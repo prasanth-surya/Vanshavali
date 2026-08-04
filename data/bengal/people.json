@@ -1,0 +1,235 @@
+[
+  {
+    "id": "person:murshid-quli-khan",
+    "type": "person",
+    "name": "Murshid Quli Khan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3634642"
+      }
+    ],
+    "wikidata": "Q3634642",
+    "born": {
+      "value": "1665",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1727-06-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A Brahmin boy sold as a slave and raised a Muslim in Persia, who rose to run Bengal's taxes for Aurangzeb and became its first Nawab. He moved the capital to a city he named Murshidabad.",
+    "epithet": "First Nawab of Bengal"
+  },
+  {
+    "id": "person:zinat-un-nisa-bengal",
+    "type": "person",
+    "name": "Zinat-un-Nisa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ],
+    "gender": "f",
+    "hook": "Murshid Quli Khan's daughter, married to the next Nawab."
+  },
+  {
+    "id": "person:shuja-ud-din-muhammad-khan",
+    "type": "person",
+    "name": "Shuja-ud-Din Muhammad Khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shuja-ud-Din_Muhammad_Khan"
+      }
+    ],
+    "born": {
+      "value": "1670",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1739-08-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Murshid Quli's son-in-law, a Nawab who loved gardens and music and ruled well for twelve years.",
+    "wikidata": "Q7504779"
+  },
+  {
+    "id": "person:sarfaraz-khan",
+    "type": "person",
+    "name": "Sarfaraz Khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ],
+    "born": {
+      "value": "1700",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1740-04-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Shuja's son, Nawab for eight months until his own general Alivardi Khan killed him in battle.",
+    "wikidata": "Q7423869"
+  },
+  {
+    "id": "person:alivardi-khan",
+    "type": "person",
+    "name": "Alivardi Khan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2606620"
+      }
+    ],
+    "wikidata": "Q2606620",
+    "born": {
+      "value": "1671",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1756-04-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Took Bengal by force in 1740 and held it for sixteen years against yearly Maratha raids, finally buying peace with Odisha. He warned his grandson Siraj not to trust the Europeans.",
+    "epithet": "Fought off the Marathas"
+  },
+  {
+    "id": "person:amina-begum",
+    "type": "person",
+    "name": "Amina Begum",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siraj_ud-Daulah"
+      }
+    ],
+    "died": {
+      "value": "1760",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Alivardi's youngest daughter and Siraj's mother."
+  },
+  {
+    "id": "person:zain-ud-din-ahmed-khan",
+    "type": "person",
+    "name": "Zain ud-Din Ahmed Khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siraj_ud-Daulah"
+      }
+    ],
+    "died": {
+      "value": "1748",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Siraj's father, Alivardi's nephew and governor of Bihar, killed by rebel Afghan soldiers."
+  },
+  {
+    "id": "person:mir-jafar",
+    "type": "person",
+    "name": "Mir Jafar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3241725"
+      }
+    ],
+    "wikidata": "Q3241725",
+    "born": {
+      "value": "1691",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1765-01-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Siraj's army chief, who made a secret deal with Clive and kept his men out of the fight at Plassey. The Company made him Nawab, removed him, and brought him back. In Bengal his name still means traitor.",
+    "epithet": "The man who stood still at Plassey"
+  },
+  {
+    "id": "person:fatima-begum-bengal",
+    "type": "person",
+    "name": "Fatima Begum",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ],
+    "gender": "f",
+    "hook": "Mir Jafar's daughter, married to Mir Qasim."
+  },
+  {
+    "id": "person:najm-ud-daulah",
+    "type": "person",
+    "name": "Najm-ud-Daulah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ],
+    "born": {
+      "value": "1750",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1766-05-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Mir Jafar's son, a boy Nawab who signed away the running of Bengal to the Company and died at sixteen.",
+    "wikidata": "Q16859433"
+  },
+  {
+    "id": "person:mubarak-ud-daulah",
+    "type": "person",
+    "name": "Mubarak-ud-Daulah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ],
+    "born": {
+      "value": "1759",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1793-09-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Mir Jafar's youngest son, Nawab in name for 23 years while the Company ruled.",
+    "wikidata": "Q6930835"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "polity:bengal-nawabs",
+    "type": "polity",
+    "name": "Bengal (the Nawabs)",
+    "rulerWord": "Nawab",
+    "from": {
+      "value": "1717",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1880",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:murshidabad"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ]
+  }
+]

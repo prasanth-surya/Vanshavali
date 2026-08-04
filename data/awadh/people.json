@@ -1,0 +1,307 @@
+[
+  {
+    "id": "person:shuja-ud-daula",
+    "type": "person",
+    "name": "Shuja-ud-Daula",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shuja-ud-Daula"
+      }
+    ],
+    "born": {
+      "value": "1732-01-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1775-01-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Nawab of Awadh, who fought beside Abdali at Panipat and lost to the British at Buxar three years later.",
+    "wikidata": "Q642993"
+  },
+  {
+    "id": "person:saadat-ali-khan-i",
+    "type": "person",
+    "name": "Saadat Ali Khan I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "born": {
+      "value": "1680",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1739-03-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A Persian noble made governor of Awadh by the Mughals in 1722, who turned it into his family's kingdom. He took poison after Nadir Shah's sack of Delhi, say the chronicles.",
+    "epithet": "Burhan-ul-Mulk, founder of Awadh"
+  },
+  {
+    "id": "person:sadr-un-nisa-begum",
+    "type": "person",
+    "name": "Sadr-un-Nisa Begum",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Safdar_Jang"
+      }
+    ],
+    "gender": "f",
+    "hook": "Saadat Khan's daughter, married to her cousin Safdarjung."
+  },
+  {
+    "id": "person:safdarjung",
+    "type": "person",
+    "name": "Safdarjung",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q391381"
+      }
+    ],
+    "wikidata": "Q391381",
+    "born": {
+      "value": "1708-12-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1754-10-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Saadat Khan's nephew and son-in-law, Nawab of Awadh and chief minister of the Mughal empire. His tomb in Delhi is the last great Mughal garden tomb.",
+    "epithet": "His tomb stands in Delhi"
+  },
+  {
+    "id": "person:asaf-ud-daula",
+    "type": "person",
+    "name": "Asaf-ud-Daula",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q719552"
+      }
+    ],
+    "wikidata": "Q719552",
+    "born": {
+      "value": "1748-09-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1797-09-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Moved the capital to Lucknow and built the Bara Imambara to give work in a famine. 'He who does not get from God gets from Asaf-ud-Daula,' people said.",
+    "epithet": "Built the Bara Imambara"
+  },
+  {
+    "id": "person:saadat-ali-khan-ii",
+    "type": "person",
+    "name": "Saadat Ali Khan II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "born": {
+      "value": "1752",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1814-07-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Asaf's half-brother, put on the throne by the British, who gave them half of Awadh in 1801 to pay for their army.",
+    "wikidata": "Q3634613"
+  },
+  {
+    "id": "person:ghazi-ud-din-haidar",
+    "type": "person",
+    "name": "Ghazi-ud-Din Haidar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "born": {
+      "value": "1769",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1827-10-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The first Nawab to call himself King of Awadh, with British blessing, in 1819.",
+    "epithet": "First King of Awadh",
+    "wikidata": "Q3634669"
+  },
+  {
+    "id": "person:nasir-ud-din-haidar",
+    "type": "person",
+    "name": "Nasir-ud-Din Haidar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6967203"
+      }
+    ],
+    "wikidata": "Q6967203",
+    "born": {
+      "value": "1803-09-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1837-07-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A king who loved European ways and astronomy and died of poison."
+  },
+  {
+    "id": "person:muhammad-ali-shah",
+    "type": "person",
+    "name": "Muhammad Ali Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "born": {
+      "value": "1777",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1842-05-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ghazi-ud-Din's brother, an old man made king by the British, who built the Chhota Imambara."
+  },
+  {
+    "id": "person:amjad-ali-shah",
+    "type": "person",
+    "name": "Amjad Ali Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "born": {
+      "value": "1801",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1847-02-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A pious king who built the Hazratganj road in Lucknow.",
+    "wikidata": "Q4747021"
+  },
+  {
+    "id": "person:wajid-ali-shah",
+    "type": "person",
+    "name": "Wajid Ali Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3635804"
+      }
+    ],
+    "wikidata": "Q3635804",
+    "born": {
+      "value": "1822-07-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1887-09-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last King of Awadh, a poet, dancer and composer who wrote the song 'Babul mora'. The British removed him in 1856 for 'misrule' and he spent 31 years in exile in Calcutta.",
+    "epithet": "The poet king"
+  },
+  {
+    "id": "person:begum-hazrat-mahal",
+    "type": "person",
+    "name": "Begum Hazrat Mahal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q717960"
+      }
+    ],
+    "wikidata": "Q717960",
+    "born": {
+      "value": "1820",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1879-04-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Wajid Ali Shah's wife. When he was sent away she led the 1857 rising in Lucknow, made her son king, and fought the British for a year before escaping to Nepal.",
+    "epithet": "Led Lucknow in 1857"
+  },
+  {
+    "id": "person:birjis-qadr",
+    "type": "person",
+    "name": "Birjis Qadr",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ],
+    "born": {
+      "value": "1845",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1893-08-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Crowned king at twelve by the rebels of Lucknow in 1857. He grew up in exile in Nepal and was poisoned at a dinner in Calcutta.",
+    "wikidata": "Q4916371"
+  }
+]

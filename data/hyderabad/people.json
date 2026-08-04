@@ -1,0 +1,253 @@
+[
+  {
+    "id": "person:asaf-jah-i",
+    "type": "person",
+    "name": "Asaf Jah I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Asaf_Jah_I"
+      }
+    ],
+    "born": {
+      "value": "1671-08-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1748-06-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Nizam-ul-Mulk, the Mughal governor who made the Deccan his own kingdom in 1724 and founded the Nizams of Hyderabad. Bajirao beat him twice.",
+    "epithet": "Nizam-ul-Mulk, first Nizam",
+    "wikidata": "Q29896"
+  },
+  {
+    "id": "person:nasir-jung",
+    "type": "person",
+    "name": "Nasir Jung",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "born": {
+      "value": "1712-02-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1750-12-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Asaf Jah's son, Nizam for two years until the Nawab of Kadapa shot him during the war with his nephew.",
+    "wikidata": "Q16859436"
+  },
+  {
+    "id": "person:khair-un-nisa-begum-hyderabad",
+    "type": "person",
+    "name": "Khair-un-Nisa Begum",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "gender": "f",
+    "hook": "Asaf Jah I's daughter and Muzaffar Jung's mother."
+  },
+  {
+    "id": "person:muzaffar-jung",
+    "type": "person",
+    "name": "Muzaffar Jung",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "died": {
+      "value": "1751-02-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Asaf Jah's grandson, put on the throne by the French under Dupleix and killed within two months.",
+    "wikidata": "Q2621758"
+  },
+  {
+    "id": "person:salabat-jung",
+    "type": "person",
+    "name": "Salabat Jung",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "born": {
+      "value": "1718-11-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1763-09-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Nizam with French help, then removed by his brother and killed in prison.",
+    "wikidata": "Q2642200"
+  },
+  {
+    "id": "person:asaf-jah-ii",
+    "type": "person",
+    "name": "Asaf Jah II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "born": {
+      "value": "1734-03-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1803-08-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Nizam Ali Khan, ruler for 41 years. He lost to the Marathas at Kharda, then signed the first subsidiary alliance with the British in 1798 and kept his throne by staying their friend.",
+    "epithet": "Signed the first subsidiary alliance",
+    "wikidata": "Q720294"
+  },
+  {
+    "id": "person:sikandar-jah",
+    "type": "person",
+    "name": "Sikandar Jah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "born": {
+      "value": "1768-11-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1829-05-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Nizam after whom the British camp of Secunderabad is named.",
+    "wikidata": "Q720302"
+  },
+  {
+    "id": "person:nasir-ud-daula",
+    "type": "person",
+    "name": "Nasir-ud-Daula",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "born": {
+      "value": "1794-04-25",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1857-05-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Nizam who handed Berar to the British in 1853 to pay for their army. He died a few days after the rising of 1857 began.",
+    "wikidata": "Q720308"
+  },
+  {
+    "id": "person:afzal-ud-daula",
+    "type": "person",
+    "name": "Afzal-ud-Daula",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "born": {
+      "value": "1827-10-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1869-02-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Stayed loyal to the British in 1857; his minister Salar Jung kept Hyderabad quiet.",
+    "wikidata": "Q720313"
+  },
+  {
+    "id": "person:mahbub-ali-khan",
+    "type": "person",
+    "name": "Mahbub Ali Khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "born": {
+      "value": "1866-08-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1911-08-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Nizam from the age of two. He opened his palace to the poor during the 1908 flood of the Musi, and people believed his touch cured snakebite.",
+    "wikidata": "Q681619"
+  },
+  {
+    "id": "person:osman-ali-khan",
+    "type": "person",
+    "name": "Osman Ali Khan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nizam_of_Hyderabad"
+      }
+    ],
+    "born": {
+      "value": "1886-04-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1967-02-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Nizam, once called the richest man in the world, who used a diamond as a paperweight. He tried to stay independent in 1947 and gave in to the Indian army in September 1948.",
+    "epithet": "The richest man in the world",
+    "wikidata": "Q468298"
+  }
+]

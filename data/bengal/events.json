@@ -1,0 +1,116 @@
+[
+  {
+    "id": "event:murshidabad-1717",
+    "type": "event",
+    "kind": "founding",
+    "name": "Murshidabad becomes Bengal's capital",
+    "date": {
+      "value": "1717",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Murshid Quli Khan moved the government of Bengal from Dhaka to a town on the Ganga and named it after himself. Bengal was now the richest province of a fading Mughal empire.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ],
+    "place": "place:murshidabad"
+  },
+  {
+    "id": "event:giria-1740",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Giria",
+    "date": {
+      "value": "1740-04-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Alivardi Khan marched on his own Nawab, Sarfaraz Khan, and killed him in battle. He took Bengal, Bihar and Odisha for himself.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
+      }
+    ],
+    "place": "place:giria",
+    "outcome": "Alivardi's win. A new family of Nawabs.",
+    "winners": [
+      "Alivardi"
+    ]
+  },
+  {
+    "id": "event:calcutta-1756",
+    "type": "event",
+    "kind": "siege",
+    "name": "Siraj takes Calcutta",
+    "date": {
+      "value": "1756-06-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Angry that the Company was building forts without leave, the young Nawab marched on Calcutta and took it in four days. Prisoners locked in a small room overnight died of the heat, the 'Black Hole' the British never forgot.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siraj_ud-Daulah"
+      }
+    ],
+    "place": "place:calcutta",
+    "outcome": "Bengal's win. Clive came back from Madras to retake the city.",
+    "wikidata": "Q3350705",
+    "winners": [
+      "Bengal"
+    ],
+    "series": {
+      "title": "The Company takes Bengal",
+      "n": 1
+    },
+    "against": "East India Company"
+  },
+  {
+    "id": "event:siraj-death-1757",
+    "type": "event",
+    "kind": "death",
+    "name": "Siraj ud-Daulah is put to death",
+    "date": {
+      "value": "1757-07-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Caught fleeing after Plassey, Siraj was brought to Murshidabad and killed on the order of Mir Jafar's son. He was 24.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siraj_ud-Daulah"
+      }
+    ],
+    "place": "place:murshidabad"
+  },
+  {
+    "id": "event:diwani-1765",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Company gets the Diwani of Bengal",
+    "date": {
+      "value": "1765-08-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "At Allahabad the Mughal emperor Shah Alam II gave the Company the right to collect all the taxes of Bengal, Bihar and Odisha. A trading company now ran India's richest province.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Allahabad"
+      }
+    ],
+    "place": "place:allahabad"
+  }
+]

@@ -1,0 +1,335 @@
+[
+  {
+    "type": "fought_in",
+    "from": "person:shuja-ud-daula",
+    "to": "event:buxar-1764",
+    "side": "polity:awadh",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Buxar"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sadr-un-nisa-begum",
+    "to": "person:saadat-ali-khan-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Safdar_Jang"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:safdarjung",
+    "to": "person:sadr-un-nisa-begum",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Safdar_Jang"
+      }
+    ]
+  },
+  {
+    "type": "related_to",
+    "from": "person:safdarjung",
+    "to": "person:saadat-ali-khan-i",
+    "label": "nephew of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Safdar_Jang"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shuja-ud-daula",
+    "to": "person:safdarjung",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shuja-ud-daula",
+    "to": "person:sadr-un-nisa-begum",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:asaf-ud-daula",
+    "to": "person:shuja-ud-daula",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:saadat-ali-khan-ii",
+    "to": "person:shuja-ud-daula",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ghazi-ud-din-haidar",
+    "to": "person:saadat-ali-khan-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muhammad-ali-shah",
+    "to": "person:saadat-ali-khan-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:nasir-ud-din-haidar",
+    "to": "person:ghazi-ud-din-haidar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:amjad-ali-shah",
+    "to": "person:muhammad-ali-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:wajid-ali-shah",
+    "to": "person:amjad-ali-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:wajid-ali-shah",
+    "to": "person:begum-hazrat-mahal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:birjis-qadr",
+    "to": "person:wajid-ali-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:birjis-qadr",
+    "to": "person:begum-hazrat-mahal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:saadat-ali-khan-i",
+    "to": "person:safdarjung",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:safdarjung",
+    "to": "person:shuja-ud-daula",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shuja-ud-daula",
+    "to": "person:asaf-ud-daula",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:asaf-ud-daula",
+    "to": "person:saadat-ali-khan-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:saadat-ali-khan-ii",
+    "to": "person:ghazi-ud-din-haidar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ghazi-ud-din-haidar",
+    "to": "person:nasir-ud-din-haidar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:nasir-ud-din-haidar",
+    "to": "person:muhammad-ali-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:muhammad-ali-shah",
+    "to": "person:amjad-ali-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:amjad-ali-shah",
+    "to": "person:wajid-ali-shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:wajid-ali-shah",
+    "to": "person:birjis-qadr",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:safdarjung-tomb-1754",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q391381"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:lucknow-capital-1775",
+    "to": "place:lucknow",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:bara-imambara-1784",
+    "to": "place:lucknow",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:awadh-taken-1856",
+    "to": "place:lucknow",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nawab_of_Awadh"
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "polity:awadh",
+    "type": "polity",
+    "name": "Awadh",
+    "rulerWord": "Nawab",
+    "from": {
+      "value": "1722",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1856",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:faizabad"
+      },
+      {
+        "place": "place:lucknow",
+        "from": {
+          "value": "1775",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Oudh_State"
+      }
+    ]
+  }
+]
