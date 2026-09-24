@@ -1,0 +1,432 @@
+[
+  {
+    "id": "event:regulating-act-1773",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Regulating Act",
+    "date": {
+      "value": "1773",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Parliament in London put the Company under some control and made Warren Hastings the first Governor-General of Bengal.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Regulating_Act_1773"
+      }
+    ],
+    "place": "place:london"
+  },
+  {
+    "id": "event:permanent-settlement-1793",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Permanent Settlement of Bengal",
+    "date": {
+      "value": "1793",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Cornwallis fixed the land tax of Bengal for ever and made the zamindars, the tax collectors, the owners of the land. Farmers became their tenants.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Permanent_Settlement"
+      }
+    ],
+    "place": "place:calcutta"
+  },
+  {
+    "id": "event:sati-ban-1829",
+    "type": "event",
+    "kind": "treaty",
+    "name": "Sati is banned",
+    "date": {
+      "value": "1829-12-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Lord Bentinck made the burning of widows a crime, after years of campaigning by Raja Ram Mohan Roy.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bengal_Sati_Regulation,_1829"
+      }
+    ],
+    "place": "place:calcutta"
+  },
+  {
+    "id": "event:first-train-1853",
+    "type": "event",
+    "kind": "other",
+    "name": "India's first train",
+    "date": {
+      "value": "1853-04-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Fourteen carriages pulled by three engines carried about 400 passengers the 34 km from Bombay to Thane. Within sixty years India had the fourth largest railway in the world.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History_of_rail_transport_in_India"
+      }
+    ],
+    "place": "place:bombay"
+  },
+  {
+    "id": "event:jhansi-lapse-1854",
+    "type": "event",
+    "kind": "other",
+    "name": "The Company takes Jhansi",
+    "date": {
+      "value": "1854",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Under Dalhousie's doctrine of lapse, the Company refused to accept the Rani's adopted son and took Jhansi, giving her a pension of 60,000 rupees. She refused to go quietly.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ],
+    "place": "place:jhansi"
+  },
+  {
+    "id": "event:barrackpore-1857",
+    "type": "event",
+    "kind": "other",
+    "name": "Mangal Pandey fires the first shot",
+    "date": {
+      "value": "1857-03-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "At Barrackpore near Calcutta, Mangal Pandey attacked his British officers, angry over new cartridges said to be greased with cow and pig fat. He was hanged on 8 April. His regiment was broken up and its men carried the anger home.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ],
+    "place": "place:barrackpore"
+  },
+  {
+    "id": "event:meerut-1857",
+    "type": "event",
+    "kind": "other",
+    "name": "The rising begins at Meerut",
+    "date": {
+      "value": "1857-05-10",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "After 85 soldiers were jailed for refusing the cartridges, the Meerut regiments rose on a Sunday evening, killed their officers and rode through the night to Delhi.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ],
+    "place": "place:meerut"
+  },
+  {
+    "id": "event:delhi-proclaimed-1857",
+    "type": "event",
+    "kind": "other",
+    "name": "Bahadur Shah Zafar is proclaimed emperor",
+    "date": {
+      "value": "1857-05-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The soldiers from Meerut reached Delhi, killed the British there and asked the 82-year-old poet-emperor to lead them. He agreed. For four months Delhi was the rebels' capital.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:kanpur-1857",
+    "type": "event",
+    "kind": "siege",
+    "name": "The siege of Kanpur",
+    "date": {
+      "value": "1857-06-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Nana Sahib's men besieged the British in a mud fort for three weeks. Those who surrendered were killed at the river, and the women and children held captive were killed when Havelock's army drew near. The British took terrible revenge.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Cawnpore"
+      }
+    ],
+    "place": "place:kanpur",
+    "end": {
+      "value": "1857-07-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "outcome": "Rebel win, then British win. Nana Sahib fled and was never caught.",
+    "wikidata": "Q627881",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The rising of 1857",
+      "n": 1
+    }
+  },
+  {
+    "id": "event:lucknow-1857",
+    "type": "event",
+    "kind": "siege",
+    "name": "The siege of Lucknow",
+    "date": {
+      "value": "1857-06-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Three thousand people, half of them Indian soldiers loyal to the British, held the Residency at Lucknow for five months against the Begum's army. Havelock fought his way in but could not get out; Campbell rescued them in November and retook the city in March.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Lucknow"
+      }
+    ],
+    "place": "place:lucknow",
+    "end": {
+      "value": "1858-03-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "outcome": "British win, at a huge cost. The ruined Residency still stands.",
+    "wikidata": "Q815165",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The rising of 1857",
+      "n": 3
+    }
+  },
+  {
+    "id": "event:arrah-1857",
+    "type": "event",
+    "kind": "siege",
+    "name": "Kunwar Singh at Arrah",
+    "date": {
+      "value": "1857-07-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Kunwar Singh's men besieged a small house at Arrah where sixteen Englishmen and fifty Sikh policemen held out for eight days until relief came.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Arrah"
+      }
+    ],
+    "place": "place:arrah",
+    "end": {
+      "value": "1857-08-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "outcome": "British relief. Kunwar Singh fought on for nine more months.",
+    "series": {
+      "title": "The rising of 1857",
+      "n": 4
+    },
+    "against": "East India Company",
+    "winners": [
+      "Rebels"
+    ]
+  },
+  {
+    "id": "event:jhansi-1858",
+    "type": "event",
+    "kind": "siege",
+    "name": "The siege of Jhansi",
+    "date": {
+      "value": "1858-03-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Hugh Rose's army surrounded Jhansi. The Rani's guns answered for two weeks, women carried shot to the walls, and Tatya Tope's relief army was beaten off. When the British broke in she rode out at night with her son tied to her back.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ],
+    "place": "place:jhansi",
+    "end": {
+      "value": "1858-04-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "outcome": "British win. The Rani escaped to Kalpi.",
+    "wikidata": "Q16034303",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The rising of 1857",
+      "n": 5
+    }
+  },
+  {
+    "id": "event:gwalior-1858",
+    "type": "event",
+    "kind": "battle",
+    "name": "The Rani dies at Gwalior",
+    "date": {
+      "value": "1858-06-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The rebels seized Gwalior fort on 1 June. Rose attacked. On the second day the Rani, fighting on horseback in a soldier's dress, was killed. Her followers burned her body so the British would not get it.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ],
+    "place": "place:gwalior",
+    "end": {
+      "value": "1858-06-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "outcome": "British win. 'The best and bravest of the rebels,' said Rose.",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The rising of 1857",
+      "n": 6
+    }
+  },
+  {
+    "id": "event:zafar-exile-1858",
+    "type": "event",
+    "kind": "other",
+    "name": "The last Mughal is sent to Rangoon",
+    "date": {
+      "value": "1858-10-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Tried in his own Red Fort, Bahadur Shah Zafar left Delhi at 4 in the morning in a bullock cart for exile in Burma. He died there in 1862 and wrote: 'How unlucky is Zafar, that for his burial not even two yards of land were to be had in the land of his beloved.'",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bahadur_Shah_Zafar"
+      }
+    ],
+    "place": "place:rangoon"
+  },
+  {
+    "id": "event:queens-proclamation-1858",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Crown takes over India",
+    "date": {
+      "value": "1858-11-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Queen Victoria's proclamation ended the Company's rule. India would now be ruled from London through a Viceroy, with a promise to respect the princes and all religions.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ],
+    "place": "place:allahabad"
+  },
+  {
+    "id": "event:tatya-tope-1859",
+    "type": "event",
+    "kind": "death",
+    "name": "Tatya Tope is hanged",
+    "date": {
+      "value": "1859-04-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Betrayed by a friend while hiding in the jungle, Tatya Tope was hanged at Shivpuri. He walked to the gallows and put the rope round his own neck.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3620566"
+      }
+    ],
+    "place": "place:shivpuri",
+    "wikidata": "Q983579"
+  },
+  {
+    "id": "event:empress-1877",
+    "type": "event",
+    "kind": "other",
+    "name": "Victoria is proclaimed Empress of India",
+    "date": {
+      "value": "1877-01-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "At a huge Durbar in Delhi, Lord Lytton proclaimed Queen Victoria Empress of India before the princes, while famine killed millions in the south.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_of_India"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:delhi-durbar-1911",
+    "type": "event",
+    "kind": "other",
+    "name": "The Delhi Durbar of 1911",
+    "date": {
+      "value": "1911-12-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "George V and Queen Mary sat crowned before 80,000 people, and the King announced that the capital would move from Calcutta to Delhi. New Delhi took twenty years to build.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_of_India"
+      }
+    ],
+    "place": "place:delhi"
+  }
+]

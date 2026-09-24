@@ -1,0 +1,898 @@
+[
+  {
+    "type": "succeeded_by",
+    "from": "person:warren-hastings",
+    "to": "person:cornwallis",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:cornwallis",
+    "to": "person:john-shore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:john-shore",
+    "to": "person:richard-wellesley",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:richard-wellesley",
+    "to": "person:lord-minto",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-minto",
+    "to": "person:marquess-of-hastings",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:marquess-of-hastings",
+    "to": "person:lord-amherst",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-amherst",
+    "to": "person:william-bentinck",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:william-bentinck",
+    "to": "person:lord-auckland",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-auckland",
+    "to": "person:lord-ellenborough",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-ellenborough",
+    "to": "person:henry-hardinge",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:henry-hardinge",
+    "to": "person:dalhousie",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:dalhousie",
+    "to": "person:charles-canning",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-elgin-8th",
+    "to": "person:john-lawrence",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:john-lawrence",
+    "to": "person:lord-mayo",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-mayo",
+    "to": "person:lord-northbrook",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-northbrook",
+    "to": "person:lord-lytton",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-lytton",
+    "to": "person:lord-ripon",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-ripon",
+    "to": "person:lord-dufferin",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-dufferin",
+    "to": "person:lord-lansdowne",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-lansdowne",
+    "to": "person:lord-elgin-9th",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-elgin-9th",
+    "to": "person:lord-curzon",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-curzon",
+    "to": "person:lord-minto-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-minto-ii",
+    "to": "person:lord-hardinge-penshurst",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-hardinge-penshurst",
+    "to": "person:lord-chelmsford",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-chelmsford",
+    "to": "person:lord-reading",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-reading",
+    "to": "person:lord-irwin",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-irwin",
+    "to": "person:lord-willingdon",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-willingdon",
+    "to": "person:lord-linlithgow",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-linlithgow",
+    "to": "person:lord-wavell",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lord-wavell",
+    "to": "person:lord-mountbatten",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:edward-vii",
+    "to": "person:queen-victoria",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_of_India"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:george-v",
+    "to": "person:edward-vii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_of_India"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:edward-viii",
+    "to": "person:george-v",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_of_India"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:george-vi",
+    "to": "person:george-v",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:queen-victoria",
+    "to": "person:edward-vii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:edward-vii",
+    "to": "person:george-v",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:george-v",
+    "to": "person:edward-viii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_of_India"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:edward-viii",
+    "to": "person:george-vi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_of_India"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:gangadhar-rao",
+    "to": "person:rani-lakshmibai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:damodar-rao",
+    "to": "person:gangadhar-rao",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ],
+    "kind": "adopted"
+  },
+  {
+    "type": "child_of",
+    "from": "person:damodar-rao",
+    "to": "person:rani-lakshmibai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ],
+    "kind": "adopted"
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:gangadhar-rao",
+    "to": "person:rani-lakshmibai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:regulating-act-1773",
+    "to": "place:london",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Regulating_Act_1773"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:permanent-settlement-1793",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Permanent_Settlement"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:sati-ban-1829",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bengal_Sati_Regulation,_1829"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:first-train-1853",
+    "to": "place:bombay",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History_of_rail_transport_in_India"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:jhansi-lapse-1854",
+    "to": "place:jhansi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:barrackpore-1857",
+    "to": "place:barrackpore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:meerut-1857",
+    "to": "place:meerut",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:delhi-proclaimed-1857",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kanpur-1857",
+    "to": "place:kanpur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Cawnpore"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:nana-sahib",
+    "to": "event:kanpur-1857",
+    "side": "Rebels",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:tatya-tope",
+    "to": "event:kanpur-1857",
+    "side": "Rebels",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:henry-havelock",
+    "to": "event:kanpur-1857",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:lucknow-1857",
+    "to": "place:lucknow",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Lucknow"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:begum-hazrat-mahal",
+    "to": "event:lucknow-1857",
+    "side": "Rebels",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:maulvi-ahmadullah-shah",
+    "to": "event:lucknow-1857",
+    "side": "Rebels",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:colin-campbell",
+    "to": "event:lucknow-1857",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:henry-havelock",
+    "to": "event:lucknow-1857",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:bakht-khan",
+    "to": "event:delhi-1857",
+    "side": "Rebels",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:john-nicholson",
+    "to": "event:delhi-1857",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:william-hodson",
+    "to": "event:delhi-1857",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mirza-mughal",
+    "to": "event:delhi-1857",
+    "side": "Rebels",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:arrah-1857",
+    "to": "place:arrah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Arrah"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:kunwar-singh",
+    "to": "event:arrah-1857",
+    "side": "Rebels",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:jhansi-1858",
+    "to": "place:jhansi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rani-lakshmibai",
+    "to": "event:jhansi-1858",
+    "side": "polity:jhansi",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:tatya-tope",
+    "to": "event:jhansi-1858",
+    "side": "polity:jhansi",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hugh-rose",
+    "to": "event:jhansi-1858",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:gwalior-1858",
+    "to": "place:gwalior",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rani-lakshmibai",
+    "to": "event:gwalior-1858",
+    "side": "Rebels",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:tatya-tope",
+    "to": "event:gwalior-1858",
+    "side": "Rebels",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hugh-rose",
+    "to": "event:gwalior-1858",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:zafar-exile-1858",
+    "to": "place:rangoon",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bahadur_Shah_Zafar"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:queens-proclamation-1858",
+    "to": "place:allahabad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:tatya-tope-1859",
+    "to": "place:shivpuri",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3620566"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:empress-1877",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_of_India"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:delhi-durbar-1911",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_of_India"
+      }
+    ]
+  }
+]

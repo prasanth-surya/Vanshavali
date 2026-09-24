@@ -1,0 +1,1258 @@
+[
+  {
+    "id": "person:cornwallis",
+    "type": "person",
+    "name": "Charles Cornwallis",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q312623"
+      }
+    ],
+    "wikidata": "Q164723",
+    "born": {
+      "value": "1738-12-31",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1805-10-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The British general who surrendered to Washington at Yorktown, then came to India as Governor-General, beat Tipu in 1792 and fixed Bengal's land tax for ever in 1793.",
+    "epithet": "Surrendered in America, won in India",
+    "famous": true,
+    "gk": true
+  },
+  {
+    "id": "person:warren-hastings",
+    "type": "person",
+    "name": "Warren Hastings",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q312688"
+      }
+    ],
+    "wikidata": "Q333994",
+    "born": {
+      "value": "1732-12-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1818-08-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The first Governor-General. He set up the Company's government in Bengal, fought the Marathas and Mysore, and on going home was put on trial in Parliament for seven years, and let off.",
+    "epithet": "The first Governor-General",
+    "famous": true,
+    "gk": true
+  },
+  {
+    "id": "person:john-shore",
+    "type": "person",
+    "name": "John Shore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1751-10-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1834-02-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A cautious Governor-General who kept out of Indian wars and cut the army.",
+    "wikidata": "Q1390829"
+  },
+  {
+    "id": "person:richard-wellesley",
+    "type": "person",
+    "name": "Richard Wellesley",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q335071"
+      }
+    ],
+    "wikidata": "Q335205",
+    "born": {
+      "value": "1760-06-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1842-09-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Arthur Wellesley's elder brother, who made the Company the master of India in seven years: he beat Tipu, broke the Marathas, and tied the Nizam, Awadh and others down with subsidiary alliances.",
+    "epithet": "Made the Company the master of India"
+  },
+  {
+    "id": "person:lord-minto",
+    "type": "person",
+    "name": "Lord Minto",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1751-04-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1814-06-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Sent an envoy to Ranjit Singh and took Java and Mauritius from the French.",
+    "wikidata": "Q332513"
+  },
+  {
+    "id": "person:marquess-of-hastings",
+    "type": "person",
+    "name": "Francis Rawdon-Hastings, Marquess of Hastings",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q333874"
+      }
+    ],
+    "born": {
+      "value": "1754-12-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1826-11-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Beat the Gurkhas of Nepal, finished the Marathas in 1818 and made the Rajput kingdoms accept British protection.",
+    "epithet": "Finished the Marathas",
+    "wikidata": "Q692434"
+  },
+  {
+    "id": "person:lord-amherst",
+    "type": "person",
+    "name": "Lord Amherst",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1773-01-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1857-03-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Fought the first war with Burma and took Assam and the Arakan coast.",
+    "wikidata": "Q142609"
+  },
+  {
+    "id": "person:william-bentinck",
+    "type": "person",
+    "name": "Lord William Bentinck",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q335282"
+      }
+    ],
+    "wikidata": "Q138559",
+    "born": {
+      "value": "1774-09-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1839-06-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Banned sati, the burning of widows, in 1829 with Ram Mohan Roy's support, hunted down the Thugs, and made English the language of schools and courts.",
+    "epithet": "Banned sati"
+  },
+  {
+    "id": "person:lord-auckland",
+    "type": "person",
+    "name": "Lord Auckland",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1784-08-25",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1849-01-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Started the disastrous first war in Afghanistan, where a whole British army was wiped out in the snow in 1842.",
+    "wikidata": "Q335224"
+  },
+  {
+    "id": "person:lord-ellenborough",
+    "type": "person",
+    "name": "Lord Ellenborough",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1790-09-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1871-12-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Took Sind in 1843 and was called home for it.",
+    "wikidata": "Q333207"
+  },
+  {
+    "id": "person:henry-hardinge",
+    "type": "person",
+    "name": "Henry Hardinge",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1785-03-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1856-09-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Fought the first war with the Sikhs and sold Kashmir to Gulab Singh.",
+    "wikidata": "Q332793"
+  },
+  {
+    "id": "person:dalhousie",
+    "type": "person",
+    "name": "Lord Dalhousie",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q336225"
+      }
+    ],
+    "wikidata": "Q333117",
+    "born": {
+      "value": "1812-04-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1860-12-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Took the Punjab, Lower Burma and, by his 'doctrine of lapse', any kingdom whose ruler died without a son: Satara, Jhansi, Nagpur. He took Awadh for 'misrule', built the first railway and telegraph, and left a year before the anger he had stirred up exploded in 1857.",
+    "epithet": "The doctrine of lapse",
+    "famous": true,
+    "gk": true
+  },
+  {
+    "id": "person:charles-canning",
+    "type": "person",
+    "name": "Charles Canning",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q333891"
+      }
+    ],
+    "wikidata": "Q335786",
+    "born": {
+      "value": "1812-12-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1862-06-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Governor-General through the rising of 1857. He refused to punish all Indians for it, was mocked as 'Clemency Canning', and became the first Viceroy when the Crown took over in 1858.",
+    "epithet": "Clemency Canning"
+  },
+  {
+    "id": "person:lord-elgin-8th",
+    "type": "person",
+    "name": "Lord Elgin",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1811-07-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1863-11-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Viceroy for twenty months; he died in the Himalayas on tour.",
+    "wikidata": "Q335230"
+  },
+  {
+    "id": "person:john-lawrence",
+    "type": "person",
+    "name": "John Lawrence",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1811-03-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1879-06-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The 'saviour of the Punjab' in 1857, who as Viceroy kept out of Afghanistan and fought the Orissa famine badly.",
+    "wikidata": "Q336449"
+  },
+  {
+    "id": "person:lord-mayo",
+    "type": "person",
+    "name": "Lord Mayo",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1822-02-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1872-02-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Founded Mayo College for princes and was stabbed to death by a prisoner in the Andaman Islands.",
+    "epithet": "Killed in the Andamans",
+    "wikidata": "Q2614140"
+  },
+  {
+    "id": "person:lord-northbrook",
+    "type": "person",
+    "name": "Lord Northbrook",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1826-01-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1904-11-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Handled the Bihar famine of 1874 well and fell out with London over Afghanistan.",
+    "wikidata": "Q337771"
+  },
+  {
+    "id": "person:lord-lytton",
+    "type": "person",
+    "name": "Lord Lytton",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q336201"
+      }
+    ],
+    "born": {
+      "value": "1831-11-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1891-11-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Held the great Durbar of 1877 to proclaim Victoria Empress while millions died in the Great Famine, gagged the Indian-language press, and started the second Afghan war.",
+    "epithet": "The Durbar in a famine",
+    "wikidata": "Q335493"
+  },
+  {
+    "id": "person:lord-ripon",
+    "type": "person",
+    "name": "Lord Ripon",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q333836"
+      }
+    ],
+    "born": {
+      "value": "1827-10-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1909-07-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Viceroy Indians liked: he set up local self-government and freed the press. The Ilbert Bill, letting Indian judges try Europeans, caused a white outcry.",
+    "epithet": "Indians' favourite Viceroy",
+    "wikidata": "Q333111"
+  },
+  {
+    "id": "person:lord-dufferin",
+    "type": "person",
+    "name": "Lord Dufferin",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1826-06-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1902-02-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Indian National Congress held its first meeting in his time, in 1885. He took Upper Burma in 1886.",
+    "wikidata": "Q336374"
+  },
+  {
+    "id": "person:lord-lansdowne",
+    "type": "person",
+    "name": "Lord Lansdowne",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1845-01-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1927-06-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Drew the Durand Line between India and Afghanistan in 1893.",
+    "wikidata": "Q337386"
+  },
+  {
+    "id": "person:lord-elgin-9th",
+    "type": "person",
+    "name": "Lord Elgin (the younger)",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1849-05-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1917-01-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Famine and plague marked his time; the Chapekar brothers shot the plague officer Rand at Pune in 1897.",
+    "wikidata": "Q336771"
+  },
+  {
+    "id": "person:lord-curzon",
+    "type": "person",
+    "name": "Lord Curzon",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q333730"
+      }
+    ],
+    "wikidata": "Q271878",
+    "born": {
+      "value": "1859-01-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1925-03-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Able, proud and hated. He saved old monuments and set up the Archaeological Survey, but split Bengal in two in 1905 and set off the Swadeshi movement.",
+    "epithet": "Split Bengal"
+  },
+  {
+    "id": "person:lord-minto-ii",
+    "type": "person",
+    "name": "Lord Minto (the younger)",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1845-07-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1914-03-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Brought in the Morley–Minto reforms of 1909 with separate seats for Muslims.",
+    "wikidata": "Q336280"
+  },
+  {
+    "id": "person:lord-hardinge-penshurst",
+    "type": "person",
+    "name": "Lord Hardinge of Penshurst",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1858-06-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1944-08-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Moved the capital from Calcutta to Delhi in 1911 and undid the partition of Bengal. A bomb thrown at his elephant in Chandni Chowk in 1912 nearly killed him.",
+    "epithet": "Moved the capital to Delhi",
+    "wikidata": "Q335903"
+  },
+  {
+    "id": "person:lord-chelmsford",
+    "type": "person",
+    "name": "Lord Chelmsford",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1868-08-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1933-04-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Viceroy of the Rowlatt Act and the Jallianwala Bagh massacre of 1919, and of the reforms that bore his name.",
+    "epithet": "Viceroy at Jallianwala Bagh",
+    "wikidata": "Q336268"
+  },
+  {
+    "id": "person:lord-reading",
+    "type": "person",
+    "name": "Lord Reading",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1860-10-10",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1935-12-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A Jewish lawyer who had risen to Lord Chief Justice. He jailed Gandhi in 1922.",
+    "wikidata": "Q336036"
+  },
+  {
+    "id": "person:lord-irwin",
+    "type": "person",
+    "name": "Lord Irwin",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q334111"
+      }
+    ],
+    "born": {
+      "value": "1881-04-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1959-12-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Viceroy of the Salt March, who met Gandhi as an equal and signed the Gandhi–Irwin Pact in 1931.",
+    "epithet": "Signed the pact with Gandhi",
+    "wikidata": "Q333426"
+  },
+  {
+    "id": "person:lord-willingdon",
+    "type": "person",
+    "name": "Lord Willingdon",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1866-09-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1941-08-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Jailed Gandhi and tens of thousands of Congress workers when civil disobedience began again.",
+    "wikidata": "Q603107"
+  },
+  {
+    "id": "person:lord-linlithgow",
+    "type": "person",
+    "name": "Lord Linlithgow",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q336236"
+      }
+    ],
+    "born": {
+      "value": "1887-09-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1952-01-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Took India into the Second World War without asking any Indian, jailed the Congress leaders in 1942 and watched the Bengal famine kill millions.",
+    "epithet": "Viceroy of Quit India and the famine",
+    "wikidata": "Q2914941"
+  },
+  {
+    "id": "person:lord-wavell",
+    "type": "person",
+    "name": "Lord Wavell",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "born": {
+      "value": "1883-05-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1950-05-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The soldier Viceroy who fed Bengal, freed the Congress leaders and tried to get Congress and the League to agree at Simla.",
+    "wikidata": "Q315540"
+  },
+  {
+    "id": "person:lord-mountbatten",
+    "type": "person",
+    "name": "Lord Mountbatten",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q152229"
+      }
+    ],
+    "born": {
+      "value": "1900-06-25",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1979-08-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Viceroy, who brought freedom forward to 15 August 1947 and split India and Pakistan in ten weeks. He stayed on as free India's first Governor-General.",
+    "epithet": "The last Viceroy",
+    "wikidata": "Q157068"
+  },
+  {
+    "id": "person:queen-victoria",
+    "type": "person",
+    "name": "Queen Victoria",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9439"
+      }
+    ],
+    "wikidata": "Q9439",
+    "born": {
+      "value": "1819-05-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1901-01-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Queen of Britain for 63 years and, from 1876, Empress of India, though she never came to India. She learned Urdu from her Indian servant Abdul Karim.",
+    "epithet": "Empress who never saw India"
+  },
+  {
+    "id": "person:edward-vii",
+    "type": "person",
+    "name": "Edward VII",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q20875"
+      }
+    ],
+    "wikidata": "Q20875",
+    "born": {
+      "value": "1841-11-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1910-05-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Victoria's son, who had toured India as a prince in 1875."
+  },
+  {
+    "id": "person:george-v",
+    "type": "person",
+    "name": "George V",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q269412"
+      }
+    ],
+    "wikidata": "Q269412",
+    "born": {
+      "value": "1865-06-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1936-01-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The only Emperor crowned in India, at the Delhi Durbar of 1911, where he announced that the capital would move from Calcutta to Delhi.",
+    "epithet": "Crowned at the Delhi Durbar"
+  },
+  {
+    "id": "person:edward-viii",
+    "type": "person",
+    "name": "Edward VIII",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q590227"
+      }
+    ],
+    "wikidata": "Q590227",
+    "born": {
+      "value": "1894-06-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1972-05-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Emperor for eleven months in 1936, then gave up the throne to marry."
+  },
+  {
+    "id": "person:george-vi",
+    "type": "person",
+    "name": "George VI",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q280856"
+      }
+    ],
+    "wikidata": "Q280856",
+    "born": {
+      "value": "1895-12-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1952-02-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Emperor of India. India became free in his reign, and he dropped the title in 1948.",
+    "epithet": "The last Emperor of India"
+  },
+  {
+    "id": "person:gangadhar-rao",
+    "type": "person",
+    "name": "Gangadhar Rao",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ],
+    "born": {
+      "value": "1797",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1853-11-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Raja of Jhansi, who married the young Manikarnika and, dying, adopted a boy so the kingdom would live on. The Company refused to accept the adoption.",
+    "wikidata": "Q22936161"
+  },
+  {
+    "id": "person:rani-lakshmibai",
+    "type": "person",
+    "name": "Rani Lakshmibai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q183268"
+      }
+    ],
+    "born": {
+      "value": "1828-11-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1858-06-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Born Manikarnika, she learned to ride, shoot and fence as a girl. When the Company took Jhansi from her adopted son she said 'I will not give up my Jhansi', led its defence in 1858 and died fighting at Gwalior dressed as a soldier, aged 29.",
+    "epithet": "I will not give up my Jhansi",
+    "wikidata": "Q181878"
+  },
+  {
+    "id": "person:damodar-rao",
+    "type": "person",
+    "name": "Damodar Rao",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q29047139"
+      }
+    ],
+    "wikidata": "Q29047139",
+    "born": {
+      "value": "1849-11-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1906-05-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The adopted boy the Rani carried on her back as she fled Jhansi. He grew up poor on a small British pension."
+  },
+  {
+    "id": "person:mangal-pandey",
+    "type": "person",
+    "name": "Mangal Pandey",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q382027"
+      }
+    ],
+    "wikidata": "Q382027",
+    "born": {
+      "value": "1827-07-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1857-04-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The soldier who fired the first shot of 1857 at Barrackpore and was hanged for it. His regiment's anger spread across north India.",
+    "epithet": "Fired the first shot"
+  },
+  {
+    "id": "person:tatya-tope",
+    "type": "person",
+    "name": "Tatya Tope",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3620566"
+      }
+    ],
+    "wikidata": "Q983579",
+    "born": {
+      "value": "1814-02-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1859-04-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Nana Sahib's general and childhood friend, the best rebel commander, who kept fighting for a year after Gwalior fell, chased across central India, until a friend betrayed him and he was hanged.",
+    "epithet": "The rebels' best general"
+  },
+  {
+    "id": "person:kunwar-singh",
+    "type": "person",
+    "name": "Kunwar Singh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3595882"
+      }
+    ],
+    "wikidata": "Q3595882",
+    "born": {
+      "value": "1777-11-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1858-04-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The eighty-year-old landlord of Jagdishpur in Bihar who led his people against the British. Shot in the arm while crossing the Ganga, he cut the arm off and threw it in the river, and won his last battle three days before he died.",
+    "epithet": "Fought at eighty",
+    "famous": true,
+    "gk": true
+  },
+  {
+    "id": "person:bakht-khan",
+    "type": "person",
+    "name": "Bakht Khan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q3774267"
+      }
+    ],
+    "wikidata": "Q3774267",
+    "born": {
+      "value": "1797",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1859",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A gunner who took command of the rebel army at Delhi in July 1857 and tried to bring order to it."
+  },
+  {
+    "id": "person:rao-tula-ram",
+    "type": "person",
+    "name": "Rao Tula Ram",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7293696"
+      }
+    ],
+    "wikidata": "Q7293696",
+    "born": {
+      "value": "1825",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1863",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The chief of Rewari who fought the British at Narnaul and then went to Iran and Afghanistan looking for help."
+  },
+  {
+    "id": "person:maulvi-ahmadullah-shah",
+    "type": "person",
+    "name": "Maulvi Ahmadullah Shah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q43052444"
+      }
+    ],
+    "wikidata": "Q43052444",
+    "born": {
+      "value": "1787",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1858-06-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The preacher of Faizabad who led the fight at Lucknow, and whom the British called the ablest rebel leader. A raja killed him for the reward.",
+    "epithet": "The Maulvi of Faizabad"
+  },
+  {
+    "id": "person:colin-campbell",
+    "type": "person",
+    "name": "Colin Campbell",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ],
+    "born": {
+      "value": "1792-10-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1863-08-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The British commander-in-chief who relieved Lucknow and retook it.",
+    "wikidata": "Q336049"
+  },
+  {
+    "id": "person:henry-havelock",
+    "type": "person",
+    "name": "Henry Havelock",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ],
+    "born": {
+      "value": "1795-04-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1857-11-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The general who retook Kanpur and fought his way into Lucknow, and died of dysentery a week later.",
+    "wikidata": "Q1606848"
+  },
+  {
+    "id": "person:hugh-rose",
+    "type": "person",
+    "name": "Hugh Rose",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ],
+    "born": {
+      "value": "1801-04-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1885-10-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The general who took Jhansi and Gwalior and called the Rani 'the best and bravest' of the rebel leaders.",
+    "wikidata": "Q335777"
+  },
+  {
+    "id": "person:john-nicholson",
+    "type": "person",
+    "name": "John Nicholson",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q469572"
+      }
+    ],
+    "wikidata": "Q469572",
+    "born": {
+      "value": "1822-12-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1857-09-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The fierce Punjab officer who led the storming of Delhi and was shot in the breach."
+  },
+  {
+    "id": "person:william-hodson",
+    "type": "person",
+    "name": "William Hodson",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857"
+      }
+    ],
+    "born": {
+      "value": "1821-03-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1858-03-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The cavalry officer who captured Bahadur Shah Zafar at Humayun's Tomb and shot the emperor's sons the next day.",
+    "wikidata": "Q2579303"
+  }
+]

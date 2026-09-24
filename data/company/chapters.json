@@ -1,0 +1,70 @@
+[
+  {
+    "id": "chapter:raj",
+    "type": "chapter",
+    "title": "The Company, 1857 and the Raj",
+    "order": 14,
+    "from": {
+      "value": "1773",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1947",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Thirty-two Governors-General ruled India from Calcutta and Delhi, an office passed from hand to hand, not father to son: first for the Company, then, after 1858, as Viceroys for the Crown. In 1857 the soldiers rose, the last Mughal was made emperor again for four months, and the Rani of Jhansi died fighting. Then five British kings called themselves Emperor of India.",
+    "shape": "tree",
+    "roots": [
+      "person:warren-hastings",
+      "person:lord-elgin-8th",
+      "person:queen-victoria",
+      "person:gangadhar-rao"
+    ],
+    "lists": [
+      {
+        "title": "Leaders of 1857",
+        "members": [
+          "person:mangal-pandey",
+          "person:tatya-tope",
+          "person:kunwar-singh",
+          "person:bakht-khan",
+          "person:maulvi-ahmadullah-shah",
+          "person:rao-tula-ram"
+        ],
+        "note": "Nana Sahib, Begum Hazrat Mahal and Bahadur Shah Zafar sit in their own family trees above.",
+        "word": "Rebel leader"
+      },
+      {
+        "title": "British commanders of 1857",
+        "members": [
+          "person:colin-campbell",
+          "person:henry-havelock",
+          "person:hugh-rose",
+          "person:john-nicholson",
+          "person:william-hodson"
+        ],
+        "word": "General"
+      },
+      {
+        "title": "The Company's first conqueror",
+        "members": [
+          "person:robert-clive"
+        ],
+        "note": "Clive won Plassey in 1757 and took the Diwani of Bengal in 1765, before there was a Governor-General.",
+        "word": "General"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Company_rule_in_India"
+      },
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/British_Raj"
+      }
+    ]
+  }
+]

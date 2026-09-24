@@ -1,0 +1,965 @@
+[
+  {
+    "id": "reign:cornwallis-1786",
+    "type": "reign",
+    "person": "person:cornwallis",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1786-09-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1793-10-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Governor-General_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:warren-hastings-1773",
+    "type": "reign",
+    "person": "person:warren-hastings",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1773-10-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1785-02-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:cornwallis-1805",
+    "type": "reign",
+    "person": "person:cornwallis",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1805-07-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1805-10-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "death",
+    "notes": "Sent back for a second term; he died at Ghazipur ten weeks after landing."
+  },
+  {
+    "id": "reign:john-shore-1793",
+    "type": "reign",
+    "person": "person:john-shore",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1793-10-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1798-03-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:richard-wellesley-1798",
+    "type": "reign",
+    "person": "person:richard-wellesley",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1798-05-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1805-07-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-minto-1807",
+    "type": "reign",
+    "person": "person:lord-minto",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1807-07-31",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1813-10-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:marquess-of-hastings-1813",
+    "type": "reign",
+    "person": "person:marquess-of-hastings",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1813-10-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1823-01-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-amherst-1823",
+    "type": "reign",
+    "person": "person:lord-amherst",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1823-08-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1828-03-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:william-bentinck-1828",
+    "type": "reign",
+    "person": "person:william-bentinck",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1828-07-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1835-03-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-auckland-1836",
+    "type": "reign",
+    "person": "person:lord-auckland",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1836-03-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1842-02-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-ellenborough-1842",
+    "type": "reign",
+    "person": "person:lord-ellenborough",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1842-02-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1844-06-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:henry-hardinge-1844",
+    "type": "reign",
+    "person": "person:henry-hardinge",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1844-07-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1848-01-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:dalhousie-1848",
+    "type": "reign",
+    "person": "person:dalhousie",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1848-01-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1856-02-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:charles-canning-1856",
+    "type": "reign",
+    "person": "person:charles-canning",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1856-02-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1862-03-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-elgin-8th-1862",
+    "type": "reign",
+    "person": "person:lord-elgin-8th",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1862-03-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1863-11-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:john-lawrence-1864",
+    "type": "reign",
+    "person": "person:john-lawrence",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1864-01-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1869-01-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-mayo-1869",
+    "type": "reign",
+    "person": "person:lord-mayo",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1869-01-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1872-02-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-northbrook-1872",
+    "type": "reign",
+    "person": "person:lord-northbrook",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1872-05-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1876-04-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-lytton-1876",
+    "type": "reign",
+    "person": "person:lord-lytton",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1876-04-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1880-06-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-ripon-1880",
+    "type": "reign",
+    "person": "person:lord-ripon",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1880-06-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1884-12-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-dufferin-1884",
+    "type": "reign",
+    "person": "person:lord-dufferin",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1884-12-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1888-12-10",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-lansdowne-1888",
+    "type": "reign",
+    "person": "person:lord-lansdowne",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1888-12-10",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1894-01-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-elgin-9th-1894",
+    "type": "reign",
+    "person": "person:lord-elgin-9th",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1894-01-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1899-01-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-curzon-1899",
+    "type": "reign",
+    "person": "person:lord-curzon",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1899-01-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1905-11-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-minto-ii-1905",
+    "type": "reign",
+    "person": "person:lord-minto-ii",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1905-11-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1910-11-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-hardinge-penshurst-1910",
+    "type": "reign",
+    "person": "person:lord-hardinge-penshurst",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1910-11-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1916-04-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-chelmsford-1916",
+    "type": "reign",
+    "person": "person:lord-chelmsford",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1916-04-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1921-04-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-reading-1921",
+    "type": "reign",
+    "person": "person:lord-reading",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1921-04-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1926-04-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-irwin-1926",
+    "type": "reign",
+    "person": "person:lord-irwin",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1926-04-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1931-04-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-willingdon-1931",
+    "type": "reign",
+    "person": "person:lord-willingdon",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1931-04-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1936-04-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-linlithgow-1936",
+    "type": "reign",
+    "person": "person:lord-linlithgow",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1936-04-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1943-10-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-wavell-1943",
+    "type": "reign",
+    "person": "person:lord-wavell",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1943-10-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1947-02-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:lord-mountbatten-1947",
+    "type": "reign",
+    "person": "person:lord-mountbatten",
+    "polity": "polity:governor-general",
+    "start": {
+      "value": "1947-02-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1947-08-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/List_of_governors-general_of_India"
+      }
+    ],
+    "began": "appointment",
+    "ended": "succession"
+  },
+  {
+    "id": "reign:queen-victoria-1876",
+    "type": "reign",
+    "person": "person:queen-victoria",
+    "polity": "polity:emperor-of-india",
+    "start": {
+      "value": "1876-05-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1901-01-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9439"
+      }
+    ],
+    "began": "proclamation",
+    "ended": "death"
+  },
+  {
+    "id": "reign:edward-vii-1901",
+    "type": "reign",
+    "person": "person:edward-vii",
+    "polity": "polity:emperor-of-india",
+    "start": {
+      "value": "1901-01-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1910-05-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q20875"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:george-v-1910",
+    "type": "reign",
+    "person": "person:george-v",
+    "polity": "polity:emperor-of-india",
+    "start": {
+      "value": "1910-05-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1936-01-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q269412"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:edward-viii-1936",
+    "type": "reign",
+    "person": "person:edward-viii",
+    "polity": "polity:emperor-of-india",
+    "start": {
+      "value": "1936-01-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1936-12-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q590227"
+      }
+    ],
+    "began": "succession",
+    "ended": "abdicated"
+  },
+  {
+    "id": "reign:george-vi-1936",
+    "type": "reign",
+    "person": "person:george-vi",
+    "polity": "polity:emperor-of-india",
+    "start": {
+      "value": "1936-12-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1947-08-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q280856"
+      }
+    ],
+    "began": "succession",
+    "ended": "abdicated",
+    "notes": "India became free on 15 August 1947; he kept the title until June 1948."
+  },
+  {
+    "id": "reign:gangadhar-rao-1843",
+    "type": "reign",
+    "person": "person:gangadhar-rao",
+    "polity": "polity:jhansi",
+    "start": {
+      "value": "1843",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1853-11-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_of_Jhansi"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rani-lakshmibai-1857",
+    "type": "reign",
+    "person": "person:rani-lakshmibai",
+    "polity": "polity:jhansi",
+    "start": {
+      "value": "1857-06-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1858-04-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q183268"
+      }
+    ],
+    "began": "coup",
+    "ended": "deposed",
+    "notes": "Took charge of Jhansi when the rising began; the British stormed the fort in April 1858."
+  }
+]

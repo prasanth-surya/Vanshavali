@@ -1,0 +1,93 @@
+[
+  {
+    "id": "polity:governor-general",
+    "type": "polity",
+    "name": "British India (the Governors-General)",
+    "rulerWord": "Governor-General",
+    "from": {
+      "value": "1773",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1947",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:calcutta"
+      },
+      {
+        "place": "place:delhi",
+        "from": {
+          "value": "1911",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Governor-General_of_India"
+      }
+    ]
+  },
+  {
+    "id": "polity:emperor-of-india",
+    "type": "polity",
+    "name": "Emperors of India (the British Crown)",
+    "rulerWord": "Emperor",
+    "from": {
+      "value": "1876",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1947",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:london"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_of_India"
+      }
+    ],
+    "wikidata": "Q5352166"
+  },
+  {
+    "id": "polity:jhansi",
+    "type": "polity",
+    "name": "Jhansi",
+    "rulerWord": "Raja",
+    "from": {
+      "value": "1804",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1858",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:jhansi"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jhansi_State"
+      }
+    ],
+    "numbered": false
+  }
+]
