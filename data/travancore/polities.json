@@ -1,0 +1,50 @@
+[
+  {
+    "id": "polity:travancore",
+    "type": "polity",
+    "name": "Travancore",
+    "rulerWord": "Maharaja",
+    "from": {
+      "value": "1729",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1949",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:trivandrum"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Travancore"
+      }
+    ]
+  },
+  {
+    "id": "polity:dutch-india",
+    "type": "polity",
+    "name": "Dutch East India Company",
+    "from": {
+      "value": "1602",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1799",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dutch_East_India_Company"
+      }
+    ]
+  }
+]

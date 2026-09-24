@@ -1,0 +1,84 @@
+[
+  {
+    "type": "related_to",
+    "from": "person:dharma-raja",
+    "to": "person:marthanda-varma",
+    "label": "sister's son of",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Travancore"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:marthanda-varma",
+    "to": "person:dharma-raja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Travancore"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:colachel-1741",
+    "to": "place:colachel",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Colachel"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:marthanda-varma",
+    "to": "event:colachel-1741",
+    "side": "polity:travancore",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Travancore"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:eustachius-de-lannoy",
+    "to": "event:colachel-1741",
+    "side": "polity:dutch-india",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Travancore"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:thrippadidanam-1750",
+    "to": "place:trivandrum",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marthanda_Varma"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:temple-entry-1936",
+    "to": "place:trivandrum",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Temple_Entry_Proclamation"
+      }
+    ]
+  }
+]

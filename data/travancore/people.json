@@ -1,0 +1,127 @@
+[
+  {
+    "id": "person:marthanda-varma",
+    "type": "person",
+    "name": "Marthanda Varma",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marthanda_Varma"
+      }
+    ],
+    "born": {
+      "value": "1706",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1758-07-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Made the small kingdom of Travancore strong, beat the Dutch at Colachel in 1741, the first Asian ruler to beat a European navy, and gave his kingdom to the god Padmanabha, ruling as the god's servant.",
+    "epithet": "Beat the Dutch",
+    "wikidata": "Q2596305"
+  },
+  {
+    "id": "person:dharma-raja",
+    "type": "person",
+    "name": "Dharma Raja (Karthika Thirunal)",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Travancore"
+      }
+    ],
+    "born": {
+      "value": "1724",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1798",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Marthanda Varma's nephew, who gave shelter to people fleeing Tipu and built the wall across Travancore's border that Tipu attacked in 1789.",
+    "epithet": "Sheltered those fleeing Tipu",
+    "wikidata": "Q5269245"
+  },
+  {
+    "id": "person:swathi-thirunal",
+    "type": "person",
+    "name": "Swathi Thirunal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Swathi_Thirunal"
+      }
+    ],
+    "born": {
+      "value": "1813-04-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1846-12-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "King from birth, and one of India's great composers, who wrote over 400 songs in seven languages.",
+    "epithet": "The composer king",
+    "wikidata": "Q2283372"
+  },
+  {
+    "id": "person:chithira-thirunal",
+    "type": "person",
+    "name": "Chithira Thirunal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chithira_Thirunal_Balarama_Varma"
+      }
+    ],
+    "born": {
+      "value": "1912-11-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1991-07-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last king of Travancore, who opened the temples to all Hindus whatever their caste in 1936, a first in India.",
+    "epithet": "Opened the temples to all",
+    "wikidata": "Q1766094"
+  },
+  {
+    "id": "person:eustachius-de-lannoy",
+    "type": "person",
+    "name": "Eustachius de Lannoy",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eustachius_De_Lannoy"
+      }
+    ],
+    "born": {
+      "value": "1715",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1777",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Dutch commander captured at Colachel, who joined Travancore and trained its army for 36 years. Known as the Great Captain.",
+    "epithet": "The Dutch captain who changed sides",
+    "wikidata": "Q2186986"
+  }
+]

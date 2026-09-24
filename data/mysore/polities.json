@@ -1,0 +1,69 @@
+[
+  {
+    "id": "polity:mysore",
+    "type": "polity",
+    "name": "Mysore (the Wodeyars)",
+    "rulerWord": "Maharaja",
+    "from": {
+      "value": "1399",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1950",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:mysore"
+      },
+      {
+        "place": "place:srirangapatna",
+        "from": {
+          "value": "1610",
+          "precision": "year",
+          "certainty": "estimated"
+        },
+        "to": {
+          "value": "1799",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mysore"
+      }
+    ]
+  },
+  {
+    "id": "polity:mysore-sultans",
+    "type": "polity",
+    "name": "Mysore under Hyder Ali and Tipu",
+    "rulerWord": "Sultan",
+    "from": {
+      "value": "1761",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1799",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:srirangapatna"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ]
+  }
+]

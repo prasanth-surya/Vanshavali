@@ -1,0 +1,147 @@
+[
+  {
+    "id": "reign:hyder-ali-1761",
+    "type": "reign",
+    "person": "person:hyder-ali",
+    "polity": "polity:mysore-sultans",
+    "start": {
+      "value": "1761",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1782-12-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1569078"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:tipu-sultan-1782",
+    "type": "reign",
+    "person": "person:tipu-sultan",
+    "polity": "polity:mysore-sultans",
+    "start": {
+      "value": "1782-12-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1799-05-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q10088"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:chikka-devaraja-wodeyar-1672",
+    "type": "reign",
+    "person": "person:chikka-devaraja-wodeyar",
+    "polity": "polity:mysore",
+    "start": {
+      "value": "1672",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1704",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chikka_Devaraja"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:krishnaraja-wodeyar-iii-1799",
+    "type": "reign",
+    "person": "person:krishnaraja-wodeyar-iii",
+    "polity": "polity:mysore",
+    "start": {
+      "value": "1799-06-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1868-03-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnaraja_Wadiyar_III"
+      }
+    ],
+    "began": "appointment",
+    "ended": "death",
+    "notes": "The British ran the state for him from 1831 to 1881."
+  },
+  {
+    "id": "reign:chamarajendra-wodeyar-x-1868",
+    "type": "reign",
+    "person": "person:chamarajendra-wodeyar-x",
+    "polity": "polity:mysore",
+    "start": {
+      "value": "1868-03-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1894-12-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chamarajendra_Wadiyar_X"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:krishnaraja-wodeyar-iv-1894",
+    "type": "reign",
+    "person": "person:krishnaraja-wodeyar-iv",
+    "polity": "polity:mysore",
+    "start": {
+      "value": "1894-12-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1940-08-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishna_Raja_Wadiyar_IV"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  }
+]

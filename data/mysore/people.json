@@ -1,0 +1,221 @@
+[
+  {
+    "id": "person:fath-muhammad",
+    "type": "person",
+    "name": "Fath Muhammad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyder_Ali"
+      }
+    ],
+    "died": {
+      "value": "1725",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Hyder Ali's father, a soldier who commanded for the Wodeyars and died in battle when Hyder was small."
+  },
+  {
+    "id": "person:hyder-ali",
+    "type": "person",
+    "name": "Hyder Ali",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1569078"
+      }
+    ],
+    "wikidata": "Q1569078",
+    "born": {
+      "value": "1720",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1782-12-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A soldier who could not read, who rose to command Mysore's army and in 1761 made its king a prisoner in his own palace. He beat the British in the field, nearly took Madras, and used iron rockets long before Europe.",
+    "epithet": "The soldier who took Mysore",
+    "famous": true,
+    "gk": true
+  },
+  {
+    "id": "person:fakhr-un-nisa",
+    "type": "person",
+    "name": "Fakhr-un-Nisa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ],
+    "gender": "f",
+    "hook": "Hyder Ali's wife and Tipu's mother."
+  },
+  {
+    "id": "person:tipu-sultan",
+    "type": "person",
+    "name": "Tipu Sultan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q10088"
+      }
+    ],
+    "wikidata": "Q10088",
+    "born": {
+      "value": "1751-12-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1799-05-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Tiger of Mysore. He fought the British in four wars, built rockets that could fly two kilometres, planted new crops and made silk at home, and died sword in hand at the gate of his fort rather than live as their pensioner.",
+    "epithet": "The Tiger of Mysore",
+    "famous": true,
+    "gk": true
+  },
+  {
+    "id": "person:ruqaya-banu-begum",
+    "type": "person",
+    "name": "Ruqaya Banu Begum",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ],
+    "gender": "f",
+    "hook": "Tipu's wife, married in 1774."
+  },
+  {
+    "id": "person:chikka-devaraja-wodeyar",
+    "type": "person",
+    "name": "Chikka Devaraja Wodeyar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chikka_Devaraja"
+      }
+    ],
+    "born": {
+      "value": "1645",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1704",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The strongest Wodeyar king, who paid Aurangzeb tribute and got the title Raja in return.",
+    "wikidata": "Q5097433"
+  },
+  {
+    "id": "person:krishnaraja-wodeyar-iii",
+    "type": "person",
+    "name": "Krishnaraja Wodeyar III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnaraja_Wadiyar_III"
+      }
+    ],
+    "born": {
+      "value": "1794-07-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1868-03-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A boy of five put back on the throne by the British after Tipu's death. They took his government away in 1831 and gave it back only to his adopted son.",
+    "wikidata": "Q3817019"
+  },
+  {
+    "id": "person:chamarajendra-wodeyar-x",
+    "type": "person",
+    "name": "Chamarajendra Wodeyar X",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chamarajendra_Wadiyar_X"
+      }
+    ],
+    "born": {
+      "value": "1863-02-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1894-12-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Adopted by Krishnaraja III; the British gave Mysore back to him in 1881.",
+    "wikidata": "Q3666053"
+  },
+  {
+    "id": "person:krishnaraja-wodeyar-iv",
+    "type": "person",
+    "name": "Krishnaraja Wodeyar IV",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishna_Raja_Wadiyar_IV"
+      }
+    ],
+    "born": {
+      "value": "1884-06-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1940-08-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Called the saint-king by Gandhi. Under him Mysore got Asia's first hydroelectric plant, the Krishna Raja Sagara dam and India's first university outside the presidencies.",
+    "epithet": "The saint-king",
+    "wikidata": "Q2429324"
+  },
+  {
+    "id": "person:eyre-coote",
+    "type": "person",
+    "name": "Eyre Coote",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eyre_Coote_(East_India_Company_officer)"
+      }
+    ],
+    "born": {
+      "value": "1726",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1783-04-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The British general who beat the French at Wandiwash in 1760 and Hyder Ali at Porto Novo in 1781.",
+    "wikidata": "Q2613325"
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "event:colachel-1741",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Colachel",
+    "date": {
+      "value": "1741-08-10",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The Dutch landed an army to put their own man on Travancore's throne. Marthanda Varma's soldiers beat them on the beach and captured their commander. No European power tried to conquer Travancore again.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Colachel"
+      }
+    ],
+    "place": "place:colachel",
+    "outcome": "Travancore's win. De Lannoy changed sides.",
+    "wikidata": "Q2663849",
+    "winners": [
+      "polity:travancore"
+    ]
+  },
+  {
+    "id": "event:thrippadidanam-1750",
+    "type": "event",
+    "kind": "other",
+    "name": "The kingdom is given to the god",
+    "date": {
+      "value": "1750-01-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Marthanda Varma laid his sword before the god Padmanabha at Thiruvananthapuram and gave him the kingdom. Every king after him ruled as Padmanabha Dasa, the god's servant.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marthanda_Varma"
+      }
+    ],
+    "place": "place:trivandrum"
+  },
+  {
+    "id": "event:temple-entry-1936",
+    "type": "event",
+    "kind": "other",
+    "name": "Temple Entry Proclamation",
+    "date": {
+      "value": "1936-11-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Chithira Thirunal opened all of Travancore's temples to every Hindu, including those once kept out as 'untouchable'. Gandhi called it a miracle of modern times.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Temple_Entry_Proclamation"
+      }
+    ],
+    "place": "place:trivandrum"
+  }
+]

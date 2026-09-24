@@ -1,0 +1,176 @@
+[
+  {
+    "id": "event:hyder-power-1761",
+    "type": "event",
+    "kind": "other",
+    "name": "Hyder Ali takes charge of Mysore",
+    "date": {
+      "value": "1761",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Hyder Ali pushed aside the minister and the king and ran Mysore himself. The Wodeyar king stayed in his palace with a pension.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyder_Ali"
+      }
+    ],
+    "place": "place:srirangapatna"
+  },
+  {
+    "id": "event:pollilur-1780",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Pollilur",
+    "date": {
+      "value": "1780-09-10",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Tipu's cavalry and rockets destroyed a British column under Colonel Baillie near Kanchipuram. Few British armies in India were ever beaten so badly. Tipu had the victory painted on the walls of his summer palace.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Pollilur_(1780)"
+      }
+    ],
+    "place": "place:pollilur",
+    "outcome": "Mysore's win. Over 3,000 Company soldiers killed or captured.",
+    "wikidata": "Q568613",
+    "winners": [
+      "polity:mysore-sultans"
+    ],
+    "series": {
+      "title": "The Anglo-Mysore wars",
+      "n": 2,
+      "of": 4
+    },
+    "against": "East India Company"
+  },
+  {
+    "id": "event:porto-novo-1781",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Porto Novo",
+    "date": {
+      "value": "1781-07-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Eyre Coote's smaller army beat Hyder Ali on the coast south of Madras and saved the Carnatic for the Company.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyder_Ali"
+      }
+    ],
+    "place": "place:porto-novo",
+    "outcome": "British win.",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The Anglo-Mysore wars",
+      "n": 2,
+      "of": 4
+    }
+  },
+  {
+    "id": "event:hyder-death-1782",
+    "type": "event",
+    "kind": "death",
+    "name": "Hyder Ali dies",
+    "date": {
+      "value": "1782-12-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Hyder died of a cancer on his back in camp at Chittoor in the middle of the war. His officers hid his death until Tipu could arrive.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyder_Ali"
+      }
+    ],
+    "place": "place:chittoor"
+  },
+  {
+    "id": "event:mangalore-1784",
+    "type": "event",
+    "kind": "treaty",
+    "name": "Treaty of Mangalore",
+    "date": {
+      "value": "1784-03-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Tipu and the Company made peace and gave back what each had taken. It was the last time an Indian power dictated terms to the British.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Mangalore"
+      }
+    ],
+    "place": "place:mangalore"
+  },
+  {
+    "id": "event:srirangapatna-1792",
+    "type": "event",
+    "kind": "treaty",
+    "name": "Tipu gives up half his kingdom",
+    "date": {
+      "value": "1792-03-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Beaten by Cornwallis with the Marathas and the Nizam, Tipu gave up half of Mysore and a huge fine, and sent two of his small sons to Cornwallis as hostages until it was paid.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ],
+    "place": "place:srirangapatna",
+    "outcome": "British win. Tipu's sons rode out of the fort on elephants as hostages.",
+    "winners": [
+      "polity:east-india-company"
+    ]
+  },
+  {
+    "id": "event:srirangapatna-1799",
+    "type": "event",
+    "kind": "siege",
+    "name": "Tipu dies at Srirangapatna",
+    "date": {
+      "value": "1799-05-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The British stormed the breach in Tipu's island fort in the afternoon heat. Tipu went to the fight instead of hiding and was killed at the water gate. His body was found under a pile of dead by torchlight.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ],
+    "place": "place:srirangapatna",
+    "outcome": "British win. Mysore was given back to the Wodeyars, under British control.",
+    "wikidata": "Q815204",
+    "winners": [
+      "polity:east-india-company"
+    ],
+    "series": {
+      "title": "The Anglo-Mysore wars",
+      "n": 4,
+      "of": 4
+    }
+  }
+]

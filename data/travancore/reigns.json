@@ -1,0 +1,99 @@
+[
+  {
+    "id": "reign:marthanda-varma-1729",
+    "type": "reign",
+    "person": "person:marthanda-varma",
+    "polity": "polity:travancore",
+    "start": {
+      "value": "1729",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1758-07-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Marthanda_Varma"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:dharma-raja-1758",
+    "type": "reign",
+    "person": "person:dharma-raja",
+    "polity": "polity:travancore",
+    "start": {
+      "value": "1758-07-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1798",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Travancore"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:swathi-thirunal-1829",
+    "type": "reign",
+    "person": "person:swathi-thirunal",
+    "polity": "polity:travancore",
+    "start": {
+      "value": "1829",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1846-12-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Swathi_Thirunal"
+      }
+    ],
+    "began": "succession",
+    "ended": "death",
+    "notes": "King from birth in 1813; his mother and aunt ruled for him until 1829."
+  },
+  {
+    "id": "reign:chithira-thirunal-1931",
+    "type": "reign",
+    "person": "person:chithira-thirunal",
+    "polity": "polity:travancore",
+    "start": {
+      "value": "1931",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1949",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chithira_Thirunal_Balarama_Varma"
+      }
+    ],
+    "began": "succession",
+    "ended": "abdicated"
+  }
+]

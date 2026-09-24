@@ -1,0 +1,294 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:hyder-ali",
+    "to": "person:fath-muhammad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyder_Ali"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:hyder-ali",
+    "to": "person:fakhr-un-nisa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:tipu-sultan",
+    "to": "person:hyder-ali",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:tipu-sultan",
+    "to": "person:fakhr-un-nisa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:tipu-sultan",
+    "to": "person:ruqaya-banu-begum",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:hyder-ali",
+    "to": "person:tipu-sultan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:chamarajendra-wodeyar-x",
+    "to": "person:krishnaraja-wodeyar-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chamarajendra_Wadiyar_X"
+      }
+    ],
+    "kind": "adopted"
+  },
+  {
+    "type": "child_of",
+    "from": "person:krishnaraja-wodeyar-iv",
+    "to": "person:chamarajendra-wodeyar-x",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishna_Raja_Wadiyar_IV"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:krishnaraja-wodeyar-iii",
+    "to": "person:chamarajendra-wodeyar-x",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mysore"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:chamarajendra-wodeyar-x",
+    "to": "person:krishnaraja-wodeyar-iv",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Mysore"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:hyder-power-1761",
+    "to": "place:srirangapatna",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyder_Ali"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:pollilur-1780",
+    "to": "place:pollilur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Pollilur_(1780)"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:tipu-sultan",
+    "to": "event:pollilur-1780",
+    "side": "polity:mysore-sultans",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hyder-ali",
+    "to": "event:pollilur-1780",
+    "side": "polity:mysore-sultans",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyder_Ali"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:porto-novo-1781",
+    "to": "place:porto-novo",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyder_Ali"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:eyre-coote",
+    "to": "event:porto-novo-1781",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyder_Ali"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:hyder-ali",
+    "to": "event:porto-novo-1781",
+    "side": "polity:mysore-sultans",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyder_Ali"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:hyder-death-1782",
+    "to": "place:chittoor",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hyder_Ali"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:mangalore-1784",
+    "to": "place:mangalore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Mangalore"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:srirangapatna-1792",
+    "to": "place:srirangapatna",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:tipu-sultan",
+    "to": "event:srirangapatna-1792",
+    "side": "polity:mysore-sultans",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:cornwallis",
+    "to": "event:srirangapatna-1792",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:srirangapatna-1799",
+    "to": "place:srirangapatna",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:tipu-sultan",
+    "to": "event:srirangapatna-1799",
+    "side": "polity:mysore-sultans",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:arthur-wellesley",
+    "to": "event:srirangapatna-1799",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"
+      }
+    ]
+  }
+]
