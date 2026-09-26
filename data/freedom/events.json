@@ -1,0 +1,822 @@
+[
+  {
+    "id": "event:congress-1885",
+    "type": "event",
+    "kind": "founding",
+    "name": "The Indian National Congress is born",
+    "date": {
+      "value": "1885-12-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Seventy-two men met in a Bombay college over Christmas and formed the Indian National Congress, to ask the British, politely at first, for a say in running India.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_National_Congress"
+      }
+    ],
+    "place": "place:bombay"
+  },
+  {
+    "id": "event:bengal-partition-1905",
+    "type": "event",
+    "kind": "other",
+    "name": "Bengal is cut in two",
+    "date": {
+      "value": "1905-10-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Lord Curzon split Bengal into a Hindu west and a Muslim east. Bengalis saw it as divide and rule, tied rakhis on each other's wrists, burned British cloth and bought Indian-made, swadeshi, goods instead.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)"
+      }
+    ],
+    "place": "place:calcutta"
+  },
+  {
+    "id": "event:muslim-league-1906",
+    "type": "event",
+    "kind": "founding",
+    "name": "The Muslim League is founded",
+    "date": {
+      "value": "1906-12-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Muslim leaders met at Dhaka and formed the All-India Muslim League to speak for Muslims, who feared being outvoted by Hindus.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/All-India_Muslim_League"
+      }
+    ],
+    "place": "place:dhaka"
+  },
+  {
+    "id": "event:surat-split-1907",
+    "type": "event",
+    "kind": "other",
+    "name": "Congress splits at Surat",
+    "date": {
+      "value": "1907-12-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The Congress meeting broke up in a fight between the Moderates, who wanted to ask nicely, and the Extremists of Tilak, who wanted to fight. Shoes were thrown.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_independence_movement"
+      }
+    ],
+    "place": "place:surat"
+  },
+  {
+    "id": "event:khudiram-1908",
+    "type": "event",
+    "kind": "death",
+    "name": "Khudiram Bose is hanged",
+    "date": {
+      "value": "1908-08-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Eighteen-year-old Khudiram threw a bomb at a carriage he thought carried a hated judge. It killed two Englishwomen. He was hanged at Muzaffarpur, the youngest of the revolutionaries.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_independence_movement"
+      }
+    ],
+    "place": "place:calcutta"
+  },
+  {
+    "id": "event:morley-minto-1909",
+    "type": "event",
+    "kind": "treaty",
+    "name": "Separate seats for Muslims",
+    "date": {
+      "value": "1909-05-25",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The Morley–Minto reforms gave Indians a few more seats on the councils and gave Muslims their own separate electorates, a seed of Partition.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Councils_Act_1909"
+      }
+    ],
+    "place": "place:london"
+  },
+  {
+    "id": "event:ghadar-1913",
+    "type": "event",
+    "kind": "founding",
+    "name": "The Ghadar Party",
+    "date": {
+      "value": "1913-07-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Indian farmers and students in California formed the Ghadar party to start a revolt in India. Their plan for 1915 was betrayed.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghadar_Movement"
+      }
+    ],
+    "place": "place:london"
+  },
+  {
+    "id": "event:lucknow-pact-1916",
+    "type": "event",
+    "kind": "treaty",
+    "name": "Congress and the League agree at Lucknow",
+    "date": {
+      "value": "1916-12-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Tilak and Jinnah brought the Congress and the Muslim League together to ask for self-rule, with separate seats for Muslims. It did not last.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lucknow_Pact"
+      }
+    ],
+    "place": "place:lucknow"
+  },
+  {
+    "id": "event:champaran-1917",
+    "type": "event",
+    "kind": "other",
+    "name": "Gandhi's first fight in India: Champaran",
+    "date": {
+      "value": "1917-04-10",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "A farmer, Raj Kumar Shukla, begged Gandhi to come and see how planters forced farmers to grow indigo. Gandhi went, refused to leave when ordered, and won. It was his first satyagraha in India.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Champaran_Satyagraha"
+      }
+    ],
+    "place": "place:champaran"
+  },
+  {
+    "id": "event:rowlatt-1919",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Rowlatt Act",
+    "date": {
+      "value": "1919-03-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "A new law let the government jail anyone without trial. Gandhi called the whole country to a hartal, a day of strike and prayer, the first all-India protest.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rowlatt_Act"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:jallianwala-bagh-1919",
+    "type": "event",
+    "kind": "death",
+    "name": "The Jallianwala Bagh massacre",
+    "date": {
+      "value": "1919-04-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "On Baisakhi day thousands gathered in a walled garden in Amritsar. General Dyer blocked the only exit and had his men fire 1,650 rounds into the crowd for ten minutes. Hundreds died, some jumping into a well. India never forgave it.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre"
+      }
+    ],
+    "place": "place:amritsar"
+  },
+  {
+    "id": "event:non-cooperation-1920",
+    "type": "event",
+    "kind": "other",
+    "name": "Non-Cooperation begins",
+    "date": {
+      "value": "1920-09-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Gandhi asked Indians to stop helping the British run India: leave their schools, courts and jobs, give back their medals, burn foreign cloth and spin khadi. Millions did.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922)"
+      }
+    ],
+    "place": "place:calcutta"
+  },
+  {
+    "id": "event:chauri-chaura-1922",
+    "type": "event",
+    "kind": "death",
+    "name": "Chauri Chaura",
+    "date": {
+      "value": "1922-02-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "A crowd of protesters set fire to a police station and 22 policemen died. Gandhi, shocked, called off the whole movement, and was jailed for six years.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chauri_Chaura_incident"
+      }
+    ],
+    "place": "place:chauri-chaura"
+  },
+  {
+    "id": "event:kakori-1925",
+    "type": "event",
+    "kind": "other",
+    "name": "The Kakori train robbery",
+    "date": {
+      "value": "1925-08-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Ten revolutionaries stopped a train near Lucknow and took the government's cash to buy arms. Four were hanged, including Bismil and Ashfaqulla.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakori_conspiracy"
+      }
+    ],
+    "place": "place:kakori"
+  },
+  {
+    "id": "event:simon-1928",
+    "type": "event",
+    "kind": "other",
+    "name": "'Simon, go back!'",
+    "date": {
+      "value": "1928-02-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Britain sent a commission to plan India's future with not one Indian on it. Black flags met it everywhere. At Lahore the police beat the protesters and Lala Lajpat Rai died of his injuries.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Simon_Commission"
+      }
+    ],
+    "place": "place:lahore"
+  },
+  {
+    "id": "event:bardoli-1928",
+    "type": "event",
+    "kind": "other",
+    "name": "The farmers of Bardoli",
+    "date": {
+      "value": "1928-06",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "When taxes were raised, the farmers of Bardoli in Gujarat refused to pay. Vallabhbhai Patel led them, the government backed down, and the farmers named him Sardar.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bardoli_Satyagraha"
+      }
+    ],
+    "place": "place:surat"
+  },
+  {
+    "id": "event:assembly-bomb-1929",
+    "type": "event",
+    "kind": "other",
+    "name": "Bhagat Singh's bombs in the Assembly",
+    "date": {
+      "value": "1929-04-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Bhagat Singh and Batukeshwar Dutt threw two bombs into the empty benches of the Central Assembly in Delhi, scattered leaflets, shouted 'Inquilab Zindabad' and waited to be arrested. Nobody was hurt.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_independence_movement"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:purna-swaraj-1930",
+    "type": "event",
+    "kind": "other",
+    "name": "Purna Swaraj: full freedom",
+    "date": {
+      "value": "1930-01-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "At midnight on the banks of the Ravi at Lahore, Nehru raised the flag and the Congress asked for complete independence, not just self-rule. 26 January became Independence Day, and later Republic Day.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Purna_Swaraj"
+      }
+    ],
+    "place": "place:lahore"
+  },
+  {
+    "id": "event:dandi-1930",
+    "type": "event",
+    "kind": "other",
+    "name": "The Salt March",
+    "date": {
+      "value": "1930-03-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Gandhi and 78 followers walked 385 km from Sabarmati to the sea at Dandi, gathering crowds at every village. On 6 April he picked up a lump of salt and broke the British salt law. Sixty thousand people were jailed for making salt that year.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salt_March"
+      }
+    ],
+    "place": "place:dandi",
+    "end": {
+      "value": "1930-04-06",
+      "precision": "day",
+      "certainty": "estimated"
+    }
+  },
+  {
+    "id": "event:chittagong-1930",
+    "type": "event",
+    "kind": "battle",
+    "name": "The Chittagong armoury raid",
+    "date": {
+      "value": "1930-04-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Surya Sen and sixty young men and women seized the police and army armouries at Chittagong, cut the telegraph lines and raised the flag. They held out in the hills for days.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chittagong_armoury_raid"
+      }
+    ],
+    "place": "place:chittagong",
+    "outcome": "The raiders were hunted down; Surya Sen was hanged in 1934.",
+    "against": "The British police and army",
+    "winners": [
+      "The British police and army"
+    ]
+  },
+  {
+    "id": "event:gandhi-irwin-1931",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Gandhi–Irwin Pact",
+    "date": {
+      "value": "1931-03-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Gandhi and the Viceroy, Lord Irwin, met as equals and agreed: prisoners freed, salt-making allowed, and Gandhi would go to London to talk. Churchill fumed at 'the half-naked fakir'.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gandhi–Irwin_Pact"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:bhagat-singh-hanged-1931",
+    "type": "event",
+    "kind": "death",
+    "name": "Bhagat Singh, Sukhdev and Rajguru are hanged",
+    "date": {
+      "value": "1931-03-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The three were hanged in Lahore jail a day early, in the evening, to avoid crowds. Bhagat Singh was 23. The whole country mourned.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_independence_movement"
+      }
+    ],
+    "place": "place:lahore"
+  },
+  {
+    "id": "event:poona-pact-1932",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Poona Pact",
+    "date": {
+      "value": "1932-09-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Gandhi fasted in jail against separate electorates for the 'untouchables'. Ambedkar, under huge pressure, agreed instead to reserved seats for them within the general vote.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Poona_Pact"
+      }
+    ],
+    "place": "place:pune"
+  },
+  {
+    "id": "event:goi-act-1935",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Government of India Act, 1935",
+    "date": {
+      "value": "1935-08-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Elected Indian ministers would now run the provinces. In the 1937 elections the Congress won in most of them.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Government_of_India_Act_1935"
+      }
+    ],
+    "place": "place:london"
+  },
+  {
+    "id": "event:lahore-resolution-1940",
+    "type": "event",
+    "kind": "other",
+    "name": "The Lahore Resolution: the demand for Pakistan",
+    "date": {
+      "value": "1940-03-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "At Lahore the Muslim League asked for separate states for Muslims in the north-west and east of India. The idea of Pakistan was now on the table.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lahore_Resolution"
+      }
+    ],
+    "place": "place:lahore"
+  },
+  {
+    "id": "event:bose-escape-1941",
+    "type": "event",
+    "kind": "other",
+    "name": "Bose escapes",
+    "date": {
+      "value": "1941-01-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Under house arrest in Calcutta, Bose grew a beard, dressed as a Pathan and slipped away by car and train to Kabul, then Moscow and Berlin.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose"
+      }
+    ],
+    "place": "place:calcutta"
+  },
+  {
+    "id": "event:cripps-1942",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Cripps Mission fails",
+    "date": {
+      "value": "1942-03",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "With Japan at India's door, Britain offered freedom after the war. Gandhi called it 'a post-dated cheque on a failing bank'. Both Congress and the League said no.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cripps_Mission"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:quit-india-1942",
+    "type": "event",
+    "kind": "other",
+    "name": "Quit India",
+    "date": {
+      "value": "1942-08-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "'Do or die,' Gandhi told the crowd at Gowalia Tank in Bombay. By morning every Congress leader was in jail. The country rose anyway: railway lines torn up, police stations burned, a hundred thousand arrested.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Quit_India_Movement"
+      }
+    ],
+    "place": "place:bombay"
+  },
+  {
+    "id": "event:ina-1943",
+    "type": "event",
+    "kind": "founding",
+    "name": "Netaji takes the Indian National Army",
+    "date": {
+      "value": "1943-07-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "In Singapore Bose took command of the Indian National Army, made from Indian prisoners of war, formed a women's regiment named after the Rani of Jhansi, and set up a Free India government. 'Chalo Dilli!'",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_National_Army"
+      }
+    ],
+    "place": "place:singapore"
+  },
+  {
+    "id": "event:imphal-1944",
+    "type": "event",
+    "kind": "battle",
+    "name": "The INA at Imphal",
+    "date": {
+      "value": "1944-03",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "summary": "The INA marched with the Japanese into Manipur and raised the flag at Moirang, but the monsoon, hunger and the British held them at Imphal and Kohima, and they fell back.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Imphal"
+      }
+    ],
+    "place": "place:imphal",
+    "end": {
+      "value": "1944-07",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "outcome": "British win. The INA's march to Delhi ended in the hills.",
+    "against": "The British Indian Army",
+    "winners": [
+      "The British Indian Army"
+    ]
+  },
+  {
+    "id": "event:bose-death-1945",
+    "type": "event",
+    "kind": "death",
+    "name": "Netaji dies in a plane crash",
+    "date": {
+      "value": "1945-08-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Bose's plane crashed on take-off at Taipei and he died of his burns that night, according to most accounts. Many Indians refused to believe it for decades.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Death_of_Subhas_Chandra_Bose"
+      }
+    ],
+    "place": "place:taipei"
+  },
+  {
+    "id": "event:ina-trials-1945",
+    "type": "event",
+    "kind": "other",
+    "name": "The Red Fort trials",
+    "date": {
+      "value": "1945-11-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Three INA officers, a Hindu, a Muslim and a Sikh, were tried together at the Red Fort. Nehru put on his lawyer's gown to defend them. The whole country took their side and the sentences were dropped.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/INA_trials"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:navy-mutiny-1946",
+    "type": "event",
+    "kind": "other",
+    "name": "The sailors rise in Bombay",
+    "date": {
+      "value": "1946-02-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Indian sailors of the Royal Indian Navy went on strike in Bombay over bad food and insults, raised the Congress, League and Communist flags together, and 78 ships joined. Britain saw it could no longer trust its Indian army.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Royal_Indian_Navy_mutiny"
+      }
+    ],
+    "place": "place:bombay"
+  },
+  {
+    "id": "event:cabinet-mission-1946",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Cabinet Mission plan",
+    "date": {
+      "value": "1946-05-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Three British ministers offered a united India with a weak centre and grouped provinces. Both sides said yes, then no.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:direct-action-1946",
+    "type": "event",
+    "kind": "death",
+    "name": "Direct Action Day",
+    "date": {
+      "value": "1946-08-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The League called a day of protest in Calcutta. It turned into four days of killing between Hindus and Muslims; thousands died. The riots spread to Noakhali, Bihar and Punjab.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Direct_Action_Day"
+      }
+    ],
+    "place": "place:calcutta"
+  },
+  {
+    "id": "event:constituent-assembly-1946",
+    "type": "event",
+    "kind": "founding",
+    "name": "The Constituent Assembly meets",
+    "date": {
+      "value": "1946-12-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Elected members met in New Delhi to write free India's Constitution, with Rajendra Prasad in the chair and Ambedkar heading the drafting. The League stayed away.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:attlee-1947",
+    "type": "event",
+    "kind": "other",
+    "name": "Britain says it will leave",
+    "date": {
+      "value": "1947-02-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Prime Minister Attlee told Parliament that Britain would hand over power by June 1948 and sent Mountbatten as the last Viceroy.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Independence_Act_1947"
+      }
+    ],
+    "place": "place:london"
+  },
+  {
+    "id": "event:mountbatten-plan-1947",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The plan to divide India",
+    "date": {
+      "value": "1947-06-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Mountbatten announced that India would be split into two countries, India and Pakistan, and freedom brought forward to August. Congress and the League both accepted. Gandhi did not.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Partition_of_India"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:independence-1947",
+    "type": "event",
+    "kind": "other",
+    "name": "Freedom at midnight",
+    "date": {
+      "value": "1947-08-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "At midnight Nehru spoke of India's 'tryst with destiny'. Pakistan had been born the day before. Gandhi was in Calcutta, fasting to stop the killing, and did not attend.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Independence_Act_1947"
+      }
+    ],
+    "place": "place:delhi"
+  },
+  {
+    "id": "event:partition-1947",
+    "type": "event",
+    "kind": "death",
+    "name": "Partition",
+    "date": {
+      "value": "1947-08-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Radcliffe's line was published two days after freedom. Some 15 million people crossed it in both directions, and perhaps a million died in the violence. The largest migration in history.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Partition_of_India"
+      }
+    ],
+    "place": "place:lahore"
+  }
+]

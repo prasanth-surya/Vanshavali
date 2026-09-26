@@ -1,0 +1,1225 @@
+[
+  {
+    "id": "person:mahatma-gandhi",
+    "type": "person",
+    "name": "Mahatma Gandhi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1001"
+      }
+    ],
+    "wikidata": "Q1001",
+    "born": {
+      "value": "1869-10-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1948-01-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Came home from South Africa in 1915 and taught India to fight without weapons: refuse to obey unjust laws, spin your own cloth, go to jail smiling. He led the country through Champaran, Non-Cooperation, the Salt March and Quit India, and was shot dead five months after freedom.",
+    "epithet": "Father of the Nation"
+  },
+  {
+    "id": "person:kasturba-gandhi",
+    "type": "person",
+    "name": "Kasturba Gandhi",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q264908"
+      }
+    ],
+    "wikidata": "Q264908",
+    "born": {
+      "value": "1869-04-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1944-02-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Gandhi's wife from the age of 13, who went to jail many times herself and died a prisoner in the Aga Khan Palace."
+  },
+  {
+    "id": "person:jawaharlal-nehru",
+    "type": "person",
+    "name": "Jawaharlal Nehru",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1047"
+      }
+    ],
+    "wikidata": "Q1047",
+    "born": {
+      "value": "1889-11-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1964-05-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Gandhi's chosen heir, who raised the flag of full freedom at Lahore in 1929, spent nine years in British jails, and became free India's first Prime Minister. Children called him Chacha Nehru.",
+    "epithet": "First Prime Minister"
+  },
+  {
+    "id": "person:motilal-nehru",
+    "type": "person",
+    "name": "Motilal Nehru",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q380148"
+      }
+    ],
+    "wikidata": "Q380148",
+    "born": {
+      "value": "1861-05-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1931-02-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A rich lawyer who gave up his English ways for Gandhi's cause. Twice Congress president and Jawaharlal's father."
+  },
+  {
+    "id": "person:vallabhbhai-patel",
+    "type": "person",
+    "name": "Vallabhbhai Patel",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q9455"
+      }
+    ],
+    "wikidata": "Q9455",
+    "born": {
+      "value": "1875-10-31",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1950-12-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The farmers of Bardoli called him Sardar, the chief, after he led their tax strike in 1928. After 1947 he talked and pushed 562 princely states into joining India.",
+    "epithet": "The Iron Man of India"
+  },
+  {
+    "id": "person:b-r-ambedkar",
+    "type": "person",
+    "name": "B. R. Ambedkar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q231690"
+      }
+    ],
+    "wikidata": "Q231690",
+    "born": {
+      "value": "1891-04-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1956-12-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Born into a caste treated as 'untouchable', he studied at Columbia and London, fought all his life for Dalit rights, and wrote free India's Constitution.",
+    "epithet": "Father of the Constitution"
+  },
+  {
+    "id": "person:subhas-chandra-bose",
+    "type": "person",
+    "name": "Subhas Chandra Bose",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2153"
+      }
+    ],
+    "wikidata": "Q2153",
+    "born": {
+      "value": "1897-01-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1945-08-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Netaji. He believed freedom had to be fought for, escaped house arrest in 1941 in disguise, reached Germany and Japan, and led the Indian National Army towards India. 'Give me blood and I will give you freedom.' He died in a plane crash in 1945, say most accounts.",
+    "epithet": "Netaji"
+  },
+  {
+    "id": "person:muhammad-ali-jinnah",
+    "type": "person",
+    "name": "Muhammad Ali Jinnah",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q160554"
+      }
+    ],
+    "wikidata": "Q160554",
+    "born": {
+      "value": "1876-12-25",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1948-09-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Once called the ambassador of Hindu–Muslim unity, he came to believe Muslims needed their own country, demanded Pakistan in 1940 and became its founder in 1947.",
+    "epithet": "Founder of Pakistan"
+  },
+  {
+    "id": "person:rabindranath-tagore",
+    "type": "person",
+    "name": "Rabindranath Tagore",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q7241"
+      }
+    ],
+    "wikidata": "Q7241",
+    "born": {
+      "value": "1861-05-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1941-08-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The poet who wrote Jana Gana Mana and Amar Shonar Bangla, won the Nobel Prize in 1913, and gave back his knighthood after Jallianwala Bagh.",
+    "epithet": "The poet who wrote the anthem"
+  },
+  {
+    "id": "person:bal-gangadhar-tilak",
+    "type": "person",
+    "name": "Bal Gangadhar Tilak",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q312555"
+      }
+    ],
+    "wikidata": "Q312555",
+    "born": {
+      "value": "1856-07-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1920-08-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "'Swaraj is my birthright and I shall have it.' The first leader to ask for full freedom and to bring ordinary people into the fight, with Ganesh festivals and fiery newspapers.",
+    "epithet": "Swaraj is my birthright"
+  },
+  {
+    "id": "person:dadabhai-naoroji",
+    "type": "person",
+    "name": "Dadabhai Naoroji",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q10240"
+      }
+    ],
+    "wikidata": "Q10240",
+    "born": {
+      "value": "1825-09-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1917-06-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Grand Old Man of India, who showed how Britain was draining India's wealth and became the first Indian in the British Parliament.",
+    "epithet": "The Grand Old Man"
+  },
+  {
+    "id": "person:gopal-krishna-gokhale",
+    "type": "person",
+    "name": "Gopal Krishna Gokhale",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q313299"
+      }
+    ],
+    "wikidata": "Q313299",
+    "born": {
+      "value": "1866-05-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1915-02-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The gentle reformer who was Gandhi's political teacher and asked for change step by step.",
+    "epithet": "Gandhi's teacher"
+  },
+  {
+    "id": "person:lala-lajpat-rai",
+    "type": "person",
+    "name": "Lala Lajpat Rai",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1395763"
+      }
+    ],
+    "wikidata": "Q1395763",
+    "born": {
+      "value": "1865-01-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1928-11-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Lion of Punjab, beaten by police while protesting against the Simon Commission, and dead of his injuries within weeks.",
+    "epithet": "The Lion of Punjab"
+  },
+  {
+    "id": "person:bipin-chandra-pal",
+    "type": "person",
+    "name": "Bipin Chandra Pal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q684198"
+      }
+    ],
+    "wikidata": "Q684198",
+    "born": {
+      "value": "1858-11-07",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1932-05-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "With Lal and Bal, the third of 'Lal-Bal-Pal', the leaders who turned the Swadeshi movement into a fight for freedom."
+  },
+  {
+    "id": "person:a-o-hume",
+    "type": "person",
+    "name": "A. O. Hume",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q455438"
+      }
+    ],
+    "wikidata": "Q455438",
+    "born": {
+      "value": "1829-06-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1912-07-31",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A retired Scottish civil servant and birdwatcher who called the first meeting of the Indian National Congress in 1885.",
+    "epithet": "Founder of the Congress"
+  },
+  {
+    "id": "person:w-c-bonnerjee",
+    "type": "person",
+    "name": "W. C. Bonnerjee",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q8031640"
+      }
+    ],
+    "wikidata": "Q8031640",
+    "born": {
+      "value": "1844-12-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1906-07-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Calcutta lawyer who chaired the first Congress meeting of 72 delegates in Bombay.",
+    "epithet": "First Congress president"
+  },
+  {
+    "id": "person:sri-aurobindo",
+    "type": "person",
+    "name": "Sri Aurobindo",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q192207"
+      }
+    ],
+    "wikidata": "Q192207",
+    "born": {
+      "value": "1872-08-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1950-12-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A fiery leader of the Swadeshi years, jailed in the Alipore bomb case, who then left politics for a life of yoga at Pondicherry."
+  },
+  {
+    "id": "person:annie-besant",
+    "type": "person",
+    "name": "Annie Besant",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q464318"
+      }
+    ],
+    "wikidata": "Q464318",
+    "born": {
+      "value": "1847-10-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1933-09-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "An Irishwoman who started the Home Rule League in 1916 and became the first woman president of the Congress."
+  },
+  {
+    "id": "person:bhagat-singh",
+    "type": "person",
+    "name": "Bhagat Singh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q377808"
+      }
+    ],
+    "wikidata": "Q377808",
+    "born": {
+      "value": "1907-09-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1931-03-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "At 23 he threw harmless bombs into the Central Assembly to 'make the deaf hear', and was hanged for killing a police officer to avenge Lajpat Rai. He read books till the last minute. Inquilab Zindabad.",
+    "epithet": "Inquilab Zindabad"
+  },
+  {
+    "id": "person:chandra-shekhar-azad",
+    "type": "person",
+    "name": "Chandra Shekhar Azad",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q738368"
+      }
+    ],
+    "wikidata": "Q738368",
+    "born": {
+      "value": "1906-07-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1931-02-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Leader of the revolutionaries who swore he would never be taken alive. Surrounded by police in a park at Allahabad, he kept his last bullet for himself.",
+    "epithet": "Never taken alive"
+  },
+  {
+    "id": "person:sukhdev-thapar",
+    "type": "person",
+    "name": "Sukhdev Thapar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2721919"
+      }
+    ],
+    "wikidata": "Q2721919",
+    "born": {
+      "value": "1907-05-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1931-03-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Hanged with Bhagat Singh and Rajguru at Lahore."
+  },
+  {
+    "id": "person:shivaram-rajguru",
+    "type": "person",
+    "name": "Shivaram Rajguru",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2721886"
+      }
+    ],
+    "wikidata": "Q2721886",
+    "born": {
+      "value": "1908-08-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1931-03-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Hanged with Bhagat Singh and Sukhdev at Lahore."
+  },
+  {
+    "id": "person:ram-prasad-bismil",
+    "type": "person",
+    "name": "Ram Prasad Bismil",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2724248"
+      }
+    ],
+    "wikidata": "Q2724248",
+    "born": {
+      "value": "1897-06-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1927-12-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Poet and revolutionary who planned the Kakori train robbery and was hanged for it. 'Sarfaroshi ki tamanna' is sung in his memory."
+  },
+  {
+    "id": "person:ashfaqulla-khan",
+    "type": "person",
+    "name": "Ashfaqulla Khan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q1571670"
+      }
+    ],
+    "wikidata": "Q1571670",
+    "born": {
+      "value": "1900-10-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1927-12-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Bismil's closest friend, hanged the same day for Kakori."
+  },
+  {
+    "id": "person:khudiram-bose",
+    "type": "person",
+    "name": "Khudiram Bose",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2642110"
+      }
+    ],
+    "wikidata": "Q2642110",
+    "born": {
+      "value": "1889-12-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1908-08-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Hanged at 18 for a bomb meant for a cruel judge that killed two Englishwomen instead. He went to the gallows smiling."
+  },
+  {
+    "id": "person:surya-sen",
+    "type": "person",
+    "name": "Surya Sen",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q462082"
+      }
+    ],
+    "wikidata": "Q462082",
+    "born": {
+      "value": "1894-03-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1934-01-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Master Da, the schoolteacher who led young men and women to raid the Chittagong armoury in 1930 and hold the town for days.",
+    "epithet": "Master Da"
+  },
+  {
+    "id": "person:udham-singh",
+    "type": "person",
+    "name": "Udham Singh",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2473141"
+      }
+    ],
+    "wikidata": "Q2473141",
+    "born": {
+      "value": "1899-12-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1940-07-31",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Twenty-one years after Jallianwala Bagh he shot Michael O'Dwyer, the governor who had approved the firing, in a London hall."
+  },
+  {
+    "id": "person:v-d-savarkar",
+    "type": "person",
+    "name": "V. D. Savarkar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q471040"
+      }
+    ],
+    "wikidata": "Q471040",
+    "born": {
+      "value": "1883-05-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1966-02-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Jailed in the Andamans for revolutionary work, he later led the Hindu Mahasabha and set out the idea of Hindutva."
+  },
+  {
+    "id": "person:sarojini-naidu",
+    "type": "person",
+    "name": "Sarojini Naidu",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q250165"
+      }
+    ],
+    "wikidata": "Q250165",
+    "born": {
+      "value": "1879-02-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1949-03-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "The Nightingale of India, poet and Congress president, who led the raid on the Dharasana salt works after Gandhi's arrest.",
+    "epithet": "The Nightingale of India"
+  },
+  {
+    "id": "person:aruna-asaf-ali",
+    "type": "person",
+    "name": "Aruna Asaf Ali",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q467207"
+      }
+    ],
+    "wikidata": "Q467207",
+    "born": {
+      "value": "1909-07-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1996-07-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Raised the Congress flag at Gowalia Tank on 9 August 1942 when the leaders were already in jail, and ran the Quit India movement from hiding.",
+    "epithet": "Raised the flag in 1942"
+  },
+  {
+    "id": "person:matangini-hazra",
+    "type": "person",
+    "name": "Matangini Hazra",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q6786063"
+      }
+    ],
+    "wikidata": "Q6786063",
+    "born": {
+      "value": "1870",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1942-09-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "A 73-year-old widow shot dead in Quit India while leading a march on a police station in Bengal, still holding the flag."
+  },
+  {
+    "id": "person:lakshmi-sahgal",
+    "type": "person",
+    "name": "Lakshmi Sahgal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q465051"
+      }
+    ],
+    "wikidata": "Q465051",
+    "born": {
+      "value": "1914-10-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "2012-07-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Captain Lakshmi, the doctor who led the all-women Rani of Jhansi Regiment of Bose's Indian National Army.",
+    "epithet": "Captain Lakshmi"
+  },
+  {
+    "id": "person:c-rajagopalachari",
+    "type": "person",
+    "name": "C. Rajagopalachari",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q378404"
+      }
+    ],
+    "wikidata": "Q378404",
+    "born": {
+      "value": "1878-12-10",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1972-12-25",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Rajaji, who led the salt march in the south and became the only Indian Governor-General of India.",
+    "epithet": "Rajaji"
+  },
+  {
+    "id": "person:rajendra-prasad",
+    "type": "person",
+    "name": "Rajendra Prasad",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q197736"
+      }
+    ],
+    "wikidata": "Q197736",
+    "born": {
+      "value": "1884-12-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1963-02-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Gandhi's helper at Champaran, president of the Constituent Assembly, and free India's first President.",
+    "epithet": "First President"
+  },
+  {
+    "id": "person:abul-kalam-azad",
+    "type": "person",
+    "name": "Maulana Abul Kalam Azad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abul_Kalam_Azad"
+      }
+    ],
+    "born": {
+      "value": "1888-11-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1958-02-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Scholar and Congress president through the Quit India years, who stood against Partition to the end and became India's first education minister."
+  },
+  {
+    "id": "person:khan-abdul-ghaffar-khan",
+    "type": "person",
+    "name": "Khan Abdul Ghaffar Khan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q312966"
+      }
+    ],
+    "wikidata": "Q312966",
+    "born": {
+      "value": "1890-02-06",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1988-01-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Frontier Gandhi, whose Pathan 'Servants of God' fought without weapons in the North-West Frontier.",
+    "epithet": "The Frontier Gandhi"
+  },
+  {
+    "id": "person:muhammad-iqbal",
+    "type": "person",
+    "name": "Muhammad Iqbal",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q484141"
+      }
+    ],
+    "wikidata": "Q484141",
+    "born": {
+      "value": "1877-11-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1938-04-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The poet who wrote 'Saare Jahan Se Achha' and, in 1930, first asked for a separate Muslim state in the north-west."
+  },
+  {
+    "id": "person:syed-ahmad-khan",
+    "type": "person",
+    "name": "Syed Ahmad Khan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q196546"
+      }
+    ],
+    "wikidata": "Q196546",
+    "born": {
+      "value": "1817-10-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1898-03-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Founded the Aligarh college in 1875 to bring modern education to Muslims, and kept them away from the early Congress."
+  },
+  {
+    "id": "person:liaquat-ali-khan",
+    "type": "person",
+    "name": "Liaquat Ali Khan",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q295713"
+      }
+    ],
+    "wikidata": "Q295713",
+    "born": {
+      "value": "1895-10-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1951-10-16",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Jinnah's right hand and Pakistan's first Prime Minister."
+  },
+  {
+    "id": "person:ram-mohan-roy",
+    "type": "person",
+    "name": "Ram Mohan Roy",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ram_Mohan_Roy"
+      }
+    ],
+    "born": {
+      "value": "1772-05-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1833-09-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The first great reformer, who fought sati, started newspapers and founded the Brahmo Samaj. He died in Bristol, England.",
+    "epithet": "Father of modern India"
+  },
+  {
+    "id": "person:ishwar-chandra-vidyasagar",
+    "type": "person",
+    "name": "Ishwar Chandra Vidyasagar",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q964111"
+      }
+    ],
+    "wikidata": "Q964111",
+    "born": {
+      "value": "1820-09-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1891-07-29",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The scholar who got the law passed letting widows marry again, and wrote the Bengali primer every child still learns."
+  },
+  {
+    "id": "person:jyotirao-phule",
+    "type": "person",
+    "name": "Jyotirao Phule",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q314394"
+      }
+    ],
+    "wikidata": "Q314394",
+    "born": {
+      "value": "1827-04-11",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1890-11-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Opened the first school for girls in Pune in 1848 with his wife Savitribai, and fought caste all his life."
+  },
+  {
+    "id": "person:dayananda-saraswati",
+    "type": "person",
+    "name": "Dayananda Saraswati",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q224906"
+      }
+    ],
+    "wikidata": "Q224906",
+    "born": {
+      "value": "1824-02-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1883-10-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Founded the Arya Samaj in 1875, calling Hindus 'back to the Vedas' and against idols, caste and child marriage."
+  },
+  {
+    "id": "person:swami-vivekananda",
+    "type": "person",
+    "name": "Swami Vivekananda",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q47478"
+      }
+    ],
+    "wikidata": "Q47478",
+    "born": {
+      "value": "1863-01-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1902-07-04",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ramakrishna's disciple, who opened his Chicago speech in 1893 with 'Sisters and brothers of America' and made the world listen to India.",
+    "epithet": "Sisters and brothers of America"
+  },
+  {
+    "id": "person:birsa-munda",
+    "type": "person",
+    "name": "Birsa Munda",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2721975"
+      }
+    ],
+    "wikidata": "Q2721975",
+    "born": {
+      "value": "1875-11-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1900-06-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The young Munda leader who rose against landlords and the British in the Chotanagpur hills and died in jail at 25.",
+    "epithet": "Dharti Aba, father of the earth"
+  },
+  {
+    "id": "person:reginald-dyer",
+    "type": "person",
+    "name": "Reginald Dyer",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q560470"
+      }
+    ],
+    "wikidata": "Q560470",
+    "born": {
+      "value": "1864-10-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1927-07-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The general who ordered his men to fire on the crowd at Jallianwala Bagh until the bullets ran out."
+  },
+  {
+    "id": "person:michael-odwyer",
+    "type": "person",
+    "name": "Michael O'Dwyer",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q2754488"
+      }
+    ],
+    "wikidata": "Q2754488",
+    "born": {
+      "value": "1864-04-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1940-03-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The governor of Punjab who approved Dyer's firing; shot by Udham Singh in London in 1940."
+  },
+  {
+    "id": "person:stafford-cripps",
+    "type": "person",
+    "name": "Stafford Cripps",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q332405"
+      }
+    ],
+    "wikidata": "Q332405",
+    "born": {
+      "value": "1889-04-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1952-04-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Came to India in 1942 with an offer of freedom after the war, which Gandhi called 'a post-dated cheque'."
+  },
+  {
+    "id": "person:clement-attlee",
+    "type": "person",
+    "name": "Clement Attlee",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q129006"
+      }
+    ],
+    "wikidata": "Q129006",
+    "born": {
+      "value": "1883-01-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1967-10-08",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The British Prime Minister who decided in 1947 to leave India."
+  },
+  {
+    "id": "person:cyril-radcliffe",
+    "type": "person",
+    "name": "Cyril Radcliffe",
+    "sources": [
+      {
+        "ref": "wikidata",
+        "id": "Q472691"
+      }
+    ],
+    "wikidata": "Q472691",
+    "born": {
+      "value": "1899-03-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1977-04-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The lawyer who had never been to India and drew the line between India and Pakistan in five weeks."
+  }
+]

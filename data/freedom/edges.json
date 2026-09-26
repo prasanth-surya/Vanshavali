@@ -1,0 +1,490 @@
+[
+  {
+    "type": "spouse_of",
+    "from": "person:mahatma-gandhi",
+    "to": "person:kasturba-gandhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kasturba_Gandhi"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jawaharlal-nehru",
+    "to": "person:motilal-nehru",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:congress-1885",
+    "to": "place:bombay",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_National_Congress"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:bengal-partition-1905",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Partition_of_Bengal_(1905)"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:muslim-league-1906",
+    "to": "place:dhaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/All-India_Muslim_League"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:surat-split-1907",
+    "to": "place:surat",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_independence_movement"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:khudiram-1908",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_independence_movement"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:morley-minto-1909",
+    "to": "place:london",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Councils_Act_1909"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ghadar-1913",
+    "to": "place:london",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghadar_Movement"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:lucknow-pact-1916",
+    "to": "place:lucknow",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lucknow_Pact"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:champaran-1917",
+    "to": "place:champaran",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Champaran_Satyagraha"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:rowlatt-1919",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rowlatt_Act"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:jallianwala-bagh-1919",
+    "to": "place:amritsar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh_massacre"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:non-cooperation-1920",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922)"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chauri-chaura-1922",
+    "to": "place:chauri-chaura",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chauri_Chaura_incident"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kakori-1925",
+    "to": "place:kakori",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakori_conspiracy"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:simon-1928",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Simon_Commission"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:bardoli-1928",
+    "to": "place:surat",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bardoli_Satyagraha"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:assembly-bomb-1929",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_independence_movement"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:purna-swaraj-1930",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Purna_Swaraj"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:dandi-1930",
+    "to": "place:dandi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Salt_March"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:chittagong-1930",
+    "to": "place:chittagong",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chittagong_armoury_raid"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:gandhi-irwin-1931",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gandhi–Irwin_Pact"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:bhagat-singh-hanged-1931",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_independence_movement"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:poona-pact-1932",
+    "to": "place:pune",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Poona_Pact"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:goi-act-1935",
+    "to": "place:london",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Government_of_India_Act_1935"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:lahore-resolution-1940",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lahore_Resolution"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:bose-escape-1941",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Subhas_Chandra_Bose"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:cripps-1942",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cripps_Mission"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:quit-india-1942",
+    "to": "place:bombay",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Quit_India_Movement"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ina-1943",
+    "to": "place:singapore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_National_Army"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:imphal-1944",
+    "to": "place:imphal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Imphal"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:bose-death-1945",
+    "to": "place:taipei",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Death_of_Subhas_Chandra_Bose"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ina-trials-1945",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/INA_trials"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:navy-mutiny-1946",
+    "to": "place:bombay",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Royal_Indian_Navy_mutiny"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:cabinet-mission-1946",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:direct-action-1946",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Direct_Action_Day"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:constituent-assembly-1946",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:attlee-1947",
+    "to": "place:london",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Independence_Act_1947"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:mountbatten-plan-1947",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Partition_of_India"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:independence-1947",
+    "to": "place:delhi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Independence_Act_1947"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:partition-1947",
+    "to": "place:lahore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Partition_of_India"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:surya-sen",
+    "to": "event:chittagong-1930",
+    "side": "Surya Sen's revolutionaries",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chittagong_armoury_raid"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:subhas-chandra-bose",
+    "to": "event:imphal-1944",
+    "side": "Indian National Army",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Imphal"
+      }
+    ]
+  }
+]

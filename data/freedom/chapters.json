@@ -1,0 +1,185 @@
+[
+  {
+    "id": "chapter:freedom",
+    "type": "chapter",
+    "title": "The fight for freedom",
+    "order": 15,
+    "from": {
+      "value": "1885",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1947",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Seventy-two men asked politely in 1885. Sixty years later, after Gandhi's salt, Bhagat Singh's gallows, Netaji's army and Jinnah's Pakistan, the British left, and India was free, and cut in two, at midnight on 15 August 1947.",
+    "shape": "timeline",
+    "lists": [
+      {
+        "title": "The leaders",
+        "members": [
+          "person:mahatma-gandhi",
+          "person:kasturba-gandhi",
+          "person:jawaharlal-nehru",
+          "person:motilal-nehru",
+          "person:vallabhbhai-patel",
+          "person:b-r-ambedkar",
+          "person:subhas-chandra-bose",
+          "person:muhammad-ali-jinnah",
+          "person:rabindranath-tagore"
+        ],
+        "word": "Leader"
+      },
+      {
+        "title": "The first generation",
+        "members": [
+          "person:a-o-hume",
+          "person:w-c-bonnerjee",
+          "person:dadabhai-naoroji",
+          "person:gopal-krishna-gokhale",
+          "person:bal-gangadhar-tilak",
+          "person:lala-lajpat-rai",
+          "person:bipin-chandra-pal",
+          "person:sri-aurobindo",
+          "person:annie-besant"
+        ],
+        "note": "Lal, Bal and Pal turned asking into fighting.",
+        "word": "Leader"
+      },
+      {
+        "title": "The revolutionaries",
+        "members": [
+          "person:khudiram-bose",
+          "person:ram-prasad-bismil",
+          "person:ashfaqulla-khan",
+          "person:bhagat-singh",
+          "person:sukhdev-thapar",
+          "person:shivaram-rajguru",
+          "person:chandra-shekhar-azad",
+          "person:surya-sen",
+          "person:udham-singh",
+          "person:v-d-savarkar"
+        ],
+        "word": "Revolutionary"
+      },
+      {
+        "title": "Gandhi's lieutenants and the women of the movement",
+        "members": [
+          "person:c-rajagopalachari",
+          "person:rajendra-prasad",
+          "person:abul-kalam-azad",
+          "person:khan-abdul-ghaffar-khan",
+          "person:sarojini-naidu",
+          "person:aruna-asaf-ali",
+          "person:matangini-hazra",
+          "person:lakshmi-sahgal"
+        ],
+        "word": "Leader"
+      },
+      {
+        "title": "Reformers who came before",
+        "members": [
+          "person:ram-mohan-roy",
+          "person:ishwar-chandra-vidyasagar",
+          "person:jyotirao-phule",
+          "person:dayananda-saraswati",
+          "person:swami-vivekananda",
+          "person:syed-ahmad-khan",
+          "person:birsa-munda"
+        ],
+        "note": "They fought sati, caste and ignorance before anyone fought the British.",
+        "word": "Reformer"
+      },
+      {
+        "title": "Towards Pakistan",
+        "members": [
+          "person:muhammad-iqbal",
+          "person:liaquat-ali-khan"
+        ],
+        "word": "Leader"
+      },
+      {
+        "title": "The British side",
+        "members": [
+          "person:reginald-dyer",
+          "person:michael-odwyer",
+          "person:stafford-cripps",
+          "person:clement-attlee",
+          "person:cyril-radcliffe"
+        ],
+        "note": "The Viceroys sit in the chapter above.",
+        "word": "British"
+      }
+    ],
+    "lanes": [
+      {
+        "title": "Asking, then demanding, 1885–1919",
+        "items": [
+          "event:congress-1885",
+          "event:bengal-partition-1905",
+          "event:muslim-league-1906",
+          "event:surat-split-1907",
+          "event:morley-minto-1909",
+          "event:ghadar-1913",
+          "event:lucknow-pact-1916",
+          "event:champaran-1917",
+          "event:rowlatt-1919",
+          "event:jallianwala-bagh-1919"
+        ]
+      },
+      {
+        "title": "Gandhi's great campaigns, 1920–1942",
+        "items": [
+          "event:non-cooperation-1920",
+          "event:chauri-chaura-1922",
+          "event:simon-1928",
+          "event:bardoli-1928",
+          "event:purna-swaraj-1930",
+          "event:dandi-1930",
+          "event:gandhi-irwin-1931",
+          "event:poona-pact-1932",
+          "event:goi-act-1935",
+          "event:quit-india-1942"
+        ]
+      },
+      {
+        "title": "Guns and bombs: the revolutionaries and the INA",
+        "items": [
+          "event:khudiram-1908",
+          "event:kakori-1925",
+          "event:assembly-bomb-1929",
+          "event:chittagong-1930",
+          "event:bhagat-singh-hanged-1931",
+          "event:bose-escape-1941",
+          "event:ina-1943",
+          "event:imphal-1944",
+          "event:bose-death-1945",
+          "event:ina-trials-1945",
+          "event:navy-mutiny-1946"
+        ]
+      },
+      {
+        "title": "Freedom and Partition, 1940–1947",
+        "items": [
+          "event:lahore-resolution-1940",
+          "event:cripps-1942",
+          "event:cabinet-mission-1946",
+          "event:direct-action-1946",
+          "event:constituent-assembly-1946",
+          "event:attlee-1947",
+          "event:mountbatten-plan-1947",
+          "event:independence-1947",
+          "event:partition-1947"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_independence_movement"
+      }
+    ]
+  }
+]
