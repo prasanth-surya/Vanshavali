@@ -1,0 +1,72 @@
+[
+  {
+    "id": "person:raja-dahir",
+    "type": "person",
+    "name": "Raja Dahir",
+    "gender": "m",
+    "died": {
+      "value": "0712",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "The last Hindu king of Sindh, who died fighting the Arab army at the Indus in 712. Pakistan's Sindhis still remember him.",
+    "epithet": "Last king of Sindh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raja_Dahir"
+      }
+    ],
+    "wikidata": "Q3249936"
+  },
+  {
+    "id": "person:dost-mohammad-khan",
+    "type": "person",
+    "name": "Dost Mohammad Khan",
+    "gender": "m",
+    "born": {
+      "value": "1792-12-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1863-06-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "hook": "The Afghan ruler who fought Ranjit Singh for Peshawar and the Khyber, lost, and later made friends with the British.",
+    "epithet": "Fought the Sikhs for Peshawar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dost_Mohammad_Khan"
+      }
+    ],
+    "wikidata": "Q32027"
+  },
+  {
+    "id": "person:sher-singh-attariwala",
+    "type": "person",
+    "name": "Sher Singh Attariwala",
+    "gender": "m",
+    "born": {
+      "value": "1811",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1858",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "The Sikh general who led the army against the British at Chillianwala and Gujrat in 1849, and gave up his sword near Rawalpindi.",
+    "epithet": "Led the last Sikh army",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sher_Singh_Attariwalla"
+      }
+    ],
+    "wikidata": "Q7494641"
+  }
+]

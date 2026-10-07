@@ -1,0 +1,223 @@
+[
+  {
+    "type": "fought_in",
+    "from": "person:mahipala-i-pala",
+    "to": "event:rajendra-ganges",
+    "side": "polity:pala",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahipala"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ibrahim-adil-shah-ii",
+    "to": "event:bhatvadi-1624",
+    "side": "polity:bijapur",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Bhatvadi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:muiz-ud-din-bahram",
+    "to": "event:razia-death-1240",
+    "side": "Bahram Shah's army",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Razia_Sultana"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:aurangzeb",
+    "to": "event:jinji-1690",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Jinji"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:asaf-jah-ii",
+    "to": "event:kharda-1795",
+    "side": "polity:hyderabad",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Kharda"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:marquess-of-hastings",
+    "to": "event:khadki-1817",
+    "side": "polity:east-india-company",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Khadki"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:menander-i",
+    "to": "event:shunga-greek-war",
+    "side": "polity:indo-greek",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Menander_I"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:raja-dahir",
+    "to": "event:sindh-712",
+    "side": "polity:sindh",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raja_Dahir"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:muhammad-bin-tughluq",
+    "to": "event:singoli-1336",
+    "side": "polity:delhi-sultanate",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hammir_Singh"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:udai-singh-ii",
+    "to": "event:chittorgarh-1567",
+    "side": "polity:mewar",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Chittorgarh_(1567–1568)"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:daulat-rao-scindia",
+    "to": "event:delhi-1803",
+    "side": "polity:maratha-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Delhi_(1803)"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rajyapala-pratihara",
+    "to": "event:kannauj-1018",
+    "side": "polity:gurjara-pratihara",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:wazir-khan-sirhind",
+    "to": "event:chamkaur-1705",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Chamkaur_(1705)"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:dost-mohammad-khan",
+    "to": "event:nowshera-1823",
+    "side": "polity:afghanistan-barakzai",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Nowshera"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:dost-mohammad-khan",
+    "to": "event:jamrud-1837",
+    "side": "polity:afghanistan-barakzai",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Jamrud"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:sher-singh-attariwala",
+    "to": "event:chillianwala-1849",
+    "side": "polity:sikh-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Chillianwala"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:sher-singh-attariwala",
+    "to": "event:gujrat-1849",
+    "side": "polity:sikh-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Gujrat"
+      }
+    ]
+  }
+]

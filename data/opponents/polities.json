@@ -1,0 +1,56 @@
+[
+  {
+    "id": "polity:sindh",
+    "type": "polity",
+    "name": "Sindh (the Brahmin kings)",
+    "rulerWord": "Raja",
+    "from": {
+      "value": "0632",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0712",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:debal"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brahmin_dynasty_of_Sindh"
+      }
+    ]
+  },
+  {
+    "id": "polity:afghanistan-barakzai",
+    "type": "polity",
+    "name": "Afghanistan (the Barakzais)",
+    "rulerWord": "Emir",
+    "from": {
+      "value": "1823",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1973",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:kabul"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Barakzai_dynasty"
+      }
+    ]
+  }
+]

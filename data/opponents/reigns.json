@@ -1,0 +1,51 @@
+[
+  {
+    "id": "reign:raja-dahir-695",
+    "type": "reign",
+    "person": "person:raja-dahir",
+    "polity": "polity:sindh",
+    "start": {
+      "value": "0695",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0712",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "began": "succession",
+    "ended": "death",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raja_Dahir"
+      }
+    ]
+  },
+  {
+    "id": "reign:dost-mohammad-khan-1826",
+    "type": "reign",
+    "person": "person:dost-mohammad-khan",
+    "polity": "polity:afghanistan-barakzai",
+    "start": {
+      "value": "1826",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1863-06-09",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "began": "conquest",
+    "ended": "death",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dost_Mohammad_Khan"
+      }
+    ],
+    "notes": "Pushed out by the British from 1839 to 1842."
+  }
+]
