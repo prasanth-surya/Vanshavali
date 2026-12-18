@@ -1,0 +1,7937 @@
+{
+ "meta": {
+  "pulled": "2026-12-29",
+  "views": "median monthly, en.wikipedia, 20240101–20251231",
+  "pantheon": "Pantheon 2025 (pantheon.world), CC BY-SA 4.0",
+  "ncert": "name mentions in NCERT chapter PDFs (classes 6–8 new series, 7–8 old series, 10, 12)"
+ },
+ "people": {
+  "person:shuja-ud-daula": {
+   "qid": "Q642993",
+   "title": "Shuja-ud-Daula",
+   "sitelinks": 21,
+   "views": 5090,
+   "hpi": 54.037734,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:saadat-ali-khan-i": {
+   "qid": "Q2614237",
+   "title": "Nawab of Awadh",
+   "sitelinks": 14,
+   "views": 4708,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sadr-un-nisa-begum": {
+   "qid": "Q391381",
+   "title": "Safdar Jang",
+   "sitelinks": 20,
+   "views": 2653,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:safdarjung": {
+   "qid": "Q391381",
+   "title": "Safdar Jang",
+   "sitelinks": 20,
+   "views": 2653,
+   "hpi": 63.605216,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:asaf-ud-daula": {
+   "qid": "Q719552",
+   "title": "Asaf-ud-Daula",
+   "sitelinks": 19,
+   "views": 2990,
+   "hpi": 60.271878,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:saadat-ali-khan-ii": {
+   "qid": "Q3634613",
+   "title": "Nawab of Awadh",
+   "sitelinks": 13,
+   "views": 4708,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ghazi-ud-din-haidar": {
+   "qid": "Q3634669",
+   "title": "Nawab of Awadh",
+   "sitelinks": 13,
+   "views": 4708,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nasir-ud-din-haidar": {
+   "qid": "Q6967203",
+   "title": "Nasir-ud-Din Haidar Shah",
+   "sitelinks": 10,
+   "views": 536,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:muhammad-ali-shah": {
+   "title": "Nawab of Awadh",
+   "views": 4708,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:amjad-ali-shah": {
+   "qid": "Q4747021",
+   "title": "Nawab of Awadh",
+   "sitelinks": 12,
+   "views": 4708,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:wajid-ali-shah": {
+   "qid": "Q3635804",
+   "title": "Wajid Ali Shah",
+   "sitelinks": 12,
+   "views": 6926,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hess2",
+     "lehs3"
+    ],
+    "mentions": 5
+   }
+  },
+  "person:begum-hazrat-mahal": {
+   "qid": "Q717960",
+   "title": "Begum Hazrat Mahal",
+   "sitelinks": 29,
+   "views": 10275,
+   "hpi": 58.842496,
+   "ncert": {
+    "books": [
+     "hees1",
+     "hess2",
+     "lehs3"
+    ],
+    "mentions": 5
+   }
+  },
+  "person:birjis-qadr": {
+   "qid": "Q4916371",
+   "title": "Nawab of Awadh",
+   "sitelinks": 9,
+   "views": 4708,
+   "ncert": {
+    "books": [
+     "hess2",
+     "lehs3"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:murshid-quli-khan": {
+   "qid": "Q3634642",
+   "title": "Murshid Quli Khan",
+   "sitelinks": 15,
+   "views": 6028,
+   "ncert": {
+    "books": [
+     "hess2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:zinat-un-nisa-bengal": {
+   "qid": "Q2637089",
+   "title": "Nawabs of Bengal",
+   "sitelinks": 21,
+   "views": 6546,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shuja-ud-din-muhammad-khan": {
+   "qid": "Q7504779",
+   "title": "Shuja-ud-Din Muhammad Khan",
+   "sitelinks": 10,
+   "views": 1906,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sarfaraz-khan": {
+   "qid": "Q7423869",
+   "title": "Nawabs of Bengal",
+   "sitelinks": 8,
+   "views": 6546,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:alivardi-khan": {
+   "qid": "Q2606620",
+   "title": "Alivardi Khan",
+   "sitelinks": 25,
+   "views": 5624,
+   "hpi": 54.628738,
+   "ncert": {
+    "books": [
+     "hess2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:amina-begum": {
+   "title": "Siraj ud-Daulah",
+   "views": 5914,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:zain-ud-din-ahmed-khan": {
+   "title": "Siraj ud-Daulah",
+   "views": 5914,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mir-jafar": {
+   "qid": "Q3241725",
+   "title": "Mir Jafar",
+   "sitelinks": 24,
+   "views": 14558,
+   "hpi": 60.325847,
+   "ncert": {
+    "books": [
+     "hees1",
+     "hess2"
+    ],
+    "mentions": 8
+   }
+  },
+  "person:fatima-begum-bengal": {
+   "title": "Nawabs of Bengal",
+   "views": 6546,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:najm-ud-daulah": {
+   "qid": "Q16859433",
+   "title": "Nawabs of Bengal",
+   "sitelinks": 7,
+   "views": 6546,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mubarak-ud-daulah": {
+   "qid": "Q6930835",
+   "title": "Nawabs of Bengal",
+   "sitelinks": 5,
+   "views": 6546,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:pulakeshin-ii": {
+   "qid": "Q708370",
+   "title": "Pulakeshin II",
+   "sitelinks": 21,
+   "views": 8119,
+   "hpi": 62.049518,
+   "ncert": {
+    "books": [
+     "fess1",
+     "gees2"
+    ],
+    "mentions": 9
+   }
+  },
+  "person:vijayalaya": {
+   "qid": "Q7929271",
+   "title": "Vijayalaya Chola",
+   "sitelinks": 14,
+   "views": 2715,
+   "ncert": {
+    "books": [
+     "gees2",
+     "gess1"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:aditya-i": {
+   "qid": "Q3535800",
+   "title": "Aditya I",
+   "sitelinks": 15,
+   "views": 2024,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:parantaka-i": {
+   "qid": "Q7135564",
+   "title": "Parantaka I",
+   "sitelinks": 11,
+   "views": 2422,
+   "ncert": {
+    "books": [
+     "lehs2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:rajaditya": {
+   "qid": "Q4872491",
+   "title": "Battle of Takkolam",
+   "sitelinks": 5,
+   "views": 1437,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:gandaraditya": {
+   "title": "Medieval Cholas",
+   "views": 837,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:arinjaya": {
+   "title": "Medieval Cholas",
+   "views": 837,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:parantaka-ii": {
+   "qid": "Q4997590",
+   "title": "Parantaka II",
+   "sitelinks": 11,
+   "views": 2799,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kalyani-chola": {
+   "title": "Parantaka II",
+   "views": 2799,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 4
+   }
+  },
+  "person:vanavan-mahadevi": {
+   "title": "Parantaka II",
+   "views": 2799,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:aditya-ii": {
+   "title": "Parantaka II",
+   "views": 2799,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kundavai": {
+   "qid": "Q6444306",
+   "title": "Kundavai",
+   "sitelinks": 2,
+   "views": 678,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:uttama-chola": {
+   "title": "Medieval Cholas",
+   "views": 837,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rajaraja-i": {
+   "qid": "Q2128757",
+   "title": "Rajaraja I",
+   "sitelinks": 34,
+   "views": 16566,
+   "ncert": {
+    "books": [
+     "gess1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:vanavan-mahadevi-rajendra": {
+   "qid": "Q211483",
+   "title": "Rajendra I",
+   "sitelinks": 31,
+   "views": 7638,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:ulagamadevi": {
+   "qid": "Q2128757",
+   "title": "Rajaraja I",
+   "sitelinks": 34,
+   "views": 16566,
+   "hpi": 68.373788,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rajendra-i": {
+   "qid": "Q211483",
+   "title": "Rajendra I",
+   "sitelinks": 31,
+   "views": 7638,
+   "hpi": 69.100932,
+   "ncert": {
+    "books": [
+     "gees2",
+     "gess1"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:rajadhiraja-i": {
+   "qid": "Q2128678",
+   "title": "Rajadhiraja I",
+   "sitelinks": 11,
+   "views": 697,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rajendra-ii": {
+   "title": "Medieval Cholas",
+   "views": 837,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:virarajendra": {
+   "title": "Medieval Cholas",
+   "views": 837,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:athirajendra": {
+   "title": "Medieval Cholas",
+   "views": 837,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ammangadevi": {
+   "title": "Medieval Cholas",
+   "views": 837,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kulottunga-i": {
+   "qid": "Q2119008",
+   "title": "Kulottunga I",
+   "sitelinks": 13,
+   "views": 2487,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vikrama-chola": {
+   "title": "Medieval Cholas",
+   "views": 837,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kulottunga-ii": {
+   "title": "Medieval Cholas",
+   "views": 837,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rajaraja-ii": {
+   "title": "Medieval Cholas",
+   "views": 837,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rajadhiraja-ii": {
+   "title": "Medieval Cholas",
+   "views": 837,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kulottunga-iii": {
+   "title": "Medieval Cholas",
+   "views": 837,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rajaraja-iii": {
+   "title": "Medieval Cholas",
+   "views": 837,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rajendra-iii": {
+   "title": "Medieval Cholas",
+   "views": 837,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:krishna-iii": {
+   "qid": "Q3536697",
+   "title": "Krishna III",
+   "sitelinks": 6,
+   "views": 941,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:someshvara-i": {
+   "qid": "Q7559999",
+   "title": "Someshvara I",
+   "sitelinks": 7,
+   "views": 755,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mahinda-v": {
+   "qid": "Q6734027",
+   "title": "Mahinda V",
+   "sitelinks": 6,
+   "views": 589,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sangrama-vijayottunggavarman": {
+   "qid": "Q16957926",
+   "title": "Chola invasion of Srivijaya",
+   "sitelinks": 12,
+   "views": 3187,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:maravarman-kulasekara-i": {
+   "qid": "Q6755090",
+   "title": "Maravarman Kulasekara Pandyan I",
+   "sitelinks": 5,
+   "views": 1712,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:simuka": {
+   "qid": "Q5257",
+   "title": "Satavahana dynasty",
+   "sitelinks": 47,
+   "views": 22011,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kanha-satavahana": {
+   "title": "Satavahana dynasty",
+   "views": 22011,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:satakarni-i": {
+   "title": "Satavahana dynasty",
+   "views": 22011,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:naganika": {
+   "title": "Naganika",
+   "views": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:gautamiputra-satakarni": {
+   "qid": "Q1276014",
+   "title": "Gautamiputra Satakarni",
+   "sitelinks": 15,
+   "views": 6800,
+   "hpi": 58.398199,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:gautami-balashri": {
+   "title": "Gautamiputra Satakarni",
+   "views": 6800,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vasishthiputra-pulumavi": {
+   "title": "Satavahana dynasty",
+   "views": 22011,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vashishtiputra-satakarni": {
+   "title": "Satavahana dynasty",
+   "views": 22011,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:yajna-sri-satakarni": {
+   "title": "Satavahana dynasty",
+   "views": 22011,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:demetrius-i": {
+   "qid": "Q215643",
+   "title": "Indo-Greek Kingdom",
+   "sitelinks": 63,
+   "views": 17325,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:menander-i": {
+   "qid": "Q347878",
+   "title": "Menander I",
+   "sitelinks": 34,
+   "views": 5352,
+   "hpi": 64.616828,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:maues": {
+   "qid": "Q1911068",
+   "title": "Maues",
+   "sitelinks": 17,
+   "views": 1116,
+   "hpi": 50.923787,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nahapana": {
+   "qid": "Q1566672",
+   "title": "Nahapana",
+   "sitelinks": 15,
+   "views": 1290,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rudradaman-i": {
+   "qid": "Q1260392",
+   "title": "Rudradaman I",
+   "sitelinks": 11,
+   "views": 1851,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kharavela": {
+   "qid": "Q1391280",
+   "title": "Kharavela",
+   "sitelinks": 19,
+   "views": 4353,
+   "hpi": 55.852807,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:karikala": {
+   "qid": "Q745268",
+   "title": "Karikala",
+   "sitelinks": 12,
+   "views": 4733,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:senguttuvan": {
+   "title": "Senguttuvan",
+   "views": 374,
+   "ncert": {
+    "books": [
+     "lehs1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:nedunjeliyan-ii": {
+   "qid": "Q19894721",
+   "title": "Nedunjeliyan II",
+   "sitelinks": 4,
+   "views": 387,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:cornwallis": {
+   "qid": "Q164723",
+   "title": "Charles Cornwallis, 1st Marquess Cornwallis",
+   "sitelinks": 45,
+   "views": 25861,
+   "hpi": 67.203275,
+   "ncert": {
+    "books": [
+     "hess2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:warren-hastings": {
+   "qid": "Q333994",
+   "title": "Warren Hastings",
+   "sitelinks": 41,
+   "views": 11976,
+   "hpi": 64.259771,
+   "ncert": {
+    "books": [
+     "hess2"
+    ],
+    "mentions": 8
+   }
+  },
+  "person:john-shore": {
+   "qid": "Q1390829",
+   "title": "List of governors-general of India",
+   "sitelinks": 17,
+   "views": 30691,
+   "hpi": 52.929479,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:richard-wellesley": {
+   "qid": "Q335205",
+   "title": "Richard Wellesley, 1st Marquess Wellesley",
+   "sitelinks": 32,
+   "views": 6091,
+   "hpi": 59.149233,
+   "ncert": {
+    "books": [
+     "hess2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:lord-minto": {
+   "qid": "Q332513",
+   "title": "List of governors-general of India",
+   "sitelinks": 23,
+   "views": 30691,
+   "hpi": 61.721853,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:marquess-of-hastings": {
+   "qid": "Q692434",
+   "title": "Francis Rawdon-Hastings, 1st Marquess of Hastings",
+   "sitelinks": 24,
+   "views": 3408,
+   "hpi": 53.591238,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-amherst": {
+   "qid": "Q142609",
+   "title": "List of governors-general of India",
+   "sitelinks": 26,
+   "views": 30691,
+   "hpi": 59.822335,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:william-bentinck": {
+   "qid": "Q138559",
+   "title": "Lord William Bentinck",
+   "sitelinks": 26,
+   "views": 7490,
+   "hpi": 61.212732,
+   "ncert": {
+    "books": [
+     "lehs3"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:lord-auckland": {
+   "qid": "Q335224",
+   "title": "List of governors-general of India",
+   "sitelinks": 22,
+   "views": 30691,
+   "hpi": 53.887313,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-ellenborough": {
+   "qid": "Q333207",
+   "title": "List of governors-general of India",
+   "sitelinks": 18,
+   "views": 30691,
+   "hpi": 51.451662,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:henry-hardinge": {
+   "qid": "Q332793",
+   "title": "List of governors-general of India",
+   "sitelinks": 23,
+   "views": 30691,
+   "hpi": 53.658102,
+   "ncert": {
+    "books": [
+     "lehs3"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:dalhousie": {
+   "qid": "Q333117",
+   "title": "James Broun-Ramsay, 1st Marquess of Dalhousie",
+   "sitelinks": 28,
+   "views": 7069,
+   "hpi": 62.098252,
+   "ncert": {
+    "books": [
+     "hess2",
+     "lehs3"
+    ],
+    "mentions": 4
+   }
+  },
+  "person:charles-canning": {
+   "qid": "Q335786",
+   "title": "Charles Canning, 1st Earl Canning",
+   "sitelinks": 28,
+   "views": 5857,
+   "hpi": 57.840275,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-elgin-8th": {
+   "qid": "Q335230",
+   "title": "List of governors-general of India",
+   "sitelinks": 25,
+   "views": 30691,
+   "hpi": 57.989029,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:john-lawrence": {
+   "qid": "Q336449",
+   "title": "List of governors-general of India",
+   "sitelinks": 15,
+   "views": 30691,
+   "hpi": 51.210926,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-mayo": {
+   "qid": "Q2614140",
+   "title": "List of governors-general of India",
+   "sitelinks": 16,
+   "views": 30691,
+   "hpi": 50.298513,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-northbrook": {
+   "qid": "Q337771",
+   "title": "List of governors-general of India",
+   "sitelinks": 15,
+   "views": 30691,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-lytton": {
+   "qid": "Q335493",
+   "title": "Robert Bulwer-Lytton, 1st Earl of Lytton",
+   "sitelinks": 25,
+   "views": 3199,
+   "hpi": 58.970915,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:lord-ripon": {
+   "qid": "Q333111",
+   "title": "George Robinson, 1st Marquess of Ripon",
+   "sitelinks": 23,
+   "views": 2854,
+   "hpi": 57.800781,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-dufferin": {
+   "qid": "Q336374",
+   "title": "List of governors-general of India",
+   "sitelinks": 24,
+   "views": 30691,
+   "hpi": 56.492354,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-lansdowne": {
+   "qid": "Q337386",
+   "title": "List of governors-general of India",
+   "sitelinks": 27,
+   "views": 30691,
+   "hpi": 56.556229,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-elgin-9th": {
+   "qid": "Q336771",
+   "title": "List of governors-general of India",
+   "sitelinks": 21,
+   "views": 30691,
+   "hpi": 52.134582,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-curzon": {
+   "qid": "Q271878",
+   "title": "George Curzon, 1st Marquess Curzon of Kedleston",
+   "sitelinks": 53,
+   "views": 14734,
+   "hpi": 69.876339,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-minto-ii": {
+   "qid": "Q336280",
+   "title": "List of governors-general of India",
+   "sitelinks": 21,
+   "views": 30691,
+   "hpi": 50.063044,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-hardinge-penshurst": {
+   "qid": "Q335903",
+   "title": "List of governors-general of India",
+   "sitelinks": 21,
+   "views": 30691,
+   "hpi": 53.7482,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-chelmsford": {
+   "qid": "Q336268",
+   "title": "List of governors-general of India",
+   "sitelinks": 22,
+   "views": 30691,
+   "hpi": 51.021158,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-reading": {
+   "qid": "Q336036",
+   "title": "List of governors-general of India",
+   "sitelinks": 24,
+   "views": 30691,
+   "hpi": 53.416504,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lord-irwin": {
+   "qid": "Q333426",
+   "title": "Edward Wood, 1st Earl of Halifax",
+   "sitelinks": 38,
+   "views": 22013,
+   "hpi": 75.223872,
+   "ncert": {
+    "books": [
+     "jess3",
+     "lehs3"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:lord-willingdon": {
+   "qid": "Q603107",
+   "title": "List of governors-general of India",
+   "sitelinks": 22,
+   "views": 30691,
+   "hpi": 54.755368,
+   "ncert": {
+    "books": [
+     "lehs3"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:lord-linlithgow": {
+   "qid": "Q2914941",
+   "title": "Victor Hope, 2nd Marquess of Linlithgow",
+   "sitelinks": 25,
+   "views": 4334,
+   "hpi": 55.645214,
+   "ncert": {
+    "books": [
+     "lehs3"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:lord-wavell": {
+   "qid": "Q315540",
+   "title": "List of governors-general of India",
+   "sitelinks": 44,
+   "views": 30691,
+   "hpi": 65.625217,
+   "ncert": {
+    "books": [
+     "lehs3"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:lord-mountbatten": {
+   "qid": "Q157068",
+   "title": "Lord Mountbatten",
+   "sitelinks": 58,
+   "views": 108266,
+   "hpi": 83.262184,
+   "ncert": {
+    "books": [
+     "hess2",
+     "lehs3"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:queen-victoria": {
+   "qid": "Q9439",
+   "title": "Queen Victoria",
+   "sitelinks": 153,
+   "views": 465824,
+   "hpi": 86.294823,
+   "ncert": {
+    "books": [
+     "hees1",
+     "hees2",
+     "hess2"
+    ],
+    "mentions": 4
+   }
+  },
+  "person:edward-vii": {
+   "qid": "Q20875",
+   "title": "Edward VII",
+   "sitelinks": 98,
+   "views": 271929,
+   "hpi": 89.683388,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:george-v": {
+   "qid": "Q269412",
+   "title": "George V",
+   "sitelinks": 100,
+   "views": 326298,
+   "hpi": 89.84692,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:edward-viii": {
+   "qid": "Q590227",
+   "title": "Edward VIII",
+   "sitelinks": 98,
+   "views": 307750,
+   "hpi": 89.233375,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:george-vi": {
+   "qid": "Q280856",
+   "title": "George VI",
+   "sitelinks": 111,
+   "views": 344658,
+   "hpi": 90.708824,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:gangadhar-rao": {
+   "qid": "Q22936161",
+   "title": "Rani of Jhansi",
+   "sitelinks": 7,
+   "views": 62266,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rani-lakshmibai": {
+   "qid": "Q181878",
+   "title": "Lakshmibai, Rani of Jhansi",
+   "sitelinks": 68,
+   "views": 3,
+   "hpi": 78.293627,
+   "ncert": {
+    "books": [
+     "hees1",
+     "hess2",
+     "lehs3"
+    ],
+    "mentions": 9
+   }
+  },
+  "person:damodar-rao": {
+   "qid": "Q29047139",
+   "title": "Damodar Rao of Jhansi",
+   "sitelinks": 3,
+   "views": 3412,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mangal-pandey": {
+   "qid": "Q382027",
+   "title": "Mangal Pandey",
+   "sitelinks": 36,
+   "views": 18576,
+   "hpi": 64.55186,
+   "ncert": {
+    "books": [
+     "hees1",
+     "hess2"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:tatya-tope": {
+   "qid": "Q983579",
+   "title": "Tatya Tope",
+   "sitelinks": 28,
+   "views": 10448,
+   "hpi": 64.632349,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kunwar-singh": {
+   "qid": "Q3595882",
+   "title": "Kunwar Singh",
+   "sitelinks": 15,
+   "views": 6927,
+   "ncert": {
+    "books": [
+     "hess2",
+     "lehs3"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:bakht-khan": {
+   "qid": "Q3774267",
+   "title": "Bakht Khan",
+   "sitelinks": 16,
+   "views": 3149,
+   "hpi": 53.049393,
+   "ncert": {
+    "books": [
+     "hess2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:rao-tula-ram": {
+   "qid": "Q7293696",
+   "title": "Rao Tula Ram",
+   "sitelinks": 6,
+   "views": 2297,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:maulvi-ahmadullah-shah": {
+   "qid": "Q43052444",
+   "title": "Ahmadullah Shah",
+   "sitelinks": 9,
+   "views": 1531,
+   "ncert": {
+    "books": [
+     "lehs3"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:colin-campbell": {
+   "qid": "Q336049",
+   "title": "Indian Rebellion of 1857",
+   "sitelinks": 19,
+   "views": 90514,
+   "hpi": 52.288201,
+   "ncert": {
+    "books": [
+     "lehs3"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:henry-havelock": {
+   "qid": "Q1606848",
+   "title": "Indian Rebellion of 1857",
+   "sitelinks": 12,
+   "views": 90514,
+   "ncert": {
+    "books": [
+     "lehs3"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:hugh-rose": {
+   "qid": "Q335777",
+   "title": "Indian Rebellion of 1857",
+   "sitelinks": 12,
+   "views": 90514,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:john-nicholson": {
+   "qid": "Q469572",
+   "title": "John Nicholson (East India Company officer)",
+   "sitelinks": 9,
+   "views": 2452,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:william-hodson": {
+   "qid": "Q2579303",
+   "title": "Indian Rebellion of 1857",
+   "sitelinks": 4,
+   "views": 90514,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:yusuf-adil-shah": {
+   "qid": "Q961890",
+   "title": "Yusuf Adil Shah",
+   "sitelinks": 19,
+   "views": 2376,
+   "hpi": 52.795798,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ismail-adil-shah": {
+   "title": "Adil Shahi dynasty",
+   "views": 3376,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ibrahim-adil-shah-i": {
+   "title": "Adil Shahi dynasty",
+   "views": 3376,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ali-adil-shah-i": {
+   "title": "Adil Shahi dynasty",
+   "views": 3376,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ibrahim-adil-shah-ii": {
+   "qid": "Q3631019",
+   "title": "Ibrahim Adil Shah II",
+   "sitelinks": 17,
+   "views": 2162,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mohammed-adil-shah": {
+   "qid": "Q2646551",
+   "title": "Mohammed Adil Shah of Bijapur",
+   "sitelinks": 12,
+   "views": 1494,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ali-adil-shah-ii": {
+   "title": "Adil Shahi dynasty",
+   "views": 3376,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sikandar-adil-shah": {
+   "title": "Adil Shahi dynasty",
+   "views": 3376,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sultan-quli-qutb-shah": {
+   "qid": "Q1148042",
+   "title": "Qutb Shahi dynasty",
+   "sitelinks": 20,
+   "views": 3276,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jamsheed-quli-qutb-shah": {
+   "title": "Qutb Shahi dynasty",
+   "views": 3276,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ibrahim-quli-qutb-shah": {
+   "title": "Qutb Shahi dynasty",
+   "views": 3276,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:muhammad-quli-qutb-shah": {
+   "qid": "Q2467539",
+   "title": "Muhammad Quli Qutb Shah",
+   "sitelinks": 20,
+   "views": 5367,
+   "hpi": 55.900517,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sultan-muhammad-qutb-shah": {
+   "title": "Qutb Shahi dynasty",
+   "views": 3276,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:abdullah-qutb-shah": {
+   "qid": "Q3595554",
+   "title": "Abdullah Qutb Shah",
+   "sitelinks": 15,
+   "views": 1041,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:abul-hasan-qutb-shah": {
+   "qid": "Q2822075",
+   "title": "Abul Hasan Qutb Shah",
+   "sitelinks": 15,
+   "views": 2472,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ahmad-nizam-shah-i": {
+   "qid": "Q400998",
+   "title": "Ahmadnagar Sultanate",
+   "sitelinks": 31,
+   "views": 6577,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:burhan-nizam-shah-i": {
+   "title": "Ahmadnagar Sultanate",
+   "views": 6577,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:hussain-nizam-shah-i": {
+   "qid": "Q20639228",
+   "title": "Hussain Nizam Shah I",
+   "sitelinks": 8,
+   "views": 994,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:murtaza-nizam-shah-i": {
+   "title": "Ahmadnagar Sultanate",
+   "views": 6577,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:chand-bibi": {
+   "qid": "Q468192",
+   "title": "Chand Bibi",
+   "sitelinks": 25,
+   "views": 2873,
+   "hpi": 63.092661,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bahadur-nizam-shah": {
+   "title": "Ahmadnagar Sultanate",
+   "views": 6577,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:malik-ambar": {
+   "qid": "Q1854686",
+   "title": "Malik Ambar",
+   "sitelinks": 21,
+   "views": 8475,
+   "hpi": 53.17952,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:murtaza-nizam-shah-ii": {
+   "title": "Ahmadnagar Sultanate",
+   "views": 6577,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:aram-shah": {
+   "qid": "Q847420",
+   "title": "Mamluk dynasty (Delhi)",
+   "sitelinks": 46,
+   "views": 11190,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:iltutmish": {
+   "qid": "Q336312",
+   "title": "Iltutmish",
+   "sitelinks": 38,
+   "views": 15877,
+   "hpi": 65.899227,
+   "ncert": {
+    "books": [
+     "gess1"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:shah-turkan": {
+   "title": "Mamluk dynasty (Delhi)",
+   "views": 11190,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rukn-ud-din-firuz": {
+   "title": "Mamluk dynasty (Delhi)",
+   "views": 11190,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:razia-sultana": {
+   "qid": "Q465076",
+   "title": "Razia Sultan",
+   "sitelinks": 58,
+   "views": 671,
+   "hpi": 79.004119,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:altunia": {
+   "title": "Razia Sultana",
+   "views": 20356,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:muiz-ud-din-bahram": {
+   "title": "Mamluk dynasty (Delhi)",
+   "views": 11190,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ala-ud-din-masud": {
+   "title": "Mamluk dynasty (Delhi)",
+   "views": 11190,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nasir-ud-din-mahmud": {
+   "title": "Mamluk dynasty (Delhi)",
+   "views": 11190,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:balban": {
+   "title": "Ghiyas ud din Balban",
+   "views": 2995,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:muhammad-khan-balban": {
+   "title": "Ghiyas ud din Balban",
+   "views": 2995,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:qaiqabad": {
+   "title": "Mamluk dynasty (Delhi)",
+   "views": 11190,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kayumars": {
+   "title": "Mamluk dynasty (Delhi)",
+   "views": 11190,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jalal-ud-din-khalji": {
+   "qid": "Q919071",
+   "title": "Khalji dynasty",
+   "sitelinks": 43,
+   "views": 15947,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:alauddin-khalji": {
+   "qid": "Q335362",
+   "title": "Alauddin Khalji",
+   "sitelinks": 39,
+   "views": 46326,
+   "ncert": {
+    "books": [
+     "gess1"
+    ],
+    "mentions": 7
+   }
+  },
+  "person:malika-i-jahan": {
+   "qid": "Q335362",
+   "title": "Alauddin Khalji",
+   "sitelinks": 39,
+   "views": 46326,
+   "hpi": 74.36241,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kamala-devi": {
+   "title": "Alauddin Khalji",
+   "views": 46326,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:khizr-khan-khalji": {
+   "title": "Alauddin Khalji",
+   "views": 46326,
+   "ncert": {
+    "books": [
+     "gess1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:shihab-ud-din-omar": {
+   "title": "Khalji dynasty",
+   "views": 15947,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mubarak-shah-khalji": {
+   "title": "Khalji dynasty",
+   "views": 15947,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:khusrau-khan": {
+   "title": "Khalji dynasty",
+   "views": 15947,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:malik-kafur": {
+   "qid": "Q3181417",
+   "title": "Malik Kafur",
+   "sitelinks": 19,
+   "views": 13526,
+   "hpi": 57.455091,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:amir-khusrau": {
+   "qid": "Q207817",
+   "title": "Amir Khusrau",
+   "sitelinks": 70,
+   "views": 19165,
+   "hpi": 76.924103,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees2",
+     "lehs2"
+    ],
+    "mentions": 8
+   }
+  },
+  "person:ghiyath-al-din-tughluq": {
+   "qid": "Q1124402",
+   "title": "Tughlaq dynasty",
+   "sitelinks": 42,
+   "views": 14467,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:muhammad-bin-tughluq": {
+   "qid": "Q381830",
+   "title": "Muhammad bin Tughluq",
+   "sitelinks": 41,
+   "views": 15612,
+   "hpi": 72.368871,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:firuz-shah-tughlaq": {
+   "qid": "Q455442",
+   "title": "Firuz Shah Tughlaq",
+   "sitelinks": 30,
+   "views": 7285,
+   "hpi": 66.229165,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:muhammad-shah-tughlaq": {
+   "title": "Tughlaq dynasty",
+   "views": 14467,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mahmud-shah-tughlaq": {
+   "title": "Tughlaq dynasty",
+   "views": 14467,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nusrat-shah-tughlaq": {
+   "title": "Tughlaq dynasty",
+   "views": 14467,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ibn-battuta": {
+   "qid": "Q7331",
+   "title": "Ibn Battuta",
+   "sitelinks": 150,
+   "views": 40692,
+   "hpi": 85.061312,
+   "ncert": {
+    "books": [
+     "gess1",
+     "lehs2"
+    ],
+    "mentions": 50
+   }
+  },
+  "person:khizr-khan-sayyid": {
+   "qid": "Q1331421",
+   "title": "Sayyid dynasty",
+   "sitelinks": 37,
+   "views": 7454,
+   "ncert": {
+    "books": [
+     "gess1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:mubarak-shah-sayyid": {
+   "title": "Sayyid dynasty",
+   "views": 7454,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:muhammad-shah-sayyid": {
+   "title": "Sayyid dynasty",
+   "views": 7454,
+   "ncert": {
+    "books": [
+     "lehs2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:alam-shah-sayyid": {
+   "title": "Sayyid dynasty",
+   "views": 7454,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bahlul-lodi": {
+   "qid": "Q11709",
+   "title": "Lodi dynasty",
+   "sitelinks": 42,
+   "views": 13013,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sikandar-lodi": {
+   "title": "Lodi dynasty",
+   "views": 13013,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:hammiradeva": {
+   "qid": "Q5621039",
+   "title": "Hammiradeva",
+   "sitelinks": 5,
+   "views": 1843,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ratnasimha": {
+   "qid": "Q7296917",
+   "title": "Ratnasimha",
+   "sitelinks": 8,
+   "views": 10961,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:prataparudra": {
+   "qid": "Q7238615",
+   "title": "Prataparudra",
+   "sitelinks": 8,
+   "views": 2548,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ballala-iii": {
+   "qid": "Q3632884",
+   "title": "Veera Ballala III",
+   "sitelinks": 11,
+   "views": 1692,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:qutlugh-khwaja": {
+   "qid": "Q19840229",
+   "title": "Battle of Kili",
+   "sitelinks": 9,
+   "views": 2347,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mahatma-gandhi": {
+   "qid": "Q1001",
+   "title": "Mahatma Gandhi",
+   "sitelinks": 213,
+   "views": 335945,
+   "hpi": 97.707933,
+   "ncert": {
+    "books": [
+     "gees2",
+     "hees2",
+     "hess2",
+     "hess3",
+     "jess3",
+     "lehs3"
+    ],
+    "mentions": 134
+   }
+  },
+  "person:kasturba-gandhi": {
+   "qid": "Q264908",
+   "title": "Kasturba Gandhi",
+   "sitelinks": 44,
+   "views": 20899,
+   "hpi": 68.004188,
+   "ncert": {
+    "books": [
+     "hees2",
+     "hess2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:jawaharlal-nehru": {
+   "qid": "Q1047",
+   "title": "Jawaharlal Nehru",
+   "sitelinks": 156,
+   "views": 170508,
+   "hpi": 78.986427,
+   "ncert": {
+    "books": [
+     "gees1",
+     "gees2",
+     "hees2",
+     "hess2",
+     "hess3",
+     "jess3",
+     "lehs1",
+     "lehs3"
+    ],
+    "mentions": 41
+   }
+  },
+  "person:motilal-nehru": {
+   "qid": "Q380148",
+   "title": "Motilal Nehru",
+   "sitelinks": 43,
+   "views": 29586,
+   "hpi": 60.126964,
+   "ncert": {
+    "books": [
+     "hees2",
+     "hess2",
+     "jess3"
+    ],
+    "mentions": 7
+   }
+  },
+  "person:vallabhbhai-patel": {
+   "qid": "Q9455",
+   "title": "Vallabhbhai Patel",
+   "sitelinks": 77,
+   "views": 77705,
+   "hpi": 82.302044,
+   "ncert": {
+    "books": [
+     "gees2",
+     "hees2",
+     "hess2",
+     "hess3",
+     "jess3",
+     "lehs3"
+    ],
+    "mentions": 12
+   }
+  },
+  "person:b-r-ambedkar": {
+   "qid": "Q231690",
+   "title": "B. R. Ambedkar",
+   "sitelinks": 134,
+   "views": 168080,
+   "hpi": 80.466257,
+   "ncert": {
+    "books": [
+     "lehs3"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:subhas-chandra-bose": {
+   "qid": "Q2153",
+   "title": "Subhas Chandra Bose",
+   "sitelinks": 67,
+   "views": 105367,
+   "hpi": 75.850841,
+   "ncert": {
+    "books": [
+     "hees2",
+     "hess2",
+     "jess3",
+     "lehs3"
+    ],
+    "mentions": 15
+   }
+  },
+  "person:muhammad-ali-jinnah": {
+   "qid": "Q160554",
+   "title": "Muhammad Ali Jinnah",
+   "sitelinks": 99,
+   "views": 94664,
+   "hpi": 86.882721,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:rabindranath-tagore": {
+   "qid": "Q7241",
+   "title": "Rabindranath Tagore",
+   "sitelinks": 171,
+   "views": 119577,
+   "hpi": 83.468237,
+   "ncert": {
+    "books": [
+     "hees2",
+     "hess2",
+     "jess3"
+    ],
+    "mentions": 9
+   }
+  },
+  "person:bal-gangadhar-tilak": {
+   "qid": "Q312555",
+   "title": "Bal Gangadhar Tilak",
+   "sitelinks": 50,
+   "views": 32582,
+   "hpi": 70.039257,
+   "ncert": {
+    "books": [
+     "hees2",
+     "hess2",
+     "jess3"
+    ],
+    "mentions": 6
+   }
+  },
+  "person:dadabhai-naoroji": {
+   "qid": "Q10240",
+   "title": "Dadabhai Naoroji",
+   "sitelinks": 38,
+   "views": 19928,
+   "hpi": 64.543248,
+   "ncert": {
+    "books": [
+     "hees1",
+     "hees2",
+     "hess2"
+    ],
+    "mentions": 11
+   }
+  },
+  "person:gopal-krishna-gokhale": {
+   "qid": "Q313299",
+   "title": "Gopal Krishna Gokhale",
+   "sitelinks": 39,
+   "views": 11800,
+   "hpi": 64.847963,
+   "ncert": {
+    "books": [
+     "hees2",
+     "lehs3"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:lala-lajpat-rai": {
+   "qid": "Q1395763",
+   "title": "Lala Lajpat Rai",
+   "sitelinks": 30,
+   "views": 16101,
+   "hpi": 63.694797,
+   "ncert": {
+    "books": [
+     "hees2",
+     "hess2",
+     "jess3",
+     "lehs3"
+    ],
+    "mentions": 13
+   }
+  },
+  "person:bipin-chandra-pal": {
+   "qid": "Q684198",
+   "title": "Bipin Chandra Pal",
+   "sitelinks": 20,
+   "views": 6047,
+   "hpi": 59.143532,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:a-o-hume": {
+   "qid": "Q455438",
+   "title": "Allan Octavian Hume",
+   "sitelinks": 43,
+   "views": 8423,
+   "hpi": 60.467692,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:w-c-bonnerjee": {
+   "qid": "Q8031640",
+   "title": "Womesh Chunder Bonnerjee",
+   "sitelinks": 11,
+   "views": 5137,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sri-aurobindo": {
+   "qid": "Q192207",
+   "title": "Sri Aurobindo",
+   "sitelinks": 76,
+   "views": 29161,
+   "hpi": 71.213456,
+   "ncert": {
+    "books": [
+     "fees1",
+     "gees1",
+     "hees2",
+     "hess2"
+    ],
+    "mentions": 5
+   }
+  },
+  "person:annie-besant": {
+   "qid": "Q464318",
+   "title": "Annie Besant",
+   "sitelinks": 57,
+   "views": 27569,
+   "hpi": 68.955594,
+   "ncert": {
+    "books": [
+     "hees2",
+     "lehs3"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:bhagat-singh": {
+   "qid": "Q377808",
+   "title": "Bhagat Singh",
+   "sitelinks": 44,
+   "views": 81861,
+   "hpi": 74.226109,
+   "ncert": {
+    "books": [
+     "hees2",
+     "hess2",
+     "jess3"
+    ],
+    "mentions": 17
+   }
+  },
+  "person:chandra-shekhar-azad": {
+   "qid": "Q738368",
+   "title": "Chandra Shekhar Azad",
+   "sitelinks": 30,
+   "views": 27920,
+   "hpi": 63.371808,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sukhdev-thapar": {
+   "qid": "Q2721919",
+   "title": "Sukhdev Thapar",
+   "sitelinks": 20,
+   "views": 7331,
+   "hpi": 57.010735,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:shivaram-rajguru": {
+   "qid": "Q2721886",
+   "title": "Shivaram Rajguru",
+   "sitelinks": 16,
+   "views": 7385,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:ram-prasad-bismil": {
+   "qid": "Q2724248",
+   "title": "Ram Prasad Bismil",
+   "sitelinks": 21,
+   "views": 8850,
+   "hpi": 58.802367,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:ashfaqulla-khan": {
+   "qid": "Q1571670",
+   "title": "Ashfaqulla Khan",
+   "sitelinks": 14,
+   "views": 6169,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:khudiram-bose": {
+   "qid": "Q2642110",
+   "title": "Khudiram Bose",
+   "sitelinks": 18,
+   "views": 10046,
+   "hpi": 61.018201,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:surya-sen": {
+   "qid": "Q462082",
+   "title": "Surya Sen",
+   "sitelinks": 17,
+   "views": 5840,
+   "hpi": 56.835197,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:udham-singh": {
+   "qid": "Q2473141",
+   "title": "Udham Singh",
+   "sitelinks": 21,
+   "views": 36091,
+   "hpi": 62.082887,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:v-d-savarkar": {
+   "qid": "Q471040",
+   "title": "Vinayak Damodar Savarkar",
+   "sitelinks": 37,
+   "views": 59722,
+   "hpi": 65.408105,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sarojini-naidu": {
+   "qid": "Q250165",
+   "title": "Sarojini Naidu",
+   "sitelinks": 58,
+   "views": 49952,
+   "hpi": 67.280814,
+   "ncert": {
+    "books": [
+     "hees2",
+     "hess2",
+     "lehs3"
+    ],
+    "mentions": 5
+   }
+  },
+  "person:aruna-asaf-ali": {
+   "qid": "Q467207",
+   "title": "Aruna Asaf Ali",
+   "sitelinks": 37,
+   "views": 8857,
+   "hpi": 58.05518,
+   "ncert": {
+    "books": [
+     "hees2",
+     "jess3"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:matangini-hazra": {
+   "qid": "Q6786063",
+   "title": "Matangini Hazra",
+   "sitelinks": 17,
+   "views": 3448,
+   "ncert": {
+    "books": [
+     "hees2",
+     "jess3"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:lakshmi-sahgal": {
+   "qid": "Q465051",
+   "title": "Lakshmi Sahgal",
+   "sitelinks": 36,
+   "views": 6384,
+   "hpi": 59.084356,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:c-rajagopalachari": {
+   "qid": "Q378404",
+   "title": "C. Rajagopalachari",
+   "sitelinks": 43,
+   "views": 24807,
+   "hpi": 62.499527,
+   "ncert": {
+    "books": [
+     "hees2",
+     "hess2",
+     "lehs3"
+    ],
+    "mentions": 4
+   }
+  },
+  "person:rajendra-prasad": {
+   "qid": "Q197736",
+   "title": "Rajendra Prasad",
+   "sitelinks": 73,
+   "views": 37144,
+   "hpi": 69.717913,
+   "ncert": {
+    "books": [
+     "gees2",
+     "hees2",
+     "hess2",
+     "hess3",
+     "lehs3"
+    ],
+    "mentions": 9
+   }
+  },
+  "person:abul-kalam-azad": {
+   "title": "Abul Kalam Azad",
+   "views": 4974,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:khan-abdul-ghaffar-khan": {
+   "qid": "Q312966",
+   "title": "Abdul Ghaffar Khan",
+   "sitelinks": 47,
+   "views": 18601,
+   "hpi": 75.369375,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:muhammad-iqbal": {
+   "qid": "Q484141",
+   "title": "Muhammad Iqbal",
+   "sitelinks": 86,
+   "views": 36871,
+   "hpi": 80.648147,
+   "ncert": {
+    "books": [
+     "hees2",
+     "jess3"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:syed-ahmad-khan": {
+   "qid": "Q196546",
+   "title": "Syed Ahmad Khan",
+   "sitelinks": 49,
+   "views": 19336,
+   "hpi": 73.23484,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:liaquat-ali-khan": {
+   "qid": "Q295713",
+   "title": "Liaquat Ali Khan",
+   "sitelinks": 61,
+   "views": 19904,
+   "hpi": 61.955766,
+   "ncert": {
+    "books": [
+     "lehs3"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:ram-mohan-roy": {
+   "title": "Ram Mohan Roy",
+   "views": 1970,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:ishwar-chandra-vidyasagar": {
+   "qid": "Q964111",
+   "title": "Ishwar Chandra Vidyasagar",
+   "sitelinks": 26,
+   "views": 18143,
+   "hpi": 64.413427,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jyotirao-phule": {
+   "qid": "Q314394",
+   "title": "Jyotirao Phule",
+   "sitelinks": 23,
+   "views": 28585,
+   "hpi": 67.241252,
+   "ncert": {
+    "books": [
+     "hees2",
+     "hess2"
+    ],
+    "mentions": 5
+   }
+  },
+  "person:dayananda-saraswati": {
+   "qid": "Q224906",
+   "title": "Dayananda Saraswati",
+   "sitelinks": 45,
+   "views": 20356,
+   "hpi": 70.366475,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:swami-vivekananda": {
+   "qid": "Q47478",
+   "title": "Swami Vivekananda",
+   "sitelinks": 94,
+   "views": 95053,
+   "hpi": 82.733534,
+   "ncert": {
+    "books": [
+     "gees2",
+     "hees2",
+     "hess2"
+    ],
+    "mentions": 12
+   }
+  },
+  "person:birsa-munda": {
+   "qid": "Q2721975",
+   "title": "Birsa Munda",
+   "sitelinks": 22,
+   "views": 21504,
+   "hpi": 63.40003,
+   "ncert": {
+    "books": [
+     "hees2",
+     "hess2",
+     "lehs3"
+    ],
+    "mentions": 6
+   }
+  },
+  "person:reginald-dyer": {
+   "qid": "Q560470",
+   "title": "Reginald Dyer",
+   "sitelinks": 27,
+   "views": 25964,
+   "hpi": 66.453233,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:michael-odwyer": {
+   "qid": "Q2754488",
+   "title": "Michael O'Dwyer",
+   "sitelinks": 7,
+   "views": 18103,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:stafford-cripps": {
+   "qid": "Q332405",
+   "title": "Stafford Cripps",
+   "sitelinks": 34,
+   "views": 4243,
+   "hpi": 56.678214,
+   "ncert": {
+    "books": [
+     "hees2",
+     "lehs3"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:clement-attlee": {
+   "qid": "Q129006",
+   "title": "Clement Attlee",
+   "sitelinks": 93,
+   "views": 53277,
+   "hpi": 74.045482,
+   "ncert": {
+    "books": [
+     "lehs3"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:cyril-radcliffe": {
+   "qid": "Q472691",
+   "title": "Cyril Radcliffe, 1st Viscount Radcliffe",
+   "sitelinks": 18,
+   "views": 2470,
+   "hpi": 51.910464,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:kujula-kadphises": {
+   "qid": "Q560157",
+   "title": "Kujula Kadphises",
+   "sitelinks": 30,
+   "views": 2938,
+   "hpi": 62.714842,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vima-takto": {
+   "qid": "Q1280448",
+   "title": "Vima Takto",
+   "sitelinks": 21,
+   "views": 859,
+   "hpi": 57.051344,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vima-kadphises": {
+   "qid": "Q1275140",
+   "title": "Vima Kadphises",
+   "sitelinks": 23,
+   "views": 1643,
+   "hpi": 61.02748,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kanishka": {
+   "qid": "Q312544",
+   "title": "Kanishka",
+   "sitelinks": 51,
+   "views": 13506,
+   "hpi": 79.229278,
+   "ncert": {
+    "books": [
+     "lehs1"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:huvishka": {
+   "qid": "Q1396420",
+   "title": "Huvishka",
+   "sitelinks": 24,
+   "views": 1305,
+   "hpi": 55.38722,
+   "ncert": {
+    "books": [
+     "lehs1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:vasudeva-i": {
+   "qid": "Q1282366",
+   "title": "Vasudeva I",
+   "sitelinks": 22,
+   "views": 1169,
+   "hpi": 56.348433,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kanishka-ii": {
+   "qid": "Q977830",
+   "title": "Kushan Empire",
+   "sitelinks": 16,
+   "views": 35871,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vasishka": {
+   "qid": "Q2511011",
+   "title": "Kushan Empire",
+   "sitelinks": 14,
+   "views": 35871,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vasudeva-ii": {
+   "qid": "Q25979",
+   "title": "Kushan Empire",
+   "sitelinks": 89,
+   "views": 35871,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kipunada": {
+   "title": "Kushan Empire",
+   "views": 35871,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sri-gupta": {
+   "qid": "Q4664626",
+   "title": "Gupta (king)",
+   "sitelinks": 26,
+   "views": 3666,
+   "hpi": 62.39689,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ghatotkacha-gupta": {
+   "qid": "Q11774",
+   "title": "Gupta Empire",
+   "sitelinks": 117,
+   "views": 52004,
+   "ncert": {
+    "books": [
+     "lehs1"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:chandragupta-i": {
+   "qid": "Q849802",
+   "title": "Chandragupta I",
+   "sitelinks": 45,
+   "views": 6270,
+   "hpi": 75.068538,
+   "ncert": {
+    "books": [
+     "gees1"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:kumaradevi": {
+   "qid": "Q27623166",
+   "title": "Kumaradevi",
+   "sitelinks": 1,
+   "views": 191,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:samudragupta": {
+   "qid": "Q1133363",
+   "title": "Samudragupta",
+   "sitelinks": 51,
+   "views": 12541,
+   "hpi": 69.460843,
+   "ncert": {
+    "books": [
+     "fess1",
+     "gees1",
+     "gess1",
+     "lehs1"
+    ],
+    "mentions": 27
+   }
+  },
+  "person:dattadevi": {
+   "qid": "Q103852677",
+   "title": "Dattadevi",
+   "sitelinks": 3,
+   "views": 457,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ramagupta": {
+   "qid": "Q7288756",
+   "title": "Ramagupta",
+   "sitelinks": 16,
+   "views": 1277,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:chandragupta-ii": {
+   "qid": "Q844536",
+   "title": "Chandragupta II",
+   "sitelinks": 44,
+   "views": 10405,
+   "ncert": {
+    "books": [
+     "fess1",
+     "gees1",
+     "hees1",
+     "lehs1"
+    ],
+    "mentions": 15
+   }
+  },
+  "person:dhruvadevi": {
+   "qid": "Q19605460",
+   "title": "Dhruvadevi",
+   "sitelinks": 10,
+   "views": 906,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kuberanaga": {
+   "qid": "Q844536",
+   "title": "Chandragupta II",
+   "sitelinks": 44,
+   "views": 10405,
+   "hpi": 66.559787,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:prabhavatigupta": {
+   "qid": "Q7237244",
+   "title": "Prabhavatigupta",
+   "sitelinks": 14,
+   "views": 1168,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kumaragupta-i": {
+   "qid": "Q470715",
+   "title": "Kumaragupta I",
+   "sitelinks": 34,
+   "views": 4328,
+   "hpi": 58.404603,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:skandagupta": {
+   "qid": "Q1275876",
+   "title": "Skandagupta",
+   "sitelinks": 30,
+   "views": 3896,
+   "hpi": 59.166206,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:purugupta": {
+   "title": "Gupta Empire",
+   "views": 52004,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kumaragupta-ii": {
+   "title": "Gupta Empire",
+   "views": 52004,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:budhagupta": {
+   "qid": "Q4689872",
+   "title": "Budhagupta",
+   "sitelinks": 24,
+   "views": 957,
+   "hpi": 49.015851,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:narasimhagupta": {
+   "qid": "Q5152922",
+   "title": "Narasimhagupta",
+   "sitelinks": 21,
+   "views": 1135,
+   "hpi": 49.281639,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kumaragupta-iii": {
+   "title": "Gupta Empire",
+   "views": 52004,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vishnugupta": {
+   "title": "Gupta Empire",
+   "views": 52004,
+   "ncert": {
+    "books": [
+     "gees1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:adityavardhana": {
+   "qid": "Q28109312",
+   "title": "Pushyabhuti dynasty",
+   "sitelinks": 16,
+   "views": 5338,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:prabhakaravardhana": {
+   "qid": "Q216895",
+   "title": "Harsha",
+   "sitelinks": 48,
+   "views": 12971,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rajyavardhana": {
+   "qid": "Q19895694",
+   "title": "Rajyavardhana",
+   "sitelinks": 4,
+   "views": 709,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:harsha": {
+   "qid": "Q216895",
+   "title": "Harsha",
+   "sitelinks": 48,
+   "views": 12971,
+   "hpi": 71.122561,
+   "ncert": {
+    "books": [
+     "fess1",
+     "gees2",
+     "gess1",
+     "lehs1"
+    ],
+    "mentions": 42
+   }
+  },
+  "person:rajyashri": {
+   "title": "Harsha",
+   "views": 12971,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:toramana": {
+   "qid": "Q21050766",
+   "title": "Alchon Huns",
+   "sitelinks": 18,
+   "views": 8497,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:mihirakula": {
+   "qid": "Q2573564",
+   "title": "Mihirakula",
+   "sitelinks": 18,
+   "views": 3548,
+   "hpi": 53.085239,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bhanugupta": {
+   "title": "Gupta Empire",
+   "views": 52004,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:prakashadharma": {
+   "title": "Aulikara dynasty",
+   "views": 82,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:yashodharman": {
+   "qid": "Q1262907",
+   "title": "Yashodharman",
+   "sitelinks": 14,
+   "views": 1653,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shashanka": {
+   "qid": "Q2599441",
+   "title": "Shashanka",
+   "sitelinks": 17,
+   "views": 5145,
+   "hpi": 56.14718,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:faxian": {
+   "qid": "Q312978",
+   "title": "Faxian",
+   "sitelinks": 48,
+   "views": 6447,
+   "hpi": 70.810128,
+   "ncert": {
+    "books": [
+     "gees1",
+     "gees2"
+    ],
+    "mentions": 9
+   }
+  },
+  "person:xuanzang": {
+   "qid": "Q42063",
+   "title": "Xuanzang",
+   "sitelinks": 68,
+   "views": 20879,
+   "hpi": 78.931938,
+   "ncert": {
+    "books": [
+     "fees1",
+     "gees2"
+    ],
+    "mentions": 18
+   }
+  },
+  "person:asaf-jah-i": {
+   "qid": "Q29896",
+   "title": "Asaf Jah I",
+   "sitelinks": 30,
+   "views": 1788,
+   "hpi": 70.497652,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nasir-jung": {
+   "qid": "Q16859436",
+   "title": "Nizam of Hyderabad",
+   "sitelinks": 16,
+   "views": 21577,
+   "hpi": 46.499542,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:khair-un-nisa-begum-hyderabad": {
+   "qid": "Q613006",
+   "title": "Nizam of Hyderabad",
+   "sitelinks": 37,
+   "views": 21577,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:muzaffar-jung": {
+   "qid": "Q2621758",
+   "title": "Nizam of Hyderabad",
+   "sitelinks": 15,
+   "views": 21577,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:salabat-jung": {
+   "qid": "Q2642200",
+   "title": "Nizam of Hyderabad",
+   "sitelinks": 16,
+   "views": 21577,
+   "hpi": 45.566741,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:asaf-jah-ii": {
+   "qid": "Q720294",
+   "title": "Nizam of Hyderabad",
+   "sitelinks": 19,
+   "views": 21577,
+   "hpi": 63.601769,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sikandar-jah": {
+   "qid": "Q720302",
+   "title": "Nizam of Hyderabad",
+   "sitelinks": 20,
+   "views": 21577,
+   "hpi": 61.929861,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nasir-ud-daula": {
+   "qid": "Q720308",
+   "title": "Nizam of Hyderabad",
+   "sitelinks": 16,
+   "views": 21577,
+   "hpi": 60.454585,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:afzal-ud-daula": {
+   "qid": "Q720313",
+   "title": "Nizam of Hyderabad",
+   "sitelinks": 17,
+   "views": 21577,
+   "hpi": 63.077642,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mahbub-ali-khan": {
+   "qid": "Q681619",
+   "title": "Nizam of Hyderabad",
+   "sitelinks": 26,
+   "views": 21577,
+   "hpi": 67.378413,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:osman-ali-khan": {
+   "qid": "Q468298",
+   "title": "Nizam of Hyderabad",
+   "sitelinks": 36,
+   "views": 21577,
+   "hpi": 74.111976,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bhattiya": {
+   "qid": "Q12459974",
+   "title": "Haryanka dynasty",
+   "sitelinks": 17,
+   "views": 8313,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bimbisara": {
+   "qid": "Q317765",
+   "title": "Bimbisara",
+   "sitelinks": 44,
+   "views": 12910,
+   "hpi": 75.928315,
+   "ncert": {
+    "books": [
+     "fess1",
+     "lehs1"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:kosala-devi": {
+   "qid": "Q6432971",
+   "title": "Kosala Devi",
+   "sitelinks": 12,
+   "views": 704,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:chellana": {
+   "qid": "Q56653919",
+   "sitelinks": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:khema": {
+   "qid": "Q2627201",
+   "title": "Khema",
+   "sitelinks": 19,
+   "views": 970,
+   "hpi": 62.725057,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ajatashatru": {
+   "qid": "Q379242",
+   "title": "Ajatashatru",
+   "sitelinks": 42,
+   "views": 10209,
+   "hpi": 74.508079,
+   "ncert": {
+    "books": [
+     "gees1"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:vajira": {
+   "qid": "Q17014839",
+   "title": "Princess Vajira",
+   "sitelinks": 15,
+   "views": 472,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:udayin": {
+   "qid": "Q10387142",
+   "title": "Udayin",
+   "sitelinks": 19,
+   "views": 2500,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:anuruddha": {
+   "qid": "Q18237729",
+   "title": "Haryanka dynasty",
+   "sitelinks": 1,
+   "views": 8313,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:munda": {
+   "qid": "Q10333145",
+   "title": "Haryanka dynasty",
+   "sitelinks": 0,
+   "views": 8313,
+   "ncert": {
+    "books": [
+     "fees1",
+     "hees2",
+     "hess2",
+     "lehs3"
+    ],
+    "mentions": 11
+   }
+  },
+  "person:nagadasaka": {
+   "qid": "Q16887366",
+   "title": "Haryanka dynasty",
+   "sitelinks": 9,
+   "views": 8313,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:prasenajit": {
+   "qid": "Q3055324",
+   "title": "Pasenadi",
+   "sitelinks": 21,
+   "views": 1606,
+   "hpi": 62.474255,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:virudhaka": {
+   "qid": "Q3052118",
+   "title": "Santo Trafficante Jr.",
+   "sitelinks": 13,
+   "views": 12169,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shishunaga": {
+   "qid": "Q3632946",
+   "title": "Shishunaga",
+   "sitelinks": 14,
+   "views": 1338,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kalashoka": {
+   "qid": "Q10313627",
+   "title": "Kalashoka",
+   "sitelinks": 11,
+   "views": 1060,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nandivardhana": {
+   "qid": "Q972165",
+   "title": "Shaishunaga dynasty",
+   "sitelinks": 26,
+   "views": 5398,
+   "ncert": {
+    "books": [
+     "gees1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:mahanandin": {
+   "qid": "Q6733116",
+   "title": "Mahanandin",
+   "sitelinks": 12,
+   "views": 1139,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mahapadma-nanda": {
+   "qid": "Q3267658",
+   "title": "Mahapadma Nanda",
+   "sitelinks": 23,
+   "views": 5152,
+   "hpi": 59.508253,
+   "ncert": {
+    "books": [
+     "fess1",
+     "gees1",
+     "lehs1"
+    ],
+    "mentions": 5
+   }
+  },
+  "person:dhana-nanda": {
+   "qid": "Q10265876",
+   "title": "Dhana Nanda",
+   "sitelinks": 18,
+   "views": 7600,
+   "hpi": 52.859627,
+   "ncert": {
+    "books": [
+     "gees1"
+    ],
+    "mentions": 4
+   }
+  },
+  "person:maloji-bhosale": {
+   "title": "House of Bhonsle",
+   "views": 902,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shahaji": {
+   "qid": "Q12454032",
+   "title": "Shahaji",
+   "sitelinks": 11,
+   "views": 9592,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jijabai": {
+   "qid": "Q6192525",
+   "title": "Shivaji",
+   "sitelinks": 16,
+   "views": 100760,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:shivaji": {
+   "qid": "Q239505",
+   "title": "Shivaji",
+   "sitelinks": 65,
+   "views": 100760,
+   "ncert": {
+    "books": [
+     "gees2",
+     "gess1",
+     "hees1",
+     "hees2"
+    ],
+    "mentions": 89
+   }
+  },
+  "person:sai-bhonsale": {
+   "qid": "Q239505",
+   "title": "Shivaji",
+   "sitelinks": 65,
+   "views": 100760,
+   "hpi": 72.813982,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:soyarabai": {
+   "title": "Shivaji",
+   "views": 100760,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sambhaji": {
+   "qid": "Q2737041",
+   "title": "Sambhaji",
+   "sitelinks": 28,
+   "views": 58843,
+   "hpi": 68.909371,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees1"
+    ],
+    "mentions": 10
+   }
+  },
+  "person:yesubai": {
+   "title": "House of Bhonsle",
+   "views": 902,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rajaram-i": {
+   "qid": "Q7285778",
+   "title": "Rajaram I",
+   "sitelinks": 20,
+   "views": 17141,
+   "hpi": 66.72501,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:tarabai": {
+   "qid": "Q3595159",
+   "title": "Tarabai",
+   "sitelinks": 32,
+   "views": 9487,
+   "hpi": 62.940436,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees1",
+     "hess2"
+    ],
+    "mentions": 10
+   }
+  },
+  "person:rajasbai": {
+   "title": "House of Bhonsle",
+   "views": 902,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shahu-i": {
+   "qid": "Q3633171",
+   "title": "Shahu I",
+   "sitelinks": 19,
+   "views": 15895,
+   "hpi": 63.469654,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shivaji-ii": {
+   "title": "House of Bhonsle",
+   "views": 902,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sambhaji-ii": {
+   "title": "House of Bhonsle",
+   "views": 902,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rajaram-ii": {
+   "title": "House of Bhonsle",
+   "views": 902,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shahu-ii": {
+   "title": "House of Bhonsle",
+   "views": 902,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:pratap-singh-of-satara": {
+   "qid": "Q13117237",
+   "title": "House of Bhonsle",
+   "sitelinks": 9,
+   "views": 902,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:balaji-vishwanath": {
+   "qid": "Q4849857",
+   "title": "Balaji Vishwanath",
+   "sitelinks": 23,
+   "views": 6701,
+   "hpi": 54.40834,
+   "ncert": {
+    "books": [
+     "gess1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:radhabai": {
+   "qid": "Q24942275",
+   "title": "Bhat family",
+   "sitelinks": 5,
+   "views": 2140,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bajirao-i": {
+   "qid": "Q2514706",
+   "title": "Bajirao I",
+   "sitelinks": 38,
+   "views": 28094,
+   "hpi": 69.902849,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:kashibai": {
+   "title": "Bhat family",
+   "views": 2140,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mastani": {
+   "qid": "Q3785174",
+   "title": "Bhat family",
+   "sitelinks": 23,
+   "views": 2140,
+   "hpi": 58.256021,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:chimaji-appa": {
+   "qid": "Q5099387",
+   "title": "Bhat family",
+   "sitelinks": 8,
+   "views": 2140,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:balaji-bajirao": {
+   "qid": "Q3629888",
+   "title": "Balaji Baji Rao",
+   "sitelinks": 22,
+   "views": 11534,
+   "hpi": 63.773704,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:gopikabai": {
+   "title": "Bhat family",
+   "views": 2140,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:raghunathrao": {
+   "qid": "Q7283047",
+   "title": "Raghunath Rao",
+   "sitelinks": 17,
+   "views": 5507,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:anandibai": {
+   "title": "Bhat family",
+   "views": 2140,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shamsher-bahadur-i": {
+   "title": "Bhat family",
+   "views": 2140,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sadashivrao-bhau": {
+   "qid": "Q3632646",
+   "title": "Sadashivrao Bhau",
+   "sitelinks": 8,
+   "views": 6669,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vishwasrao": {
+   "qid": "Q16660626",
+   "title": "Bhat family",
+   "sitelinks": 6,
+   "views": 2140,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:madhavrao-i": {
+   "qid": "Q5971343",
+   "title": "Madhavrao I",
+   "sitelinks": 19,
+   "views": 6410,
+   "hpi": 52.576045,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:narayanrao": {
+   "qid": "Q6002978",
+   "title": "Bhat family",
+   "sitelinks": 15,
+   "views": 2140,
+   "hpi": 56.267938,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:madhavrao-ii": {
+   "qid": "Q6727333",
+   "title": "Madhavrao II",
+   "sitelinks": 11,
+   "views": 3785,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bajirao-ii": {
+   "qid": "Q4848887",
+   "title": "Baji Rao II",
+   "sitelinks": 17,
+   "views": 8657,
+   "hpi": 52.41772,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:amrutrao": {
+   "qid": "Q23581312",
+   "title": "Peshwa",
+   "sitelinks": 5,
+   "views": 13660,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nana-sahib": {
+   "qid": "Q951444",
+   "title": "Peshwa",
+   "sitelinks": 29,
+   "views": 13660,
+   "hpi": 67.077447,
+   "ncert": {
+    "books": [
+     "lehs3"
+    ],
+    "mentions": 4
+   }
+  },
+  "person:ranoji-scindia": {
+   "qid": "Q7293420",
+   "title": "Scindia",
+   "sitelinks": 9,
+   "views": 1871,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jankoji-rao-scindia-i": {
+   "title": "Scindia",
+   "views": 1871,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mahadaji-scindia": {
+   "qid": "Q3275992",
+   "title": "Mahadaji Shinde",
+   "sitelinks": 15,
+   "views": 5435,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:daulat-rao-scindia": {
+   "qid": "Q5228002",
+   "title": "Daulat Rao Sindhia",
+   "sitelinks": 9,
+   "views": 2584,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:malhar-rao-holkar": {
+   "qid": "Q3827791",
+   "title": "Malhar Rao Holkar",
+   "sitelinks": 13,
+   "views": 4973,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ahilyabai-holkar": {
+   "qid": "Q2722727",
+   "title": "Ahilyabai Holkar",
+   "sitelinks": 31,
+   "views": 22525,
+   "hpi": 68.336445,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:khanderao-holkar": {
+   "title": "Holkar",
+   "views": 487,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:yashwantrao-holkar": {
+   "qid": "Q3630499",
+   "title": "Yashwantrao Holkar",
+   "sitelinks": 10,
+   "views": 2682,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:pilaji-rao-gaekwad": {
+   "qid": "Q7193748",
+   "title": "Pilaji Rao Gaekwad",
+   "sitelinks": 6,
+   "views": 1110,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:raghoji-bhonsle-i": {
+   "qid": "Q7282975",
+   "title": "Raghuji I",
+   "sitelinks": 10,
+   "views": 1246,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:raghoji-bhonsle-ii": {
+   "qid": "Q7282977",
+   "title": "Nagpur kingdom",
+   "sitelinks": 6,
+   "views": 709,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nana-fadnavis": {
+   "qid": "Q6569426",
+   "title": "Nana Fadnavis",
+   "sitelinks": 13,
+   "views": 3223,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:tanaji-malusare": {
+   "qid": "Q7682239",
+   "title": "Tanaji Malusare",
+   "sitelinks": 10,
+   "views": 8943,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:baji-prabhu-deshpande": {
+   "qid": "Q4848886",
+   "title": "Baji Prabhu Deshpande",
+   "sitelinks": 7,
+   "views": 5335,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:afzal-khan": {
+   "qid": "Q3595203",
+   "title": "Afzal Khan (general)",
+   "sitelinks": 7,
+   "views": 7786,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:shaista-khan": {
+   "qid": "Q7462487",
+   "title": "Shaista Khan",
+   "sitelinks": 11,
+   "views": 5531,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:mirza-raja-jai-singh": {
+   "qid": "Q6123471",
+   "title": "Jai Singh I",
+   "sitelinks": 11,
+   "views": 8398,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ahmad-shah-durrani": {
+   "qid": "Q46798",
+   "title": "Ahmad Shah Durrani",
+   "sitelinks": 72,
+   "views": 21041,
+   "hpi": 78.089889,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:najib-ud-daula": {
+   "qid": "Q3462476",
+   "title": "Najib ad-Dawlah",
+   "sitelinks": 10,
+   "views": 3028,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ibrahim-khan-gardi": {
+   "qid": "Q3696255",
+   "title": "Ibrahim Khan Gardi",
+   "sitelinks": 9,
+   "views": 2820,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:arthur-wellesley": {
+   "qid": "Q131691",
+   "title": "Arthur Wellesley, 1st Duke of Wellington",
+   "sitelinks": 86,
+   "views": 77333,
+   "hpi": 74.949429,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:chandragupta-maurya": {
+   "qid": "Q188541",
+   "title": "Chandragupta Maurya",
+   "sitelinks": 83,
+   "views": 51065,
+   "hpi": 76.226023,
+   "ncert": {
+    "books": [
+     "fess1",
+     "gees1",
+     "lehs1"
+    ],
+    "mentions": 13
+   }
+  },
+  "person:durdhara": {
+   "qid": "Q5316334",
+   "title": "Durdhara",
+   "sitelinks": 7,
+   "views": 5298,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bindusara": {
+   "qid": "Q315526",
+   "title": "Bindusara",
+   "sitelinks": 54,
+   "views": 14980,
+   "hpi": 67.98763,
+   "ncert": {
+    "books": [
+     "fess1"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:subhadrangi": {
+   "qid": "Q24929787",
+   "title": "Mother of Ashoka",
+   "sitelinks": 10,
+   "views": 2585,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:susima": {
+   "qid": "Q17031639",
+   "title": "Vitashoka",
+   "sitelinks": 8,
+   "views": 1060,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ashoka": {
+   "qid": "Q8589",
+   "title": "Ashoka",
+   "sitelinks": 168,
+   "views": 82710,
+   "hpi": 85.085104,
+   "ncert": {
+    "books": [
+     "fees1",
+     "fess1",
+     "gees1",
+     "gees2"
+    ],
+    "mentions": 49
+   }
+  },
+  "person:devi": {
+   "qid": "Q16227428",
+   "title": "Devi (wife of Ashoka)",
+   "sitelinks": 11,
+   "views": 3286,
+   "ncert": {
+    "books": [
+     "fess1",
+     "gees1",
+     "gees2",
+     "gess3",
+     "hees2",
+     "hess3",
+     "jess3",
+     "lehs1",
+     "lehs2"
+    ],
+    "mentions": 16
+   }
+  },
+  "person:karuvaki": {
+   "qid": "Q6378908",
+   "title": "Karuvaki",
+   "sitelinks": 14,
+   "views": 4364,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:padmavati": {
+   "qid": "Q15260844",
+   "title": "Padmavati (wife of Ashoka)",
+   "sitelinks": 10,
+   "views": 1532,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:asandhimitra": {
+   "qid": "Q19568876",
+   "title": "Asandhimitra",
+   "sitelinks": 10,
+   "views": 1462,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:tishyaraksha": {
+   "qid": "Q7809597",
+   "title": "Tishyaraksha",
+   "sitelinks": 20,
+   "views": 1698,
+   "hpi": 47.537765,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mahinda": {
+   "qid": "Q587284",
+   "title": "Mahinda (Buddhist monk)",
+   "sitelinks": 26,
+   "views": 1836,
+   "hpi": 69.016322,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sanghamitta": {
+   "qid": "Q2462385",
+   "title": "Sanghamitta",
+   "sitelinks": 26,
+   "views": 2261,
+   "hpi": 68.898225,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:tivala": {
+   "qid": "Q7810391",
+   "title": "Tivala",
+   "sitelinks": 8,
+   "views": 1068,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kunala": {
+   "qid": "Q6444173",
+   "title": "Kunala",
+   "sitelinks": 9,
+   "views": 2437,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:dasharatha-maurya": {
+   "qid": "Q3516243",
+   "sitelinks": 1,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:samprati": {
+   "qid": "Q12455672",
+   "title": "Samprati",
+   "sitelinks": 24,
+   "views": 3817,
+   "hpi": 52.436228,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shalishuka": {
+   "qid": "Q7408431",
+   "title": "Samad Fallah",
+   "sitelinks": 5,
+   "views": 112,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:devavarman": {
+   "qid": "Q62943",
+   "title": "Maurya Empire",
+   "sitelinks": 93,
+   "views": 63125,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shatadhanvan": {
+   "title": "Maurya Empire",
+   "views": 63125,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:brihadratha-maurya": {
+   "qid": "Q2922633",
+   "title": "Bouvart",
+   "sitelinks": 2,
+   "views": 4,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:alexander-the-great": {
+   "qid": "Q8409",
+   "title": "Alexander the Great",
+   "sitelinks": 223,
+   "views": 324729,
+   "hpi": 95.634894,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:porus": {
+   "qid": "Q28935",
+   "title": "Porus",
+   "sitelinks": 50,
+   "views": 20342,
+   "hpi": 79.626352,
+   "ncert": {
+    "books": [
+     "gees1"
+    ],
+    "mentions": 7
+   }
+  },
+  "person:ambhi": {
+   "qid": "Q724136",
+   "title": "Taxiles",
+   "sitelinks": 26,
+   "views": 1699,
+   "hpi": 59.167564,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:seleucus-i": {
+   "qid": "Q184176",
+   "title": "Seleucus I Nicator",
+   "sitelinks": 74,
+   "views": 20125,
+   "hpi": 77.874593,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:chanakya": {
+   "qid": "Q9045",
+   "title": "Chanakya",
+   "sitelinks": 130,
+   "views": 36849,
+   "hpi": 77.078644,
+   "ncert": {
+    "books": [
+     "fess1",
+     "gees1",
+     "gees2",
+     "lehs1"
+    ],
+    "mentions": 25
+   }
+  },
+  "person:pushyamitra-shunga": {
+   "qid": "Q119973",
+   "title": "Pushyamitra Shunga",
+   "sitelinks": 31,
+   "views": 12662,
+   "hpi": 64.282092,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:agnimitra": {
+   "qid": "Q24395",
+   "title": "Agnimitra",
+   "sitelinks": 28,
+   "views": 2304,
+   "hpi": 54.715032,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vasujyeshtha": {
+   "qid": "Q24329",
+   "title": "Shunga Empire",
+   "sitelinks": 15,
+   "views": 12403,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vasumitra": {
+   "qid": "Q24327",
+   "title": "Vasumitra",
+   "sitelinks": 18,
+   "views": 1537,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bhagabhadra": {
+   "qid": "Q854679",
+   "title": "Bhagabhadra",
+   "sitelinks": 18,
+   "views": 1414,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:devabhuti": {
+   "qid": "Q3878846",
+   "title": "Devabhuti",
+   "sitelinks": 18,
+   "views": 1679,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vasudeva-kanva": {
+   "qid": "Q7917015",
+   "title": "Vasudeva Kanva",
+   "sitelinks": 13,
+   "views": 1612,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bhumimitra": {
+   "qid": "Q784974",
+   "title": "Kanva dynasty",
+   "sitelinks": 34,
+   "views": 6122,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:narayana-kanva": {
+   "title": "Kanva dynasty",
+   "views": 6122,
+   "ncert": {
+    "books": [
+     "hees2",
+     "hess2"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:susharman": {
+   "title": "Kanva dynasty",
+   "views": 6122,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:pulakeshin-i": {
+   "qid": "Q1395011",
+   "title": "Chalukya dynasty",
+   "sitelinks": 47,
+   "views": 17070,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:kirtivarman-i": {
+   "title": "Chalukya dynasty",
+   "views": 17070,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mangalesha": {
+   "title": "Chalukya dynasty",
+   "views": 17070,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kubja-vishnuvardhana": {
+   "qid": "Q3765117",
+   "title": "Eastern Chalukyas",
+   "sitelinks": 19,
+   "views": 4241,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vikramaditya-i": {
+   "qid": "Q3576629",
+   "title": "Vikramaditya I",
+   "sitelinks": 7,
+   "views": 1314,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vinayaditya": {
+   "title": "Chalukya dynasty",
+   "views": 17070,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vijayaditya-chalukya": {
+   "title": "Chalukya dynasty",
+   "views": 17070,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vikramaditya-ii": {
+   "qid": "Q5477720",
+   "title": "Vikramaditya II",
+   "sitelinks": 8,
+   "views": 1389,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kirtivarman-ii": {
+   "title": "Chalukya dynasty",
+   "views": 17070,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:simhavishnu": {
+   "qid": "Q466803",
+   "title": "Pallava dynasty",
+   "sitelinks": 48,
+   "views": 15060,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mahendravarman-i": {
+   "qid": "Q3537043",
+   "title": "Mahendravarman I",
+   "sitelinks": 11,
+   "views": 2769,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:narasimhavarman-i": {
+   "qid": "Q3537058",
+   "title": "Narasimhavarman I",
+   "sitelinks": 9,
+   "views": 2769,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:mahendravarman-ii": {
+   "title": "Pallava dynasty",
+   "views": 15060,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:paramesvaravarman-i": {
+   "title": "Pallava dynasty",
+   "views": 15060,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:narasimhavarman-ii": {
+   "qid": "Q707745",
+   "title": "Narasimhavarman II",
+   "sitelinks": 7,
+   "views": 1588,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:paramesvaravarman-ii": {
+   "title": "Pallava dynasty",
+   "views": 15060,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nandivarman-ii": {
+   "qid": "Q707740",
+   "title": "Nandivarman II",
+   "sitelinks": 8,
+   "views": 1204,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:dantivarman": {
+   "title": "Pallava dynasty",
+   "views": 15060,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:aparajita": {
+   "title": "Aparajitavarman",
+   "views": 592,
+   "ncert": {
+    "books": [
+     "gess3"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:dantidurga": {
+   "title": "Rashtrakuta dynasty",
+   "views": 5139,
+   "ncert": {
+    "books": [
+     "gees2",
+     "gess1"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:krishna-i": {
+   "title": "Rashtrakuta dynasty",
+   "views": 5139,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:govinda-ii": {
+   "title": "Rashtrakuta dynasty",
+   "views": 5139,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:dhruva-dharavarsha": {
+   "qid": "Q5269821",
+   "title": "Dhruva Dharavarsha",
+   "sitelinks": 8,
+   "views": 1012,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:govinda-iii": {
+   "title": "Rashtrakuta dynasty",
+   "views": 5139,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:amoghavarsha-i": {
+   "qid": "Q3630862",
+   "title": "Amoghavarsha",
+   "sitelinks": 10,
+   "views": 3647,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:krishna-ii": {
+   "title": "Rashtrakuta dynasty",
+   "views": 5139,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:indra-iii": {
+   "qid": "Q12415680",
+   "title": "Indra III",
+   "sitelinks": 6,
+   "views": 612,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:amoghavarsha-iii": {
+   "title": "Rashtrakuta dynasty",
+   "views": 5139,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:gopala-pala": {
+   "qid": "Q668412",
+   "title": "Pala Empire",
+   "sitelinks": 49,
+   "views": 15873,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:dharmapala-pala": {
+   "title": "Dharmapala (emperor)",
+   "views": 553,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 4
+   }
+  },
+  "person:rannadevi": {
+   "title": "Dharmapala (emperor)",
+   "views": 553,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:devapala-pala": {
+   "title": "Devapala (Pala dynasty)",
+   "views": 628,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:narayanapala": {
+   "title": "Pala Empire",
+   "views": 15873,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mahipala-i-pala": {
+   "qid": "Q6734077",
+   "title": "Mahipala",
+   "sitelinks": 7,
+   "views": 724,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ramapala": {
+   "title": "Pala Empire",
+   "views": 15873,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nagabhata-i": {
+   "title": "Gurjara-Pratihara dynasty",
+   "views": 2541,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:vatsaraja": {
+   "title": "Gurjara-Pratihara dynasty",
+   "views": 2541,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nagabhata-ii": {
+   "qid": "Q6958310",
+   "title": "Nagabhata II",
+   "sitelinks": 5,
+   "views": 1078,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ramabhadra": {
+   "title": "Gurjara-Pratihara dynasty",
+   "views": 2541,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mihira-bhoja": {
+   "qid": "Q1279558",
+   "title": "Mihira Bhoja",
+   "sitelinks": 13,
+   "views": 3759,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mahendrapala-i": {
+   "qid": "Q6733796",
+   "title": "Mahendrapala I",
+   "sitelinks": 4,
+   "views": 686,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bhoja-ii-pratihara": {
+   "title": "Gurjara-Pratihara dynasty",
+   "views": 2541,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mahipala-i-pratihara": {
+   "title": "Gurjara-Pratihara dynasty",
+   "views": 2541,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rajyapala-pratihara": {
+   "title": "Gurjara-Pratihara dynasty",
+   "views": 2541,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bhoja-paramara": {
+   "qid": "Q3630446",
+   "title": "Bhoja",
+   "sitelinks": 19,
+   "views": 6606,
+   "hpi": 56.810831,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vidyadhara-chandela": {
+   "title": "Vidyadhara (Chandela dynasty)",
+   "views": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mularaja-i": {
+   "qid": "Q23005419",
+   "title": "Mularaja",
+   "sitelinks": 5,
+   "views": 674,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kumarapala-chaulukya": {
+   "qid": "Q3423470",
+   "title": "Kumarapala (Chaulukya dynasty)",
+   "sitelinks": 7,
+   "views": 1641,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vishnuvardhana-hoysala": {
+   "qid": "Q731884",
+   "title": "Vishnuvardhana",
+   "sitelinks": 12,
+   "views": 3066,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:ganapati-deva": {
+   "qid": "Q15697615",
+   "title": "Ganapati (Kakatiya dynasty)",
+   "sitelinks": 3,
+   "views": 1616,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rudrama-devi": {
+   "qid": "Q3523666",
+   "title": "Rudrama Devi",
+   "sitelinks": 27,
+   "views": 8503,
+   "hpi": 60.690173,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vikramaditya-vi": {
+   "qid": "Q2600532",
+   "title": "Vikramaditya VI",
+   "sitelinks": 10,
+   "views": 2023,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:muhammad-bin-qasim": {
+   "qid": "Q32991",
+   "title": "Muhammad ibn al-Qasim",
+   "sitelinks": 38,
+   "views": 12805,
+   "hpi": 74.204972,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:hammir-singh": {
+   "qid": "Q12449459",
+   "title": "Hammir Singh",
+   "sitelinks": 12,
+   "views": 4423,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kheta": {
+   "qid": "Q17319155",
+   "title": "Kingdom of Mewar",
+   "sitelinks": 25,
+   "views": 12130,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lakha": {
+   "title": "Kingdom of Mewar",
+   "views": 12130,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mokal": {
+   "title": "Kingdom of Mewar",
+   "views": 12130,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rana-kumbha": {
+   "qid": "Q12449441",
+   "sitelinks": 1,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:udai-singh-i": {
+   "title": "Kingdom of Mewar",
+   "views": 12130,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:raimal": {
+   "title": "Kingdom of Mewar",
+   "views": 12130,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rani-karnavati": {
+   "qid": "Q7292975",
+   "title": "Rani Karnavati",
+   "sitelinks": 15,
+   "views": 3963,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ratan-singh-ii": {
+   "title": "Kingdom of Mewar",
+   "views": 12130,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vikramaditya-singh": {
+   "title": "Kingdom of Mewar",
+   "views": 12130,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:udai-singh-ii": {
+   "qid": "Q7876882",
+   "title": "Udai Singh II",
+   "sitelinks": 15,
+   "views": 11333,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jaiwanta-bai": {
+   "qid": "Q2722956",
+   "title": "Maharana Pratap",
+   "sitelinks": 41,
+   "views": 51523,
+   "hpi": 69.780348,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jagmal": {
+   "title": "Maharana Pratap",
+   "views": 51523,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:amar-singh-i": {
+   "qid": "Q12449434",
+   "title": "Amar Singh I",
+   "sitelinks": 13,
+   "views": 10070,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:karan-singh-ii": {
+   "title": "Kingdom of Mewar",
+   "views": 12130,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jagat-singh-i": {
+   "title": "Kingdom of Mewar",
+   "views": 12130,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:raj-singh-i": {
+   "qid": "Q12449452",
+   "title": "Raj Singh I",
+   "sitelinks": 9,
+   "views": 4922,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bahadur-shah-of-gujarat": {
+   "qid": "Q2879342",
+   "title": "Bahadur Shah of Gujarat",
+   "sitelinks": 20,
+   "views": 2202,
+   "hpi": 51.394937,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mahmud-shah-ii-malwa": {
+   "title": "Mahmud Shah II (Malwa)",
+   "views": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ahmad-shah-bahadur": {
+   "qid": "Q400807",
+   "title": "Ahmad Shah Bahadur",
+   "sitelinks": 35,
+   "views": 7878,
+   "hpi": 59.746015,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:aisha-sultan-begum": {
+   "qid": "Q4699149",
+   "title": "Aisha Sultan Begum",
+   "sitelinks": 13,
+   "views": 1700,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:akbar": {
+   "qid": "Q8597",
+   "title": "Akbar",
+   "sitelinks": 159,
+   "views": 92055,
+   "hpi": 92.192552,
+   "ncert": {
+    "books": [
+     "gees2",
+     "gess1",
+     "hees1",
+     "hees2",
+     "lehs2"
+    ],
+    "mentions": 87
+   }
+  },
+  "person:akbar-shah-ii": {
+   "qid": "Q2091579",
+   "title": "Akbar II",
+   "sitelinks": 36,
+   "views": 10427,
+   "hpi": 73.612182,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:al-aman-mirza": {
+   "qid": "Q15391471",
+   "title": "Al-aman Mirza",
+   "sitelinks": 4,
+   "views": 1348,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:alamgir-ii": {
+   "qid": "Q732026",
+   "title": "Alamgir II",
+   "sitelinks": 34,
+   "views": 8810,
+   "hpi": 59.220625,
+   "ncert": {
+    "books": [
+     "gess1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:altun-bishik": {
+   "qid": "Q4737026",
+   "title": "Altun Bishik",
+   "sitelinks": 5,
+   "views": 48,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:anwer-ali": {
+   "qid": "Q4778084",
+   "sitelinks": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:aram-banu-begum": {
+   "qid": "Q28966703",
+   "title": "Aram Banu Begum",
+   "sitelinks": 11,
+   "views": 1810,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:askari-mirza": {
+   "qid": "Q4807138",
+   "title": "Askari Mirza",
+   "sitelinks": 12,
+   "views": 804,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:aurangzeb": {
+   "qid": "Q485547",
+   "title": "Aurangzeb",
+   "sitelinks": 87,
+   "views": 88428,
+   "hpi": 74.063697,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees1",
+     "hees2",
+     "hess2",
+     "lehs2"
+    ],
+    "mentions": 55
+   }
+  },
+  "person:azam-shah": {
+   "qid": "Q6932430",
+   "title": "Muhammad Azam Shah",
+   "sitelinks": 30,
+   "views": 7384,
+   "hpi": 70.103235,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:azim-ush-shan": {
+   "qid": "Q3535972",
+   "title": "Azim-ush-Shan",
+   "sitelinks": 10,
+   "views": 1328,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:azz-ud-din": {
+   "qid": "Q136342142",
+   "sitelinks": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:azz-ud-din-mirza": {
+   "qid": "Q89874203",
+   "title": "Azz-ud-din Mirza",
+   "sitelinks": 4,
+   "views": 259,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:babur": {
+   "qid": "Q797848",
+   "title": "Babur",
+   "sitelinks": 98,
+   "views": 72485,
+   "hpi": 81.602779,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees1",
+     "lehs2"
+    ],
+    "mentions": 25
+   }
+  },
+  "person:badr-un-nissa-begum": {
+   "qid": "Q4841088",
+   "title": "Badr-un-Nissa Begum",
+   "sitelinks": 11,
+   "views": 674,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:badshah-begum": {
+   "qid": "Q6743642",
+   "title": "Badshah Begum",
+   "sitelinks": 14,
+   "views": 1321,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bahadur-shah-i": {
+   "qid": "Q544228",
+   "title": "Bahadur Shah I",
+   "sitelinks": 49,
+   "views": 19017,
+   "hpi": 62.354946,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bahadur-shah-zafar": {
+   "qid": "Q127369",
+   "title": "Bahadur Shah Zafar",
+   "sitelinks": 61,
+   "views": 27088,
+   "hpi": 80.195068,
+   "ncert": {
+    "books": [
+     "hees1",
+     "hess2"
+    ],
+    "mentions": 13
+   }
+  },
+  "person:bahar-banu-begum": {
+   "qid": "Q56064483",
+   "title": "Bahar Banu Begum",
+   "sitelinks": 6,
+   "views": 674,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bairam-khan": {
+   "qid": "Q2888734",
+   "title": "Bairam Khan",
+   "sitelinks": 7,
+   "views": 9102,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bakht-un-nissa-begum": {
+   "qid": "Q56225996",
+   "title": "Bakht-un-Nissa Begum",
+   "sitelinks": 8,
+   "views": 749,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bakshi-banu-begum": {
+   "qid": "Q15391578",
+   "title": "Bakshi Banu Begum",
+   "sitelinks": 9,
+   "views": 1897,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bega-begum": {
+   "qid": "Q4880399",
+   "title": "Bega Begum",
+   "sitelinks": 18,
+   "views": 2128,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bidar-bakht": {
+   "qid": "Q4904016",
+   "title": "Bidar Bakht",
+   "sitelinks": 9,
+   "views": 1191,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:dara-shikoh": {
+   "qid": "Q604647",
+   "title": "Dara Shikoh",
+   "sitelinks": 32,
+   "views": 15377,
+   "hpi": 72.885979,
+   "ncert": {
+    "books": [
+     "hees1",
+     "hees2"
+    ],
+    "mentions": 5
+   }
+  },
+  "person:dilras-banu-begum": {
+   "qid": "Q5277043",
+   "title": "Dilras Banu Begum",
+   "sitelinks": 21,
+   "views": 5916,
+   "hpi": 61.1109,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:fakhr-un-nissa": {
+   "qid": "Q15391383",
+   "title": "Fakhr-un-Nissa",
+   "sitelinks": 5,
+   "views": 703,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:farrukhsiyar": {
+   "qid": "Q559490",
+   "title": "Farrukhsiyar",
+   "sitelinks": 39,
+   "views": 13071,
+   "hpi": 59.295975,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:fatima-sultan-begum": {
+   "qid": "Q136652098",
+   "sitelinks": 3,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:firuz-shah-suri": {
+   "qid": "Q167184",
+   "title": "Firuz Shah Suri",
+   "sitelinks": 11,
+   "views": 2115,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:gauhar-ara-begum": {
+   "qid": "Q5527644",
+   "title": "Gauhar Ara Begum",
+   "sitelinks": 14,
+   "views": 2292,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:gerard-lake": {
+   "qid": "Q336521",
+   "title": "Eluned Morgan",
+   "sitelinks": 24,
+   "views": 7968,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:gulbadan-begum": {
+   "qid": "Q2041521",
+   "title": "Gulbadan Begum",
+   "sitelinks": 30,
+   "views": 3090,
+   "hpi": 62.069191,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:gulchehra-begum": {
+   "qid": "Q15391394",
+   "title": "Gulchehra Begum",
+   "sitelinks": 12,
+   "views": 367,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:gulrukh-begum": {
+   "qid": "Q29017145",
+   "sitelinks": 3,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:gunwar-bibi": {
+   "qid": "Q15391588",
+   "sitelinks": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:hamida-banu-begum": {
+   "qid": "Q3299940",
+   "title": "Hamida Banu Begum",
+   "sitelinks": 30,
+   "views": 7472,
+   "hpi": 59.64973,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:hazrat-begum": {
+   "qid": "Q40097685",
+   "title": "Hazrat Begum",
+   "sitelinks": 11,
+   "views": 1077,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:hemu": {
+   "qid": "Q3129548",
+   "title": "Luke (Hadžići)",
+   "sitelinks": 10,
+   "views": 12,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:humayun": {
+   "qid": "Q486188",
+   "title": "Humayun",
+   "sitelinks": 75,
+   "views": 36143,
+   "hpi": 71.782905,
+   "ncert": {
+    "books": [
+     "hees1",
+     "lehs2"
+    ],
+    "mentions": 7
+   }
+  },
+  "person:hur-ul-nisa-begum": {
+   "qid": "Q108718448",
+   "title": "Hur-ul-Nisa Begum",
+   "sitelinks": 7,
+   "views": 1184,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ibrahim-lodi": {
+   "qid": "Q2600583",
+   "title": "Yoko (film)",
+   "sitelinks": 6,
+   "views": 150,
+   "ncert": {
+    "books": [
+     "hees1",
+     "lehs2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:ibrahim-shah-suri": {
+   "qid": "Q3346393",
+   "title": "Ibrahim Shah Suri",
+   "sitelinks": 14,
+   "views": 1839,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:indira-kanwar": {
+   "qid": "Q19288319",
+   "title": "Indira Kanwar",
+   "sitelinks": 7,
+   "views": 1081,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:islam-shah-suri": {
+   "qid": "Q1055716",
+   "title": "Islam Shah Suri",
+   "sitelinks": 15,
+   "views": 3205,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:izz-un-nissa": {
+   "qid": "Q24947129",
+   "title": "Izz-un-Nissa",
+   "sitelinks": 11,
+   "views": 3009,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jagat-gosain": {
+   "qid": "Q2903776",
+   "title": "Jagat Gosain",
+   "sitelinks": 21,
+   "views": 7747,
+   "hpi": 63.829592,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jahan-shah": {
+   "qid": "Q4159991",
+   "title": "Jahan Shah (Mughal prince)",
+   "sitelinks": 7,
+   "views": 780,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jahan-shah-iv": {
+   "qid": "Q6123062",
+   "title": "Jahan Shah (Mughal Emperor)",
+   "sitelinks": 15,
+   "views": 5162,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jahanara-begum": {
+   "qid": "Q467310",
+   "title": "Jahanara Begum",
+   "sitelinks": 38,
+   "views": 12579,
+   "hpi": 72.451776,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jahandar-shah": {
+   "qid": "Q544182",
+   "title": "Jahandar Shah",
+   "sitelinks": 39,
+   "views": 12042,
+   "hpi": 59.582146,
+   "ncert": {
+    "books": [
+     "gess1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:jahangir": {
+   "qid": "Q83653",
+   "title": "Jahangir",
+   "sitelinks": 73,
+   "views": 56791,
+   "hpi": 71.760319,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees1",
+     "hees2",
+     "lehs2"
+    ],
+    "mentions": 21
+   }
+  },
+  "person:jahanzeb-banu-begum": {
+   "qid": "Q6123209",
+   "title": "Jahanzeb Banu Begum",
+   "sitelinks": 12,
+   "views": 1141,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kam-bakhsh": {
+   "qid": "Q6932564",
+   "title": "Muhammad Kam Bakhsh",
+   "sitelinks": 11,
+   "views": 1784,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kamran-mirza": {
+   "qid": "Q12419221",
+   "title": "Kamran Mirza",
+   "sitelinks": 19,
+   "views": 2423,
+   "hpi": 57.175754,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kandahari-begum": {
+   "qid": "Q19288474",
+   "title": "Kandahari Begum",
+   "sitelinks": 14,
+   "views": 3568,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:khas-mahal": {
+   "qid": "Q56274614",
+   "title": "Khas Mahal",
+   "sitelinks": 7,
+   "views": 1080,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:khusrau-mirza": {
+   "qid": "Q26177",
+   "title": "Khusrau Mirza",
+   "sitelinks": 18,
+   "views": 7386,
+   "hpi": 51.234341,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lal-bai": {
+   "qid": "Q76238080",
+   "sitelinks": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lal-kunwar": {
+   "qid": "Q18457000",
+   "title": "Lal Kunwar",
+   "sitelinks": 10,
+   "views": 969,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mah-chuchak-begum": {
+   "qid": "Q16931909",
+   "title": "Mah Chuchak Begum",
+   "sitelinks": 12,
+   "views": 2163,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:maham-begum": {
+   "qid": "Q15391482",
+   "title": "Maham Begum",
+   "sitelinks": 13,
+   "views": 3182,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:maharajkumari-amrita-bai-sahiba": {
+   "qid": "Q15402061",
+   "title": "Amrita Bai",
+   "sitelinks": 1,
+   "views": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:maharana-pratap": {
+   "qid": "Q1193138",
+   "title": "The Ice Storm (film)",
+   "sitelinks": 29,
+   "views": 18296,
+   "ncert": {
+    "books": [
+     "gees2",
+     "hees1"
+    ],
+    "mentions": 5
+   }
+  },
+  "person:malika-jahan": {
+   "qid": "Q56064241",
+   "title": "Malika Jahan",
+   "sitelinks": 10,
+   "views": 1436,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:man-singh-i": {
+   "qid": "Q3086258",
+   "title": "Man Singh I",
+   "sitelinks": 1,
+   "views": 13599,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:mariam-uz-zamani": {
+   "qid": "Q2724440",
+   "title": "Mariam-uz-Zamani",
+   "sitelinks": 37,
+   "views": 40589,
+   "hpi": 73.816685,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:masuma-sultan-begum-babur-daughter": {
+   "qid": "Q56248794",
+   "title": "Masuma Sultan Begum (daughter of Babur)",
+   "sitelinks": 9,
+   "views": 797,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:masuma-sultan-begum-babur-wife": {
+   "qid": "Q18746546",
+   "title": "Masuma Sultan Begum",
+   "sitelinks": 9,
+   "views": 866,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mehr-un-nissa": {
+   "qid": "Q6809706",
+   "title": "Mihr-un-Nissa Begum",
+   "sitelinks": 6,
+   "views": 892,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mir-qasim": {
+   "qid": "Q6873233",
+   "title": "Template:Chief ministers of the Australian Capital Territory",
+   "sitelinks": 2,
+   "views": 5,
+   "ncert": {
+    "books": [
+     "hess2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:mirza-babur": {
+   "qid": "Q6874814",
+   "title": "Mirza Babur",
+   "sitelinks": 5,
+   "views": 238,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-dara-bakht": {
+   "qid": "Q16858024",
+   "title": "Mirza Dara Bakht",
+   "sitelinks": 3,
+   "views": 2915,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-farkhunda-shah": {
+   "qid": "Q19660904",
+   "title": "Mirza Farkhunda Shah",
+   "sitelinks": 2,
+   "views": 4,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-fath-ul-mulk-bahadur": {
+   "qid": "Q6874837",
+   "title": "Mirza Fath-ul-Mulk Bahadur",
+   "sitelinks": 7,
+   "views": 2441,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-hindal": {
+   "qid": "Q5765897",
+   "title": "Hindal Mirza",
+   "sitelinks": 14,
+   "views": 2016,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-jahan-shah": {
+   "qid": "Q6874874",
+   "title": "Mirza Jahan Shah",
+   "sitelinks": 3,
+   "views": 317,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-jahangir": {
+   "qid": "Q6874879",
+   "title": "Mirza Jahangir",
+   "sitelinks": 7,
+   "views": 831,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-jawan-bakht-1749": {
+   "qid": "Q16859415",
+   "title": "Mirza Jawan Bakht (born 1749)",
+   "sitelinks": 5,
+   "views": 564,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-jawan-bakht-1841": {
+   "qid": "Q1938563",
+   "title": "Mirza Jawan Bakht (born 1841)",
+   "sitelinks": 10,
+   "views": 2744,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-khizr-sultan": {
+   "qid": "Q19660946",
+   "title": "Mirza Khizr Sultan",
+   "sitelinks": 5,
+   "views": 1825,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-mughal": {
+   "qid": "Q1444511",
+   "title": "Mirza Mughal",
+   "sitelinks": 9,
+   "views": 3314,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-muhammad-hakim": {
+   "qid": "Q6874895",
+   "title": "Mirza Muhammad Hakim",
+   "sitelinks": 13,
+   "views": 2525,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-nazim-shah": {
+   "qid": "Q6874903",
+   "title": "Mirza Nazim Shah",
+   "sitelinks": 6,
+   "views": 258,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-salim": {
+   "qid": "Q16858029",
+   "title": "Mirza Salim",
+   "sitelinks": 6,
+   "views": 509,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-shah-abbas": {
+   "qid": "Q6874917",
+   "title": "Mirza Shah Abbas",
+   "sitelinks": 4,
+   "views": 2903,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mirza-ulugh-tahir": {
+   "qid": "Q19561584",
+   "title": "Mirza Ulugh Tahir",
+   "sitelinks": 3,
+   "views": 1306,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mubarak-mahal": {
+   "qid": "Q76163758",
+   "sitelinks": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mubarika-yusufzai": {
+   "qid": "Q3918316",
+   "title": "Bibi Mubarika",
+   "sitelinks": 11,
+   "views": 1237,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:muhammad-adil-shah-suri": {
+   "qid": "Q3348891",
+   "title": "Adil Shah Suri",
+   "sitelinks": 10,
+   "views": 2193,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:muhammad-shah": {
+   "qid": "Q558714",
+   "title": "Muhammad Shah",
+   "sitelinks": 40,
+   "views": 15287,
+   "hpi": 73.878533,
+   "ncert": {
+    "books": [
+     "lehs2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:muhammad-sultan-of-mughal": {
+   "qid": "Q6932749",
+   "title": "Muhammad Sultan (Mughal prince)",
+   "sitelinks": 9,
+   "views": 1635,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:muhi-us-sunnat": {
+   "qid": "Q64031653",
+   "title": "Muhi us-Sunnat",
+   "sitelinks": 3,
+   "views": 404,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mumtaz-mahal": {
+   "qid": "Q231693",
+   "title": "Mumtaz Mahal",
+   "sitelinks": 69,
+   "views": 42660,
+   "hpi": 85.838143,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mumtaz-un-nisa-timurid": {
+   "qid": "Q76231668",
+   "sitelinks": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:murad-bakhsh": {
+   "qid": "Q715820",
+   "title": "Murad Bakhsh",
+   "sitelinks": 17,
+   "views": 2560,
+   "hpi": 63.953747,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nader-shah": {
+   "qid": "Q188622",
+   "title": "Nader Shah",
+   "sitelinks": 65,
+   "views": 30358,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nawab-bai": {
+   "qid": "Q6982746",
+   "title": "Nawab Bai",
+   "sitelinks": 12,
+   "views": 3604,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nawab-muhammadi-begum-sahiba": {
+   "qid": "Q66922192",
+   "sitelinks": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nawab-najabat-afruz-banu-begum": {
+   "qid": "Q66921929",
+   "sitelinks": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nizam-bai": {
+   "qid": "Q15402051",
+   "title": "Nizam Bai",
+   "sitelinks": 7,
+   "views": 465,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nur-jahan": {
+   "qid": "Q541530",
+   "title": "Nur Jahan",
+   "sitelinks": 44,
+   "views": 19708,
+   "hpi": 66.439449,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees2"
+    ],
+    "mentions": 10
+   }
+  },
+  "person:nur-un-nisa-begum": {
+   "qid": "Q15401909",
+   "sitelinks": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nur-un-nissa-begum-1570": {
+   "qid": "Q48734345",
+   "title": "Nur-un-Nissa Begum (wife of Jahangir)",
+   "sitelinks": 7,
+   "views": 1447,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nur-un-nissa-begum-1645": {
+   "qid": "Q29640931",
+   "title": "Nur-un-Nissa Begum",
+   "sitelinks": 8,
+   "views": 367,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:parhez-banu-begum": {
+   "qid": "Q28848687",
+   "title": "Parhez Banu Begum",
+   "sitelinks": 10,
+   "views": 1401,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:parviz": {
+   "qid": "Q7141352",
+   "title": "Parviz Mirza",
+   "sitelinks": 9,
+   "views": 1346,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:prince-daniyal": {
+   "qid": "Q7243878",
+   "title": "Daniyal Mirza",
+   "sitelinks": 13,
+   "views": 7110,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:prince-hassan": {
+   "qid": "Q112845469",
+   "title": "Mirza Hassan",
+   "sitelinks": 1,
+   "views": 2,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:prince-hussain": {
+   "qid": "Q112619742",
+   "title": "Hussain Mirza",
+   "sitelinks": 1,
+   "views": 3,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:prince-murad": {
+   "qid": "Q7244169",
+   "title": "Murad Mirza (son of Akbar)",
+   "sitelinks": 12,
+   "views": 4478,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:prince-uisu": {
+   "qid": "Q29369258",
+   "sitelinks": 4,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:qudsia-begum": {
+   "qid": "Q7877192",
+   "title": "Qudsia Begum",
+   "sitelinks": 13,
+   "views": 953,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:qudsiya-begam": {
+   "qid": "Q15410515",
+   "sitelinks": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:qutlugh-nigar-khanum": {
+   "qid": "Q7273017",
+   "title": "Qutlugh Nigar Khanum",
+   "sitelinks": 15,
+   "views": 1660,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rafi-ud-darajat": {
+   "qid": "Q3236324",
+   "title": "Rafi ud-Darajat",
+   "sitelinks": 28,
+   "views": 7301,
+   "hpi": 55.974743,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rafi-ush-shan": {
+   "qid": "Q7282618",
+   "title": "Rafi-ush-Shan",
+   "sitelinks": 8,
+   "views": 647,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rahmat-banu-begum": {
+   "qid": "Q17479441",
+   "title": "Ramani Gabharu",
+   "sitelinks": 9,
+   "views": 1113,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rana-sanga": {
+   "qid": "Q2043516",
+   "title": "Rana Sanga",
+   "sitelinks": 7,
+   "views": 17051,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:raziat-un-nisa-begum": {
+   "qid": "Q15402222",
+   "sitelinks": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:robert-clive": {
+   "qid": "Q314114",
+   "title": "Junkers K 16",
+   "sitelinks": 7,
+   "views": 192,
+   "ncert": {
+    "books": [
+     "hees1",
+     "hess2"
+    ],
+    "mentions": 8
+   }
+  },
+  "person:roshanara-begum": {
+   "qid": "Q7368827",
+   "title": "Roshanara Begum",
+   "sitelinks": 19,
+   "views": 4724,
+   "hpi": 53.052217,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ruqaiya-sultan-begum": {
+   "qid": "Q7380456",
+   "title": "Ruqaiya Sultan Begum",
+   "sitelinks": 21,
+   "views": 9417,
+   "hpi": 68.250779,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sahib-jamal": {
+   "qid": "Q15401559",
+   "title": "Sahib Jamal",
+   "sitelinks": 7,
+   "views": 1604,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sahiba-nizwan": {
+   "qid": "Q15402146",
+   "sitelinks": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sakina-banu-begum": {
+   "qid": "Q56064511",
+   "title": "Sakina Banu Begum",
+   "sitelinks": 10,
+   "views": 720,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:saliha-banu-begum": {
+   "qid": "Q28534059",
+   "title": "Saliha Banu Begum",
+   "sitelinks": 15,
+   "views": 1741,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:salima-sultan-begum": {
+   "qid": "Q7404601",
+   "title": "Salima Sultan Begum",
+   "sitelinks": 21,
+   "views": 7159,
+   "hpi": 56.21235,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shah-alam-ii": {
+   "qid": "Q719449",
+   "title": "Shah Alam II",
+   "sitelinks": 41,
+   "views": 18141,
+   "hpi": 59.805568,
+   "ncert": {
+    "books": [
+     "gess1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:shah-begum": {
+   "qid": "Q19882214",
+   "title": "Shah Begum (wife of Jahangir)",
+   "sitelinks": 11,
+   "views": 6092,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shah-jahan": {
+   "qid": "Q83672",
+   "title": "Shah Jahan",
+   "sitelinks": 95,
+   "views": 76747,
+   "hpi": 75.278962,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees1",
+     "hees2",
+     "lehs2"
+    ],
+    "mentions": 12
+   }
+  },
+  "person:shah-jahan-ii": {
+   "qid": "Q3238719",
+   "title": "Shah Jahan II",
+   "sitelinks": 31,
+   "views": 7395,
+   "hpi": 70.427888,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shah-jahan-iii": {
+   "qid": "Q2627138",
+   "title": "Shah Jahan III",
+   "sitelinks": 28,
+   "views": 6094,
+   "hpi": 55.045991,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shah-shuja": {
+   "qid": "Q1645415",
+   "title": "Shah Shuja (Mughal prince)",
+   "sitelinks": 18,
+   "views": 3281,
+   "hpi": 65.971845,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shahar-banu-begum": {
+   "qid": "Q16864265",
+   "title": "Shahar Banu Begum",
+   "sitelinks": 5,
+   "views": 514,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shahzada-khanam": {
+   "qid": "Q108772762",
+   "title": "Shahzada Khanum",
+   "sitelinks": 7,
+   "views": 1309,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:shakr-un-nissa-begum": {
+   "qid": "Q56226042",
+   "title": "Shakr-un-Nissa Begum",
+   "sitelinks": 11,
+   "views": 1403,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sheharyar": {
+   "qid": "Q7462296",
+   "title": "Shahryar Mirza",
+   "sitelinks": 16,
+   "views": 4720,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sher-shah-suri": {
+   "qid": "Q319052",
+   "title": "Abens",
+   "sitelinks": 19,
+   "views": 51,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:sikandar-shah-suri": {
+   "qid": "Q3348836",
+   "title": "Sikandar Shah Suri",
+   "sitelinks": 14,
+   "views": 2233,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:siraj-ud-daulah": {
+   "qid": "Q1998495",
+   "title": "Siraj ud-Daulah",
+   "sitelinks": 32,
+   "views": 5914,
+   "hpi": 65.905059,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sulaiman-shikoh-1765": {
+   "qid": "Q76237531",
+   "sitelinks": 0,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sultan-muhammad-akbar": {
+   "qid": "Q3595706",
+   "title": "Muhammad Akbar (Mughal prince)",
+   "sitelinks": 10,
+   "views": 4080,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sultan-un-nissa-begum": {
+   "qid": "Q108699415",
+   "title": "Sultan-un-Nissa Begum",
+   "sitelinks": 7,
+   "views": 1272,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:taj-mahal-begum": {
+   "qid": "Q13601496",
+   "sitelinks": 1,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:umar-shaikh-mirza-ii": {
+   "qid": "Q3351845",
+   "title": "Umar Shaikh Mirza II",
+   "sitelinks": 19,
+   "views": 4885,
+   "hpi": 61.108558,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:zainab-sultan-begum": {
+   "qid": "Q19899443",
+   "title": "Zainab Sultan Begum",
+   "sitelinks": 7,
+   "views": 901,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:zainabadi-mahal": {
+   "qid": "Q19666444",
+   "title": "Zainabadi Mahal",
+   "sitelinks": 5,
+   "views": 768,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:zeb-un-nisa": {
+   "qid": "Q169346",
+   "title": "Zeb-un-Nissa",
+   "sitelinks": 30,
+   "views": 4444,
+   "hpi": 69.331974,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:zeenat-mahal": {
+   "qid": "Q204281",
+   "title": "Zeenat Mahal",
+   "sitelinks": 14,
+   "views": 2302,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:zinat-un-nisa": {
+   "qid": "Q204282",
+   "title": "Zinat-un-Nissa Begum",
+   "sitelinks": 18,
+   "views": 2391,
+   "hpi": 57.404158,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:zubdat-un-nissa": {
+   "qid": "Q8074928",
+   "title": "Zubdat-un-Nissa Begum",
+   "sitelinks": 13,
+   "views": 831,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:birbal": {
+   "qid": "Q2605491",
+   "title": "Birbal",
+   "sitelinks": 23,
+   "views": 12392,
+   "hpi": 65.472336,
+   "ncert": {
+    "books": [
+     "gees1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:tansen": {
+   "qid": "Q469894",
+   "title": "Tansen",
+   "sitelinks": 28,
+   "views": 11040,
+   "hpi": 66.693416,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:abul-fazl": {
+   "qid": "Q334752",
+   "title": "Abul Fazl",
+   "sitelinks": 35,
+   "views": 4932,
+   "hpi": 68.582056,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees1",
+     "hees2"
+    ],
+    "mentions": 8
+   }
+  },
+  "person:todar-mal": {
+   "qid": "Q982653",
+   "title": "Todar Mal",
+   "sitelinks": 16,
+   "views": 6098,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees1"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:abdul-rahim-khan-i-khanan": {
+   "qid": "Q317364",
+   "title": "Abdul Rahim Khan-i-Khanan",
+   "sitelinks": 23,
+   "views": 5963,
+   "hpi": 59.361492,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:faizi": {
+   "qid": "Q336120",
+   "title": "Faizi",
+   "sitelinks": 18,
+   "views": 1544,
+   "hpi": 57.002656,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:fath-muhammad": {
+   "qid": "Q1569078",
+   "title": "Hyder Ali",
+   "sitelinks": 40,
+   "views": 17306,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:hyder-ali": {
+   "qid": "Q1569078",
+   "title": "Hyder Ali",
+   "sitelinks": 40,
+   "views": 17306,
+   "hpi": 75.031888,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:fakhr-un-nisa": {
+   "qid": "Q10088",
+   "title": "Tipu Sultan",
+   "sitelinks": 62,
+   "views": 47848,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:tipu-sultan": {
+   "qid": "Q10088",
+   "title": "Tipu Sultan",
+   "sitelinks": 62,
+   "views": 47848,
+   "hpi": 70.086926,
+   "ncert": {
+    "books": [
+     "hess2"
+    ],
+    "mentions": 10
+   }
+  },
+  "person:ruqaya-banu-begum": {
+   "title": "Tipu Sultan",
+   "views": 47848,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:chikka-devaraja-wodeyar": {
+   "qid": "Q5097433",
+   "title": "Chikka Devaraja",
+   "sitelinks": 8,
+   "views": 2089,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:krishnaraja-wodeyar-iii": {
+   "qid": "Q3817019",
+   "title": "Krishnaraja Wadiyar III",
+   "sitelinks": 11,
+   "views": 389,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:chamarajendra-wodeyar-x": {
+   "qid": "Q3666053",
+   "title": "Chamarajendra Wadiyar X",
+   "sitelinks": 9,
+   "views": 4090,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:krishnaraja-wodeyar-iv": {
+   "qid": "Q2429324",
+   "title": "Krishna Raja Wadiyar IV",
+   "sitelinks": 16,
+   "views": 9172,
+   "hpi": 55.931372,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:eyre-coote": {
+   "qid": "Q2613325",
+   "title": "Eyre Coote (East India Company officer)",
+   "sitelinks": 14,
+   "views": 1233,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jayapala": {
+   "qid": "Q1568049",
+   "title": "Jayapala",
+   "sitelinks": 11,
+   "views": 2807,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:anandapala": {
+   "qid": "Q4751343",
+   "title": "Anandapala",
+   "sitelinks": 4,
+   "views": 650,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:trilochanapala": {
+   "qid": "Q4955540",
+   "title": "Hindu Shahis",
+   "sitelinks": 19,
+   "views": 5808,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bhimapala": {
+   "title": "Hindu Shahis",
+   "views": 5808,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sabuktigin": {
+   "qid": "Q32853",
+   "title": "Sabuktigin",
+   "sitelinks": 30,
+   "views": 4246,
+   "hpi": 67.052195,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mahmud-of-ghazni": {
+   "qid": "Q189271",
+   "title": "Mahmud of Ghazni",
+   "sitelinks": 63,
+   "views": 29963,
+   "hpi": 80.672095,
+   "ncert": {
+    "books": [
+     "gees2",
+     "gess1",
+     "hees1",
+     "lehs2"
+    ],
+    "mentions": 11
+   }
+  },
+  "person:arnoraja": {
+   "qid": "Q24897370",
+   "title": "Chahamanas of Shakambhari",
+   "sitelinks": 16,
+   "views": 8433,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jagaddeva": {
+   "title": "Chahamanas of Shakambhari",
+   "views": 8433,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vigraharaja-iv": {
+   "qid": "Q25645331",
+   "title": "Vigraharaja IV",
+   "sitelinks": 6,
+   "views": 1953,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:someshvara-chahamana": {
+   "title": "Chahamanas of Shakambhari",
+   "views": 8433,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:karpuradevi": {
+   "qid": "Q558219",
+   "title": "Prithviraj Chauhan",
+   "sitelinks": 39,
+   "views": 44303,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:prithviraj-iii": {
+   "qid": "Q558219",
+   "title": "Prithviraj Chauhan",
+   "sitelinks": 39,
+   "views": 44303,
+   "hpi": 66.562967,
+   "ncert": {
+    "books": [
+     "gees2",
+     "gess1",
+     "hees1"
+    ],
+    "mentions": 6
+   }
+  },
+  "person:hariraja": {
+   "title": "Chahamanas of Shakambhari",
+   "views": 8433,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:govindaraja-iv": {
+   "title": "Chahamanas of Shakambhari",
+   "views": 8433,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ghiyath-al-din-ghori": {
+   "qid": "Q3918363",
+   "title": "Ghiyath al-Din Muhammad",
+   "sitelinks": 20,
+   "views": 2411,
+   "hpi": 59.547829,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:muhammad-of-ghor": {
+   "qid": "Q1647182",
+   "title": "Muhammad of Ghor",
+   "sitelinks": 47,
+   "views": 20794,
+   "hpi": 74.641549,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:qutb-ud-din-aibak": {
+   "qid": "Q311151",
+   "title": "Qutb ud-Din Aibak",
+   "sitelinks": 42,
+   "views": 14964,
+   "hpi": 75.542526,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jayachandra": {
+   "qid": "Q6123506",
+   "title": "Jayachandra",
+   "sitelinks": 4,
+   "views": 5294,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bhima-i": {
+   "qid": "Q2767321",
+   "title": "Bhima I",
+   "sitelinks": 6,
+   "views": 1743,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mularaja-ii": {
+   "qid": "Q28543108",
+   "title": "Mularaja II",
+   "sitelinks": 5,
+   "views": 774,
+   "ncert": {
+    "books": [
+     "gees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:anangpal-ii": {
+   "title": "Tomara dynasty",
+   "views": 2230,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bakhtiyar-khalji": {
+   "title": "Bakhtiyar Khalji",
+   "views": 850,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:raja-dahir": {
+   "qid": "Q3249936",
+   "title": "Raja Dahir",
+   "sitelinks": 19,
+   "views": 2256,
+   "hpi": 64.277915,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:dost-mohammad-khan": {
+   "qid": "Q32027",
+   "title": "Dost Mohammad Khan",
+   "sitelinks": 46,
+   "views": 7882,
+   "hpi": 74.952861,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sher-singh-attariwala": {
+   "qid": "Q7494641",
+   "title": "Sher Singh Attariwalla",
+   "sitelinks": 5,
+   "views": 765,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:guru-nanak": {
+   "qid": "Q83322",
+   "title": "Guru Nanak",
+   "sitelinks": 97,
+   "views": 48311,
+   "hpi": 85.460119,
+   "ncert": {
+    "books": [
+     "gees1",
+     "gess1",
+     "hees1",
+     "hees2",
+     "lehs2"
+    ],
+    "mentions": 21
+   }
+  },
+  "person:mata-sulakhani": {
+   "qid": "Q2719071",
+   "title": "Sikh gurus",
+   "sitelinks": 26,
+   "views": 18731,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:guru-angad": {
+   "qid": "Q370204",
+   "title": "Sikh gurus",
+   "sitelinks": 34,
+   "views": 18731,
+   "hpi": 67.613904,
+   "ncert": {
+    "books": [
+     "gess1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:guru-amar-das": {
+   "qid": "Q454703",
+   "title": "Sikh gurus",
+   "sitelinks": 31,
+   "views": 18731,
+   "hpi": 62.699025,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bibi-bhani": {
+   "title": "Sikh gurus",
+   "views": 18731,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:guru-ram-das": {
+   "qid": "Q335353",
+   "title": "Sikh gurus",
+   "sitelinks": 37,
+   "views": 18731,
+   "hpi": 64.486774,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:guru-arjan": {
+   "qid": "Q369920",
+   "title": "Sikh gurus",
+   "sitelinks": 38,
+   "views": 18731,
+   "hpi": 68.558612,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees1",
+     "lehs2"
+    ],
+    "mentions": 7
+   }
+  },
+  "person:mata-ganga": {
+   "title": "Sikh gurus",
+   "views": 18731,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:guru-hargobind": {
+   "qid": "Q381425",
+   "title": "Sikh gurus",
+   "sitelinks": 31,
+   "views": 18731,
+   "hpi": 60.888447,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:baba-gurditta": {
+   "title": "Sikh gurus",
+   "views": 18731,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:guru-har-rai": {
+   "qid": "Q630106",
+   "title": "Sikh gurus",
+   "sitelinks": 30,
+   "views": 18731,
+   "hpi": 59.472218,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:guru-har-krishan": {
+   "qid": "Q467662",
+   "title": "Sikh gurus",
+   "sitelinks": 30,
+   "views": 18731,
+   "hpi": 58.545541,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:guru-tegh-bahadur": {
+   "qid": "Q2019145",
+   "title": "Sikh gurus",
+   "sitelinks": 35,
+   "views": 18731,
+   "hpi": 63.242404,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees1"
+    ],
+    "mentions": 5
+   }
+  },
+  "person:mata-gujri": {
+   "qid": "Q6785874",
+   "title": "Sikh gurus",
+   "sitelinks": 10,
+   "views": 18731,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:guru-gobind-singh": {
+   "qid": "Q312967",
+   "title": "Guru Gobind Singh",
+   "sitelinks": 66,
+   "views": 39652,
+   "hpi": 73.677541,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees1",
+     "hees2",
+     "lehs2"
+    ],
+    "mentions": 10
+   }
+  },
+  "person:mata-sundari": {
+   "qid": "Q6785898",
+   "title": "Sikh gurus",
+   "sitelinks": 5,
+   "views": 18731,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ajit-singh-sahibzada": {
+   "qid": "Q1432076",
+   "title": "Sikh gurus",
+   "sitelinks": 6,
+   "views": 18731,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees2"
+    ],
+    "mentions": 3
+   }
+  },
+  "person:jujhar-singh-sahibzada": {
+   "title": "Sikh gurus",
+   "views": 18731,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:zorawar-singh-sahibzada": {
+   "title": "Sikh gurus",
+   "views": 18731,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:fateh-singh-sahibzada": {
+   "title": "Sikh gurus",
+   "views": 18731,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:charat-singh": {
+   "qid": "Q5073949",
+   "title": "Ranjit Singh",
+   "sitelinks": 7,
+   "views": 38472,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:maha-singh": {
+   "qid": "Q332620",
+   "title": "Ranjit Singh",
+   "sitelinks": 54,
+   "views": 38472,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:raj-kaur": {
+   "title": "Ranjit Singh",
+   "views": 38472,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ranjit-singh": {
+   "qid": "Q332620",
+   "title": "Ranjit Singh",
+   "sitelinks": 54,
+   "views": 38472,
+   "hpi": 67.0234,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees1",
+     "hess2"
+    ],
+    "mentions": 7
+   }
+  },
+  "person:mehtab-kaur": {
+   "qid": "Q15991513",
+   "title": "Ranjit Singh",
+   "sitelinks": 6,
+   "views": 38472,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:datar-kaur": {
+   "qid": "Q5227484",
+   "title": "Ranjit Singh",
+   "sitelinks": 5,
+   "views": 38472,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jind-kaur": {
+   "qid": "Q2753670",
+   "title": "Jind Kaur",
+   "sitelinks": 14,
+   "views": 7343,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:kharak-singh": {
+   "qid": "Q6400556",
+   "title": "Kharak Singh",
+   "sitelinks": 17,
+   "views": 5322,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:chand-kaur": {
+   "qid": "Q5070876",
+   "title": "Sikh Empire",
+   "sitelinks": 18,
+   "views": 28006,
+   "hpi": 48.207005,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:nau-nihal-singh": {
+   "qid": "Q6981064",
+   "title": "Nau Nihal Singh",
+   "sitelinks": 15,
+   "views": 4246,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sher-singh": {
+   "qid": "Q7494639",
+   "title": "Sher Singh",
+   "sitelinks": 14,
+   "views": 4908,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:duleep-singh": {
+   "qid": "Q333140",
+   "title": "Duleep Singh",
+   "sitelinks": 24,
+   "views": 20557,
+   "hpi": 56.298131,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:banda-singh-bahadur": {
+   "qid": "Q3630410",
+   "title": "Banda Singh Bahadur",
+   "sitelinks": 17,
+   "views": 13840,
+   "hpi": 59.469007,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:baba-deep-singh": {
+   "qid": "Q1182405",
+   "title": "Baba Deep Singh",
+   "sitelinks": 8,
+   "views": 8825,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jassa-singh-ahluwalia": {
+   "qid": "Q1639665",
+   "title": "Jassa Singh Ahluwalia",
+   "sitelinks": 12,
+   "views": 5068,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:jassa-singh-ramgarhia": {
+   "qid": "Q6164141",
+   "title": "Jassa Singh Ramgarhia",
+   "sitelinks": 8,
+   "views": 2266,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:hari-singh-nalwa": {
+   "qid": "Q3631373",
+   "title": "Hari Singh Nalwa",
+   "sitelinks": 15,
+   "views": 13245,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:dhian-singh-dogra": {
+   "qid": "Q64506849",
+   "title": "Dhian Singh",
+   "sitelinks": 4,
+   "views": 2176,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:gulab-singh": {
+   "qid": "Q12446041",
+   "title": "Gulab Singh",
+   "sitelinks": 25,
+   "views": 7168,
+   "hpi": 67.810182,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:lal-singh": {
+   "qid": "Q6480102",
+   "title": "Lal Singh",
+   "sitelinks": 7,
+   "views": 1826,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sham-singh-attariwala": {
+   "qid": "Q7487364",
+   "title": "Sham Singh Attariwala",
+   "sitelinks": 3,
+   "views": 1264,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:wazir-khan-sirhind": {
+   "qid": "Q7976936",
+   "title": "Wazir Khan (Sirhind)",
+   "sitelinks": 6,
+   "views": 3601,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:hugh-gough": {
+   "qid": "Q335994",
+   "title": "Hugh Gough, 1st Viscount Gough",
+   "sitelinks": 17,
+   "views": 1793,
+   "hpi": 54.352633,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:timur": {
+   "qid": "Q8462",
+   "title": "Timur",
+   "sitelinks": 148,
+   "views": 92320,
+   "hpi": 90.736364,
+   "ncert": {
+    "books": [
+     "gess1",
+     "hees1"
+    ],
+    "mentions": 6
+   }
+  },
+  "person:miran-shah": {
+   "qid": "Q1340163",
+   "title": "Miran Shah",
+   "sitelinks": 1,
+   "views": 3779,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sultan-muhammad-mirza": {
+   "qid": "Q20737645",
+   "title": "Timurid dynasty",
+   "sitelinks": 39,
+   "views": 16737,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:abu-said-mirza": {
+   "qid": "Q1370006",
+   "title": "Abu Sa'id Mirza",
+   "sitelinks": 1,
+   "views": 4548,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:marthanda-varma": {
+   "qid": "Q2596305",
+   "title": "Marthanda Varma",
+   "sitelinks": 11,
+   "views": 6400,
+   "ncert": {
+    "books": [
+     "hees1"
+    ],
+    "mentions": 2
+   }
+  },
+  "person:dharma-raja": {
+   "qid": "Q5269245",
+   "title": "Travancore",
+   "sitelinks": 8,
+   "views": 16449,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:swathi-thirunal": {
+   "qid": "Q2283372",
+   "title": "Swathi Thirunal",
+   "sitelinks": 10,
+   "views": 659,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:chithira-thirunal": {
+   "qid": "Q1766094",
+   "title": "Chithira Thirunal Balarama Varma",
+   "sitelinks": 8,
+   "views": 5723,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:eustachius-de-lannoy": {
+   "qid": "Q2186986",
+   "title": "Eustachius De Lannoy",
+   "sitelinks": 7,
+   "views": 1480,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:sudas": {
+   "qid": "Q2562325",
+   "title": "Sudas",
+   "sitelinks": 9,
+   "views": 2354,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:parikshit": {
+   "qid": "Q2046277",
+   "title": "Parikshit",
+   "sitelinks": 27,
+   "views": 17493,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:janamejaya": {
+   "qid": "Q616654",
+   "title": "Janamejaya",
+   "sitelinks": 23,
+   "views": 8696,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:janaka": {
+   "qid": "Q1500207",
+   "title": "Janaka",
+   "sitelinks": 26,
+   "views": 6443,
+   "hpi": 60.573297,
+   "ncert": {
+    "books": [
+     "fees1"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:harihara-i": {
+   "qid": "Q2726068",
+   "title": "Harihara I",
+   "sitelinks": 22,
+   "views": 3898,
+   "hpi": 56.874667,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:bukka-raya-i": {
+   "qid": "Q2484694",
+   "title": "Bukka Raya I",
+   "sitelinks": 15,
+   "views": 3140,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:deva-raya-ii": {
+   "qid": "Q2336381",
+   "title": "Deva Raya II",
+   "sitelinks": 16,
+   "views": 2820,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:tuluva-narasa-nayaka": {
+   "qid": "Q167639",
+   "title": "Vijayanagara Empire",
+   "sitelinks": 69,
+   "views": 52791,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:vira-narasimha-raya": {
+   "title": "Vijayanagara Empire",
+   "views": 52791,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:krishnadevaraya": {
+   "qid": "Q121235",
+   "title": "Krishnadevaraya",
+   "sitelinks": 34,
+   "views": 29614,
+   "ncert": {
+    "books": [
+     "hees1",
+     "hees2"
+    ],
+    "mentions": 11
+   }
+  },
+  "person:nagala-devi": {
+   "qid": "Q121235",
+   "title": "Krishnadevaraya",
+   "sitelinks": 34,
+   "views": 29614,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:tirumala-devi": {
+   "title": "Krishnadevaraya",
+   "views": 29614,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:chinna-devi": {
+   "title": "Krishnadevaraya",
+   "views": 29614,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:achyuta-deva-raya": {
+   "qid": "Q2336272",
+   "title": "Achyuta Deva Raya",
+   "sitelinks": 13,
+   "views": 3319,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:tirumalamba": {
+   "title": "Krishnadevaraya",
+   "views": 29614,
+   "ncert": {
+    "books": [
+     "hees2"
+    ],
+    "mentions": 1
+   }
+  },
+  "person:sadasiva-raya": {
+   "qid": "Q1452340",
+   "title": "Sadasiva Raya",
+   "sitelinks": 9,
+   "views": 1775,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:rama-raya": {
+   "qid": "Q592872",
+   "title": "Rama Raya",
+   "sitelinks": 14,
+   "views": 2365,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:tirumala-deva-raya": {
+   "qid": "Q1452380",
+   "title": "Tirumala Deva Raya",
+   "sitelinks": 9,
+   "views": 1788,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:ala-ud-din-bahman-shah": {
+   "qid": "Q2749271",
+   "title": "Ala-ud-Din Bahman Shah",
+   "sitelinks": 18,
+   "views": 2337,
+   "hpi": 54.139373,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:mahmud-gawan": {
+   "qid": "Q2151490",
+   "title": "Mahmud Gawan",
+   "sitelinks": 15,
+   "views": 2588,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:taj-ud-din-firuz-shah": {
+   "qid": "Q7676751",
+   "title": "Taj ud-Din Firuz Shah",
+   "sitelinks": 9,
+   "views": 880,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  },
+  "person:muhammad-shah-iii-bahmani": {
+   "qid": "Q4519937",
+   "title": "Muhammad Shah III Lashkari",
+   "sitelinks": 6,
+   "views": 424,
+   "ncert": {
+    "books": [],
+    "mentions": 0
+   }
+  }
+ }
+}
