@@ -1709,5 +1709,18 @@
         "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
       }
     ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:vikramaditya-ii",
+    "to": "event:navsari-739",
+    "side": "polity:chalukya-badami",
+    "role": "ruler",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Navsari"
+      }
+    ]
   }
 ]

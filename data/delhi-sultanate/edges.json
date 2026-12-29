@@ -1606,5 +1606,18 @@
         "url": "https://en.wikipedia.org/wiki/Lodi_dynasty"
       }
     ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:muiz-ud-din-bahram",
+    "to": "event:mongols-lahore-1241",
+    "side": "polity:delhi-sultanate",
+    "role": "ruler",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mamluk_dynasty_(Delhi)"
+      }
+    ]
   }
 ]

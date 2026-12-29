@@ -1049,7 +1049,8 @@
       "value": "1556-11-05",
       "precision": "day",
       "certainty": "attested"
-    }
+    },
+    "hook": "A grain seller's son who rose to run the Sur army, won twenty-two battles and crowned himself Vikramaditya in Delhi. An arrow in the eye at the Second Battle of Panipat ended it in a day."
   },
   {
     "id": "person:humayun",
@@ -1125,7 +1126,8 @@
       "value": "1526-04-21",
       "precision": "day",
       "certainty": "attested"
-    }
+    },
+    "hook": "The last Sultan of Delhi. He died on the field at Panipat in 1526 against Babur, the only Delhi sultan killed in battle."
   },
   {
     "id": "person:ibrahim-shah-suri",
@@ -1639,7 +1641,8 @@
       "value": "1597-01-19",
       "precision": "day",
       "certainty": "attested"
-    }
+    },
+    "hook": "Refused to bow to Akbar, lost at Haldighati in 1576 and kept fighting from the hills of Mewar until he had won most of his kingdom back."
   },
   {
     "id": "person:malika-jahan",
@@ -1675,7 +1678,8 @@
       "value": "1614-07-06",
       "precision": "day",
       "certainty": "estimated"
-    }
+    },
+    "hook": "The Rajput raja of Amber who became Akbar's most trusted general: he led the Mughal side at Haldighati and governed Bengal, Bihar and Kabul."
   },
   {
     "id": "person:mariam-uz-zamani",
@@ -2431,7 +2435,8 @@
       "value": "1747-06",
       "precision": "month",
       "certainty": "attested"
-    }
+    },
+    "hook": "The Persian king who crushed the Mughal army at Karnal in 1739, sacked Delhi and carried off the Peacock Throne and the Koh-i-Noor."
   },
   {
     "id": "person:nawab-bai",
@@ -2729,7 +2734,8 @@
       "certainty": "estimated",
       "calendar": "gregorian"
     },
-    "gender": "m"
+    "gender": "m",
+    "hook": "Akbar's second son, sent to lead the Deccan war while still young. He drank himself to death at 28 before Ahmadnagar fell."
   },
   {
     "id": "person:prince-uisu",
@@ -2922,7 +2928,8 @@
       "value": "1528-01-30",
       "precision": "day",
       "certainty": "estimated"
-    }
+    },
+    "hook": "The Rajput king of Mewar, said to carry eighty wounds, who united the Rajputs against Babur and lost at Khanwa in 1527."
   },
   {
     "id": "person:raziat-un-nisa-begum",
@@ -2958,7 +2965,8 @@
       "value": "1774-11-22",
       "precision": "day",
       "certainty": "attested"
-    }
+    },
+    "hook": "The Company clerk turned soldier who won Plassey in 1757 by buying off Mir Jafar, making the East India Company the real power in Bengal."
   },
   {
     "id": "person:roshanara-begum",

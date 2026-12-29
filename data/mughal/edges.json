@@ -3607,5 +3607,31 @@
         "url": "https://en.wikipedia.org/wiki/Nader_Shah%27s_invasion_of_India"
       }
     ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:todar-mal",
+    "to": "event:tukaroi-1575",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Tukaroi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:shah-jahan",
+    "to": "event:kangra-1620",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Kangra"
+      }
+    ]
   }
 ]
