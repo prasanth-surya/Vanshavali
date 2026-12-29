@@ -4,7 +4,8 @@ import { getGraph } from "@/lib/graph";
 import { buildWarMap, warCards } from "@/lib/tree/warmap";
 import { buildWars } from "@/lib/tree/wars";
 import { worldOf } from "@/lib/tree/world";
-import { WarsFlow, type Period } from "./_wars/wars-flow";
+import { WarsHome } from "@/app/_phone/wars-home";
+import type { Period } from "./_wars/wars-flow";
 
 export const metadata: Metadata = {
   title: "Wars · Vanshavali",
@@ -21,12 +22,12 @@ export default function WarsPage() {
   const maps = { down: buildWarMap(view), downTop: buildWarMap(view, { topOnly: true }), across: buildWarMap(view, { across: true }), acrossTop: buildWarMap(view, { topOnly: true, across: true }) };
   const periods: Period[] = view.periods.map((p) => {
     const wars = p.groups.flatMap((gr) => (gr.kind === "series" ? gr.wars : [gr.war])).sort((a, b) => a.year - b.year);
-    return { id: p.id, title: p.title, years: p.years, first: wars[0].id, firstTop: wars.find((w) => w.top)?.id };
+    return { id: p.id, title: p.title, years: p.years, order: p.order, first: wars[0].id, firstTop: wars.find((w) => w.top)?.id };
   });
   // The canvas reads ?who=, ?all= and ?across= from the URL, so it renders inside a Suspense boundary.
   return (
     <Suspense fallback={<main className="fixed inset-0 bg-bg" />}>
-      <WarsFlow cards={cards} maps={maps} periods={periods} />
+      <WarsHome cards={cards} maps={maps} periods={periods} />
     </Suspense>
   );
 }

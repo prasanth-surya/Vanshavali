@@ -1,14 +1,15 @@
 import { Suspense } from "react";
 import { famousWorldOf, toCanvas, toFamousCanvas, worldOf } from "@/lib/tree/world";
 import { getGraph } from "@/lib/graph";
-import { TreeFlow } from "./_tree/tree-flow";
+import { Home as HomeView } from "./_phone/home";
 
-// The home page is the whole story on one canvas, laid out once at build time.
+// The home page is the whole story: one canvas on a desktop, a chapter list
+// on a phone. Both laid out once at build time.
 export default function Home() {
   const g = getGraph();
   return (
     <Suspense fallback={<main className="fixed inset-0 bg-bg" />}>
-      <TreeFlow all={toCanvas(worldOf(g))} famous={toFamousCanvas(famousWorldOf(g))} />
+      <HomeView all={toCanvas(worldOf(g))} famous={toFamousCanvas(famousWorldOf(g))} />
     </Suspense>
   );
 }

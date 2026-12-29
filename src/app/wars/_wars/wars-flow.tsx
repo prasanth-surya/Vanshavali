@@ -21,7 +21,7 @@ import { WarPeek, WarStory } from "./war-card";
 // scrolls across); pinch or ctrl-wheel zooms. A click opens the full
 // two-sided card in the panel.
 export type WarMaps = { down: WarMap; downTop: WarMap; across: WarMap; acrossTop: WarMap };
-export type Period = { id: string; title: string; years: string; first: string; firstTop?: string };
+export type Period = { id: string; title: string; years: string; order: number; first: string; firstTop?: string };
 type WarNodeData = WarCardData & WarPos;
 type WarNode = Node<WarNodeData & { detail: Detail; dim?: boolean }, "war">;
 type SpineNode = Node<{ height: number }, "spine">;
