@@ -38,3 +38,4 @@ The data was compiled from open data and reference works, not by historians. If 
 ## Licences
 
 Code: MIT (`LICENSE`). Data in `data/`: CC BY 4.0 (`data/LICENSE`), with facts drawn from Wikidata (CC0) and the works cited.
+
