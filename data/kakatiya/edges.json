@@ -1,0 +1,167 @@
+[
+  {
+    "type": "member_of",
+    "from": "person:prola-ii",
+    "to": "dynasty:kakatiya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rudradeva",
+    "to": "dynasty:kakatiya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mahadeva-kakatiya",
+    "to": "dynasty:kakatiya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ganapati-deva",
+    "to": "dynasty:kakatiya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rudrama-devi",
+    "to": "dynasty:kakatiya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:prataparudra",
+    "to": "dynasty:kakatiya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rudradeva",
+    "to": "person:prola-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rudradeva_(Kakatiya_dynasty)"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mahadeva-kakatiya",
+    "to": "person:prola-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahadeva_(Kakatiya_dynasty)"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ganapati-deva",
+    "to": "person:mahadeva-kakatiya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ganapati_Deva"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mummadamma",
+    "to": "person:rudrama-devi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prataparudra"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prataparudra",
+    "to": "person:mummadamma",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prataparudra"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:prola-ii",
+    "to": "person:rudradeva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rudradeva",
+    "to": "person:mahadeva-kakatiya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mahadeva-kakatiya",
+    "to": "person:ganapati-deva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rudrama-devi",
+    "to": "person:prataparudra",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ]
+  }
+]

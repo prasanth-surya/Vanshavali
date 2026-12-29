@@ -1,0 +1,74 @@
+[
+  {
+    "id": "reign:prola-ii-1116",
+    "type": "reign",
+    "person": "person:prola-ii",
+    "polity": "polity:kakatiya",
+    "start": {
+      "value": "1116",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1157",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prola_II"
+      }
+    ],
+    "began": "succession",
+    "ended": "killed"
+  },
+  {
+    "id": "reign:rudradeva-1158",
+    "type": "reign",
+    "person": "person:rudradeva",
+    "polity": "polity:kakatiya",
+    "start": {
+      "value": "1158",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1195",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rudradeva_(Kakatiya_dynasty)"
+      }
+    ],
+    "began": "succession",
+    "ended": "killed"
+  },
+  {
+    "id": "reign:mahadeva-kakatiya-1195",
+    "type": "reign",
+    "person": "person:mahadeva-kakatiya",
+    "polity": "polity:kakatiya",
+    "start": {
+      "value": "1195",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1199",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahadeva_(Kakatiya_dynasty)"
+      }
+    ],
+    "began": "succession",
+    "ended": "killed"
+  }
+]

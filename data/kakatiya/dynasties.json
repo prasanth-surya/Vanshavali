@@ -1,0 +1,24 @@
+[
+  {
+    "id": "dynasty:kakatiya",
+    "type": "dynasty",
+    "name": "Kakatiya",
+    "founded": {
+      "value": "1163",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1323",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ],
+    "wikidata": "Q2086556"
+  }
+]

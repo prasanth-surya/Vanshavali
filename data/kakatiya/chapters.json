@@ -1,0 +1,29 @@
+[
+  {
+    "id": "chapter:kakatiya",
+    "type": "chapter",
+    "title": "Warangal: the Kakatiyas and the warrior queen",
+    "order": 5.5,
+    "from": {
+      "value": "1158",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1323",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Rudradeva made the Telugu country a kingdom of its own; Ganapati ruled it for sixty years and left it to his daughter. Rudrama Devi rode to war as a queen in her own right. Her grandson paid off Malik Kafur, then lost Warangal to the Tughlaqs in 1323.",
+    "shape": "tree",
+    "roots": [
+      "person:prola-ii"
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kakatiya_dynasty"
+      }
+    ]
+  }
+]

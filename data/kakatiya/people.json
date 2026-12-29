@@ -1,0 +1,74 @@
+[
+  {
+    "id": "person:prola-ii",
+    "type": "person",
+    "name": "Prola II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prola_II"
+      }
+    ],
+    "died": {
+      "value": "1157",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Kakatiya chief who turned on his Chalukya overlords when their empire cracked, and died fighting the Velanati Chodas. His sons made Warangal a kingdom."
+  },
+  {
+    "id": "person:rudradeva",
+    "type": "person",
+    "name": "Rudradeva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rudradeva_(Kakatiya_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "1195",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "otherNames": [
+      "Prataparudra I"
+    ],
+    "hook": "Declared the Kakatiyas free of the Chalukyas in 1163, built the Thousand Pillar Temple at Hanamkonda and began the move to Warangal. Killed fighting the Yadavas of Devagiri.",
+    "epithet": "Made Warangal a kingdom",
+    "famous": true
+  },
+  {
+    "id": "person:mahadeva-kakatiya",
+    "type": "person",
+    "name": "Mahadeva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mahadeva_(Kakatiya_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "1199",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Rudradeva's brother, who marched on Devagiri to avenge him and died there too. His son Ganapati was a prisoner of the Yadavas when he became king."
+  },
+  {
+    "id": "person:mummadamma",
+    "type": "person",
+    "name": "Mummadamma",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prataparudra"
+      }
+    ],
+    "gender": "f",
+    "hook": "Rudrama Devi's daughter. Her son Prataparudra was adopted by his grandmother as her heir."
+  }
+]
