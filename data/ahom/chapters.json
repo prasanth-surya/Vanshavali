@@ -1,0 +1,50 @@
+[
+  {
+    "id": "chapter:ahom",
+    "type": "chapter",
+    "title": "Assam: the Ahom kings, six hundred years unbeaten",
+    "order": 9.5,
+    "from": {
+      "value": "1228",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1826",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Sukaphaa crossed the Patkai hills in 1228 and his line ruled the Brahmaputra valley for six hundred years. Seventeen Mughal attacks failed; Lachit Borphukan's boats won at Saraighat in 1671. Only the Burmese, and then the British, ended it.",
+    "shape": "tree",
+    "roots": [
+      "person:sukaphaa",
+      "person:namrupia-gohain",
+      "person:gobar-roja",
+      "person:kadamdighala-gohain",
+      "person:purandar-singha"
+    ],
+    "lists": [
+      {
+        "title": "The general who won Saraighat",
+        "members": [
+          "person:lachit-borphukan"
+        ],
+        "word": "General"
+      },
+      {
+        "title": "Who came against the Ahoms",
+        "members": [
+          "person:mir-jumla",
+          "person:ram-singh-i"
+        ],
+        "word": "General"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+      }
+    ]
+  }
+]

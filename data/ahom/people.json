@@ -1,0 +1,787 @@
+[
+  {
+    "id": "person:sukaphaa",
+    "type": "person",
+    "name": "Sukaphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sukaphaa"
+      }
+    ],
+    "otherNames": [
+      "Chaolung Sukaphaa"
+    ],
+    "born": {
+      "value": "1189",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1268",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Crossed the Patkai hills from Mong Mao in 1228 with a few thousand followers and founded the Ahom kingdom at Charaideo. Assam keeps 2 December as his day.",
+    "epithet": "Founder of the Ahom kingdom",
+    "famous": true
+  },
+  {
+    "id": "person:suteuphaa",
+    "type": "person",
+    "name": "Suteuphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suteuphaa"
+      }
+    ],
+    "died": {
+      "value": "1281",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:subinphaa",
+    "type": "person",
+    "name": "Subinphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Subinphaa"
+      }
+    ],
+    "died": {
+      "value": "1293",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:sukhaangphaa",
+    "type": "person",
+    "name": "Sukhaangphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sukhaangphaa"
+      }
+    ],
+    "died": {
+      "value": "1332",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:sukhrangphaa",
+    "type": "person",
+    "name": "Sukhrangphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sukhrangphaa"
+      }
+    ],
+    "died": {
+      "value": "1364",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:sutuphaa",
+    "type": "person",
+    "name": "Sutuphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sutuphaa"
+      }
+    ],
+    "died": {
+      "value": "1376",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Killed by the Chutiya king at a boat festival on the Safrai river; the Ahoms took their revenge on the Chutiyas a century and a half later."
+  },
+  {
+    "id": "person:tyao-khamti",
+    "type": "person",
+    "name": "Tyao Khamti",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tyao_Khamti"
+      }
+    ],
+    "died": {
+      "value": "1389",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:sudangphaa",
+    "type": "person",
+    "name": "Sudangphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sudangphaa"
+      }
+    ],
+    "otherNames": [
+      "Bamuni Konwar"
+    ],
+    "died": {
+      "value": "1407",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Raised in a Brahmin's house at Habung after his father was killed, which is why he is called Bamuni Konwar, the Brahmin prince. He brought Hindu priests and the Singarigharutha coronation into the court."
+  },
+  {
+    "id": "person:sujangphaa",
+    "type": "person",
+    "name": "Sujangphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sujangphaa"
+      }
+    ],
+    "died": {
+      "value": "1422",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:suphakphaa",
+    "type": "person",
+    "name": "Suphakphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suphakphaa"
+      }
+    ],
+    "died": {
+      "value": "1439",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:susenphaa",
+    "type": "person",
+    "name": "Susenphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Susenphaa"
+      }
+    ],
+    "died": {
+      "value": "1488",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:suhenphaa",
+    "type": "person",
+    "name": "Suhenphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suhenphaa"
+      }
+    ],
+    "died": {
+      "value": "1493",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:supimphaa",
+    "type": "person",
+    "name": "Supimphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Supimphaa"
+      }
+    ],
+    "died": {
+      "value": "1497",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:suhungmung",
+    "type": "person",
+    "name": "Suhungmung",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suhungmung"
+      }
+    ],
+    "otherNames": [
+      "Dihingia Raja",
+      "Swarganarayana"
+    ],
+    "died": {
+      "value": "1539",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The first Ahom king to take a Hindu name, Swarganarayana. He conquered the Chutiyas, pushed back the Kacharis, threw Turbak's army from Bengal out of Assam in 1533 and had the first Buranji chronicles written.",
+    "epithet": "Dihingia Raja",
+    "famous": true
+  },
+  {
+    "id": "person:suklenmung",
+    "type": "person",
+    "name": "Suklenmung",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suklenmung"
+      }
+    ],
+    "otherNames": [
+      "Garhgaya Raja"
+    ],
+    "died": {
+      "value": "1552",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Moved the capital to Garhgaon and struck the first Ahom coins."
+  },
+  {
+    "id": "person:sukhaamphaa",
+    "type": "person",
+    "name": "Sukhaamphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sukhaamphaa"
+      }
+    ],
+    "otherNames": [
+      "Khora Raja"
+    ],
+    "died": {
+      "value": "1603",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Fifty years on the throne; he fought the Koch king Naranarayan and lost, then made peace by marrying his daughter to the Koch prince."
+  },
+  {
+    "id": "person:pratap-singha",
+    "type": "person",
+    "name": "Pratap Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pratap_Singha"
+      }
+    ],
+    "otherNames": [
+      "Susenghphaa",
+      "Burha Raja"
+    ],
+    "died": {
+      "value": "1641",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Fought the Mughals for twenty years, set up the Borphukan at Guwahati and the Borbarua at the capital, and fixed the border with the Mughals at the Barnadi river by the treaty of 1639.",
+    "epithet": "Burha Raja",
+    "famous": true
+  },
+  {
+    "id": "person:suramphaa",
+    "type": "person",
+    "name": "Suramphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suramphaa"
+      }
+    ],
+    "otherNames": [
+      "Bhoga Raja"
+    ],
+    "died": {
+      "value": "1644",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Pratap Singha's son, removed by the nobles after three years for cruelty."
+  },
+  {
+    "id": "person:sutingphaa",
+    "type": "person",
+    "name": "Sutingphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sutingphaa"
+      }
+    ],
+    "otherNames": [
+      "Noriya Raja"
+    ],
+    "died": {
+      "value": "1648",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A sick king who ruled four years and was put aside for his son."
+  },
+  {
+    "id": "person:jayadhwaj-singha",
+    "type": "person",
+    "name": "Jayadhwaj Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jayadhwaj_Singha"
+      }
+    ],
+    "otherNames": [
+      "Sutamla",
+      "Bhagania Raja"
+    ],
+    "died": {
+      "value": "1663",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Took Guwahati while the Mughal princes fought each other, then lost his own capital to Mir Jumla in 1662 and had to pay a huge tribute. He died within the year; the chronicles say of shame.",
+    "epithet": "Bhagania Raja"
+  },
+  {
+    "id": "person:namrupia-gohain",
+    "type": "person",
+    "name": "Namrupia Gohain",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chakradhwaj_Singha"
+      }
+    ],
+    "gender": "m",
+    "hook": "A prince of the Samaguria branch of the royal house; three of his sons were kings."
+  },
+  {
+    "id": "person:chakradhwaj-singha",
+    "type": "person",
+    "name": "Chakradhwaj Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chakradhwaj_Singha"
+      }
+    ],
+    "otherNames": [
+      "Supangmung"
+    ],
+    "died": {
+      "value": "1670",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Would not pay the Mughal tribute: 'death is better than a life of subordination.' He made Lachit his Borphukan, took Guwahati back in 1667 and died while Ram Singh's army was still at the gates.",
+    "epithet": "Refused to bow",
+    "famous": true
+  },
+  {
+    "id": "person:udayaditya-singha",
+    "type": "person",
+    "name": "Udayaditya Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Udayaditya_Singha"
+      }
+    ],
+    "otherNames": [
+      "Sunyatphaa"
+    ],
+    "died": {
+      "value": "1672",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "King when Saraighat was won. Within a year his own ministers deposed and killed him, and six years of puppet kings followed."
+  },
+  {
+    "id": "person:ramadhwaj-singha",
+    "type": "person",
+    "name": "Ramadhwaj Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ramadhwaj_Singha"
+      }
+    ],
+    "otherNames": [
+      "Suklamphaa"
+    ],
+    "died": {
+      "value": "1674",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Set up by the minister Debera Borbarua and poisoned two years later."
+  },
+  {
+    "id": "person:gobar-roja",
+    "type": "person",
+    "name": "Gobar Roja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gobar_Roja"
+      }
+    ],
+    "died": {
+      "value": "1675",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "King for about twenty days in 1675 in the years of chaos; his son Gadadhar Singha later ended that chaos."
+  },
+  {
+    "id": "person:gadadhar-singha",
+    "type": "person",
+    "name": "Gadadhar Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gadadhar_Singha"
+      }
+    ],
+    "otherNames": [
+      "Supaatphaa"
+    ],
+    "died": {
+      "value": "1696",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Hid as a fugitive through the years of puppet kings, took the throne in 1681, won back Guwahati at Itakhuli in 1682 and pushed the Mughals west of the Manas for good.",
+    "epithet": "Restored the kingdom",
+    "famous": true
+  },
+  {
+    "id": "person:rudra-singha",
+    "type": "person",
+    "name": "Rudra Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rudra_Singha"
+      }
+    ],
+    "otherNames": [
+      "Sukhrungphaa"
+    ],
+    "died": {
+      "value": "1714-08-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Ahom kingdom at its height: a new capital at Rangpur, the Rang Ghar and Kareng Ghar, Kachar and Jaintia paying tribute, and a grand army gathered to march on Bengal when he died in 1714.",
+    "epithet": "The greatest Ahom king",
+    "famous": true
+  },
+  {
+    "id": "person:siva-singha",
+    "type": "person",
+    "name": "Siva Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siva_Singha"
+      }
+    ],
+    "otherNames": [
+      "Sutanphaa"
+    ],
+    "died": {
+      "value": "1744",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Told by astrologers that his reign would end, he made his queens rule in his name; Phuleswari and Ambika built temples and tanks at Sivasagar, and Phuleswari's temple politics set the Moamoria sect against the throne."
+  },
+  {
+    "id": "person:pramatta-singha",
+    "type": "person",
+    "name": "Pramatta Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pramatta_Singha"
+      }
+    ],
+    "otherNames": [
+      "Sunenphaa"
+    ],
+    "died": {
+      "value": "1751",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Built the Rang Ghar in brick, the sports pavilion that still stands at Sivasagar."
+  },
+  {
+    "id": "person:rajeswar-singha",
+    "type": "person",
+    "name": "Rajeswar Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajeswar_Singha"
+      }
+    ],
+    "otherNames": [
+      "Suremphaa"
+    ],
+    "died": {
+      "value": "1769",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Eighteen peaceful years. He sent an army to put the Manipur king back on his throne against the Burmese and built many of the Sivasagar temples."
+  },
+  {
+    "id": "person:lakshmi-singha",
+    "type": "person",
+    "name": "Lakshmi Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lakshmi_Singha"
+      }
+    ],
+    "otherNames": [
+      "Sunyeophaa"
+    ],
+    "died": {
+      "value": "1780",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The Moamoria rebels took the capital in 1769 and kept him prisoner; he won it back the next year, but the kingdom never fully recovered."
+  },
+  {
+    "id": "person:gaurinath-singha",
+    "type": "person",
+    "name": "Gaurinath Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gaurinath_Singha"
+      }
+    ],
+    "otherNames": [
+      "Suhitpangphaa"
+    ],
+    "died": {
+      "value": "1795",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Driven from his capital by the Moamorias, he asked the British for help in 1792; Captain Welsh's sepoys put him back, then were recalled."
+  },
+  {
+    "id": "person:kadamdighala-gohain",
+    "type": "person",
+    "name": "Kadamdighala Gohain",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kamaleswar_Singha"
+      }
+    ],
+    "gender": "m",
+    "hook": "A prince of Rudra Singha's line; the father of the last two kings of a free Assam."
+  },
+  {
+    "id": "person:kamaleswar-singha",
+    "type": "person",
+    "name": "Kamaleswar Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kamaleswar_Singha"
+      }
+    ],
+    "otherNames": [
+      "Suklingphaa"
+    ],
+    "died": {
+      "value": "1811",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A child king. The minister Purnananda Burhagohain ran the state, put down the rebels and held the kingdom together."
+  },
+  {
+    "id": "person:chandrakanta-singha",
+    "type": "person",
+    "name": "Chandrakanta Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandrakanta_Singha"
+      }
+    ],
+    "otherNames": [
+      "Sudingphaa"
+    ],
+    "died": {
+      "value": "1839",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Twice king and twice thrown out. Court feuds invited the Burmese in, and from 1817 Assam suffered three invasions until the British came."
+  },
+  {
+    "id": "person:purandar-singha",
+    "type": "person",
+    "name": "Purandar Singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Purandar_Singha"
+      }
+    ],
+    "died": {
+      "value": "1846",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A great-grandson of Rajeswar Singha, set up as king against Chandrakanta in 1818, and again by the British in 1833 as a tribute-paying ruler of Upper Assam. Removed in 1838 for falling behind on payments: the end of the Ahom kingdom.",
+    "epithet": "The last Ahom king"
+  },
+  {
+    "id": "person:lachit-borphukan",
+    "type": "person",
+    "name": "Lachit Borphukan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lachit_Borphukan"
+      }
+    ],
+    "born": {
+      "value": "1622-11-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1672-04-25",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Beheaded his own uncle for slacking on the Guwahati ramparts: 'my uncle is not greater than my country.' Sick with fever, he had himself rowed into the fight at Saraighat in 1671 and broke the Mughal fleet.",
+    "epithet": "Hero of Saraighat",
+    "famous": true
+  },
+  {
+    "id": "person:ram-singh-i",
+    "type": "person",
+    "name": "Ram Singh I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ram_Singh_I"
+      }
+    ],
+    "born": {
+      "value": "1640",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1688",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Raja of Amber, son of Mirza Raja Jai Singh. Aurangzeb sent him to take Assam as punishment for letting Shivaji escape from Agra; Saraighat ended that."
+  },
+  {
+    "id": "person:mir-jumla",
+    "type": "person",
+    "name": "Mir Jumla II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mir_Jumla_II"
+      }
+    ],
+    "born": {
+      "value": "1591",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1663-03-30",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A Persian merchant who became Golconda's chief minister, then Aurangzeb's general and governor of Bengal. He marched into Assam in 1662, took the Ahom capital and died of fever on the way back.",
+    "epithet": "Took Garhgaon, lost his life"
+  }
+]

@@ -1,0 +1,866 @@
+[
+  {
+    "id": "reign:sukaphaa-1228",
+    "type": "reign",
+    "person": "person:sukaphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1228",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1268",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sukaphaa"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:suteuphaa-1268",
+    "type": "reign",
+    "person": "person:suteuphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1268",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1281",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suteuphaa"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:subinphaa-1281",
+    "type": "reign",
+    "person": "person:subinphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1281",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1293",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Subinphaa"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sukhaangphaa-1293",
+    "type": "reign",
+    "person": "person:sukhaangphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1293",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1332",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sukhaangphaa"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sukhrangphaa-1332",
+    "type": "reign",
+    "person": "person:sukhrangphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1332",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1364",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sukhrangphaa"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sutuphaa-1369",
+    "type": "reign",
+    "person": "person:sutuphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1369",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1376",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sutuphaa"
+      }
+    ],
+    "began": "succession",
+    "ended": "killed"
+  },
+  {
+    "id": "reign:tyao-khamti-1380",
+    "type": "reign",
+    "person": "person:tyao-khamti",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1380",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1389",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tyao_Khamti"
+      }
+    ],
+    "began": "succession",
+    "ended": "killed"
+  },
+  {
+    "id": "reign:sudangphaa-1397",
+    "type": "reign",
+    "person": "person:sudangphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1397",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1407",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sudangphaa"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sujangphaa-1407",
+    "type": "reign",
+    "person": "person:sujangphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1407",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1422",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sujangphaa"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:suphakphaa-1422",
+    "type": "reign",
+    "person": "person:suphakphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1422",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1439",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suphakphaa"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:susenphaa-1439",
+    "type": "reign",
+    "person": "person:susenphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1439",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1488",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Susenphaa"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:suhenphaa-1488",
+    "type": "reign",
+    "person": "person:suhenphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1488",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1493",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suhenphaa"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:supimphaa-1493",
+    "type": "reign",
+    "person": "person:supimphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1493",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1497",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Supimphaa"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:suhungmung-1497",
+    "type": "reign",
+    "person": "person:suhungmung",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1497",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1539",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suhungmung"
+      }
+    ],
+    "began": "succession",
+    "ended": "killed"
+  },
+  {
+    "id": "reign:suklenmung-1539",
+    "type": "reign",
+    "person": "person:suklenmung",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1539",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1552",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suklenmung"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sukhaamphaa-1552",
+    "type": "reign",
+    "person": "person:sukhaamphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1552",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1603",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sukhaamphaa"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:pratap-singha-1603",
+    "type": "reign",
+    "person": "person:pratap-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1603",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1641",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pratap_Singha"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:suramphaa-1641",
+    "type": "reign",
+    "person": "person:suramphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1641",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1644",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suramphaa"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:sutingphaa-1644",
+    "type": "reign",
+    "person": "person:sutingphaa",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1644",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1648",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sutingphaa"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:jayadhwaj-singha-1648",
+    "type": "reign",
+    "person": "person:jayadhwaj-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1648",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1663",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jayadhwaj_Singha"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:chakradhwaj-singha-1663",
+    "type": "reign",
+    "person": "person:chakradhwaj-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1663",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1670",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chakradhwaj_Singha"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:udayaditya-singha-1670",
+    "type": "reign",
+    "person": "person:udayaditya-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1670",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1672",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Udayaditya_Singha"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:ramadhwaj-singha-1672",
+    "type": "reign",
+    "person": "person:ramadhwaj-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1672",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1674",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ramadhwaj_Singha"
+      }
+    ],
+    "began": "coup",
+    "ended": "killed"
+  },
+  {
+    "id": "reign:gobar-roja-1675",
+    "type": "reign",
+    "person": "person:gobar-roja",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1675",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1675",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gobar_Roja"
+      }
+    ],
+    "began": "coup",
+    "ended": "killed"
+  },
+  {
+    "id": "reign:gadadhar-singha-1681",
+    "type": "reign",
+    "person": "person:gadadhar-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1681",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1696",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gadadhar_Singha"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rudra-singha-1696",
+    "type": "reign",
+    "person": "person:rudra-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1696",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1714",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rudra_Singha"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:siva-singha-1714",
+    "type": "reign",
+    "person": "person:siva-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1714",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1744",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siva_Singha"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:pramatta-singha-1744",
+    "type": "reign",
+    "person": "person:pramatta-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1744",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1751",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pramatta_Singha"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rajeswar-singha-1751",
+    "type": "reign",
+    "person": "person:rajeswar-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1751",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1769",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajeswar_Singha"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:lakshmi-singha-1769",
+    "type": "reign",
+    "person": "person:lakshmi-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1769",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1780",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lakshmi_Singha"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:gaurinath-singha-1780",
+    "type": "reign",
+    "person": "person:gaurinath-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1780",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1795",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gaurinath_Singha"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kamaleswar-singha-1795",
+    "type": "reign",
+    "person": "person:kamaleswar-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1795",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1811",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kamaleswar_Singha"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:chandrakanta-singha-1811",
+    "type": "reign",
+    "person": "person:chandrakanta-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1811",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1818",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandrakanta_Singha"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:chandrakanta-singha-1819",
+    "type": "reign",
+    "person": "person:chandrakanta-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1819",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1821",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandrakanta_Singha"
+      }
+    ],
+    "began": "conquest",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:purandar-singha-1818",
+    "type": "reign",
+    "person": "person:purandar-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1818",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1819",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Purandar_Singha"
+      }
+    ],
+    "began": "coup",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:purandar-singha-1833",
+    "type": "reign",
+    "person": "person:purandar-singha",
+    "polity": "polity:ahom-kingdom",
+    "start": {
+      "value": "1833",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1838",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Purandar_Singha"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  }
+]

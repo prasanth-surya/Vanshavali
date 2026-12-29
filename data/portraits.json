@@ -1526,6 +1526,15 @@
     "kind": "painting",
     "caption": "A painting or drawing made later; no portrait from life is certain"
   },
+  "person:lachit-borphukan": {
+    "file": "/portraits/lachit-borphukan.jpg",
+    "title": "File:Lachit Borphukan.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lachit_Borphukan.jpg",
+    "license": "Public domain",
+    "artist": "Konwar.anupam at English Wikipedia",
+    "kind": "statue",
+    "caption": "A modern statue"
+  },
   "person:lakshmi-sahgal": {
     "file": "/portraits/lakshmi-sahgal.jpg",
     "title": "File:Lakshmi Sahgal.jpg",
@@ -2507,10 +2516,12 @@
   },
   "person:robert-clive": {
     "file": "/portraits/robert-clive.jpg",
-    "title": "File:Junkers K 16.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Junkers_K_16.jpg",
+    "title": "File:Robert Clive, 1st Baron Clive by Nathaniel Dance, (later Sir Nathaniel Dance-Holland, Bt).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Robert_Clive,_1st_Baron_Clive_by_Nathaniel_Dance,_(later_Sir_Nathaniel_Dance-Holland,_Bt).jpg",
     "license": "Public domain",
-    "artist": "SDASM Archives"
+    "artist": "Nathaniel Dance, (later Sir Nathaniel Dance-Holland, Bt) (died 1811)",
+    "kind": "portrait",
+    "caption": "Painted by Nathaniel Dance about 1773"
   },
   "person:roshanara-begum": {
     "file": "/portraits/roshanara-begum.jpg",
@@ -2763,6 +2774,15 @@
     "artist": "Unknown (Netaji Research Bureau, Calcutta)",
     "kind": "photo",
     "caption": "A photograph from their own time"
+  },
+  "person:sukaphaa": {
+    "file": "/portraits/sukaphaa.jpg",
+    "title": "File:Sukapha.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sukapha.jpg",
+    "license": "Public domain",
+    "artist": "govt of assam stamp",
+    "kind": "painting",
+    "caption": "A later picture, from an Indian stamp"
   },
   "person:sukhdev-thapar": {
     "file": "/portraits/sukhdev-thapar.jpg",

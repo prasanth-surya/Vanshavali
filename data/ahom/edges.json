@@ -1,0 +1,1300 @@
+[
+  {
+    "type": "member_of",
+    "from": "person:sukaphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:suteuphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:suteuphaa",
+    "to": "person:sukaphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sukaphaa",
+    "to": "person:suteuphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:subinphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:subinphaa",
+    "to": "person:suteuphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:suteuphaa",
+    "to": "person:subinphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sukhaangphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sukhaangphaa",
+    "to": "person:subinphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:subinphaa",
+    "to": "person:sukhaangphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sukhrangphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sukhrangphaa",
+    "to": "person:sukhaangphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sukhaangphaa",
+    "to": "person:sukhrangphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sutuphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sutuphaa",
+    "to": "person:sukhrangphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sukhrangphaa",
+    "to": "person:sutuphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:tyao-khamti",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:tyao-khamti",
+    "to": "person:sukhrangphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sutuphaa",
+    "to": "person:tyao-khamti",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sudangphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sudangphaa",
+    "to": "person:tyao-khamti",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:tyao-khamti",
+    "to": "person:sudangphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sujangphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sujangphaa",
+    "to": "person:sudangphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sudangphaa",
+    "to": "person:sujangphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:suphakphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:suphakphaa",
+    "to": "person:sujangphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sujangphaa",
+    "to": "person:suphakphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:susenphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:susenphaa",
+    "to": "person:suphakphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:suphakphaa",
+    "to": "person:susenphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:suhenphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:suhenphaa",
+    "to": "person:susenphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:susenphaa",
+    "to": "person:suhenphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:supimphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:supimphaa",
+    "to": "person:suhenphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:suhenphaa",
+    "to": "person:supimphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:suhungmung",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:suhungmung",
+    "to": "person:supimphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:supimphaa",
+    "to": "person:suhungmung",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:suklenmung",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:suklenmung",
+    "to": "person:suhungmung",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:suhungmung",
+    "to": "person:suklenmung",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sukhaamphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sukhaamphaa",
+    "to": "person:suklenmung",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:suklenmung",
+    "to": "person:sukhaamphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:pratap-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:pratap-singha",
+    "to": "person:sukhaamphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sukhaamphaa",
+    "to": "person:pratap-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:suramphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:suramphaa",
+    "to": "person:pratap-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:pratap-singha",
+    "to": "person:suramphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sutingphaa",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sutingphaa",
+    "to": "person:pratap-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:suramphaa",
+    "to": "person:sutingphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jayadhwaj-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jayadhwaj-singha",
+    "to": "person:sutingphaa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sutingphaa",
+    "to": "person:jayadhwaj-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:chakradhwaj-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:chakradhwaj-singha",
+    "to": "person:namrupia-gohain",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:jayadhwaj-singha",
+    "to": "person:chakradhwaj-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:udayaditya-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:udayaditya-singha",
+    "to": "person:namrupia-gohain",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:chakradhwaj-singha",
+    "to": "person:udayaditya-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ramadhwaj-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ramadhwaj-singha",
+    "to": "person:namrupia-gohain",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:udayaditya-singha",
+    "to": "person:ramadhwaj-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:gobar-roja",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:gadadhar-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:gadadhar-singha",
+    "to": "person:gobar-roja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ramadhwaj-singha",
+    "to": "person:gadadhar-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rudra-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rudra-singha",
+    "to": "person:gadadhar-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:gadadhar-singha",
+    "to": "person:rudra-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:siva-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:siva-singha",
+    "to": "person:rudra-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:pramatta-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:pramatta-singha",
+    "to": "person:rudra-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajeswar-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajeswar-singha",
+    "to": "person:rudra-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:lakshmi-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:lakshmi-singha",
+    "to": "person:rudra-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rudra-singha",
+    "to": "person:siva-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:siva-singha",
+    "to": "person:pramatta-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:pramatta-singha",
+    "to": "person:rajeswar-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rajeswar-singha",
+    "to": "person:lakshmi-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:gaurinath-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:gaurinath-singha",
+    "to": "person:lakshmi-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lakshmi-singha",
+    "to": "person:gaurinath-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kamaleswar-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kamaleswar-singha",
+    "to": "person:kadamdighala-gohain",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:gaurinath-singha",
+    "to": "person:kamaleswar-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:chandrakanta-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:chandrakanta-singha",
+    "to": "person:kadamdighala-gohain",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kamaleswar-singha",
+    "to": "person:chandrakanta-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:purandar-singha",
+    "to": "dynasty:ahom",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:chandrakanta-singha",
+    "to": "person:purandar-singha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ram-singh-i",
+    "to": "person:mirza-raja-jai-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ram_Singh_I"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:suhungmung",
+    "to": "event:turbak-1533",
+    "side": "polity:ahom-kingdom",
+    "role": "ruler",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suhungmung"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:pratap-singha",
+    "to": "event:asurar-ali-1639",
+    "side": "polity:ahom-kingdom",
+    "role": "ruler",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pratap_Singha"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:garhgaon-1662",
+    "to": "place:garhgaon",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mir_Jumla_II"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mir-jumla",
+    "to": "event:garhgaon-1662",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mir_Jumla_II"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:jayadhwaj-singha",
+    "to": "event:garhgaon-1662",
+    "side": "polity:ahom-kingdom",
+    "role": "ruler",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jayadhwaj_Singha"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:alaboi-1669",
+    "to": "place:saraighat",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Alaboi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:lachit-borphukan",
+    "to": "event:alaboi-1669",
+    "side": "polity:ahom-kingdom",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Alaboi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ram-singh-i",
+    "to": "event:alaboi-1669",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Alaboi"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:saraighat-1671",
+    "to": "place:saraighat",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:lachit-borphukan",
+    "to": "event:saraighat-1671",
+    "side": "polity:ahom-kingdom",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:udayaditya-singha",
+    "to": "event:saraighat-1671",
+    "side": "polity:ahom-kingdom",
+    "role": "ruler",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ram-singh-i",
+    "to": "event:saraighat-1671",
+    "side": "polity:mughal-empire",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:itakhuli-1682",
+    "to": "place:saraighat",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Itakhuli"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:gadadhar-singha",
+    "to": "event:itakhuli-1682",
+    "side": "polity:ahom-kingdom",
+    "role": "ruler",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Itakhuli"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:chandrakanta-singha",
+    "to": "event:burmese-assam-1821",
+    "side": "polity:ahom-kingdom",
+    "role": "ruler",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:asurar-ali-1639",
+    "to": "place:saraighat",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pratap_Singha"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:moamoria-1769",
+    "to": "place:rangpur-assam",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moamoria_rebellion"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:burmese-assam-1821",
+    "to": "place:saraighat",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+      }
+    ]
+  }
+]

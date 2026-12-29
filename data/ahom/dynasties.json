@@ -1,0 +1,23 @@
+[
+  {
+    "id": "dynasty:ahom",
+    "type": "dynasty",
+    "name": "Ahom",
+    "founded": {
+      "value": "1228",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1826",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+      }
+    ]
+  }
+]

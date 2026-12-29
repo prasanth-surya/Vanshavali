@@ -3159,5 +3159,119 @@
         "url": "https://en.wikipedia.org/wiki/Kanaganahalli"
       }
     ]
+  },
+  {
+    "id": "place:charaideo",
+    "type": "place",
+    "name": "Charaideo",
+    "lat": 26.99,
+    "lon": 94.98,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charaideo"
+      }
+    ]
+  },
+  {
+    "id": "place:garhgaon",
+    "type": "place",
+    "name": "Garhgaon",
+    "lat": 26.96,
+    "lon": 94.72,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Garhgaon"
+      }
+    ]
+  },
+  {
+    "id": "place:rangpur-assam",
+    "type": "place",
+    "name": "Rangpur (Sivasagar)",
+    "modernName": "Sivasagar",
+    "lat": 26.98,
+    "lon": 94.64,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rangpur,_Sivasagar"
+      }
+    ]
+  },
+  {
+    "id": "place:saraighat",
+    "type": "place",
+    "name": "Saraighat",
+    "modernName": "Guwahati",
+    "lat": 26.18,
+    "lon": 91.67,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+      }
+    ]
+  },
+  {
+    "id": "place:jodhpur",
+    "type": "place",
+    "name": "Jodhpur",
+    "lat": 26.3,
+    "lon": 73.02,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jodhpur"
+      }
+    ]
+  },
+  {
+    "id": "place:jaipur",
+    "type": "place",
+    "name": "Jaipur",
+    "lat": 26.91,
+    "lon": 75.79,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jaipur"
+      }
+    ]
+  },
+  {
+    "id": "place:sammel",
+    "type": "place",
+    "name": "Sammel (Giri)",
+    "lat": 26.21,
+    "lon": 73.99,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sammel"
+      }
+    ]
+  },
+  {
+    "id": "place:dharmat",
+    "type": "place",
+    "name": "Dharmat",
+    "lat": 23.12,
+    "lon": 75.65,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Dharmat"
+      }
+    ]
   }
 ]

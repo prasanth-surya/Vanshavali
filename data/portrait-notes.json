@@ -1301,5 +1301,20 @@
   "person:sher-singh-attariwala": {
     "kind": "painting",
     "caption": "A painting from his own time"
+  },
+  "person:robert-clive": {
+    "title": "File:Robert Clive, 1st Baron Clive by Nathaniel Dance, (later Sir Nathaniel Dance-Holland, Bt).jpg",
+    "kind": "portrait",
+    "caption": "Painted by Nathaniel Dance about 1773"
+  },
+  "person:lachit-borphukan": {
+    "title": "File:Lachit Borphukan.jpg",
+    "kind": "statue",
+    "caption": "A modern statue"
+  },
+  "person:sukaphaa": {
+    "title": "File:Sukapha.jpg",
+    "kind": "painting",
+    "caption": "A later picture, from an Indian stamp"
   }
 }

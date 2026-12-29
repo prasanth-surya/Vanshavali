@@ -1,0 +1,218 @@
+[
+  {
+    "id": "event:turbak-1533",
+    "type": "event",
+    "kind": "battle",
+    "name": "The Ahoms stop Turbak",
+    "date": {
+      "value": "1533",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Turbak, a commander from the Bengal sultanate, pushed up the Brahmaputra in 1532 with guns and boats, the first real invasion of Ahom land. After a year of fighting the Ahoms killed him in battle on the Dikhou river and chased the survivors west to the Karatoya.",
+    "outcome": "Ahom win. Turbak was killed and Bengal never tried again.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suhungmung"
+      }
+    ],
+    "winners": [
+      "polity:ahom-kingdom"
+    ],
+    "against": "Turbak's army from Bengal"
+  },
+  {
+    "id": "event:asurar-ali-1639",
+    "type": "event",
+    "kind": "treaty",
+    "name": "Treaty of Asurar Ali",
+    "date": {
+      "value": "1639",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "After twenty years of raids and counter-raids, the Ahom commander Momai Tamuli Borbarua and the Mughal commander Allah Yar Khan drew a line: the Barnadi river on the north bank and Asurar Ali on the south. Guwahati stayed Mughal.",
+    "outcome": "No clear winner. The border held for twenty years.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pratap_Singha"
+      }
+    ],
+    "winners": [],
+    "place": "place:saraighat"
+  },
+  {
+    "id": "event:garhgaon-1662",
+    "type": "event",
+    "kind": "battle",
+    "name": "Mir Jumla takes Garhgaon",
+    "date": {
+      "value": "1662-03-17",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:garhgaon",
+    "summary": "Mir Jumla came up the river with 12,000 horse, 30,000 foot and a fleet of boats. Jayadhwaj Singha fled to the Naga hills and the Mughals sat in the Ahom capital through the rains, cut off by floods and sick with fever.",
+    "outcome": "Mughal win, then a dear peace. The Ahoms signed the Treaty of Ghilajharighat in January 1663 and paid in elephants and gold; Mir Jumla died on the way home.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mir_Jumla_II"
+      }
+    ],
+    "winners": [
+      "polity:mughal-empire"
+    ]
+  },
+  {
+    "id": "event:alaboi-1669",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Alaboi",
+    "date": {
+      "value": "1669-08-05",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:saraighat",
+    "summary": "Ram Singh dared the Ahoms to fight on open ground at Alaboi, near Guwahati. Lachit's men killed the Mughal advance guard, then Ram Singh sent in his Rajput horse and some ten thousand Ahom soldiers died in a day.",
+    "outcome": "Mughal win. Lachit pulled back behind the Guwahati forts and refused open battle again.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Alaboi"
+      }
+    ],
+    "winners": [
+      "polity:mughal-empire"
+    ]
+  },
+  {
+    "id": "event:saraighat-1671",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Saraighat",
+    "date": {
+      "value": "1671-03",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "place": "place:saraighat",
+    "summary": "Ram Singh's fleet pushed up the Brahmaputra to the narrows at Saraighat, below Guwahati. The Ahom boats were giving way when Lachit Borphukan, sick with fever, had himself rowed into the fight: if you want to flee, tell the king that I fought alone. The small Ahom boats closed in and the Mughal fleet broke.",
+    "outcome": "Big Ahom win. The Mughals fell back to the Manas river and never took Assam.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+      }
+    ],
+    "winners": [
+      "polity:ahom-kingdom"
+    ]
+  },
+  {
+    "id": "event:itakhuli-1682",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Itakhuli",
+    "date": {
+      "value": "1682-08",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "place": "place:saraighat",
+    "summary": "Gadadhar Singha sent his army and fleet against the Mughal post at Itakhuli, by Guwahati. The Mughals were beaten and chased to the Manas river.",
+    "outcome": "Ahom win. Guwahati and lower Assam were Ahom again, and stayed so until the Burmese came.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Itakhuli"
+      }
+    ],
+    "winners": [
+      "polity:ahom-kingdom"
+    ],
+    "against": "The Mughal garrison at Guwahati"
+  },
+  {
+    "id": "event:moamoria-1769",
+    "type": "event",
+    "kind": "phase",
+    "name": "The Moamoria rebellion",
+    "date": {
+      "value": "1769",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1805",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Followers of the Moamoria sect, long ill-treated by the court, rose in 1769, took the capital and held the king prisoner. The revolt came back again and again for thirty-six years and left the kingdom bled white.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Moamoria_rebellion"
+      }
+    ],
+    "place": "place:rangpur-assam"
+  },
+  {
+    "id": "event:burmese-assam-1821",
+    "type": "event",
+    "kind": "battle",
+    "name": "The Burmese conquer Assam",
+    "date": {
+      "value": "1821",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Called in by one faction of the court, a Burmese army came over the hills in 1817, again in 1819, and in 1821 for good. Chandrakanta Singha fought them at Mahgarh and Hadirachoki and lost; the Burmese ruled Assam with great cruelty for five years.",
+    "outcome": "Burmese win. The Ahom kingdom was finished as a free state.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+      }
+    ],
+    "winners": [
+      "The Burmese army"
+    ],
+    "against": "The Burmese army",
+    "place": "place:saraighat"
+  },
+  {
+    "id": "event:yandabo-1826",
+    "type": "event",
+    "kind": "treaty",
+    "name": "Treaty of Yandabo",
+    "date": {
+      "value": "1826-02-24",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "The first war between Burma and the East India Company ended with the Burmese giving up Assam, Manipur, Arakan and Tenasserim. Assam passed to the Company; Upper Assam was handed to Purandar Singha for five years, then taken back.",
+    "outcome": "Company win. Six hundred years of Ahom rule ended on paper.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+      }
+    ],
+    "winners": [
+      "polity:east-india-company"
+    ]
+  }
+]
