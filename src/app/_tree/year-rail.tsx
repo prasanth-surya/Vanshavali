@@ -8,7 +8,7 @@ import type { AgeBand, Tick } from "@/lib/tree/timeline";
 // as bands beside them. Down the left edge when years run down the page;
 // along the bottom when they run across. It follows the viewport: each
 // year sits exactly level with its dashed rule on the canvas.
-export function YearRail({ ticks, ages, across = false }: { ticks: Tick[]; ages: AgeBand[]; across?: boolean }) {
+export function YearRail({ ticks, ages, across = false, mark }: { ticks: Tick[]; ages: AgeBand[]; across?: boolean; mark?: { y: number; label: string } }) {
   const { x, y, zoom } = useViewport();
   const at = (c: number) => c * zoom + (across ? x : y);
   // Zoomed far out, rules too close together are skipped so the labels never pile up.
@@ -54,6 +54,12 @@ export function YearRail({ ticks, ages, across = false }: { ticks: Tick[]; ages:
           {t.label}
         </span>
       ))}
+      {/* The chosen year, as a solid chip level with its line on the canvas. */}
+      {mark && (
+        <span className="absolute left-1 -translate-y-1/2 rounded-md bg-accent px-1.5 py-0.5 text-[12px] font-bold text-bg tabular-nums shadow-sm" style={{ top: at(mark.y) }}>
+          {mark.label}
+        </span>
+      )}
     </div>
   );
 }

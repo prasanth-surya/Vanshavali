@@ -10,6 +10,19 @@ import { portraitOf } from "../portraits";
 import type { Event, Graph, HDate, Person } from "../graph/types";
 
 export type Role = "emperor" | "consort" | "prince" | "princess" | "person";
+
+// The years someone was alive, from their dates and reigns. A missing end
+// is taken as sixty years after the start, a missing start as sixty before the end.
+export function lifeSpan(born?: HDate, died?: HDate, reigns: { start: HDate; end: HDate }[] = []): [number, number] | undefined {
+  const b = born && parseHDate(born)?.year;
+  const d = died && parseHDate(died)?.year;
+  const starts = reigns.map((r) => parseHDate(r.start)?.year).filter((y): y is number => y !== undefined);
+  const ends = reigns.map((r) => parseHDate(r.end)?.year).filter((y): y is number => y !== undefined);
+  const from = b ?? (starts.length ? Math.min(...starts) : undefined);
+  const to = d ?? (ends.length ? Math.max(...ends) : undefined);
+  if (from === undefined && to === undefined) return undefined;
+  return [from ?? (to as number) - 60, to ?? (from as number) + 60];
+}
 export type Ref = { id: string; name: string; href?: string; note?: string };
 
 export type TreeNode = {
@@ -39,6 +52,7 @@ export type TreeNode = {
   rankWord?: string; // "Emperor" for an empire, "King" for a kingdom: what the order counts
   roleWord?: string; // for a person who was never royal: what their row calls them (General, Leader)
   year?: number; // where the card sits on the year axis: the year they came to the throne, else their birth year
+  span?: [number, number]; // the years they were alive, as far as the dates say: for the "this year" view
   spouseOf?: string; // for a consort card: the ruler they sit beside
   connector?: boolean; // in the famous-only tree: not famous, kept because they join two famous people
   hiddenKids?: number; // in the famous-only tree: children left out
@@ -391,6 +405,7 @@ export function buildTree(g: Graph, rootId = ROOT, scope: Scope = "house", only?
       died: p.died && formatHDate(p.died),
       reigns: reigns.length ? reigns.map((r) => ({ from: formatHDate(r.start), to: formatHDate(r.end) })) : undefined,
       year: reigns.length ? Math.min(...reigns.map((r) => parseHDate(r.start)?.year ?? 9999)) : (p.born ? (parseHDate(p.born)?.year ?? undefined) : undefined),
+      span: lifeSpan(p.born, p.died, reigns),
       ruled: reigns.length ? `Ruled ${reigns.map((r) => yearSpan(r.start, r.end)).join(", ")}` : undefined,
       x: left,
       y: top,
@@ -426,6 +441,7 @@ export function buildTree(g: Graph, rootId = ROOT, scope: Scope = "house", only?
         portrait: portraitOf(sid)?.file,
         born: sp.born && formatHDate(sp.born),
         died: sp.died && formatHDate(sp.died),
+        span: lifeSpan(sp.born, sp.died),
         x: left + size.w + CARD.gap + i * (CARD.spouseW + CARD.gap),
         y: top + (size.h - CARD.spouseH) / 2,
         w: CARD.spouseW,

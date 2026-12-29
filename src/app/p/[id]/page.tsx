@@ -23,7 +23,11 @@ export async function generateMetadata({ params }: PageProps<"/p/[id]">): Promis
   const { id } = await params;
   const p = personOf(getGraph(), slugToId("p", id));
   if (!p) return {};
-  return { title: `${p.name}${p.epithet ? `, ${p.epithet}` : ""} · Vanshavali`, description: p.hook ?? p.name };
+  const title = `${p.name}${p.epithet ? `, ${p.epithet}` : ""}`;
+  const description = p.hook ?? p.name;
+  // The share picture is their portrait when Commons has one, else the site's own.
+  const image = portraitOf(p.id)?.file ?? "/og.png";
+  return { title, description, openGraph: { type: "profile", title, description, images: [image] }, twitter: { card: portraitOf(p.id) ? "summary" : "summary_large_image", title, description, images: [image] } };
 }
 
 const yr = (d?: { value: string }) => (d ? (parseHDate(d as never)?.year ?? null) : null);

@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowDownUp, ArrowLeftRight, GitFork, Minus, Sparkles, Swords, Users } from "lucide-react";
+import { ArrowDownUp, ArrowLeftRight, CalendarDays, ChevronLeft, ChevronRight, GitFork, GraduationCap, Minus, Sparkles, Swords, Users, X } from "lucide-react";
 import Link from "next/link";
 
 // The Famous-only toggle: the short version of the story, the people and
@@ -29,20 +29,24 @@ export function FamousToggle({ on, onChange, note }: { on: boolean; onChange: (o
 }
 
 // The People | Wars switch: the two views of the same story.
-export function Switch({ compact, current = "wars" }: { compact?: boolean; current?: "people" | "wars" }) {
-  const base = "inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg px-3 font-semibold transition-colors";
+export type View = "people" | "wars" | "compare" | "quiz";
+export function Switch({ compact, current = "wars" }: { compact?: boolean; current?: View }) {
+  const base = "inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg px-2 font-semibold transition-colors";
   const on = "bg-fg text-bg shadow-sm";
   const off = "text-muted hover:text-fg";
+  const tab = (view: View, href: string, Icon: typeof Users, text: string) => (
+    <Link key={view} href={href} className={`${base} ${current === view ? on : off}`} aria-current={current === view ? "page" : undefined}>
+      <Icon className="size-3.5 shrink-0" aria-hidden="true" />
+      {text}
+    </Link>
+  );
+  // The compact bar on the canvases holds the two big views; the drawers and pages hold all four.
   return (
     <nav className={`${compact ? "h-8 text-[12px]" : "mt-3 h-10 text-[13px]"} flex rounded-xl border border-border bg-bg p-0.5`} aria-label="View">
-      <Link href="/" className={`${base} ${current === "people" ? on : off}`} aria-current={current === "people" ? "page" : undefined}>
-        <Users className="size-3.5" aria-hidden="true" />
-        People
-      </Link>
-      <Link href="/wars" className={`${base} ${current === "wars" ? on : off}`} aria-current={current === "wars" ? "page" : undefined}>
-        <Swords className="size-3.5" aria-hidden="true" />
-        Wars
-      </Link>
+      {tab("people", "/", Users, "People")}
+      {tab("wars", "/wars", Swords, "Wars")}
+      {!compact && tab("compare", "/compare", ArrowLeftRight, "Compare")}
+      {!compact && tab("quiz", "/quiz", GraduationCap, "Quiz")}
     </nav>
   );
 }
@@ -76,5 +80,51 @@ export function DirectionButton({ across, onChange }: { across: boolean; onChang
       {across ? <ArrowLeftRight className="size-3.5" aria-hidden="true" /> : <ArrowDownUp className="size-3.5" aria-hidden="true" />}
       <span>{across ? "Years across" : "Years down"}</span>
     </button>
+  );
+}
+
+// One year at a time: everyone alive that year stays bright, the rest
+// fade. A slider for the sweep, a box for the exact year, arrows for steps.
+export function YearPicker({ year, range, note, onChange }: { year: number | null; range: [number, number]; note?: string; onChange: (year: number | null) => void }) {
+  const text = (y: number) => (y < 0 ? `${-y} BCE` : `${y}`);
+  const clamp = (y: number) => Math.max(range[0], Math.min(range[1], y));
+  const step = (d: number) => onChange(clamp((year ?? 1526) + d));
+  return (
+    <div className={`mt-2 rounded-xl border px-3 py-2 transition-colors ${year === null ? "border-border bg-bg" : "border-accent/50 bg-accent/10"}`}>
+      <div className="flex items-center gap-2">
+        <CalendarDays className={`size-3.5 shrink-0 ${year === null ? "text-muted" : "text-accent"}`} aria-hidden="true" />
+        <span className={`text-[13px] font-semibold ${year === null ? "text-muted" : ""}`}>This year</span>
+        <span className="ml-auto inline-flex items-center gap-1">
+          <button type="button" onClick={() => step(-10)} aria-label="Ten years earlier" className="grid size-7 place-items-center rounded-md text-muted hover:bg-fg/8 hover:text-fg">
+            <ChevronLeft className="size-4" aria-hidden="true" />
+          </button>
+          <input
+            type="number"
+            inputMode="numeric"
+            value={year ?? ""}
+            placeholder="1526"
+            min={range[0]}
+            max={range[1]}
+            onChange={(e) => onChange(e.target.value === "" ? null : clamp(Number(e.target.value)))}
+            aria-label="Year (negative for BCE)"
+            className="h-7 w-[72px] rounded-md border border-border bg-card px-1.5 text-center text-[13px] font-bold tabular-nums outline-none focus:border-accent"
+          />
+          <button type="button" onClick={() => step(10)} aria-label="Ten years later" className="grid size-7 place-items-center rounded-md text-muted hover:bg-fg/8 hover:text-fg">
+            <ChevronRight className="size-4" aria-hidden="true" />
+          </button>
+          {year !== null && (
+            <button type="button" onClick={() => onChange(null)} aria-label="Clear the year" className="grid size-7 place-items-center rounded-md text-muted hover:bg-fg/8 hover:text-fg">
+              <X className="size-4" aria-hidden="true" />
+            </button>
+          )}
+        </span>
+      </div>
+      <input type="range" min={range[0]} max={range[1]} step={1} value={year ?? range[1]} onChange={(e) => onChange(Number(e.target.value))} aria-label="Sweep through the years" className="mt-2 w-full accent-[var(--accent)]" />
+      <p className="mt-0.5 flex justify-between text-[11px] text-muted tabular-nums">
+        <span>{text(range[0])}</span>
+        {year !== null && note && <span className="font-semibold text-fg">{note}</span>}
+        <span>{text(range[1])}</span>
+      </p>
+    </div>
   );
 }

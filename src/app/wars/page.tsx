@@ -8,7 +8,7 @@ import { WarsHome } from "@/app/_phone/wars-home";
 import type { Period } from "./_wars/wars-flow";
 
 export const metadata: Metadata = {
-  title: "Wars · Vanshavali",
+  title: "Wars",
   description: "Every war from the Vedic age to 1947 down one timeline: who fought whom, who won, and what changed.",
 };
 

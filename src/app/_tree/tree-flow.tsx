@@ -28,11 +28,17 @@ import { PersonCard, type Detail, type PersonCardNode } from "./nodes";
 import { EventPanel, HoverCard } from "./panels";
 import { Panel } from "./panel";
 import { QuietContext, ShowAllContext } from "./quiet";
-import { FamousToggle, LinesButton, Switch } from "./switches";
+import { FamousToggle, LinesButton, Switch, YearPicker } from "./switches";
 import { chapterTone } from "@/lib/tree/tones";
 import { YearRail } from "./year-rail";
 
 type CanvasNode = PersonCardNode | ChapterBoxNode | RowLabelNode | EventCardNode | YearRuleNode;
+// The year in a war's date as the card shows it: "21 Apr 1526", "c. 261 BCE".
+const yearOfWhen = (when: string) => {
+  const m = when.match(/(\d+)\s*(BCE)?\s*$/);
+  return m ? (m[2] ? -Number(m[1]) : Number(m[1])) : NaN;
+};
+
 const nodeTypes = { person: PersonCard, chapter: ChapterBox, label: RowLabel, event: EventCard, rule: YearRule };
 const SHEET = "(max-width: 767px)";
 // Below this zoom, cards show only the name; further out, only the
@@ -71,6 +77,32 @@ function Inner({ worlds }: { worlds: Worlds }) {
   // One line per family (the default): a parent's children all hang from
   // one bar. ?lines=each draws a line to each child instead.
   const [oneLine, setOneLine] = useState(params.get("lines") !== "each");
+  // One year to look at: ?year=1526 (negative for BCE). People alive then stay bright.
+  const [year, setYear] = useState<number | null>(() => {
+    const v = params.get("year");
+    return v && !Number.isNaN(Number(v)) ? Number(v) : null;
+  });
+  const yearRange: [number, number] = [-3300, 1947];
+  // Where a year falls on the canvas: between the two year rules around it.
+  const yOfYear = useCallback(
+    (y: number) => {
+      const t = world.ticks;
+      if (!t.length) return 0;
+      if (y <= t[0].year) return t[0].y;
+      for (let i = 1; i < t.length; i++) if (y <= t[i].year) return t[i - 1].y + ((y - t[i - 1].year) / (t[i].year - t[i - 1].year)) * (t[i].y - t[i - 1].y);
+      return t[t.length - 1].y;
+    },
+    [world],
+  );
+  const alive = useCallback((n: TreeNode, y: number) => (n.span ? n.span[0] <= y && y <= n.span[1] : n.year !== undefined && Math.abs(n.year - y) <= 20), []);
+  const yearNote = useMemo(() => {
+    if (year === null) return undefined;
+    const living = world.people.filter((n) => alive(n, year));
+    // The wars that year, read off the living people's own war lists.
+    const wars = new Set<string>();
+    for (const n of living) for (const b of n.battles) if (yearOfWhen(b.when) === year) wars.add(b.id);
+    return `${living.length} alive · ${wars.size} ${wars.size === 1 ? "war" : "wars"}`;
+  }, [world, year, alive]);
   const toggleChapter = useCallback((id: string) => {
     setHiddenChapters((prev) => {
       const next = new Set(prev);
@@ -168,17 +200,18 @@ function Inner({ worlds }: { worlds: Worlds }) {
     }
     return out;
   }, [world, detail, covered, far, hiddenChapters]);
-  const treeNodes = useMemo<CanvasNode[]>(
-    () =>
-      baseNodes.map((n) =>
+  const treeNodes = useMemo<CanvasNode[]>(() => {
+    const out: CanvasNode[] = baseNodes.map((n) =>
         n.type === "person"
-          ? { ...n, selected: n.id === chosen, className: related === null ? undefined : related.near.has(n.id) ? "near" : related.line.has(n.id) ? "line" : "faded" }
+          ? { ...n, selected: n.id === chosen, className: related !== null ? (related.near.has(n.id) ? "near" : related.line.has(n.id) ? "line" : "faded") : year !== null ? (alive(n.data as unknown as TreeNode, year) ? undefined : "faded") : undefined }
           : n.type === "event"
-            ? { ...n, selected: n.id === chosenEvent }
+            ? { ...n, selected: n.id === chosenEvent, className: year !== null && related === null && Math.abs((n.data as EventCardData).year - year) > 2 ? "faded" : undefined }
             : n,
-      ),
-    [baseNodes, chosen, chosenEvent, related],
-  );
+    );
+    // The chosen year as a solid line right across the canvas.
+    if (year !== null) out.push({ id: "rule:this-year", type: "rule" as const, position: { x: -320, y: yOfYear(year) }, data: { label: year < 0 ? `${-year} BCE` : `${year}`, width: world.w + 400, detail: far ? "world" : detail, labelled: true, accent: true }, selectable: false, focusable: false, draggable: false, zIndex: 20 } as YearRuleNode);
+    return out;
+  }, [baseNodes, chosen, chosenEvent, related, year, alive, yOfYear, world.w, far, detail]);
   // The bar each parent's children hang from, just above the highest child.
   const busOf = useMemo(() => {
     const m = new Map<string, number>();
@@ -295,6 +328,18 @@ function Inner({ worlds }: { worlds: Worlds }) {
     const shown = world.chapters.filter((c) => !hiddenChapters.has(c.id)).map((c) => ({ id: c.id }));
     if (shown.length) flow.fitView({ nodes: shown, padding: 0.06, duration: 500 });
   }, [hiddenChapters, world, flow]);
+  // Picking a year clears any chosen card and brings that year's line into view.
+  const pickYear = useCallback(
+    (y: number | null) => {
+      setYear(y);
+      setChosen(null);
+      setChosenEvent(null);
+      if (y === null) return;
+      const { zoom } = flow.getViewport();
+      flow.setCenter(world.w / 2, yOfYear(y), { zoom: Math.max(zoom, 0.12), duration: 500 });
+    },
+    [flow, world.w, yOfYear],
+  );
   const toggleFamous = useCallback(
     (on: boolean) => {
       setFamousOnly(on);
@@ -316,6 +361,16 @@ function Inner({ worlds }: { worlds: Worlds }) {
     }, 150);
     return () => clearTimeout(t);
   }, [wanted, byId, eventsById, jump, fitChapter, showAll, worlds]);
+
+  // Opened with ?year=: start on that year, close enough to read the cards.
+  const startYear = useRef(year);
+  useEffect(() => {
+    const y = startYear.current;
+    if (y === null) return;
+    const t = setTimeout(() => flow.setCenter(world.w / 2, yOfYear(y), { zoom: 0.18, duration: 0 }), 200);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -433,7 +488,7 @@ function Inner({ worlds }: { worlds: Worlds }) {
       >
         <TreeMarkers />
         <Background variant={BackgroundVariant.Dots} gap={22} size={1.6} />
-        <YearRail ticks={world.ticks} ages={world.ages} />
+        <YearRail ticks={world.ticks} ages={world.ages} mark={year !== null ? { y: yOfYear(year), label: year < 0 ? `${-year} BCE` : `${year}` } : undefined} />
         <Controls showInteractive={false} position="bottom-left" />
         {/* The left column: the guide card, and under it the quick look at
             whichever card the pointer rests on, so the tree itself is never
@@ -480,6 +535,7 @@ function Inner({ worlds }: { worlds: Worlds }) {
           <Switch current="people" />
           <FamousToggle on={famousOnly} onChange={toggleFamous} note={`${worlds.famous.people.length} people to remember`} />
           <LinesButton one={oneLine} onChange={setOneLine} />
+          <YearPicker year={year} range={yearRange} note={yearNote} onChange={pickYear} />
           <div className="mt-3">
             <Find tree={{ nodes: worlds.all.people }} onPick={(n) => { setMenuOpen(false); if (byId.has(n.id)) jump(n.id); else showAll(n.id); }} />
           </div>

@@ -1,6 +1,6 @@
 "use client";
 
-import { Handle, Position, type Node, type NodeProps } from "@xyflow/react";
+import { Handle, Position, useViewport, type Node, type NodeProps } from "@xyflow/react";
 import { BookOpen, Flag, Hourglass, Landmark, Pickaxe, Scroll, Skull, Swords } from "lucide-react";
 import Image from "next/image";
 import type { EventCard as EventCardData } from "@/lib/tree/world";
@@ -14,7 +14,7 @@ import type { Detail } from "./nodes";
 export type ChapterBoxNode = Node<{ title: string; years: string; hook: string; portraits: string[]; width: number; height: number; detail: Detail; shape: "tree" | "timeline"; order: number; years_?: { y: number; label: string }[] }, "chapter">;
 export type RowLabelNode = Node<{ text: string; note?: string }, "label">;
 // A year rule across the whole canvas: the line everyone alive that year sits on.
-export type YearRuleNode = Node<{ label: string; width: number; detail: Detail; labelled?: boolean }, "rule">;
+export type YearRuleNode = Node<{ label: string; width: number; detail: Detail; labelled?: boolean; accent?: boolean }, "rule">;
 // A year rule when the years run across: a dashed line down the canvas.
 export type YearRuleAcrossNode = Node<{ height: number }, "vrule">;
 export function YearRuleAcross({ data }: NodeProps<YearRuleAcrossNode>) {
@@ -67,6 +67,18 @@ export function ChapterBox({ data }: NodeProps<ChapterBoxNode>) {
 
 export function YearRule({ data }: NodeProps<YearRuleNode>) {
   const world = data.detail === "world";
+  const { zoom } = useViewport();
+  // The chosen year's line keeps the same thickness on screen at any zoom.
+  if (data.accent) {
+    const px = Math.max(3, 3 / zoom);
+    const font = Math.max(22, 15 / zoom);
+    return (
+      <div className="pointer-events-none flex items-center" style={{ width: data.width }}>
+        <span className="shrink-0 rounded-md bg-accent px-2 font-bold tabular-nums text-bg" style={{ fontSize: font, lineHeight: 1.1, borderRadius: font * 0.25, padding: `0 ${font * 0.3}px` }}>{data.label}</span>
+        <span className="flex-1 bg-accent" style={{ height: px }} />
+      </div>
+    );
+  }
   return (
     <div className="pointer-events-none flex items-start gap-4" style={{ width: data.width }}>
       {data.labelled !== false && <span className={`shrink-0 -translate-y-1/2 rounded-md bg-card/90 px-2 font-bold tabular-nums text-accent ${world ? "text-[56px] leading-none" : "text-[22px] leading-none"}`}>{data.label}</span>}

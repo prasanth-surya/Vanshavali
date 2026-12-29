@@ -26,6 +26,7 @@ export type EventCard = {
   name: string;
   kind: Event["kind"];
   when: string;
+  year: number; // where it sits in time, for the "this year" view
   summary: string;
   outcome?: string;
   href: string;
@@ -226,6 +227,7 @@ export function buildWorld(g: Graph, only?: Set<string>): World {
           name: e.name,
           kind: e.kind,
           when: e.end ? `${formatHDate(e.date)} – ${formatHDate(e.end)}` : formatHDate(e.date),
+          year: yearOf(e.date) ?? from,
           summary: e.summary,
           outcome: e.outcome,
           href: `/e/${idToSlug(e.id)}`,

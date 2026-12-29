@@ -26,7 +26,9 @@ export async function generateMetadata({ params }: PageProps<"/e/[id]">): Promis
   const { id } = await params;
   const e = eventOf(getGraph(), slugToId("e", id));
   if (!e) return {};
-  return { title: `${e.name} · Vanshavali`, description: `${formatHDate(e.date)}. ${e.outcome ?? e.summary}` };
+  const description = `${formatHDate(e.date)}. ${e.outcome ?? e.summary}`;
+  const image = portraitOf(e.id)?.file ?? "/og.png";
+  return { title: e.name, description, openGraph: { type: "article", title: e.name, description, images: [image] }, twitter: { card: portraitOf(e.id) ? "summary" : "summary_large_image", title: e.name, description, images: [image] } };
 }
 
 export default async function EventPage({ params }: PageProps<"/e/[id]">) {
