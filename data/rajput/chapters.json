@@ -1,0 +1,39 @@
+[
+  {
+    "id": "chapter:rajput",
+    "type": "chapter",
+    "title": "Marwar and Amber: the Rajputs who rode with the Mughals",
+    "order": 9.3,
+    "from": {
+      "value": "1438",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1818",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Jodhpur and Jaipur: the Rathores and the Kachwahas. Maldeo nearly beat Sher Shah, Bharmal was the first to join Akbar, Man Singh and Jai Singh led Mughal armies, Durgadas hid a baby king from Aurangzeb for thirty years, and Sawai Jai Singh built a city and five observatories.",
+    "shape": "tree",
+    "roots": [
+      "person:rao-jodha",
+      "person:bharmal"
+    ],
+    "lists": [
+      {
+        "title": "The man who kept Marwar alive",
+        "members": [
+          "person:durgadas-rathore"
+        ],
+        "word": "General"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajput_kingdoms"
+      }
+    ]
+  }
+]

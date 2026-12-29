@@ -1,0 +1,70 @@
+[
+  {
+    "id": "polity:marwar",
+    "type": "polity",
+    "name": "Marwar (Jodhpur)",
+    "rulerWord": "Raja",
+    "numbered": false,
+    "dynasty": "dynasty:rathore",
+    "from": {
+      "value": "1226",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1949",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:jodhpur",
+        "from": {
+          "value": "1459",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "id": "polity:amber",
+    "type": "polity",
+    "name": "Amber (Jaipur)",
+    "rulerWord": "Raja",
+    "numbered": false,
+    "dynasty": "dynasty:kachwaha",
+    "from": {
+      "value": "1128",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1949",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:jaipur",
+        "from": {
+          "value": "1727",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Amber"
+      }
+    ]
+  }
+]

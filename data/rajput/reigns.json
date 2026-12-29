@@ -1,0 +1,626 @@
+[
+  {
+    "id": "reign:rao-jodha-1438",
+    "type": "reign",
+    "person": "person:rao-jodha",
+    "polity": "polity:marwar",
+    "start": {
+      "value": "1438",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1489",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rao_Jodha"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rao-suja-1492",
+    "type": "reign",
+    "person": "person:rao-suja",
+    "polity": "polity:marwar",
+    "start": {
+      "value": "1492",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1515",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rao_Suja"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rao-ganga-1515",
+    "type": "reign",
+    "person": "person:rao-ganga",
+    "polity": "polity:marwar",
+    "start": {
+      "value": "1515",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1532",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rao_Ganga"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rao-maldeo-1532",
+    "type": "reign",
+    "person": "person:rao-maldeo",
+    "polity": "polity:marwar",
+    "start": {
+      "value": "1532",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1562",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maldeo_Rathore"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rao-chandrasen-1562",
+    "type": "reign",
+    "person": "person:rao-chandrasen",
+    "polity": "polity:marwar",
+    "start": {
+      "value": "1562",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1581",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandrasen_Rathore"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:udai-singh-marwar-1583",
+    "type": "reign",
+    "person": "person:udai-singh-marwar",
+    "polity": "polity:marwar",
+    "start": {
+      "value": "1583",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1595",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Udai_Singh_of_Marwar"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sur-singh-marwar-1595",
+    "type": "reign",
+    "person": "person:sur-singh-marwar",
+    "polity": "polity:marwar",
+    "start": {
+      "value": "1595",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1619",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sur_Singh"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:gaj-singh-marwar-1619",
+    "type": "reign",
+    "person": "person:gaj-singh-marwar",
+    "polity": "polity:marwar",
+    "start": {
+      "value": "1619",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1638",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gaj_Singh_I"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:jaswant-singh-1638",
+    "type": "reign",
+    "person": "person:jaswant-singh",
+    "polity": "polity:marwar",
+    "start": {
+      "value": "1638",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1678",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jaswant_Singh_of_Marwar"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ajit-singh-marwar-1679",
+    "type": "reign",
+    "person": "person:ajit-singh-marwar",
+    "polity": "polity:marwar",
+    "start": {
+      "value": "1679",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1724",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajit_Singh_of_Marwar"
+      }
+    ],
+    "began": "succession",
+    "ended": "killed"
+  },
+  {
+    "id": "reign:abhai-singh-1724",
+    "type": "reign",
+    "person": "person:abhai-singh",
+    "polity": "polity:marwar",
+    "start": {
+      "value": "1724",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1749",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abhai_Singh"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bakht-singh-1751",
+    "type": "reign",
+    "person": "person:bakht-singh",
+    "polity": "polity:marwar",
+    "start": {
+      "value": "1751",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1752",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bakht_Singh"
+      }
+    ],
+    "began": "conquest",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bijay-singh-1752",
+    "type": "reign",
+    "person": "person:bijay-singh",
+    "polity": "polity:marwar",
+    "start": {
+      "value": "1752",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1793",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijay_Singh_of_Marwar"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:man-singh-marwar-1803",
+    "type": "reign",
+    "person": "person:man-singh-marwar",
+    "polity": "polity:marwar",
+    "start": {
+      "value": "1803",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1843",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Man_Singh_of_Marwar"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bharmal-1548",
+    "type": "reign",
+    "person": "person:bharmal",
+    "polity": "polity:amber",
+    "start": {
+      "value": "1548",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1574",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bharmal"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bhagwant-das-1574",
+    "type": "reign",
+    "person": "person:bhagwant-das",
+    "polity": "polity:amber",
+    "start": {
+      "value": "1574",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1589",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhagwant_Das"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:man-singh-i-1589",
+    "type": "reign",
+    "person": "person:man-singh-i",
+    "polity": "polity:amber",
+    "start": {
+      "value": "1589",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1614",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Man_Singh_I"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bhau-singh-1614",
+    "type": "reign",
+    "person": "person:bhau-singh",
+    "polity": "polity:amber",
+    "start": {
+      "value": "1614",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1621",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhau_Singh"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:mirza-raja-jai-singh-1621",
+    "type": "reign",
+    "person": "person:mirza-raja-jai-singh",
+    "polity": "polity:amber",
+    "start": {
+      "value": "1621",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1667",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jai_Singh_I"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ram-singh-i-1667",
+    "type": "reign",
+    "person": "person:ram-singh-i",
+    "polity": "polity:amber",
+    "start": {
+      "value": "1667",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1688",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ram_Singh_I"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bishan-singh-1688",
+    "type": "reign",
+    "person": "person:bishan-singh",
+    "polity": "polity:amber",
+    "start": {
+      "value": "1688",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1699",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bishan_Singh"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:jai-singh-ii-1699",
+    "type": "reign",
+    "person": "person:jai-singh-ii",
+    "polity": "polity:amber",
+    "start": {
+      "value": "1699",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1743",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jai_Singh_II"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ishwari-singh-1743",
+    "type": "reign",
+    "person": "person:ishwari-singh",
+    "polity": "polity:amber",
+    "start": {
+      "value": "1743",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1750",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ishwari_Singh"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:madho-singh-i-1750",
+    "type": "reign",
+    "person": "person:madho-singh-i",
+    "polity": "polity:amber",
+    "start": {
+      "value": "1750",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1768",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madho_Singh_I"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:pratap-singh-amber-1778",
+    "type": "reign",
+    "person": "person:pratap-singh-amber",
+    "polity": "polity:amber",
+    "start": {
+      "value": "1778",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1803",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pratap_Singh_of_Jaipur"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:jagat-singh-jaipur-1803",
+    "type": "reign",
+    "person": "person:jagat-singh-jaipur",
+    "polity": "polity:amber",
+    "start": {
+      "value": "1803",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1818",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jagat_Singh_of_Jaipur"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  }
+]

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prasanth-surya.github.io/Vanshavali/sitemap.xml

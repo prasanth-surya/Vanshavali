@@ -1,0 +1,605 @@
+[
+  {
+    "id": "person:rao-jodha",
+    "type": "person",
+    "name": "Rao Jodha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rao_Jodha"
+      }
+    ],
+    "born": {
+      "value": "1416",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1489",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Won back his father's lands from Mewar and in 1459 began Mehrangarh, the fort on the rock that became Jodhpur.",
+    "epithet": "Founder of Jodhpur",
+    "famous": true
+  },
+  {
+    "id": "person:rao-suja",
+    "type": "person",
+    "name": "Rao Suja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rao_Suja"
+      }
+    ],
+    "died": {
+      "value": "1515",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:bagha-rathore",
+    "type": "person",
+    "name": "Bagha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rao_Ganga"
+      }
+    ],
+    "died": {
+      "value": "1514",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Rao Suja's heir, who died before his father; his son Ganga took the throne instead."
+  },
+  {
+    "id": "person:rao-ganga",
+    "type": "person",
+    "name": "Rao Ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rao_Ganga"
+      }
+    ],
+    "died": {
+      "value": "1532",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Sent 4,000 Rathores to fight beside Rana Sanga at Khanwa in 1527. He fell from a palace balcony in 1532; the story says his son Maldeo pushed him."
+  },
+  {
+    "id": "person:rao-maldeo",
+    "type": "person",
+    "name": "Rao Maldeo Rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maldeo_Rathore"
+      }
+    ],
+    "born": {
+      "value": "1511",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1562",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Made Marwar the strongest Rajput state of its day, then lost to Sher Shah at Sammel in 1544 by a trick with forged letters. Sher Shah said he had nearly lost the kingdom of Hindustan for a handful of millet.",
+    "epithet": "Nearly beat Sher Shah",
+    "famous": true
+  },
+  {
+    "id": "person:rao-chandrasen",
+    "type": "person",
+    "name": "Rao Chandrasen",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandrasen_Rathore"
+      }
+    ],
+    "born": {
+      "value": "1541",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1581",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Would not bow to Akbar and fought from the hills for twenty years, like Pratap of Mewar, and is far less remembered.",
+    "epithet": "The forgotten Pratap"
+  },
+  {
+    "id": "person:udai-singh-marwar",
+    "type": "person",
+    "name": "Udai Singh of Marwar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Udai_Singh_of_Marwar"
+      }
+    ],
+    "otherNames": [
+      "Mota Raja"
+    ],
+    "born": {
+      "value": "1538",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1595",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Made peace with Akbar and gave his daughter Jagat Gosain to prince Salim; she became the mother of Shah Jahan. The first Rathore to be called Raja, and so heavy he was called Mota Raja, the fat king.",
+    "epithet": "Mota Raja",
+    "famous": true
+  },
+  {
+    "id": "person:sur-singh-marwar",
+    "type": "person",
+    "name": "Sur Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sur_Singh"
+      }
+    ],
+    "died": {
+      "value": "1619",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Fought for Akbar and Jahangir in Gujarat and the Deccan."
+  },
+  {
+    "id": "person:gaj-singh-marwar",
+    "type": "person",
+    "name": "Gaj Singh I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gaj_Singh_I"
+      }
+    ],
+    "born": {
+      "value": "1595",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1638",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Jahangir's and Shah Jahan's general in the Deccan; he passed over his elder son for Jaswant Singh."
+  },
+  {
+    "id": "person:jaswant-singh",
+    "type": "person",
+    "name": "Jaswant Singh of Marwar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jaswant_Singh_of_Marwar"
+      }
+    ],
+    "born": {
+      "value": "1626-12-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1678-12-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Fought for Dara Shikoh at Dharmat in 1658 and lost, served Aurangzeb all the same, and died guarding the Khyber at Jamrud. Aurangzeb's grab for Marwar after his death set off the Rathore rebellion.",
+    "epithet": "The Maharaja who died at the Khyber",
+    "famous": true
+  },
+  {
+    "id": "person:ajit-singh-marwar",
+    "type": "person",
+    "name": "Ajit Singh of Marwar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajit_Singh_of_Marwar"
+      }
+    ],
+    "born": {
+      "value": "1679-02-19",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1724-06-23",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Born after his father died, smuggled out of Delhi under Aurangzeb's nose by Durgadas, and hidden for thirty years. He took Jodhpur back in 1707 and was murdered in his sleep by his own son.",
+    "epithet": "The hidden heir",
+    "famous": true
+  },
+  {
+    "id": "person:abhai-singh",
+    "type": "person",
+    "name": "Abhai Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abhai_Singh"
+      }
+    ],
+    "born": {
+      "value": "1702",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1749",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Had his father killed to take the throne, then served the Mughals as governor of Gujarat and fought the Marathas."
+  },
+  {
+    "id": "person:bakht-singh",
+    "type": "person",
+    "name": "Bakht Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bakht_Singh"
+      }
+    ],
+    "born": {
+      "value": "1706",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1752",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The brother who struck the blow in 1724; a fine soldier who held Nagaur, took Jodhpur in 1751 and died within the year, perhaps poisoned."
+  },
+  {
+    "id": "person:bijay-singh",
+    "type": "person",
+    "name": "Bijay Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijay_Singh_of_Marwar"
+      }
+    ],
+    "otherNames": [
+      "Vijay Singh"
+    ],
+    "born": {
+      "value": "1729",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1793",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Forty years under Maratha pressure; he gave Ajmer away to Sindhia and watched his sons die before him."
+  },
+  {
+    "id": "person:man-singh-marwar",
+    "type": "person",
+    "name": "Man Singh of Marwar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Man_Singh_of_Marwar"
+      }
+    ],
+    "born": {
+      "value": "1783",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1843",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Signed the treaty with the British in 1818 and ruled a Jodhpur that was now theirs to protect. A grandson of Bijay Singh.",
+    "epithet": "Signed with the Company"
+  },
+  {
+    "id": "person:durgadas-rathore",
+    "type": "person",
+    "name": "Durgadas Rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Durgadas_Rathore"
+      }
+    ],
+    "born": {
+      "value": "1638-08-13",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1718-11-22",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Carried the infant Ajit Singh out of Delhi under Aurangzeb's nose and fought for thirty years from the hills to put him on his father's throne. The king he made then drove him out.",
+    "epithet": "The loyal Rathore",
+    "famous": true
+  },
+  {
+    "id": "person:bharmal",
+    "type": "person",
+    "name": "Bharmal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bharmal"
+      }
+    ],
+    "died": {
+      "value": "1574-01-27",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The first Rajput king to join Akbar, in 1562: his daughter married the emperor and his grandson Man Singh came to command Mughal armies.",
+    "epithet": "First to join Akbar",
+    "famous": true
+  },
+  {
+    "id": "person:bhagwant-das",
+    "type": "person",
+    "name": "Bhagwant Das",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhagwant_Das"
+      }
+    ],
+    "died": {
+      "value": "1589",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Akbar's general and governor of the Punjab; his daughter Man Bai married prince Salim, the future Jahangir."
+  },
+  {
+    "id": "person:jagat-singh-amber",
+    "type": "person",
+    "name": "Jagat Singh of Amber",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Man_Singh_I"
+      }
+    ],
+    "died": {
+      "value": "1599",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Man Singh's eldest son, who died before him; his grandson was Mirza Raja Jai Singh."
+  },
+  {
+    "id": "person:maha-singh-amber",
+    "type": "person",
+    "name": "Maha Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jai_Singh_I"
+      }
+    ],
+    "died": {
+      "value": "1617",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A Mughal officer who died young in the Deccan; his son Jai Singh was made king of Amber at ten."
+  },
+  {
+    "id": "person:bhau-singh",
+    "type": "person",
+    "name": "Bhau Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhau_Singh"
+      }
+    ],
+    "died": {
+      "value": "1621",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Man Singh's younger son, raja for seven years under Jahangir."
+  },
+  {
+    "id": "person:kishan-singh-amber",
+    "type": "person",
+    "name": "Kishan Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bishan_Singh"
+      }
+    ],
+    "died": {
+      "value": "1682",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ram Singh's son, who died before him."
+  },
+  {
+    "id": "person:bishan-singh",
+    "type": "person",
+    "name": "Bishan Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bishan_Singh"
+      }
+    ],
+    "died": {
+      "value": "1699",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Spent his reign fighting the Jats around Mathura for Aurangzeb."
+  },
+  {
+    "id": "person:jai-singh-ii",
+    "type": "person",
+    "name": "Sawai Jai Singh II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jai_Singh_II"
+      }
+    ],
+    "born": {
+      "value": "1688-11-03",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1743-09-21",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Built Jaipur in 1727 on a grid plan, and five observatories, the Jantar Mantars, to fix the calendar and the stars. Aurangzeb called the boy Sawai, one and a quarter of a man.",
+    "epithet": "The astronomer king",
+    "famous": true
+  },
+  {
+    "id": "person:ishwari-singh",
+    "type": "person",
+    "name": "Ishwari Singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ishwari_Singh"
+      }
+    ],
+    "died": {
+      "value": "1750",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Lost a war with his half-brother Madho Singh, who had the Marathas behind him, and took poison when their army reached Jaipur."
+  },
+  {
+    "id": "person:madho-singh-i",
+    "type": "person",
+    "name": "Madho Singh I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madho_Singh_I"
+      }
+    ],
+    "born": {
+      "value": "1728",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1768",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A grandson of Mewar through his mother, put on the throne by the Marathas and then at war with them for the rest of his life."
+  },
+  {
+    "id": "person:pratap-singh-amber",
+    "type": "person",
+    "name": "Pratap Singh of Jaipur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pratap_Singh_of_Jaipur"
+      }
+    ],
+    "born": {
+      "value": "1764",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1803",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Built the Hawa Mahal in 1799 and held off Mahadji Sindhia's Marathas and the Mughals at Tunga in 1787.",
+    "epithet": "Built the Hawa Mahal"
+  },
+  {
+    "id": "person:jagat-singh-jaipur",
+    "type": "person",
+    "name": "Jagat Singh of Jaipur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jagat_Singh_of_Jaipur"
+      }
+    ],
+    "died": {
+      "value": "1818",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Fought Jodhpur over a Mewar princess, then signed the treaty with the British in 1818 and died the same year."
+  }
+]

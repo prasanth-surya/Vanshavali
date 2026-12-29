@@ -1,0 +1,140 @@
+[
+  {
+    "id": "event:jodhpur-1459",
+    "type": "event",
+    "kind": "founding",
+    "name": "Jodhpur founded",
+    "date": {
+      "value": "1459",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "place": "place:jodhpur",
+    "summary": "Rao Jodha moved his capital from Mandore to a hill of rock nine kilometres south and began the fort of Mehrangarh. The city at its foot took his name.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jodhpur"
+      }
+    ]
+  },
+  {
+    "id": "event:sammel-1544",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Sammel",
+    "date": {
+      "value": "1544-01",
+      "precision": "month",
+      "certainty": "estimated"
+    },
+    "place": "place:sammel",
+    "summary": "Sher Shah marched on Marwar with 80,000 men. Maldeo had fewer but held strong ground, until forged letters made him doubt his own chiefs and pull back. The chiefs Jaita and Kumpa attacked anyway with a few thousand Rajputs and died to a man, cutting deep into the Sur army first.",
+    "outcome": "Sur win at a heavy price. Sher Shah said he had nearly lost the kingdom of Hindustan for a handful of millet. Maldeo took most of Marwar back within a few years.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sammel"
+      }
+    ],
+    "winners": [
+      "polity:sur-empire"
+    ]
+  },
+  {
+    "id": "event:dharmat-1658",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Dharmat",
+    "date": {
+      "value": "1658-04-15",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:dharmat",
+    "summary": "The first battle of the war between Shah Jahan's sons. Dara Shikoh sent Jaswant Singh of Marwar and Qasim Khan to stop Aurangzeb and Murad coming up from the Deccan. Aurangzeb's guns and the Rajputs' lone charges decided it near Ujjain.",
+    "outcome": "Aurangzeb's win. Jaswant rode home to Jodhpur, where his wife shut the gates on him for coming back alive.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Dharmat"
+      }
+    ],
+    "winners": [
+      "Aurangzeb's army"
+    ],
+    "against": "Dara Shikoh's army"
+  },
+  {
+    "id": "event:rathore-rebellion-1679",
+    "type": "event",
+    "kind": "phase",
+    "name": "The Rathore rebellion",
+    "date": {
+      "value": "1679",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1707",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "place": "place:jodhpur",
+    "summary": "When Jaswant Singh died without a grown heir, Aurangzeb took Marwar for the empire and brought back the jizya tax. Durgadas Rathore and the Rathore clans fought from the hills for nearly thirty years, joined for a time by Mewar and by the emperor's own son Akbar.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajput_War_(1679%E2%80%931707)"
+      }
+    ]
+  },
+  {
+    "id": "event:jaipur-1727",
+    "type": "event",
+    "kind": "founding",
+    "name": "Jaipur founded",
+    "date": {
+      "value": "1727-11-18",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "place": "place:jaipur",
+    "summary": "Sawai Jai Singh II laid out a new capital on the plain below Amber: nine squares, wide straight streets and walls, planned by the Bengali architect Vidyadhar. It was painted pink much later, in 1876, for a royal visit.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jaipur"
+      }
+    ]
+  },
+  {
+    "id": "event:tunga-1787",
+    "type": "event",
+    "kind": "battle",
+    "name": "Battle of Tunga",
+    "date": {
+      "value": "1787-07-28",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Jaipur and Jodhpur together met Mahadji Sindhia's Maratha army and its French-trained battalions at Tunga, near Jaipur. The Rajputs charged all day; the Marathas held but fell back towards Agra afterwards.",
+    "outcome": "Rajput win on the day; the Marathas were back within a few years.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Tunga"
+      }
+    ],
+    "winners": [
+      "polity:amber"
+    ],
+    "against": "Mahadji Sindhia's Marathas"
+  }
+]

@@ -1,0 +1,958 @@
+[
+  {
+    "type": "member_of",
+    "from": "person:rao-jodha",
+    "to": "dynasty:rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rao_Jodha"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rao-suja",
+    "to": "dynasty:rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rao_Suja"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rao-suja",
+    "to": "person:rao-jodha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rao-jodha",
+    "to": "person:rao-suja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bagha-rathore",
+    "to": "person:rao-suja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rao_Ganga"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rao-ganga",
+    "to": "dynasty:rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rao_Ganga"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rao-ganga",
+    "to": "person:bagha-rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rao_Ganga"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rao-suja",
+    "to": "person:rao-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rao-maldeo",
+    "to": "dynasty:rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maldeo_Rathore"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rao-maldeo",
+    "to": "person:rao-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maldeo_Rathore"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rao-ganga",
+    "to": "person:rao-maldeo",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rao-chandrasen",
+    "to": "dynasty:rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandrasen_Rathore"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rao-chandrasen",
+    "to": "person:rao-maldeo",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandrasen_Rathore"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rao-maldeo",
+    "to": "person:rao-chandrasen",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:udai-singh-marwar",
+    "to": "dynasty:rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Udai_Singh_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:udai-singh-marwar",
+    "to": "person:rao-maldeo",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Udai_Singh_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rao-chandrasen",
+    "to": "person:udai-singh-marwar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sur-singh-marwar",
+    "to": "dynasty:rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sur_Singh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sur-singh-marwar",
+    "to": "person:udai-singh-marwar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sur_Singh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:udai-singh-marwar",
+    "to": "person:sur-singh-marwar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:gaj-singh-marwar",
+    "to": "dynasty:rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gaj_Singh_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:gaj-singh-marwar",
+    "to": "person:sur-singh-marwar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gaj_Singh_I"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sur-singh-marwar",
+    "to": "person:gaj-singh-marwar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jaswant-singh",
+    "to": "dynasty:rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jaswant_Singh_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jaswant-singh",
+    "to": "person:gaj-singh-marwar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jaswant_Singh_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:gaj-singh-marwar",
+    "to": "person:jaswant-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ajit-singh-marwar",
+    "to": "dynasty:rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajit_Singh_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ajit-singh-marwar",
+    "to": "person:jaswant-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ajit_Singh_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:jaswant-singh",
+    "to": "person:ajit-singh-marwar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:abhai-singh",
+    "to": "dynasty:rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abhai_Singh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:abhai-singh",
+    "to": "person:ajit-singh-marwar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abhai_Singh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ajit-singh-marwar",
+    "to": "person:abhai-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bakht-singh",
+    "to": "dynasty:rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bakht_Singh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bakht-singh",
+    "to": "person:ajit-singh-marwar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bakht_Singh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:abhai-singh",
+    "to": "person:bakht-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bijay-singh",
+    "to": "dynasty:rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijay_Singh_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bijay-singh",
+    "to": "person:bakht-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijay_Singh_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bakht-singh",
+    "to": "person:bijay-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:man-singh-marwar",
+    "to": "dynasty:rathore",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Man_Singh_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bijay-singh",
+    "to": "person:man-singh-marwar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Marwar"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bharmal",
+    "to": "dynasty:kachwaha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bharmal"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bhagwant-das",
+    "to": "dynasty:kachwaha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhagwant_Das"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bhagwant-das",
+    "to": "person:bharmal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhagwant_Das"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bharmal",
+    "to": "person:bhagwant-das",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Amber"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:man-singh-i",
+    "to": "dynasty:kachwaha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Man_Singh_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:man-singh-i",
+    "to": "person:bhagwant-das",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Man_Singh_I"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bhagwant-das",
+    "to": "person:man-singh-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Amber"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jagat-singh-amber",
+    "to": "person:man-singh-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Man_Singh_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:maha-singh-amber",
+    "to": "person:jagat-singh-amber",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jai_Singh_I"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bhau-singh",
+    "to": "dynasty:kachwaha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhau_Singh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bhau-singh",
+    "to": "person:man-singh-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhau_Singh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:man-singh-i",
+    "to": "person:bhau-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Amber"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:mirza-raja-jai-singh",
+    "to": "dynasty:kachwaha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jai_Singh_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:mirza-raja-jai-singh",
+    "to": "person:maha-singh-amber",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jai_Singh_I"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bhau-singh",
+    "to": "person:mirza-raja-jai-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Amber"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ram-singh-i",
+    "to": "dynasty:kachwaha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ram_Singh_I"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:mirza-raja-jai-singh",
+    "to": "person:ram-singh-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Amber"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kishan-singh-amber",
+    "to": "person:ram-singh-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bishan_Singh"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bishan-singh",
+    "to": "dynasty:kachwaha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bishan_Singh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bishan-singh",
+    "to": "person:kishan-singh-amber",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bishan_Singh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ram-singh-i",
+    "to": "person:bishan-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Amber"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jai-singh-ii",
+    "to": "dynasty:kachwaha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jai_Singh_II"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jai-singh-ii",
+    "to": "person:bishan-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jai_Singh_II"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bishan-singh",
+    "to": "person:jai-singh-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Amber"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ishwari-singh",
+    "to": "dynasty:kachwaha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ishwari_Singh"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ishwari-singh",
+    "to": "person:jai-singh-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ishwari_Singh"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:jai-singh-ii",
+    "to": "person:ishwari-singh",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Amber"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:madho-singh-i",
+    "to": "dynasty:kachwaha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madho_Singh_I"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:madho-singh-i",
+    "to": "person:jai-singh-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madho_Singh_I"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ishwari-singh",
+    "to": "person:madho-singh-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Amber"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:pratap-singh-amber",
+    "to": "dynasty:kachwaha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pratap_Singh_of_Jaipur"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:pratap-singh-amber",
+    "to": "person:madho-singh-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pratap_Singh_of_Jaipur"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:madho-singh-i",
+    "to": "person:pratap-singh-amber",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Amber"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jagat-singh-jaipur",
+    "to": "dynasty:kachwaha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jagat_Singh_of_Jaipur"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jagat-singh-jaipur",
+    "to": "person:pratap-singh-amber",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jagat_Singh_of_Jaipur"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:pratap-singh-amber",
+    "to": "person:jagat-singh-jaipur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kingdom_of_Amber"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:jodhpur-1459",
+    "to": "place:jodhpur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jodhpur"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:sammel-1544",
+    "to": "place:sammel",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sammel"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:rao-maldeo",
+    "to": "event:sammel-1544",
+    "side": "polity:marwar",
+    "role": "ruler",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sammel"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:sher-shah-suri",
+    "to": "event:sammel-1544",
+    "side": "polity:sur-empire",
+    "role": "ruler",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Sammel"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:dharmat-1658",
+    "to": "place:dharmat",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Dharmat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:jaswant-singh",
+    "to": "event:dharmat-1658",
+    "side": "Dara Shikoh's army",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Dharmat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:aurangzeb",
+    "to": "event:dharmat-1658",
+    "side": "Aurangzeb's army",
+    "role": "commander",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Dharmat"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:rathore-rebellion-1679",
+    "to": "place:jodhpur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajput_War_(1679%E2%80%931707)"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:jaipur-1727",
+    "to": "place:jaipur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jaipur"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:pratap-singh-amber",
+    "to": "event:tunga-1787",
+    "side": "polity:amber",
+    "role": "ruler",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Tunga"
+      }
+    ]
+  }
+]

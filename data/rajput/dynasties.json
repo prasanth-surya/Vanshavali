@@ -1,0 +1,34 @@
+[
+  {
+    "id": "dynasty:rathore",
+    "type": "dynasty",
+    "name": "Rathore",
+    "founded": {
+      "value": "1226",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rathore"
+      }
+    ]
+  },
+  {
+    "id": "dynasty:kachwaha",
+    "type": "dynasty",
+    "name": "Kachwaha",
+    "founded": {
+      "value": "1128",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kachwaha"
+      }
+    ]
+  }
+]
