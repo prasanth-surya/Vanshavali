@@ -7,6 +7,7 @@ import { Portrait } from "@/components/portrait";
 import { consortWord, type TreeNode } from "@/lib/tree/tree";
 import type { EventCard as EventCardData } from "@/lib/tree/world";
 import { roleLabel } from "./nodes";
+import { asset } from "@/lib/base";
 
 // EventPanel is the side panel for a card on a lane: what happened, when,
 // and the way to its page.
@@ -29,7 +30,7 @@ export function EventPanel({ card, chapter, onClose }: { card: EventCardData; ch
       {card.image && (
         <div className="mt-4 overflow-hidden rounded-2xl border border-border bg-fg/5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={card.image} alt={card.name} className="max-h-64 w-full object-contain" />
+          <img src={asset(card.image)} alt={card.name} className="max-h-64 w-full object-contain" />
         </div>
       )}
       <p className="mt-4 text-sm leading-relaxed">{card.summary}</p>

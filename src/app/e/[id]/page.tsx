@@ -13,6 +13,7 @@ import { formatHDate } from "@/lib/graph/dates";
 import { allOf, eventOf, idToSlug, personOf, slugToId } from "@/lib/graph/queries";
 import type { Event } from "@/lib/graph/types";
 import { worldOf } from "@/lib/tree/world";
+import { asset } from "@/lib/base";
 
 const kinds: Record<Event["kind"], string> = { battle: "Battle", siege: "Siege", treaty: "Treaty", founding: "New city", death: "Death", building: "Built", phase: "Period", find: "Found", artefact: "Object", other: "Event" };
 const kindIcons: Record<Event["kind"], typeof Flag> = { battle: Flag, siege: Flag, treaty: Scroll, founding: Landmark, death: Skull, building: Landmark, phase: Hourglass, find: Pickaxe, artefact: BookOpen, other: Flag };
@@ -59,7 +60,7 @@ export default async function EventPage({ params }: PageProps<"/e/[id]">) {
         {picture ? (
           <span className="block size-32 shrink-0 overflow-hidden rounded-3xl bg-fg/5 ring-4 ring-card shadow-[0_12px_32px_-14px_rgb(0_0_0/0.4)] sm:size-40">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={picture.file} alt={e.name} className="size-full object-cover" />
+            <img src={asset(picture.file)} alt={e.name} className="size-full object-cover" />
           </span>
         ) : (
           <span className={`grid size-24 shrink-0 place-items-center rounded-full ring-4 ring-card shadow-[0_12px_32px_-14px_rgb(0_0_0/0.4)] sm:size-32 ${war ? "bg-bad/12 text-bad" : "bg-person-line text-person-ink"}`}>

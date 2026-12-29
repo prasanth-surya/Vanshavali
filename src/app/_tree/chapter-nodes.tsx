@@ -5,6 +5,7 @@ import { BookOpen, Flag, Hourglass, Landmark, Pickaxe, Scroll, Skull, Swords } f
 import Image from "next/image";
 import type { EventCard as EventCardData } from "@/lib/tree/world";
 import { chapterTone } from "@/lib/tree/tones";
+import { asset } from "@/lib/base";
 import type { Detail } from "./nodes";
 
 // The chapter box: a period or a house. Zoomed out it is the only thing
@@ -40,7 +41,7 @@ export function ChapterBox({ data }: NodeProps<ChapterBoxNode>) {
             <div className="mt-[0.4em] flex gap-[0.5em]">
               {data.portraits.map((src) => (
                 <span key={src} className="overflow-hidden rounded-full border-[0.12em] border-card bg-fg/8 shadow-[0_0.3em_1em_-0.4em_rgb(0_0_0/0.5)]" style={{ width: "3.2em", height: "3.2em" }}>
-                  <Image src={src} alt="" width={160} height={160} unoptimized className="size-full object-cover object-top" />
+                  <Image src={asset(src)} alt="" width={160} height={160} unoptimized className="size-full object-cover object-top" />
                 </span>
               ))}
             </div>
@@ -100,7 +101,7 @@ export function EventCard({ data, selected }: NodeProps<EventCardNode>) {
     >
       <Handle type="target" position={Position.Left} id="l" className={hide} />
       <span className={`grid size-14 shrink-0 place-items-center overflow-hidden rounded-xl ${war ? "bg-bad/10 text-bad" : "bg-person-line text-person-ink"}`}>
-        {data.image ? <Image src={data.image} alt="" width={56} height={56} unoptimized className="size-full object-cover" /> : <Icon className="size-6" aria-hidden="true" />}
+        {data.image ? <Image src={asset(data.image)} alt="" width={56} height={56} unoptimized className="size-full object-cover" /> : <Icon className="size-6" aria-hidden="true" />}
       </span>
       <span className="min-w-0 flex-1">
         {compact ? (
