@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import { Portrait } from "@/components/portrait";
-import { Find } from "@/app/_tree/find";
+import { SearchButton, SearchModal } from "@/app/_tree/search-modal";
 import { FamousToggle, Switch } from "@/app/_tree/switches";
 import { chapterTone } from "@/lib/tree/tones";
 import type { TreeNode } from "@/lib/tree/tree";
@@ -39,6 +39,11 @@ export function PhoneView({ famous }: { famous: CanvasWorld }) {
     return out;
   }, [all, famous]);
   const [open, setOpen] = useState<string | null>(null);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const openChapter = (id: string) => {
+    setOpen(id);
+    requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" }));
+  };
   // The tour of one chapter, over the list. ?tour=mughal opens on it.
   const [tour, setTour] = useState<string | null>(() => (params.get("tour") ? `chapter:${params.get("tour")}` : null));
   const byChapter = useMemo(() => {
@@ -69,18 +74,19 @@ export function PhoneView({ famous }: { famous: CanvasWorld }) {
           <Link href="/text" className="text-muted underline-offset-4 hover:underline">Text version</Link>
           <Link href="/changes" className="text-muted underline-offset-4 hover:underline">What changed</Link>
         </nav>
-        <div className="mt-2">
-          <Find
-            items={findItems}
-            onFocus={loaded ? undefined : () => void loadAll()}
-            onPick={(it) => {
-              if (it.kind === "chapter") {
-                setOpen(it.id);
-                requestAnimationFrame(() => document.getElementById(it.id)?.scrollIntoView({ behavior: "smooth", block: "start" }));
-              } else if (it.href) router.push(it.href);
-            }}
-          />
-        </div>
+        <SearchButton onOpen={() => { if (!loaded) void loadAll(); setSearchOpen(true); }} className="mt-2 h-10 w-full justify-start text-[14px]" />
+        <SearchModal
+          open={searchOpen}
+          onClose={() => setSearchOpen(false)}
+          items={findItems}
+          chapters={world.chapters.map((c) => ({ id: c.id, title: c.title, years: c.years, order: c.order }))}
+          onPick={(it) => {
+            if (it.kind === "chapter") openChapter(it.id);
+            else if (it.href) router.push(it.href);
+          }}
+          onChapter={openChapter}
+          onTour={(id) => setTour(id)}
+        />
       </header>
 
       <ol className="mt-3 grid gap-2.5">

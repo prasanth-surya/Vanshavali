@@ -15,7 +15,7 @@ import {
   type OnNodesChange,
   type Viewport,
 } from "@xyflow/react";
-import { Crown, Eye, EyeOff, Footprints, History, ListTree, MapPin, Menu, Swords, X } from "lucide-react";
+import { Crown, History, ListTree, MapPin, Menu, Swords, X } from "lucide-react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -26,7 +26,7 @@ import { idToSlug } from "@/lib/graph/queries";
 import { useAllWorld } from "./use-all-world";
 import { ChapterBox, EventCard, RowLabel, YearRule, type ChapterBoxNode, type EventCardNode, type RowLabelNode, type YearRuleNode } from "./chapter-nodes";
 import { edgeTypes, MARKER, TreeMarkers } from "./edges";
-import { Find } from "./find";
+import { SearchButton, SearchModal, useSearchShortcut } from "./search-modal";
 import { relatedTo } from "./highlight";
 import { PersonCard, type Detail, type PersonCardNode } from "./nodes";
 import { EventPanel, HoverCard } from "./panels";
@@ -34,9 +34,7 @@ import { Panel } from "./panel";
 import { QuietContext, ShowAllContext, TourContext } from "./quiet";
 import { buildTour, chapterSlug, nextChapter } from "@/lib/tree/tour";
 import { TourBar } from "./tour-bar";
-import { Tip } from "@/components/tooltip";
 import { FamousToggle, LinesButton, Switch, YearPicker } from "./switches";
-import { chapterTone } from "@/lib/tree/tones";
 import { YearRail } from "./year-rail";
 
 type CanvasNode = PersonCardNode | ChapterBoxNode | RowLabelNode | EventCardNode | YearRuleNode;
@@ -80,8 +78,17 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
   const world = famousOnly ? worlds.famous : worlds.all;
   // Someone to fly to once the canvas has switched to everyone.
   const [pending, setPending] = useState<string | null>(null);
-  // The guide drawer, and the chapters the reader has switched off.
+  // The guide drawer, the search modal, and the chapters the reader has switched off.
   const [menuOpen, setMenuOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
+  // Opening the search also fetches everyone, so the results are not only the famous.
+  const openSearch = useCallback(() => {
+    setMenuOpen(false);
+    setSearchOpen(true);
+    if (!loaded) void loadAll();
+  }, [loaded, loadAll]);
+  const closeSearch = useCallback(() => setSearchOpen(false), []);
+  useSearchShortcut(openSearch);
   const [hiddenChapters, setHiddenChapters] = useState<Set<string>>(() => new Set());
   // One line per family (the default): a parent's children all hang from
   // one bar. ?lines=each draws a line to each child instead.
@@ -710,6 +717,7 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
             </button>
             <span className="pr-1 text-sm font-semibold tracking-tight max-sm:hidden">Vanshavali</span>
             <Switch current="people" compact />
+            <SearchButton onOpen={openSearch} />
           </div>
         </FlowPanel>
         {/* The quick look at whichever card the pointer rests on: top right,
@@ -740,51 +748,11 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
               <X className="size-5" aria-hidden="true" />
             </button>
           </div>
-          <p className="mt-1 text-[13px] text-muted">Oldest at the top. Zoom in on a chapter to see its people. Click a card to see who they were, or take a chapter&apos;s tour.</p>
+          <p className="mt-1 text-[13px] text-muted">Oldest at the top. Zoom in on a chapter to see its people. Click a card to see who they were, or take a chapter&apos;s tour. Search finds anyone, any war, any chapter.</p>
           <Switch current="people" />
           <FamousToggle on={famousOnly} onChange={toggleFamous} note={loading ? "Loading everyone…" : `${worlds.famous.people.length} people to remember`} />
           <LinesButton one={oneLine} onChange={setOneLine} />
           <YearPicker year={year} range={yearRange} note={yearNote} onChange={pickYear} />
-          <div className="mt-3">
-            <Find items={findItems} onPick={pickFound} onFocus={loaded ? undefined : () => void loadAll()} />
-          </div>
-          {/* The chapters, oldest first: the name flies to the box, the eye shows or hides it. */}
-          <div className="mt-4 flex items-baseline justify-between gap-3">
-            <p className="text-[11px] font-semibold tracking-wider text-muted uppercase">Chapters</p>
-            {hiddenChapters.size > 0 ? (
-              <button type="button" onClick={() => setHiddenChapters(new Set())} className="text-[12px] font-medium text-accent hover:underline underline-offset-4">
-                Show all
-              </button>
-            ) : (
-              <button type="button" onClick={() => setHiddenChapters(new Set(world.chapters.slice(1).map((c) => c.id)))} className="text-[12px] font-medium text-muted hover:text-fg hover:underline underline-offset-4">
-                Show one at a time
-              </button>
-            )}
-          </div>
-          <ol className="mt-1.5 grid grid-cols-[minmax(0,1fr)] gap-0.5" aria-label="Chapters">
-            {world.chapters.map((c) => {
-              const off = hiddenChapters.has(c.id);
-              return (
-                <li key={c.id} className={`flex items-center gap-1 rounded-lg ${off ? "opacity-55" : ""}`}>
-                  <button type="button" onClick={() => { if (off) toggleChapter(c.id); setMenuOpen(false); setTimeout(() => fitChapter(c.id), off ? 80 : 0); }} className="flex min-w-0 flex-1 items-baseline justify-between gap-3 overflow-hidden rounded-lg px-2 py-1 text-left text-[13px] transition-colors hover:bg-fg/6">
-                    <span className="flex min-w-0 items-baseline gap-2">
-                      <span className="inline-block size-2.5 shrink-0 translate-y-px rounded-full" style={{ background: chapterTone(c.order).dot }} aria-hidden="true" />
-                      <span className="min-w-0 truncate font-medium">{c.title}</span>
-                    </span>
-                    <span className="shrink-0 text-[11px] text-muted tabular-nums">{c.years}</span>
-                  </button>
-                  <Tip content="Take the tour">
-                    <button type="button" onClick={() => { if (off) toggleChapter(c.id); startTour(c.id); }} aria-label={`Take the tour of ${c.title}`} className="grid size-8 shrink-0 place-items-center rounded-lg text-muted transition-colors hover:bg-fg/8 hover:text-fg">
-                      <Footprints className="size-4" aria-hidden="true" />
-                    </button>
-                  </Tip>
-                  <button type="button" onClick={() => toggleChapter(c.id)} aria-pressed={!off} aria-label={off ? `Show ${c.title}` : `Hide ${c.title}`} className="grid size-8 shrink-0 place-items-center rounded-lg text-muted transition-colors hover:bg-fg/8 hover:text-fg">
-                    {off ? <EyeOff className="size-4" aria-hidden="true" /> : <Eye className="size-4" aria-hidden="true" />}
-                  </button>
-                </li>
-              );
-            })}
-          </ol>
           {/* Other ways in: the map, the whole thing as text, what changed. */}
           <nav aria-label="More" className="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-medium">
             <Link href="/map" className="inline-flex items-center gap-1 text-muted hover:text-fg hover:underline underline-offset-4">
@@ -820,6 +788,24 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
         </aside>
         </>
       )}
+      <SearchModal
+        open={searchOpen}
+        onClose={closeSearch}
+        items={findItems}
+        chapters={world.chapters.map((c) => ({ id: c.id, title: c.title, years: c.years, order: c.order, off: hiddenChapters.has(c.id) }))}
+        onPick={pickFound}
+        onChapter={(id) => {
+          if (hiddenChapters.has(id)) toggleChapter(id);
+          setTimeout(() => fitChapter(id), hiddenChapters.has(id) ? 80 : 0);
+        }}
+        onTour={(id) => {
+          if (hiddenChapters.has(id)) toggleChapter(id);
+          startTour(id);
+        }}
+        onToggle={toggleChapter}
+        onShowAll={() => setHiddenChapters(new Set())}
+        onShowOne={() => setHiddenChapters(new Set(world.chapters.slice(1).map((c) => c.id)))}
+      />
       {tour && tourSteps.length > 0 && (() => {
         const c = world.chapters.find((x) => x.id === tour.chapter)!;
         const after = nextChapter(world, tour.chapter);

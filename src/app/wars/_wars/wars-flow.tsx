@@ -2,13 +2,15 @@
 
 import "@xyflow/react/dist/style.css";
 import { Background, BackgroundVariant, Controls, Handle, Panel as FlowPanel, PanOnScrollMode, Position, ReactFlow, ReactFlowProvider, useReactFlow, type Node, type NodeMouseHandler, type NodeProps, type Viewport } from "@xyflow/react";
-import { Menu, Search, Swords, X } from "lucide-react";
+import { Menu, Swords, X } from "lucide-react";
 import Link from "next/link";
-import { useSearchParams } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { YearRule, YearRuleAcross, type YearRuleAcrossNode, type YearRuleNode } from "@/app/_tree/chapter-nodes";
 import type { Detail } from "@/app/_tree/nodes";
 import { DirectionButton, FamousToggle, Switch } from "@/app/_tree/switches";
+import { SearchButton, SearchModal, useSearchShortcut } from "@/app/_tree/search-modal";
+import type { FindItem } from "@/lib/search";
 import { YearRail } from "@/app/_tree/year-rail";
 import { ageOf } from "@/lib/tree/timeline";
 import type { WarMap, WarPos } from "@/lib/tree/warmap";
@@ -97,7 +99,14 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
   // The wars of this view, each with its place on the canvas.
   const wars = useMemo<WarNodeData[]>(() => map.ids.flatMap((id) => (cardById.has(id) ? [{ ...cardById.get(id)!, ...map.pos[id] }] : [])), [map, cardById]);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [q, setQ] = useState("");
+  const [searchOpen, setSearchOpen] = useState(false);
+  const router = useRouter();
+  const openSearch = useCallback(() => {
+    setMenuOpen(false);
+    setSearchOpen(true);
+  }, []);
+  const closeSearch = useCallback(() => setSearchOpen(false), []);
+  useSearchShortcut(openSearch);
   const [chosen, setChosen] = useState<string | null>(null);
   // The war the pointer rests on, for the quick look at the top right.
   const [hover, setHover] = useState<string | null>(null);
@@ -105,19 +114,10 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
   const byId = useMemo(() => new Map(wars.map((w) => [w.id, w])), [wars]);
   // The timeline ends a little past its last war: no panning off into nothing.
   const extent = useMemo<[[number, number], [number, number]]>(() => (across ? [[-3000, -2400], [map.w + 3000, map.h + 2400]] : [[-2400, -2400], [map.w + 2400, map.h + 2400]]), [map, across]);
-  const query = q.trim().toLowerCase();
   const whoName = useMemo(() => (who ? cards.flatMap((w) => w.sides.flatMap((s) => s.people)).find((p) => p.id === who)?.name : undefined), [cards, who]);
 
-  // The search box and a person's link dim the other wars; they do not move anything.
-  const matches = useCallback(
-    (w: WarNodeData) => {
-      if (who && !w.sides.some((s) => s.people.some((p) => p.id === who))) return false;
-      if (!query) return true;
-      const hay = [w.name, w.place ?? "", String(w.year), w.series?.title ?? "", ...w.sides.flatMap((s) => [s.label, ...s.people.map((p) => p.name)])].join(" ").toLowerCase();
-      return query.split(/\s+/).every((t) => hay.includes(t));
-    },
-    [who, query],
-  );
+  // A person's link dims the other wars; it does not move anything.
+  const matches = useCallback((w: WarNodeData) => !who || w.sides.some((s) => s.people.some((p) => p.id === who)), [who]);
   const nodes = useMemo<CanvasNode[]>(() => {
     const out: CanvasNode[] = [];
     if (across) {
@@ -238,7 +238,35 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
   const onNodeDoubleClick: NodeMouseHandler<CanvasNode> = useCallback((_, n) => n.type === "war" && jump(n.id, 1.5), [jump]);
   const chosenWar = chosen ? byId.get(chosen) : undefined;
   const shownCount = wars.filter(matches).length;
-  const matchList = query ? wars.filter(matches).slice(0, 8) : [];
+  // What the search finds here: every war, everyone who fought, every period.
+  const findItems = useMemo<FindItem[]>(() => {
+    const out: FindItem[] = cards.map((w) => ({ id: w.id, name: w.name, note: yearText(w.year), kind: "war" as const }));
+    const seen = new Set<string>();
+    for (const w of cards)
+      for (const sd of w.sides)
+        for (const f of sd.people) {
+          if (seen.has(f.id)) continue;
+          seen.add(f.id);
+          out.push({ id: f.id, name: f.name, note: f.lived, kind: "person", href: `/?focus=${f.id}` });
+        }
+    for (const p of periods) out.push({ id: p.id, name: p.title, note: p.years, kind: "chapter" });
+    return out;
+  }, [cards, periods]);
+  const pickFound = useCallback(
+    (it: FindItem) => {
+      if (it.kind === "war") {
+        const w = cardById.get(it.id);
+        if (w && famousOnly && !w.top) {
+          setFamousOnly(false);
+          setTimeout(() => jump(it.id), 80);
+        } else jump(it.id);
+      } else if (it.kind === "chapter") {
+        const p = periods.find((x) => x.id === it.id);
+        if (p) goTo(p);
+      } else if (it.href) router.push(it.href);
+    },
+    [cardById, famousOnly, jump, periods, goTo, router],
+  );
   const topCount = maps.downTop.ids.length;
 
   return (
@@ -282,6 +310,7 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
             </button>
             <span className="pr-1 text-sm font-semibold tracking-tight max-sm:hidden">Vanshavali</span>
             <Switch compact />
+            <SearchButton onOpen={openSearch} />
           </div>
           {who && (
             <Link href="/wars" className="inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-card px-2.5 py-1 text-[12px] font-semibold text-accent shadow-sm hover:bg-accent/10">
@@ -319,44 +348,27 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
           <Switch />
           <FamousToggle on={famousOnly} onChange={setFamousOnly} note={`${topCount} wars to remember`} />
           <DirectionButton across={across} onChange={setAcross} />
-          <div className="relative mt-3">
-            <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted" aria-hidden="true" />
-            <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Find a war, a person or a year" aria-label="Find a war, a person or a year" className="h-10 w-full rounded-xl border border-border bg-bg pr-3 pl-9 text-sm text-fg transition-colors placeholder:text-muted focus:border-fg/40 focus:outline-none" />
-            {matchList.length > 0 && (
-              <ul className="absolute inset-x-0 top-12 z-20 rounded-xl border border-border bg-card p-1 shadow-[0_16px_40px_-16px_rgb(0_0_0/0.45)]" role="listbox">
-                {matchList.map((w) => (
-                  <li key={w.id} role="option" aria-selected={false}>
-                    <button type="button" onMouseDown={(e) => e.preventDefault()} onClick={() => { setMenuOpen(false); setQ(""); jump(w.id); }} className="flex w-full justify-between gap-3 rounded-lg px-2.5 py-2 text-left text-sm hover:bg-fg/6">
-                      <span className="min-w-0 truncate font-medium">{w.name}</span>
-                      <span className="shrink-0 text-muted tabular-nums">{yearText(w.year)}</span>
-                    </button>
-                  </li>
-                ))}
-              </ul>
-            )}
-          </div>
           <p className="mt-2 text-[12px] text-muted tabular-nums" role="status">
             {shownCount === wars.length ? `${wars.length} wars` : `${shownCount} of ${wars.length} wars`}
           </p>
-          <p className="mt-4 text-[11px] font-semibold tracking-wider text-muted uppercase">Jump to</p>
-          <ol className="mt-1.5 grid grid-cols-[minmax(0,1fr)] gap-0.5" aria-label="Chapters">
-            {periods
-              .filter((p) => !famousOnly || p.firstTop)
-              .map((p) => (
-                <li key={p.id}>
-                  <button type="button" onClick={() => { setMenuOpen(false); goTo(p); }} className="flex w-full min-w-0 items-baseline justify-between gap-3 overflow-hidden rounded-lg px-2 py-1 text-left text-[13px] transition-colors hover:bg-fg/6">
-                    <span className="min-w-0 truncate font-medium">{p.title}</span>
-                    <span className="shrink-0 text-[11px] text-muted tabular-nums">{p.years}</span>
-                  </button>
-                </li>
-              ))}
-          </ol>
           <ul className="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted" aria-label="Key">
             <li className="inline-flex items-center gap-1.5"><span className="inline-block rounded-full border border-accent/40 bg-accent/8 px-1.5 text-[10px] font-bold text-accent">2 of 3</span> part of a series</li>
           </ul>
         </aside>
         </>
       )}
+      <SearchModal
+        open={searchOpen}
+        onClose={closeSearch}
+        items={findItems}
+        chapters={periods.filter((p) => !famousOnly || p.firstTop).map((p) => ({ id: p.id, title: p.title, years: p.years, order: p.order }))}
+        onPick={pickFound}
+        onChapter={(id) => {
+          const p = periods.find((x) => x.id === id);
+          if (p) goTo(p);
+        }}
+        placeholder="Find a war, a person or a period"
+      />
       {chosenWar && (
         <aside aria-label="Details" className="panel-in absolute inset-x-0 bottom-0 z-10 max-h-[70dvh] overflow-y-auto rounded-t-2xl border border-border bg-card px-5 pt-3 pb-6 shadow-[0_16px_48px_-20px_rgb(0_0_0/0.5)] md:inset-x-auto md:top-3 md:right-3 md:bottom-3 md:w-[30rem] md:max-h-none md:rounded-2xl md:px-6">
           <div className="-mr-2 flex justify-end">
