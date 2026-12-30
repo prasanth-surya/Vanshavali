@@ -21,6 +21,8 @@ export function ZoomMap({ pins }: { pins: Pin[] }) {
   const wrap = useRef<HTMLDivElement>(null);
   const pointers = useRef(new Map<number, { x: number; y: number }>());
   const drag = useRef<{ x: number; y: number; box: MapBox; moved: boolean; pinch?: number } | null>(null);
+  // Distance between two fingers while a touch pinch is on; null otherwise.
+  const pinch = useRef<number | null>(null);
 
   // Keep the window inside the map and never wider than the map.
   const clamp = useCallback((b: MapBox): MapBox => {
@@ -51,6 +53,11 @@ export function ZoomMap({ pins }: { pins: Pin[] }) {
   );
 
   // Wheel must be a non-passive listener to stop the page scrolling.
+  // Pinch is read from touch events the same way: phones (iOS Safari above
+  // all) take a two-finger gesture for page zoom unless touchmove is
+  // cancelled, and pointer capture on the first finger can starve the
+  // second of events. While two fingers are down the pointer handlers
+  // below stand aside.
   useEffect(() => {
     const el = wrap.current;
     if (!el) return;
@@ -64,8 +71,49 @@ export function ZoomMap({ pins }: { pins: Pin[] }) {
         return clamp([p.x - ((p.x - b[0]) / b[2]) * w, p.y - ((p.y - b[1]) / b[3]) * h, w, h]);
       });
     };
+    const span = (t: TouchList) => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+    const onTouchStart = (e: TouchEvent) => {
+      if (e.touches.length < 2) return;
+      e.preventDefault();
+      pinch.current = span(e.touches);
+      if (drag.current) drag.current.moved = true;
+    };
+    const onTouchMove = (e: TouchEvent) => {
+      if (e.touches.length < 2 || pinch.current === null) return;
+      e.preventDefault();
+      const d = span(e.touches);
+      const mx = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+      const my = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+      const factor = d / pinch.current;
+      pinch.current = d;
+      setBox((b) => {
+        const p = toMap(mx, my, b);
+        const w = b[2] / factor;
+        const h = b[3] / factor;
+        return clamp([p.x - ((p.x - b[0]) / b[2]) * w, p.y - ((p.y - b[1]) / b[3]) * h, w, h]);
+      });
+    };
+    const onTouchEnd = (e: TouchEvent) => {
+      if (e.touches.length >= 2) return;
+      pinch.current = null;
+      // The finger left behind must not yank the map to where the drag began.
+      if (drag.current) drag.current = null;
+    };
+    const onGesture = (e: Event) => e.preventDefault();
     el.addEventListener("wheel", onWheel, { passive: false });
-    return () => el.removeEventListener("wheel", onWheel);
+    el.addEventListener("touchstart", onTouchStart, { passive: false });
+    el.addEventListener("touchmove", onTouchMove, { passive: false });
+    el.addEventListener("touchend", onTouchEnd);
+    el.addEventListener("touchcancel", onTouchEnd);
+    el.addEventListener("gesturestart", onGesture);
+    return () => {
+      el.removeEventListener("wheel", onWheel);
+      el.removeEventListener("touchstart", onTouchStart);
+      el.removeEventListener("touchmove", onTouchMove);
+      el.removeEventListener("touchend", onTouchEnd);
+      el.removeEventListener("touchcancel", onTouchEnd);
+      el.removeEventListener("gesturestart", onGesture);
+    };
   }, [clamp, toMap]);
 
   const onPointerDown = (e: React.PointerEvent) => {
@@ -74,6 +122,7 @@ export function ZoomMap({ pins }: { pins: Pin[] }) {
     drag.current = { x: e.clientX, y: e.clientY, box, moved: false, pinch: pts.length === 2 ? Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) : undefined };
   };
   const onPointerMove = (e: React.PointerEvent) => {
+    if (pinch.current !== null) return;
     if (!drag.current || !pointers.current.has(e.pointerId)) return;
     pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
     const pts = [...pointers.current.values()];
