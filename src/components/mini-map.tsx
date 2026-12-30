@@ -3,7 +3,7 @@ import { Tip } from "@/components/tooltip";
 import { LAND, MAP, toXY } from "@/lib/map/south-asia";
 
 // kind, when, place and detail fill the card that appears when the pointer rests on the pin.
-export type Pin = { lat: number; lon: number; label: string; href?: string; big?: boolean; war?: boolean; kind?: string; when?: string; place?: string; detail?: string; lines?: string[] };
+export type Pin = { lat: number; lon: number; label: string; href?: string; big?: boolean; war?: boolean; kind?: string; when?: string; place?: string; detail?: string; lines?: string[]; count?: number; onClick?: () => void };
 
 // A small map of the subcontinent with pins on it. Plain SVG, no tiles,
 // no scripts: the outlines are built in, so it works offline and never
@@ -34,7 +34,7 @@ export function MiniMap({ pins, className = "", frame = true, zoom = false, box:
         const [x, y] = toXY(p.lon, p.lat);
         // Smaller dots on the full map, where places crowd round Delhi; bigger when zoomed to one.
         // Dots keep their size on screen whatever the window shows.
-        const r = (pins.length > 1 ? (p.big ? 8.5 : 5.5) : 11) * (given ? scale : zoom ? Math.max(0.5, scale) : 1);
+        const r = (p.count ? 11 : pins.length > 1 ? (p.big ? 8.5 : 5.5) : 11) * (given ? scale : zoom ? Math.max(0.5, scale) : 1);
         const card = (
           <>
             <p className="font-semibold">{p.label}</p>
@@ -53,13 +53,18 @@ export function MiniMap({ pins, className = "", frame = true, zoom = false, box:
           <g className={`${p.war ? "text-bad" : "text-accent"} [&:hover_circle:last-of-type]:stroke-fg`}>
             <circle cx={x} cy={y} r={r + 3.5 * (given ? scale : 1)} className="fill-current opacity-20" />
             <circle cx={x} cy={y} r={r} className="fill-current stroke-card transition-[stroke]" strokeWidth={2.5 * (given ? scale : 1)} />
+            {p.count !== undefined && (
+              <text x={x} y={y} dy="0.36em" textAnchor="middle" className="pointer-events-none fill-card font-bold" style={{ fontSize: 11 * (given ? scale : 1) }}>
+                {p.count}
+              </text>
+            )}
             {pins.length === 1 && (
               <text x={x} y={y - r - 8 * scale} textAnchor="middle" className="fill-fg font-bold" style={{ fontSize: 28 * scale, paintOrder: "stroke", stroke: "var(--card)", strokeWidth: 6 * scale, strokeLinejoin: "round" }}>
                 {p.label}
               </text>
             )}
             {/* Zoomed well in, every dot gets its name; the big ones first, when there is room. */}
-            {given && pins.length > 1 && (scale < 0.22 || (p.big && scale < 0.45)) && (
+            {given && pins.length > 1 && !p.count && (scale < 0.22 || (p.big && scale < 0.45)) && (
               <text x={x + r + 5 * scale} y={y + 4.5 * scale} className="fill-fg font-semibold" style={{ fontSize: 13 * scale, paintOrder: "stroke", stroke: "var(--card)", strokeWidth: 4 * scale, strokeLinejoin: "round" }}>
                 {p.place && p.place !== p.label && !p.place.startsWith("now ") ? p.place : p.label}
               </text>
@@ -68,7 +73,11 @@ export function MiniMap({ pins, className = "", frame = true, zoom = false, box:
         );
         return (
           <Tip key={`${p.label}-${i}`} content={card}>
-            {p.href ? (
+            {p.onClick ? (
+              <g role="button" tabIndex={0} aria-label={p.label} className="cursor-zoom-in" onClick={p.onClick} onKeyDown={(e) => e.key === "Enter" && p.onClick?.()}>
+                {dot}
+              </g>
+            ) : p.href ? (
               <Link href={p.href} aria-label={p.label} className="cursor-pointer">
                 {dot}
               </Link>

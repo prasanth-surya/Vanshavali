@@ -381,6 +381,24 @@
     "kind": "painting",
     "caption": "A painting from their own time"
   },
+  "person:anangabhima-iii": {
+    "file": "/portraits/anangabhima-iii.jpg",
+    "title": "File:Anangabhima Deva III .jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Anangabhima_Deva_III_.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Manjit Keshari Nayak",
+    "kind": "painting",
+    "caption": "A later painting of the king"
+  },
+  "person:anantavarman-chodaganga": {
+    "file": "/portraits/anantavarman-chodaganga.jpg",
+    "title": "File:Chodaganga Deva.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chodaganga_Deva.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Deepak Kumar Nayak (Cuttack)",
+    "kind": "painting",
+    "caption": "A later painting of the king"
+  },
   "person:annie-besant": {
     "file": "/portraits/annie-besant.jpg",
     "title": "File:Annie Besant, LoC.jpg",
@@ -457,6 +475,15 @@
     "page": "https://commons.wikimedia.org/wiki/File:Aurangzeb_(r._1658-1707).jpg_(Cropped).jpg",
     "license": "Public domain",
     "artist": "Unknown authorUnknown author"
+  },
+  "person:avantivarman": {
+    "file": "/portraits/avantivarman.png",
+    "title": "File:King Avantivarman and his Queen.png",
+    "page": "https://commons.wikimedia.org/wiki/File:King_Avantivarman_and_his_Queen.png",
+    "license": "CC BY-SA 4.0",
+    "artist": "Yash1110",
+    "kind": "sculpture",
+    "caption": "The king and his queen on a stone panel at Avantipur"
   },
   "person:azam-shah": {
     "file": "/portraits/azam-shah.png",
@@ -925,6 +952,15 @@
     "kind": "painting",
     "caption": "A painting from their own time"
   },
+  "person:didda": {
+    "file": "/portraits/didda.jpg",
+    "title": "File:Queen Didda coin.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Queen_Didda_coin.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Old India Coins",
+    "kind": "coin",
+    "caption": "A coin struck in Didda's name"
+  },
   "person:dost-mohammad-khan": {
     "file": "/portraits/dost-mohammad-khan.jpg",
     "title": "File:Dost Mohammad Khan of Afghanistan.jpg",
@@ -1139,6 +1175,15 @@
     "artist": "MUGHAL INDIA, 18TH CENTURY",
     "kind": "painting",
     "caption": "A painting made long after their death; no portrait from their own time exists"
+  },
+  "person:habba-khatoon": {
+    "file": "/portraits/habba-khatoon.jpg",
+    "title": "File:Painting of Habba Khatoon by Valentine Cameron Princep.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Painting_of_Habba_Khatoon_by_Valentine_Cameron_Princep.jpg",
+    "license": "CC0",
+    "artist": "Valentine Cameron Princep",
+    "kind": "painting",
+    "caption": "As painted by Valentine Prinsep in the 1870s"
   },
   "person:hamida-banu-begum": {
     "file": "/portraits/hamida-banu-begum.jpg",
@@ -1589,6 +1634,15 @@
     "artist": "Young India",
     "kind": "photo",
     "caption": "A photograph from their own time"
+  },
+  "person:lalitaditya": {
+    "file": "/portraits/lalitaditya.jpg",
+    "title": "File:Martanda sun temple.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Martanda_sun_temple.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Shaurya",
+    "kind": "site",
+    "caption": "The Sun Temple he built at Martand, as it stands today"
   },
   "person:liaquat-ali-khan": {
     "file": "/portraits/liaquat-ali-khan.jpg",
@@ -2215,6 +2269,15 @@
     "kind": "painting",
     "caption": "A painting from his own time"
   },
+  "person:narasimhadeva-i": {
+    "file": "/portraits/narasimhadeva-i.jpg",
+    "title": "File:Narasingha deva.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Narasingha_deva.jpg",
+    "license": "CC0",
+    "artist": "Ashok3932",
+    "kind": "sculpture",
+    "caption": "The king on a stone panel from Konark"
+  },
   "person:narasimhagupta": {
     "file": "/portraits/narasimhagupta.jpg",
     "title": "File:Narasinhagupta I Circa 414-455 AD.jpg",
@@ -2310,6 +2373,15 @@
     "license": "Public domain",
     "artist": "Parasnis, Dattatraya Balwant, Rao bahadur"
   },
+  "person:prataparudra-deva": {
+    "file": "/portraits/prataparudra-deva.png",
+    "title": "File:Gajapati Prataprudra Deva.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Gajapati_Prataprudra_Deva.png",
+    "license": "CC BY-SA 4.0",
+    "artist": "Manjit Keshari Nayak",
+    "kind": "painting",
+    "caption": "A later painting of the king"
+  },
   "person:prince-daniyal": {
     "file": "/portraits/prince-daniyal.jpg",
     "title": "File:Portrait of Sultan Daniyal.jpg",
@@ -2332,6 +2404,15 @@
     "artist": "Prithvi_Raj_Chauhan.JPG: LRBurdak at en.wikipedia derivative work: original uploader was Dhiresh b at en.wikipedia",
     "kind": "painting",
     "caption": "A painting made centuries later; no picture from his life exists"
+  },
+  "person:purushottama-deva": {
+    "file": "/portraits/purushottama-deva.jpg",
+    "title": "File:Purushottam Deva Return from Kanchi Expedition.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Purushottam_Deva_Return_from_Kanchi_Expedition.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Manjit Keshari Nayak",
+    "kind": "painting",
+    "caption": "A later painting of his return from Kanchi"
   },
   "person:qudsia-begum": {
     "file": "/portraits/qudsia-begum.jpg",
@@ -3051,6 +3132,15 @@
     "page": "https://commons.wikimedia.org/wiki/File:Vishwasrao_Ballal_Peshwa.jpg",
     "license": "CC BY-SA 4.0",
     "artist": "Amit20081980~commonswiki"
+  },
+  "person:viswanatha-nayaka": {
+    "file": "/portraits/viswanatha-nayaka.jpg",
+    "title": "File:King Viswanatha Nayak1.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:King_Viswanatha_Nayak1.JPG",
+    "license": "Public domain",
+    "artist": "Avionsuresh",
+    "kind": "sculpture",
+    "caption": "His statue in the Pudu Mandapam at Madurai"
   },
   "person:w-c-bonnerjee": {
     "file": "/portraits/w-c-bonnerjee.jpg",

@@ -80,9 +80,9 @@ export default function MapPage() {
 
       <section className="mt-3 rounded-2xl border border-border bg-card p-4 shadow-[0_8px_24px_-12px_rgb(0_0_0/0.4)] sm:p-5">
         <h2 className="text-[11px] font-bold tracking-wider text-muted uppercase">The places that saw the most</h2>
-        <ol className="mt-2 grid gap-x-6 gap-y-1 sm:grid-cols-2">
+        <ol className="mt-2 grid grid-cols-[minmax(0,1fr)] gap-x-6 gap-y-1 sm:grid-cols-[repeat(2,minmax(0,1fr))]">
           {busiest.slice(0, 30).map(({ place, events: evs }) => (
-            <li key={place.id} className="flex items-baseline justify-between gap-3 border-b border-border/60 py-1.5 text-[14px] last:border-0">
+            <li key={place.id} className="flex min-w-0 items-baseline justify-between gap-3 border-b border-border/60 py-1.5 text-[14px] last:border-0">
               <span className="min-w-0">
                 <span className="font-semibold">{place.name}</span>
                 {place.modernName && <span className="text-muted"> (now {place.modernName})</span>}

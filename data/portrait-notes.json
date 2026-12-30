@@ -1316,5 +1316,65 @@
     "title": "File:Sukapha.jpg",
     "kind": "painting",
     "caption": "A later picture, from an Indian stamp"
+  },
+  "person:didda": {
+    "title": "File:Queen Didda coin.jpg",
+    "kind": "coin",
+    "caption": "A coin struck in Didda's name"
+  },
+  "person:lalitaditya": {
+    "title": "File:Martanda sun temple.jpg",
+    "kind": "site",
+    "caption": "The Sun Temple he built at Martand, as it stands today"
+  },
+  "person:avantivarman": {
+    "title": "File:King Avantivarman and his Queen.png",
+    "kind": "sculpture",
+    "caption": "The king and his queen on a stone panel at Avantipur"
+  },
+  "person:sikandar-butshikan": {
+    "title": "File:Tanka Coin of Sikandar Shah Miri.png",
+    "kind": "coin",
+    "caption": "A coin from his reign"
+  },
+  "person:yusuf-shah-chak": {
+    "title": "File:King of Kashmir (1575–1585) (2).jpg",
+    "kind": "painting",
+    "caption": "A Mughal-era painting of the King of Kashmir"
+  },
+  "person:habba-khatoon": {
+    "title": "File:Painting of Habba Khatoon by Valentine Cameron Princep.jpg",
+    "kind": "painting",
+    "caption": "As painted by Valentine Prinsep in the 1870s"
+  },
+  "person:anantavarman-chodaganga": {
+    "title": "File:Chodaganga Deva.jpg",
+    "kind": "painting",
+    "caption": "A later painting of the king"
+  },
+  "person:anangabhima-iii": {
+    "title": "File:Anangabhima Deva III .jpg",
+    "kind": "painting",
+    "caption": "A later painting of the king"
+  },
+  "person:narasimhadeva-i": {
+    "title": "File:Narasingha deva.jpg",
+    "kind": "sculpture",
+    "caption": "The king on a stone panel from Konark"
+  },
+  "person:purushottama-deva": {
+    "title": "File:Purushottam Deva Return from Kanchi Expedition.jpg",
+    "kind": "painting",
+    "caption": "A later painting of his return from Kanchi"
+  },
+  "person:prataparudra-deva": {
+    "title": "File:Gajapati Prataprudra Deva.png",
+    "kind": "painting",
+    "caption": "A later painting of the king"
+  },
+  "person:viswanatha-nayaka": {
+    "title": "File:King Viswanatha Nayak1.JPG",
+    "kind": "sculpture",
+    "caption": "His statue in the Pudu Mandapam at Madurai"
   }
 }

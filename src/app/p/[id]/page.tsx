@@ -59,7 +59,9 @@ export default async function PersonPage({ params }: PageProps<"/p/[id]">) {
   // Rulers are numbered within their own throne: 3rd Mughal emperor, 3rd Maurya king.
   const polity = reigns[0]?.polity;
   const order = polity ? emperorOrder(g, polity) : new Map<string, number>();
-  const n = order.get(p.id);
+  // A throne the data holds only part of is not numbered: "13th Queen" would mislead.
+  const seat = polity ? g.nodes.get(polity) : undefined;
+  const n = seat?.type === "polity" && seat.numbered === false ? undefined : order.get(p.id);
   const role = roleOf(g, p, order);
   const kin = relatives(g, p.id);
   const battles = battlesOf(g, p.id);
