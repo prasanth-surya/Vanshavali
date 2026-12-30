@@ -197,15 +197,18 @@ button:not(:disabled),
 .tree-flow .react-flow__node-event:hover {
   z-index: 1000 !important;
 }
+/* Layers, bottom to top: era bands, year rules, chapter boxes, then the
+   lines (React Flow draws them at 0), then the cards. A box at 0 would sit
+   on top of every line inside it. */
 .tree-flow .react-flow__node-chapter {
-  z-index: 0 !important;
+  z-index: -3 !important;
 }
 .tree-flow .react-flow__node-rule {
-  z-index: -1 !important;
+  z-index: -5 !important;
   pointer-events: none;
 }
 .tree-flow .react-flow__node-age {
-  z-index: -2 !important;
+  z-index: -6 !important;
   pointer-events: none;
 }
 /* Chips are positioned by an inline transform, so they fade in with

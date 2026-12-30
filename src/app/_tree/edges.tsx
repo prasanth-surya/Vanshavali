@@ -10,7 +10,10 @@ import type { Fan } from "@/lib/tree/tree";
 // zoomed far out and ten parallel lines would only be noise.
 // bus, when set, is the height of the one bar all of a parent's children hang from.
 export type FamilyEdgeType = Edge<{ lane?: number; fan?: Fan; trunk?: boolean; bus?: number }, "family">;
-export type MarriageEdgeType = Edge<Record<string, never>, "marriage">;
+// detour: when cards sit between the two, the line dips under them to this height.
+// bracket: when the spouse sits below (a widow who ruled next), the line
+// leaves both cards on the left and runs down at this x.
+export type MarriageEdgeType = Edge<{ detour?: number; bracket?: number }, "marriage">;
 // StackEdge hangs a stacked sibling off the card above it.
 export type StackEdgeType = Edge<Record<string, never>, "stack">;
 
@@ -105,8 +108,15 @@ function StackEdge({ id, sourceX, sourceY, targetX, targetY, label, markerEnd, s
 // MarriageEdge is the short dotted line from a ruler to a spouse card in
 // the same row: one straight line. It is too short for a label; the rose
 // dots say it.
-function MarriageEdge({ id, sourceX, sourceY, targetX, targetY, style }: EdgeProps<MarriageEdgeType>) {
-  const [path] = getStraightPath({ sourceX, sourceY, targetX, targetY });
+function MarriageEdge({ id, sourceX, sourceY, targetX, targetY, data, style }: EdgeProps<MarriageEdgeType>) {
+  const out = targetX >= sourceX ? 1 : -1;
+  // Round the cards in between: out of the side, down, across underneath, up, in.
+  const path =
+    data?.bracket !== undefined
+      ? `M ${sourceX},${sourceY} H ${data.bracket} V ${targetY} H ${targetX}`
+      : data?.detour !== undefined
+        ? `M ${sourceX},${sourceY} H ${sourceX + out * 14} V ${data.detour} H ${targetX - out * 14} V ${targetY} H ${targetX}`
+        : getStraightPath({ sourceX, sourceY, targetX, targetY })[0];
   return <BaseEdge id={id} path={path} style={style} />;
 }
 
@@ -114,12 +124,13 @@ function MarriageEdge({ id, sourceX, sourceY, targetX, targetY, style }: EdgePro
 // the parent's side, across, and into the child's side, in straight runs
 // with square corners.
 export type LinkEdgeType = Edge<Record<string, never>, "link">;
-function LinkEdge({ id, sourceX, sourceY, targetX, targetY, label, markerEnd, style }: EdgeProps<LinkEdgeType>) {
-  const [path] = getSmoothStepPath({ sourceX, sourceY, sourcePosition: Position.Right, targetX, targetY, targetPosition: Position.Left, borderRadius: 0 });
+function LinkEdge({ id, sourceX, sourceY, sourcePosition, targetX, targetY, targetPosition, label, markerEnd, style }: EdgeProps<LinkEdgeType>) {
+  // The handles say which sides the line leaves and enters: the two that face each other.
+  const [path] = getSmoothStepPath({ sourceX, sourceY, sourcePosition, targetX, targetY, targetPosition, borderRadius: 0 });
   return (
     <>
       <BaseEdge id={id} path={path} markerEnd={markerEnd} style={style} />
-      {label && <Chip text={String(label)} x={targetX - 40} y={targetY} />}
+      {label && <Chip text={String(label)} x={targetPosition === Position.Right ? targetX + 40 : targetX - 40} y={targetY} />}
     </>
   );
 }

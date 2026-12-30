@@ -243,8 +243,63 @@ function Inner({ worlds }: { worlds: Worlds }) {
     }
     return m;
   }, [world, byId, oneLine]);
+  // For a ruler whose spouse cards sit beside them: the last of those cards,
+  // which a marriage line to someone further right starts from, so it does
+  // not run under the spouse cards.
+  const lastConsort = useMemo(() => {
+    const m = new Map<string, TreeNode>();
+    for (const n of world.people) if (n.spouseOf && (!m.has(n.spouseOf) || n.x > m.get(n.spouseOf)!.x)) m.set(n.spouseOf, n);
+    return m;
+  }, [world]);
+  // Whether a straight line crosses a card (Liang–Barsky).
+  const crosses = (x1: number, y1: number, x2: number, y2: number, r: { x: number; y: number; w: number; h: number }) => {
+    let t0 = 0;
+    let t1 = 1;
+    const dx = x2 - x1;
+    const dy = y2 - y1;
+    for (const [p, q] of [[-dx, x1 - r.x], [dx, r.x + r.w - x1], [-dy, y1 - r.y], [dy, r.y + r.h - y1]]) {
+      if (p === 0) {
+        if (q < 0) return false;
+        continue;
+      }
+      const t = q / p;
+      if (p < 0) {
+        if (t > t1) return false;
+        if (t > t0) t0 = t;
+      } else {
+        if (t < t0) return false;
+        if (t < t1) t1 = t;
+      }
+    }
+    return t0 < t1;
+  };
   const treeEdges = useMemo<Edge[]>(() => {
     return world.edges.map((e) => {
+        // Sideways lines (marriage, a far-off second parent) leave and enter
+        // the two sides that face each other.
+        const sideways = e.kind === "marriage" || (e.route === "link" && e.kind !== "next");
+        let source = e.source;
+        const s0 = byId.get(e.source);
+        const t0 = byId.get(e.target);
+        if (e.kind === "marriage" && s0 && t0 && !t0.spouseOf && t0.x > s0.x) {
+          const last = lastConsort.get(e.source);
+          if (last && last.x < t0.x) source = last.id;
+        }
+        const s = byId.get(source);
+        const leftward = sideways && s && t0 ? t0.x + t0.w / 2 < s.x + s.w / 2 : false;
+        // A spouse in a row below (a widow who ruled next) is joined by a
+        // bracket down the left of both cards, not a diagonal across the tree.
+        const stacked = e.kind === "marriage" && s && t0 ? Math.abs(t0.y + t0.h / 2 - (s.y + s.h / 2)) > Math.min(s.h, t0.h) : false;
+        const bracket = stacked && s && t0 ? Math.min(s.x, t0.x) - 28 : undefined;
+        // A marriage line with cards in the way dips under them.
+        let detour: number | undefined;
+        if (e.kind === "marriage" && s && t0 && !stacked) {
+          const [x1, y1, x2, y2] = leftward ? [s.x, s.y + s.h / 2, t0.x + t0.w, t0.y + t0.h / 2] : [s.x + s.w, s.y + s.h / 2, t0.x, t0.y + t0.h / 2];
+          const ch = world.chapterOf[s.id];
+          let bottom = -Infinity;
+          for (const c of world.people) if (c.id !== s.id && c.id !== t0.id && world.chapterOf[c.id] === ch && crosses(x1, y1, x2, y2, c)) bottom = Math.max(bottom, c.y + c.h);
+          if (bottom > -Infinity) detour = Math.max(bottom, s.y + s.h, t0.y + t0.h) + 18;
+        }
         // A stacked sibling's line belongs to the parent (via) as much as to
         // the card above it.
         const owner = e.via ?? e.source;
@@ -261,24 +316,24 @@ function Inner({ worlds }: { worlds: Worlds }) {
         const lit = near || hot;
         return {
           id: e.id,
-          source: e.source,
+          source,
           target: e.target,
           // A "next ruler" line (no family link recorded) drops like a
           // family line but dashed; a far-off second parent is a dashed curve.
           type: e.kind === "marriage" ? "marriage" : e.route === "stack" ? "stack" : e.route === "link" && e.kind !== "next" ? "link" : "family",
-          sourceHandle: e.kind === "marriage" || (e.route === "link" && e.kind !== "next") ? "r" : undefined,
-          targetHandle: e.kind === "marriage" || (e.route === "link" && e.kind !== "next") ? "l" : undefined,
+          sourceHandle: sideways ? (stacked || leftward ? "ls" : "r") : undefined,
+          targetHandle: sideways ? (leftward && !stacked ? "rt" : "l") : undefined,
           label: e.kind === "next" && mine ? "next ruler" : e.tradition && mine && label ? `${label} (as old books say)` : e.adopted && mine && label ? `adopted ${label}` : label,
           hidden: covered.has(world.chapterOf[e.source]) || hiddenChapters.has(world.chapterOf[e.source]),
           markerStart: e.kind !== "marriage" ? (lit ? MARKER.dotHot : MARKER.dot) : undefined,
           markerEnd: e.kind !== "marriage" ? (lit ? MARKER.arrowHot : MARKER.arrow) : undefined,
-          data: { lane: e.lane, fan: e.kind === "next" ? undefined : e.fan, trunk: detail !== "full", bus: oneLine && e.kind === "child" && !e.route ? busOf.get(e.source) : undefined },
+          data: { lane: e.lane, fan: e.kind === "next" ? undefined : e.fan, trunk: detail !== "full", bus: oneLine && e.kind === "child" && !e.route ? busOf.get(e.source) : undefined, detour, bracket },
           className: `tree-edge ${e.kind === "marriage" ? "marriage" : ""} ${e.route === "link" || e.tradition || e.adopted ? "link" : ""} ${near ? "near" : hot ? "hot" : line ? "line" : related !== null ? "faded" : ""}`,
           selectable: false,
           focusable: false,
         };
       });
-  }, [world, focus, related, byId, hoverId, detail, covered, hiddenChapters, oneLine, busOf]);
+  }, [world, focus, related, byId, hoverId, detail, covered, hiddenChapters, oneLine, busOf, lastConsort]);
 
   const fitChapter = useCallback(
     (id: string) => {
@@ -568,6 +623,7 @@ function Inner({ worlds }: { worlds: Worlds }) {
         onlyRenderVisibleElements
         nodesConnectable={false}
         elementsSelectable
+        elevateEdgesOnSelect={false}
         nodesFocusable
         edgesFocusable={false}
         zoomOnDoubleClick={false}

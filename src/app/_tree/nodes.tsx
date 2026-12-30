@@ -126,6 +126,8 @@ export function PersonCard({ data, selected }: NodeProps<PersonCardNode>) {
     <Frame role={data.role} selected={selected} connector={data.connector} w={data.w} h={data.h}>
       <Handle type="target" position={Position.Top} className={hide} />
       <Handle type="target" position={Position.Left} id="l" className={hide} />
+      {/* A spouse or a far-off parent to the right joins here. */}
+      <Handle type="target" position={Position.Right} id="rt" className={hide} />
       {compact ? (
         <p className={`truncate font-bold leading-tight ${emperor ? "text-[26px]" : "text-[22px]"}`}>
           {Icon && <Icon className={`mr-1.5 inline size-5 align-[-3px] ${roleTone[data.role].ink}`} aria-hidden="true" />}
@@ -164,6 +166,7 @@ export function PersonCard({ data, selected }: NodeProps<PersonCardNode>) {
       )}
       <Handle type="source" position={Position.Bottom} className={hide} />
       <Handle type="source" position={Position.Right} id="r" className={hide} />
+      <Handle type="source" position={Position.Left} id="ls" className={hide} />
     </Frame>
   );
 }

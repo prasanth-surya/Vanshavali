@@ -14,7 +14,7 @@ import { signals } from "../importance";
 import { ageBands, makeAxis, type AgeBand, type Gap, type Tick } from "./timeline";
 
 const EVENT_CARD = { w: 260, h: 116, gap: 36 };
-const PAD = 72; // inside a chapter box
+const PAD = 108; // inside a chapter box: room on the left for the year labels ("1000 BCE") beside the first column
 const HEAD = 150; // room for the chapter title inside the box
 const TREE_GAP = 140; // between two trees in one chapter
 const COL_GAP = 160; // between two chapter boxes standing side by side
@@ -237,7 +237,10 @@ export function buildWorld(g: Graph, only?: Set<string>): World {
           w: EVENT_CARD.w,
           h: EVENT_CARD.h,
         });
-        anchor.set(e.id, yearOf(e.date) ?? from);
+        // An event after the chapter's own time (a city dug up in 1921)
+        // stacks under the chapter's last year instead of stretching the
+        // box down the centuries; its card still shows its real date.
+        anchor.set(e.id, Math.min(yearOf(e.date) ?? from, to));
       }
       col.items.sort((a, b) => anchor.get(a.id)! - anchor.get(b.id)!);
       lanes.push({ def: lane, col });
