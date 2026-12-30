@@ -11,11 +11,12 @@ import { asset } from "@/lib/base";
 
 // EventPanel is the side panel for a card on a lane: what happened, when,
 // and the way to its page.
-export function EventPanel({ card, chapter, onClose }: { card: EventCardData; chapter?: string; onClose: () => void }) {
+export function EventPanel({ card, chapter, onClose, closing = false, onClosed }: { card: EventCardData; chapter?: string; onClose: () => void; closing?: boolean; onClosed?: () => void }) {
   return (
     <aside
       aria-label="Details"
-      className="panel-in absolute inset-x-0 bottom-0 z-10 max-h-[58dvh] overflow-y-auto rounded-t-2xl border border-border bg-card p-5 shadow-[0_16px_48px_-20px_rgb(0_0_0/0.5)] md:inset-x-auto md:top-3 md:right-3 md:bottom-3 md:w-88 md:max-h-none md:rounded-2xl"
+      onAnimationEnd={() => closing && onClosed?.()}
+      className={`${closing ? "side-out" : "side-in"} absolute inset-x-0 bottom-0 z-10 max-h-[58dvh] overflow-y-auto rounded-t-2xl border border-border bg-card p-5 shadow-[0_16px_48px_-20px_rgb(0_0_0/0.5)] md:inset-x-auto md:top-3 md:right-3 md:bottom-3 md:w-88 md:max-h-none md:rounded-2xl`}
     >
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0 flex-1">

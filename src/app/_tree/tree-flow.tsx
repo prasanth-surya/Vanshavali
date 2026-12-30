@@ -27,7 +27,7 @@ import { useAllWorld } from "./use-all-world";
 import { ChapterBox, EventCard, RowLabel, YearRule, type ChapterBoxNode, type EventCardNode, type RowLabelNode, type YearRuleNode } from "./chapter-nodes";
 import { edgeTypes, MARKER, TreeMarkers } from "./edges";
 import { SearchModal, useSearchShortcut } from "./search-modal";
-import { useDrawer } from "./use-drawer";
+import { useDrawer, useLinger } from "./use-drawer";
 import { Navbar, NAV_H } from "@/components/navbar";
 import { relatedTo } from "./highlight";
 import { PersonCard, type Detail, type PersonCardNode } from "./nodes";
@@ -47,6 +47,10 @@ const yearOfWhen = (when: string) => {
 };
 
 const nodeTypes = { person: PersonCard, chapter: ChapterBox, label: RowLabel, event: EventCard, rule: YearRule };
+// The last dressed-up copy of each base node (selected, lit, faded), kept
+// while the base node lives, so unchanged cards keep their object.
+const dressed = new WeakMap<CanvasNode, { selected: boolean; className?: string; node: CanvasNode }>();
+const dressedEdge = new Map<string, { key: string; edge: Edge }>();
 const SHEET = "(max-width: 767px)";
 // Below this zoom, cards show only the name; further out, only the
 // chapter covers are drawn.
@@ -236,12 +240,21 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
     }
     return out;
   }, [world, detail, covered, far, hiddenChapters]);
+  // Each card's node object is reused while nothing about it changed, so a
+  // click re-renders the few cards that light up or fade, not all of them.
   const treeNodes = useMemo<CanvasNode[]>(() => {
+    const same = (n: CanvasNode, selected: boolean, className: string | undefined) => {
+      const hit = dressed.get(n);
+      if (hit && hit.selected === selected && hit.className === className) return hit.node;
+      const node = { ...n, selected, className } as CanvasNode;
+      dressed.set(n, { selected, className, node });
+      return node;
+    };
     const out: CanvasNode[] = baseNodes.map((n) =>
         n.type === "person"
-          ? { ...n, selected: n.id === focus, className: related !== null ? (related.near.has(n.id) ? "near" : related.line.has(n.id) ? "line" : "faded") : year !== null ? (alive(n.data as unknown as TreeNode, year) ? undefined : "faded") : tourEvent ? "faded" : undefined }
+          ? same(n, n.id === focus, related !== null ? (related.near.has(n.id) ? "near" : related.line.has(n.id) ? "line" : undefined) : year !== null ? (alive(n.data as unknown as TreeNode, year) ? undefined : "faded") : tourEvent ? "faded" : undefined)
           : n.type === "event"
-            ? { ...n, selected: n.id === focusEvent, className: (year !== null && related === null && Math.abs((n.data as EventCardData).year - year) > 2) || (tourEvent !== null && n.id !== tourEvent) ? "faded" : undefined }
+            ? same(n, n.id === focusEvent, (year !== null && related === null && Math.abs((n.data as EventCardData).year - year) > 2) || (tourEvent !== null && n.id !== tourEvent) ? "faded" : undefined)
             : n,
     );
     // The chosen year as a solid line right across the canvas.
@@ -292,7 +305,7 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
     return t0 < t1;
   };
   const treeEdges = useMemo<Edge[]>(() => {
-    return world.edges.map((e) => {
+    const result = world.edges.map((e) => {
         // Sideways lines (marriage, a far-off second parent) leave and enter
         // the two sides that face each other.
         const sideways = e.kind === "marriage" || (e.route === "link" && e.kind !== "next");
@@ -346,11 +359,20 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
           markerStart: e.kind !== "marriage" ? (lit ? MARKER.dotHot : MARKER.dot) : undefined,
           markerEnd: e.kind !== "marriage" ? (lit ? MARKER.arrowHot : MARKER.arrow) : undefined,
           data: { lane: e.lane, fan: e.kind === "next" ? undefined : e.fan, trunk: detail !== "full", bus: oneLine && e.kind === "child" && !e.route ? busOf.get(e.source) : undefined, detour, bracket },
-          className: `tree-edge ${e.kind === "marriage" ? "marriage" : ""} ${e.route === "link" || e.tradition || e.adopted ? "link" : ""} ${near ? "near" : hot ? "hot" : line ? "line" : related !== null ? "faded" : ""}`,
+          className: `tree-edge ${e.kind === "marriage" ? "marriage" : ""} ${e.route === "link" || e.tradition || e.adopted ? "link" : ""} ${near ? "near" : hot ? "hot" : line ? "line" : ""}`,
           selectable: false,
           focusable: false,
         };
+      }).map((edge) => {
+        // The same edge object as last time while nothing about it changed,
+        // so a click re-renders only the lines that light up or dim.
+        const key = [edge.source, edge.sourceHandle, edge.targetHandle, edge.label, edge.hidden, edge.markerStart, edge.markerEnd, edge.className, JSON.stringify(edge.data)].join("|");
+        const hit = dressedEdge.get(edge.id);
+        if (hit && hit.key === key) return hit.edge;
+        dressedEdge.set(edge.id, { key, edge });
+        return edge;
       });
+    return result;
   }, [world, focus, related, byId, hoverId, detail, covered, hiddenChapters, oneLine, busOf, lastConsort]);
 
   const fitChapter = useCallback(
@@ -668,6 +690,9 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
 
   const chosenNode: TreeNode | undefined = chosen ? byId.get(chosen) : undefined;
   const chosenCard: EventCardData | undefined = chosenEvent ? eventsById.get(chosenEvent) : undefined;
+  // The panels stay a moment after a card is let go, to slide away.
+  const personPanel = useLinger(chosenNode);
+  const eventPanel = useLinger(chosenCard);
 
   return (
     <>
@@ -704,7 +729,7 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
         zoomOnDoubleClick={false}
         selectionOnDrag={false}
         defaultEdgeOptions={{ type: "smoothstep" }}
-        className="tree-flow"
+        className={`tree-flow ${related !== null ? "has-focus" : ""}`}
         aria-label="The family trees of India's rulers, oldest at the top. Use the text version for a list."
       >
         <TreeMarkers />
@@ -803,8 +828,8 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
         const after = nextChapter(world, tour.chapter);
         return <TourBar title={c.title} order={c.order} steps={tourSteps} i={tourAt} short={famousOnly} onStep={goTo} onShort={setTourShort} onClose={endTour} next={after ? { id: after.id, title: after.title } : undefined} onNext={startTour} quizHref={`/quiz/?chapter=${chapterSlug(tour.chapter)}`} />;
       })()}
-      {chosenNode && <Panel node={chosenNode} onClose={() => setChosen(null)} onJump={jump} />}
-      {chosenCard && <EventPanel card={chosenCard} chapter={chapterFor(world, chosenCard.id)?.title} onClose={() => setChosenEvent(null)} />}
+      {personPanel.value && <Panel node={personPanel.value} closing={personPanel.closing} onClosed={personPanel.done} onClose={() => setChosen(null)} onJump={jump} />}
+      {eventPanel.value && <EventPanel card={eventPanel.value} closing={eventPanel.closing} onClosed={eventPanel.done} chapter={chapterFor(world, eventPanel.value.id)?.title} onClose={() => setChosenEvent(null)} />}
     </div>
     </>
   );

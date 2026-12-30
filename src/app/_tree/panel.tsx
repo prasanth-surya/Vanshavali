@@ -11,7 +11,7 @@ import { ordinal } from "@/components/history-ui";
 // Panel is the chosen person's story: who they were, their family, and
 // the wars they fought. Family names move the tree; war names open the
 // wars page on that war.
-export function Panel({ node, onClose, onJump }: { node: TreeNode; onClose: () => void; onJump: (id: string) => void }) {
+export function Panel({ node, onClose, onJump, closing = false, onClosed }: { node: TreeNode; onClose: () => void; onJump: (id: string) => void; closing?: boolean; onClosed?: () => void }) {
   const section = (title: string, Icon: typeof Users, items: Ref[], act: ((id: string) => void) | null, href?: (id: string) => string) =>
     items.length > 0 && (
       <section>
@@ -42,7 +42,8 @@ export function Panel({ node, onClose, onJump }: { node: TreeNode; onClose: () =
   return (
     <aside
       aria-label="Details"
-      className="panel-in absolute inset-x-0 bottom-0 z-10 max-h-[58dvh] overflow-y-auto rounded-t-2xl border border-border bg-card p-5 shadow-[0_16px_48px_-20px_rgb(0_0_0/0.5)] md:inset-x-auto md:top-3 md:right-3 md:bottom-3 md:w-88 md:max-h-none md:rounded-2xl"
+      onAnimationEnd={() => closing && onClosed?.()}
+      className={`${closing ? "side-out" : "side-in"} absolute inset-x-0 bottom-0 z-10 max-h-[58dvh] overflow-y-auto rounded-t-2xl border border-border bg-card p-5 shadow-[0_16px_48px_-20px_rgb(0_0_0/0.5)] md:inset-x-auto md:top-3 md:right-3 md:bottom-3 md:w-88 md:max-h-none md:rounded-2xl`}
     >
       <div className="flex items-start justify-between gap-3">
         <Portrait src={node.portrait} name={node.name} role={node.role} size={64} className="mt-0.5" />

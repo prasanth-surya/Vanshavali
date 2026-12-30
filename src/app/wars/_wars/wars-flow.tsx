@@ -10,7 +10,7 @@ import { YearRule, YearRuleAcross, type YearRuleAcrossNode, type YearRuleNode } 
 import type { Detail } from "@/app/_tree/nodes";
 import { DirectionButton, FamousToggle } from "@/app/_tree/switches";
 import { SearchModal, useSearchShortcut } from "@/app/_tree/search-modal";
-import { useDrawer } from "@/app/_tree/use-drawer";
+import { useDrawer, useLinger } from "@/app/_tree/use-drawer";
 import { Navbar, NAV_H } from "@/components/navbar";
 import type { FindItem } from "@/lib/search";
 import { YearRail } from "@/app/_tree/year-rail";
@@ -241,6 +241,7 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
   // Double-click a war to zoom in on it.
   const onNodeDoubleClick: NodeMouseHandler<CanvasNode> = useCallback((_, n) => n.type === "war" && jump(n.id, 1.5), [jump]);
   const chosenWar = chosen ? byId.get(chosen) : undefined;
+  const warPanel = useLinger(chosenWar);
   const shownCount = wars.filter(matches).length;
   // What the search finds here: every war, everyone who fought, every period.
   const findItems = useMemo<FindItem[]>(() => {
@@ -371,14 +372,14 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
         }}
         placeholder="Find a war, a person or a period"
       />
-      {chosenWar && (
-        <aside aria-label="Details" className="panel-in absolute inset-x-0 bottom-0 z-10 max-h-[70dvh] overflow-y-auto rounded-t-2xl border border-border bg-card px-5 pt-3 pb-6 shadow-[0_16px_48px_-20px_rgb(0_0_0/0.5)] md:inset-x-auto md:top-3 md:right-3 md:bottom-3 md:w-[30rem] md:max-h-none md:rounded-2xl md:px-6">
+      {warPanel.value && (
+        <aside aria-label="Details" onAnimationEnd={() => warPanel.closing && warPanel.done()} className={`${warPanel.closing ? "side-out" : "side-in"} absolute inset-x-0 bottom-0 z-10 max-h-[70dvh] overflow-y-auto rounded-t-2xl border border-border bg-card px-5 pt-3 pb-6 shadow-[0_16px_48px_-20px_rgb(0_0_0/0.5)] md:inset-x-auto md:top-3 md:right-3 md:bottom-3 md:w-[30rem] md:max-h-none md:rounded-2xl md:px-6`}>
           <div className="-mr-2 flex justify-end">
             <button type="button" onClick={() => setChosen(null)} aria-label="Close" className="grid size-9 place-items-center rounded-full text-muted transition-colors hover:bg-fg/8 hover:text-fg">
               <X className="size-5" aria-hidden="true" />
             </button>
           </div>
-          <WarStory war={chosenWar} year={chosenWar.year} treeHref={treeHref} age={{ key: chosenWar.age, label: ageOf(chosenWar.year).label }} />
+          <WarStory war={warPanel.value} year={warPanel.value.year} treeHref={treeHref} age={{ key: warPanel.value.age, label: ageOf(warPanel.value.year).label }} />
         </aside>
       )}
     </div>
