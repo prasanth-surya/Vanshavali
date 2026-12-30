@@ -302,7 +302,7 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
       {menuOpen && (
         <>
         <button type="button" aria-label="Close the menu" onClick={() => setMenuOpen(false)} className="absolute inset-0 z-[15] !cursor-default bg-fg/10" />
-        <aside aria-label="Guide" className={`panel-in absolute inset-y-3 left-3 z-20 flex w-[min(21rem,calc(100vw-24px))] flex-col overflow-y-auto rounded-2xl border border-border bg-card p-4 shadow-[0_16px_48px_-20px_rgb(0_0_0/0.5)] ${across ? "" : "md:left-[104px]"}`}>
+        <aside aria-label="Guide" className={`panel-in absolute inset-y-3 left-3 z-20 flex w-[min(21rem,calc(100vw-24px))] flex-col overflow-y-auto rounded-2xl border border-border bg-card p-4 shadow-[0_16px_48px_-20px_rgb(0_0_0/0.5)]`}>
           <div className="flex items-start justify-between gap-3">
             <div>
               <p className="text-xs text-muted">Vanshavali · the history of India</p>
