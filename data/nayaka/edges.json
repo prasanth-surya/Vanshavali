@@ -68,7 +68,7 @@
   {
     "type": "child_of",
     "from": "person:muthu-alakadri",
-    "to": "person:muthu-krishnappa",
+    "to": "person:tirumala-nayaka",
     "sources": [
       {
         "ref": "wikipedia",

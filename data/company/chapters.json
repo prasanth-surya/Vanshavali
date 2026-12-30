@@ -14,11 +14,10 @@
       "precision": "year",
       "certainty": "estimated"
     },
-    "hook": "Thirty-two Governors-General ruled India from Calcutta and Delhi, an office passed from hand to hand, not father to son: first for the Company, then, after 1858, as Viceroys for the Crown. In 1857 the soldiers rose, the last Mughal was made emperor again for four months, and the Rani of Jhansi died fighting. Then five British kings called themselves Emperor of India.",
+    "hook": "Thirty-two Governors-General ruled India from Calcutta and Delhi, an office passed from hand to hand, not father to son: first for the Company, then, after 1858, as Viceroys for the Crown. In 1857 the soldiers rose, the last Mughal was made emperor again for four months, and the Rani of Jhansi died fighting. Then four British kings and a queen called themselves Emperor of India.",
     "shape": "tree",
     "roots": [
       "person:warren-hastings",
-      "person:lord-elgin-8th",
       "person:queen-victoria",
       "person:gangadhar-rao"
     ],

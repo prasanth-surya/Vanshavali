@@ -1036,5 +1036,16 @@
         "url": "https://en.wikipedia.org/wiki/Medieval_Cholas"
       }
     ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kulottunga-ii",
+    "to": "person:vikrama-chola",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kulottunga_II"
+      }
+    ]
   }
 ]

@@ -3385,5 +3385,75 @@
         "url": "https://en.wikipedia.org/wiki/Tharangambadi"
       }
     ]
+  },
+  {
+    "id": "place:muzaffarpur",
+    "type": "place",
+    "name": "Muzaffarpur",
+    "lat": 26.12,
+    "lon": 85.39,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muzaffarpur"
+      }
+    ]
+  },
+  {
+    "id": "place:san-francisco",
+    "type": "place",
+    "name": "San Francisco",
+    "lat": 37.77,
+    "lon": -122.42,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ghadar_Movement"
+      }
+    ]
+  },
+  {
+    "id": "place:aror",
+    "type": "place",
+    "name": "Aror (Alor)",
+    "lat": 27.65,
+    "lon": 68.95,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aror"
+      }
+    ]
+  },
+  {
+    "id": "place:chavand",
+    "type": "place",
+    "name": "Chavand",
+    "lat": 24.27,
+    "lon": 73.63,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chavand"
+      }
+    ]
+  },
+  {
+    "id": "place:amroha",
+    "type": "place",
+    "name": "Amroha",
+    "lat": 28.9,
+    "lon": 78.47,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amroha"
+      }
+    ]
   }
 ]

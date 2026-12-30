@@ -137,5 +137,28 @@
         "url": "https://en.wikipedia.org/wiki/Early_Pandyan_kingdom"
       }
     ]
+  },
+  {
+    "id": "polity:indo-scythian",
+    "type": "polity",
+    "name": "Indo-Scythian kingdom",
+    "rulerWord": "King",
+    "numbered": false,
+    "from": {
+      "value": "-0085",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "0010",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indo-Scythians"
+      }
+    ]
   }
 ]

@@ -258,7 +258,7 @@
     "type": "fought_in",
     "from": "person:maues",
     "to": "event:maues-taxila-80",
-    "side": "polity:western-satraps",
+    "side": "polity:indo-scythian",
     "role": "commander",
     "sources": [
       {

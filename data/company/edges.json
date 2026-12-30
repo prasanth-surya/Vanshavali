@@ -741,6 +741,19 @@
     ]
   },
   {
+    "type": "fought_in",
+    "from": "polity:east-india-company",
+    "to": "event:arrah-1857",
+    "side": "polity:east-india-company",
+    "role": "army",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Arrah"
+      }
+    ]
+  },
+  {
     "type": "happened_at",
     "from": "event:jhansi-1858",
     "to": "place:jhansi",
@@ -1017,6 +1030,17 @@
       {
         "ref": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Koregaon"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:charles-canning",
+    "to": "person:lord-elgin-8th",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/James_Bruce,_8th_Earl_of_Elgin"
       }
     ]
   }

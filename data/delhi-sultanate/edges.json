@@ -1221,7 +1221,7 @@
   {
     "type": "happened_at",
     "from": "event:amroha-1305",
-    "to": "place:delhi",
+    "to": "place:amroha",
     "sources": [
       {
         "ref": "wikidata",

@@ -507,17 +507,6 @@
   },
   {
     "type": "succeeded_by",
-    "from": "person:kalasha",
-    "to": "person:harsha-kashmir",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
-      }
-    ]
-  },
-  {
-    "type": "succeeded_by",
     "from": "person:harsha-kashmir",
     "to": "person:uchchala",
     "sources": [
@@ -551,17 +540,6 @@
   },
   {
     "type": "spouse_of",
-    "from": "person:rinchan",
-    "to": "person:kota-rani",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Kota_Rani"
-      }
-    ]
-  },
-  {
-    "type": "succeeded_by",
     "from": "person:rinchan",
     "to": "person:kota-rani",
     "sources": [

@@ -729,7 +729,7 @@
   {
     "type": "happened_at",
     "from": "event:pratap-death-1597",
-    "to": "place:gogunda",
+    "to": "place:chavand",
     "sources": [
       {
         "ref": "wikipedia",

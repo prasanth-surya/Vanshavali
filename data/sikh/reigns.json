@@ -35,7 +35,7 @@
       "certainty": "estimated"
     },
     "end": {
-      "value": "1552-03-29",
+      "value": "1552-03-26",
       "precision": "day",
       "certainty": "estimated"
     },
@@ -54,7 +54,7 @@
     "person": "person:guru-amar-das",
     "polity": "polity:sikh-gurus",
     "start": {
-      "value": "1552-04-26",
+      "value": "1552-03-26",
       "precision": "day",
       "certainty": "estimated"
     },

@@ -149,7 +149,7 @@
       "precision": "day",
       "certainty": "estimated"
     },
-    "summary": "The soldiers from Meerut reached Delhi, killed the British there and asked the 82-year-old poet-emperor to lead them. He agreed. For four months Delhi was the rebels' capital.",
+    "summary": "The soldiers from Meerut reached Delhi, killed the British there and asked the 81-year-old poet-emperor to lead them. He agreed. For four months Delhi was the rebels' capital.",
     "significance": 3,
     "sources": [
       {
@@ -258,7 +258,7 @@
     },
     "against": "East India Company",
     "winners": [
-      "Rebels"
+      "polity:east-india-company"
     ]
   },
   {

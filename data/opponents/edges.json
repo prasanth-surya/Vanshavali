@@ -40,19 +40,6 @@
   },
   {
     "type": "fought_in",
-    "from": "person:aurangzeb",
-    "to": "event:jinji-1690",
-    "side": "polity:mughal-empire",
-    "role": "commander",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Siege_of_Jinji"
-      }
-    ]
-  },
-  {
-    "type": "fought_in",
     "from": "person:asaf-jah-ii",
     "to": "event:kharda-1795",
     "side": "polity:hyderabad",
@@ -61,19 +48,6 @@
       {
         "ref": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Kharda"
-      }
-    ]
-  },
-  {
-    "type": "fought_in",
-    "from": "person:marquess-of-hastings",
-    "to": "event:khadki-1817",
-    "side": "polity:east-india-company",
-    "role": "commander",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Battle_of_Khadki"
       }
     ]
   },
@@ -217,6 +191,32 @@
       {
         "ref": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/Battle_of_Gujrat"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "polity:east-india-company",
+    "to": "event:khadki-1817",
+    "side": "polity:east-india-company",
+    "role": "army",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Khadki"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "polity:mughal-empire",
+    "to": "event:jinji-1690",
+    "side": "polity:mughal-empire",
+    "role": "army",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Siege_of_Jinji"
       }
     ]
   }

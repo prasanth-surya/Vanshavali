@@ -1001,7 +1001,7 @@
       "calendar": "gregorian"
     },
     "gender": "f",
-    "hook": "Humayun's wife and Akbar's mother. She had Humayun's tomb built in Delhi.",
+    "hook": "Humayun's wife and Akbar's mother.",
     "epithet": "Akbar's mother"
   },
   {
@@ -2232,12 +2232,6 @@
       }
     ],
     "wikidata": "Q3918316",
-    "died": {
-      "value": "1631-06-17",
-      "precision": "day",
-      "certainty": "estimated",
-      "calendar": "gregorian"
-    },
     "gender": "f"
   },
   {

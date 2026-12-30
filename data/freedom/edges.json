@@ -68,7 +68,7 @@
   {
     "type": "happened_at",
     "from": "event:khudiram-1908",
-    "to": "place:calcutta",
+    "to": "place:muzaffarpur",
     "sources": [
       {
         "ref": "wikipedia",
@@ -90,7 +90,7 @@
   {
     "type": "happened_at",
     "from": "event:ghadar-1913",
-    "to": "place:london",
+    "to": "place:san-francisco",
     "sources": [
       {
         "ref": "wikipedia",
