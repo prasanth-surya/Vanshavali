@@ -77,7 +77,7 @@ export type TreeEdge = { id: string; source: string; target: string; kind: "chil
 // A battle for the battle view: the two (or more) sides and who fought
 // on each. Fighters may be people outside the family tree.
 // A person's war, as the card's hover list tells it: when, and against whom.
-export type BattleRef = Ref & { when: string; against: string; outcome?: string };
+export type BattleRef = Ref & { when: string; against: string; outcome?: string; big?: boolean }; // big: one of the wars every school book has
 export type Fighter = Ref & { role: Role; lived: string; portrait?: string; rankWord?: string };
 export type Side = { label: string; people: Fighter[] };
 export type BattleView = { id: string; name: string; kind: string; date: string; place?: string; outcome?: string; summary: string; sides: Side[]; href: string };
@@ -390,6 +390,7 @@ export function buildTree(g: Graph, rootId = ROOT, scope: Scope = "house", only?
           when: e.end ? `${formatHDate(e.date)} – ${formatHDate(e.end)}` : formatHDate(e.date),
           against: sides.join(", "),
           outcome: e.outcome,
+          big: e.significance === 3 || undefined,
         };
       });
     const spouses = g.edges

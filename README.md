@@ -2,7 +2,7 @@
 
 Indian history as family trees. Every ruling house from the Harappan cities to 1947 drawn on one canvas, on a shared year axis, so you can see who was alive at the same time. A second page lists all the wars down the years. Click on anyone to read who they were.
 
-There is also a "this year" slider (pick 1526 and see who was alive), a page to compare two rulers side by side, and a ten-question quiz built from the same data. On a phone the canvas turns into a list, chapter by chapter.
+There is also a "this year" slider (pick 1526 and see who was alive), a page to compare two rulers side by side, and a ten-question quiz built from the same data. Every chapter has a tour: press "Take the tour" and the canvas walks you from ruler to war to ruler, in order, with Back and Next (the short tour is the rulers and the big wars; the full one is everyone). On a phone the canvas turns into a list, chapter by chapter, and the tour becomes a card you swipe.
 
 I started this because I could never remember who came after whom. Vanshavali is the old word for a list of kings in order, which is basically what this is.
 

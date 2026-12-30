@@ -2,6 +2,7 @@
 
 import { ArrowRight, Check, GraduationCap, RotateCcw, X } from "lucide-react";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Switch } from "@/app/_tree/switches";
 import type { Question, Quiz as QuizData } from "@/lib/quiz";
@@ -19,7 +20,12 @@ const KINDS: { key: Question["kind"]; word: string }[] = [
 // Ten questions a round, one at a time: tap an answer, see the right one
 // and the line to remember, move on. A chapter can be chosen to revise one period.
 export function Quiz({ quiz }: { quiz: QuizData }) {
-  const [chapter, setChapter] = useState<string>("all");
+  // ?chapter=mughal (from a tour's last stop) opens on that chapter, where it has enough questions.
+  const params = useSearchParams();
+  const [chapter, setChapter] = useState<string>(() => {
+    const want = params.get("chapter") ? `chapter:${params.get("chapter")}` : null;
+    return want && quiz.questions.filter((q) => q.chapter === want).length >= ROUND ? want : "all";
+  });
   const [round, setRound] = useState<Question[]>([]);
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);

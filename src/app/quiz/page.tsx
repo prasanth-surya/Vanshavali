@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { getGraph } from "@/lib/graph";
 import { buildQuiz } from "@/lib/quiz";
 import { Quiz } from "./quiz";
@@ -10,5 +11,9 @@ export const metadata: Metadata = {
 
 // The quiz: the whole question bank is built here once; the page picks ten at a time.
 export default function QuizPage() {
-  return <Quiz quiz={buildQuiz(getGraph())} />;
+  return (
+    <Suspense fallback={<main className="min-h-dvh bg-bg" />}>
+      <Quiz quiz={buildQuiz(getGraph())} />
+    </Suspense>
+  );
 }

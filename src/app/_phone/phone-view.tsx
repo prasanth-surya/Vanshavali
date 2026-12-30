@@ -1,16 +1,16 @@
 "use client";
 
-import { ChevronDown, Crown, Swords } from "lucide-react";
+import { ChevronDown, Crown, Footprints, Swords } from "lucide-react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import { Portrait } from "@/components/portrait";
-import { ordinal } from "@/components/history-ui";
-import { roleLabel } from "@/app/_tree/nodes";
 import { Find } from "@/app/_tree/find";
 import { FamousToggle, Switch } from "@/app/_tree/switches";
 import { chapterTone } from "@/lib/tree/tones";
-import { consortWord, type TreeNode } from "@/lib/tree/tree";
+import type { TreeNode } from "@/lib/tree/tree";
+import { rankOf } from "@/lib/tree/tour";
+import { PhoneTour } from "./phone-tour";
 import type { CanvasWorld } from "@/lib/tree/world";
 
 // The phone view of the people canvas: the chapters as a list of cards,
@@ -18,9 +18,12 @@ import type { CanvasWorld } from "@/lib/tree/world";
 // tap on a person goes to their page. Same data as the canvas, no panning.
 export function PhoneView({ all, famous }: { all: CanvasWorld; famous: CanvasWorld }) {
   const router = useRouter();
+  const params = useSearchParams();
   const [famousOnly, setFamousOnly] = useState(true);
   const world = famousOnly ? famous : all;
   const [open, setOpen] = useState<string | null>(null);
+  // The tour of one chapter, over the list. ?tour=mughal opens on it.
+  const [tour, setTour] = useState<string | null>(() => (params.get("tour") ? `chapter:${params.get("tour")}` : null));
   const byChapter = useMemo(() => {
     const m = new Map<string, TreeNode[]>();
     for (const n of world.people) m.set(world.chapterOf[n.id], [...(m.get(world.chapterOf[n.id]) ?? []), n]);
@@ -32,7 +35,7 @@ export function PhoneView({ all, famous }: { all: CanvasWorld; famous: CanvasWor
     return m;
   }, [world]);
   const byYear = (a: { year?: number }, b: { year?: number }) => (a.year ?? 9999) - (b.year ?? 9999);
-  const rank = (n: TreeNode) => (n.role === "emperor" ? `${n.order ? `${ordinal(n.order)} ` : ""}${n.rankWord ?? "Emperor"}` : n.role === "consort" ? (n.roleWord ?? consortWord(n.rankWord, n.gender)) : (n.role === "person" && n.roleWord) || roleLabel[n.role]);
+  const rank = rankOf;
 
   return (
     <main className="mx-auto min-h-dvh w-full max-w-xl px-3 pt-3 pb-16">
@@ -77,6 +80,10 @@ export function PhoneView({ all, famous }: { all: CanvasWorld; famous: CanvasWor
               {isOpen && (
                 <div className="border-t bg-card/70 px-3 pt-2 pb-3" style={{ borderColor: tone.line }}>
                   <p className="px-1 py-2 text-[13px] leading-snug text-fg/80">{c.hook}</p>
+                  <button type="button" onClick={() => setTour(c.id)} className="mx-1 mb-1 inline-flex h-10 w-[calc(100%-0.5rem)] items-center justify-center gap-2 rounded-xl border text-[14px] font-semibold" style={{ borderColor: tone.line, color: tone.ink }}>
+                    <Footprints className="size-4" aria-hidden="true" />
+                    Take the tour
+                  </button>
                   {rulers.length > 0 && <Group title="Rulers, in order" people={rulers} rank={rank} />}
                   {others.length > 0 && <Group title="Family and others" people={others} rank={rank} />}
                   {events.length > 0 && (
@@ -100,6 +107,7 @@ export function PhoneView({ all, famous }: { all: CanvasWorld; famous: CanvasWor
           );
         })}
       </ol>
+      {tour && <PhoneTour world={world} chapter={tour} short={famousOnly} onShort={setFamousOnly} onChapter={setTour} onClose={() => setTour(null)} />}
     </main>
   );
 }

@@ -1,12 +1,14 @@
 "use client";
 
 import { Handle, Position, useViewport, type Node, type NodeProps } from "@xyflow/react";
-import { BookOpen, Flag, Hourglass, Landmark, Pickaxe, Scroll, Skull, Swords } from "lucide-react";
+import { BookOpen, Flag, Footprints, Hourglass, Landmark, Pickaxe, Scroll, Skull, Swords } from "lucide-react";
 import Image from "next/image";
 import type { EventCard as EventCardData } from "@/lib/tree/world";
 import { chapterTone } from "@/lib/tree/tones";
 import { asset } from "@/lib/base";
+import { useContext } from "react";
 import type { Detail } from "./nodes";
+import { TourContext } from "./quiet";
 
 // The chapter box: a period or a house. Zoomed out it is the only thing
 // drawn, as a cover with the title, the years, one line and a few faces;
@@ -22,8 +24,9 @@ export function YearRuleAcross({ data }: NodeProps<YearRuleAcrossNode>) {
 }
 export type EventCardNode = Node<EventCardData & { detail: Detail }, "event">;
 
-export function ChapterBox({ data }: NodeProps<ChapterBoxNode>) {
+export function ChapterBox({ id, data }: NodeProps<ChapterBoxNode>) {
   const world = data.detail === "world";
+  const startTour = useContext(TourContext);
   // Type scales with the box so the cover reads at any zoom.
   const unit = Math.max(24, Math.min(data.width / 30, data.height / 11));
   const tone = chapterTone(data.order);
@@ -49,9 +52,22 @@ export function ChapterBox({ data }: NodeProps<ChapterBoxNode>) {
         </div>
       ) : (
         <>
-          <div className="absolute top-0 left-0 flex items-baseline gap-5 px-14 pt-10">
+          <div className="absolute top-0 right-0 left-0 flex items-center gap-5 px-14 pt-8">
             <h2 className="text-[44px] leading-none font-bold tracking-tight" style={{ color: tone.ink }}>{data.title}</h2>
             <p className="text-[26px] font-bold tracking-wider uppercase" style={{ color: tone.ink, opacity: 0.8 }}>{data.years}</p>
+            {/* The walk through this chapter, stop by stop. */}
+            <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation();
+                startTour(id);
+              }}
+              className="nodrag nopan ml-auto inline-flex shrink-0 items-center gap-3 rounded-full border-[3px] bg-card/60 px-7 py-2.5 text-[26px] leading-none font-bold transition-colors hover:bg-card"
+              style={{ borderColor: tone.line, color: tone.ink }}
+            >
+              <Footprints className="size-[26px]" aria-hidden="true" />
+              Take the tour
+            </button>
           </div>
           {/* The years of the rules crossing this box, at its left edge. */}
           {(data.years_ ?? []).map((t) => (

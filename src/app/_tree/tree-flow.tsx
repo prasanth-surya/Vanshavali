@@ -15,7 +15,7 @@ import {
   type OnNodesChange,
   type Viewport,
 } from "@xyflow/react";
-import { Crown, Eye, EyeOff, Menu, Swords, X } from "lucide-react";
+import { Crown, Eye, EyeOff, Footprints, Menu, Swords, X } from "lucide-react";
 import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { type Tree, type TreeNode } from "@/lib/tree/tree";
@@ -27,7 +27,9 @@ import { relatedTo } from "./highlight";
 import { PersonCard, type Detail, type PersonCardNode } from "./nodes";
 import { EventPanel, HoverCard } from "./panels";
 import { Panel } from "./panel";
-import { QuietContext, ShowAllContext } from "./quiet";
+import { QuietContext, ShowAllContext, TourContext } from "./quiet";
+import { buildTour, chapterSlug, nextChapter } from "@/lib/tree/tour";
+import { TourBar } from "./tour-bar";
 import { FamousToggle, LinesButton, Switch, YearPicker } from "./switches";
 import { chapterTone } from "@/lib/tree/tones";
 import { YearRail } from "./year-rail";
@@ -129,6 +131,22 @@ function Inner({ worlds }: { worlds: Worlds }) {
   }, [world, byId]);
   const [chosen, setChosen] = useState<string | null>(null);
   const [chosenEvent, setChosenEvent] = useState<string | null>(null);
+  // The tour: one chapter walked stop by stop. ?tour=mughal&step=3 opens on a stop.
+  const [tour, setTour] = useState<{ chapter: string; i: number } | null>(() => {
+    const t = params.get("tour");
+    if (!t) return null;
+    const n = Number(params.get("step") ?? 1);
+    return { chapter: `chapter:${t}`, i: Number.isNaN(n) ? 0 : Math.max(0, n - 1) };
+  });
+  const tourChapter = tour?.chapter ?? null;
+  // The short tour is the famous canvas's; the full one walks everyone's.
+  const tourSteps = useMemo(() => (tourChapter ? buildTour(world, tourChapter, famousOnly) : []), [world, tourChapter, famousOnly]);
+  const tourAt = tour ? Math.min(tour.i, tourSteps.length) : 0;
+  const step = tour && tourSteps.length ? tourSteps[tourAt] : undefined;
+  // The card lit up: the chosen one, else the tour's stop.
+  const focus = chosen ?? (step && (step.kind === "person" || step.kind === "war") ? step.focus : null);
+  const tourEvent = step?.kind === "event" ? step.focus : null;
+  const focusEvent = chosenEvent ?? tourEvent;
   // The canvas ends a little past its content: no panning off into nothing.
   const extent = useMemo<[[number, number], [number, number]]>(() => {
     const top = Math.min(0, ...world.chapters.map((c) => c.y), ...world.ticks.map((t) => t.y));
@@ -151,10 +169,10 @@ function Inner({ worlds }: { worlds: Worlds }) {
   // While a card's own wars list is open, the quick-look card steps aside.
   const [quiet, setQuiet] = useState(false);
   const related = useMemo(() => {
-    if (!chosen) return null;
-    const t = treeOf.get(chosen);
-    return t ? relatedTo(t, chosen) : { near: new Set([chosen]), line: new Set<string>() };
-  }, [treeOf, chosen]);
+    if (!focus) return null;
+    const t = treeOf.get(focus);
+    return t ? relatedTo(t, focus) : { near: new Set([focus]), line: new Set<string>() };
+  }, [treeOf, focus]);
 
   // The cards' data objects change only with the world and the zoom, so a
   // click or a hover re-renders the chosen cards, not every card on screen.
@@ -203,15 +221,15 @@ function Inner({ worlds }: { worlds: Worlds }) {
   const treeNodes = useMemo<CanvasNode[]>(() => {
     const out: CanvasNode[] = baseNodes.map((n) =>
         n.type === "person"
-          ? { ...n, selected: n.id === chosen, className: related !== null ? (related.near.has(n.id) ? "near" : related.line.has(n.id) ? "line" : "faded") : year !== null ? (alive(n.data as unknown as TreeNode, year) ? undefined : "faded") : undefined }
+          ? { ...n, selected: n.id === focus, className: related !== null ? (related.near.has(n.id) ? "near" : related.line.has(n.id) ? "line" : "faded") : year !== null ? (alive(n.data as unknown as TreeNode, year) ? undefined : "faded") : tourEvent ? "faded" : undefined }
           : n.type === "event"
-            ? { ...n, selected: n.id === chosenEvent, className: year !== null && related === null && Math.abs((n.data as EventCardData).year - year) > 2 ? "faded" : undefined }
+            ? { ...n, selected: n.id === focusEvent, className: (year !== null && related === null && Math.abs((n.data as EventCardData).year - year) > 2) || (tourEvent !== null && n.id !== tourEvent) ? "faded" : undefined }
             : n,
     );
     // The chosen year as a solid line right across the canvas.
     if (year !== null) out.push({ id: "rule:this-year", type: "rule" as const, position: { x: -320, y: yOfYear(year) }, data: { label: year < 0 ? `${-year} BCE` : `${year}`, width: world.w + 400, detail: far ? "world" : detail, labelled: true, accent: true }, selectable: false, focusable: false, draggable: false, zIndex: 20 } as YearRuleNode);
     return out;
-  }, [baseNodes, chosen, chosenEvent, related, year, alive, yOfYear, world.w, far, detail]);
+  }, [baseNodes, focus, focusEvent, tourEvent, related, year, alive, yOfYear, world.w, far, detail]);
   // The bar each parent's children hang from, just above the highest child.
   const busOf = useMemo(() => {
     const m = new Map<string, number>();
@@ -230,14 +248,14 @@ function Inner({ worlds }: { worlds: Worlds }) {
         // A stacked sibling's line belongs to the parent (via) as much as to
         // the card above it.
         const owner = e.via ?? e.source;
-        const near = related !== null && (owner === chosen || e.source === chosen || e.target === chosen);
+        const near = related !== null && (owner === focus || e.source === focus || e.target === focus);
         // Resting on a card lights its own lines so they can be followed
         // through the crowd of other families' lines.
         const hot = !near && hoverId !== null && (owner === hoverId || e.source === hoverId || e.target === hoverId);
         const line = related !== null && !near && e.kind !== "marriage" && (related.near.has(e.source) || related.line.has(e.source)) && (related.near.has(e.target) || related.line.has(e.target));
         // Labels on the lines of the chosen or hovered person: what each
         // child is to them, and "married" on the line to a spouse.
-        const mine = owner === chosen || owner === hoverId;
+        const mine = owner === focus || owner === hoverId;
         const child = e.kind === "child" && mine ? byId.get(e.target) : undefined;
         const label = child ? (child.role === "princess" ? "daughter" : child.role === "person" ? "child" : "son") : undefined;
         const lit = near || hot;
@@ -260,7 +278,7 @@ function Inner({ worlds }: { worlds: Worlds }) {
           focusable: false,
         };
       });
-  }, [world, chosen, related, byId, hoverId, detail, covered, hiddenChapters, oneLine, busOf]);
+  }, [world, focus, related, byId, hoverId, detail, covered, hiddenChapters, oneLine, busOf]);
 
   const fitChapter = useCallback(
     (id: string) => {
@@ -349,6 +367,72 @@ function Inner({ worlds }: { worlds: Worlds }) {
     },
     [fitAll],
   );
+  // The tour. Starting one closes the drawer and the year view; each stop
+  // clears the chosen card so the stop's own card is the one lit up.
+  const startTour = useCallback((chapterId: string) => {
+    setTour({ chapter: chapterId, i: 0 });
+    setChosen(null);
+    setChosenEvent(null);
+    setMenuOpen(false);
+    setYear(null);
+  }, []);
+  const goTo = useCallback((i: number) => {
+    setChosen(null);
+    setChosenEvent(null);
+    setTour((t) => (t ? { ...t, i: Math.max(0, i) } : t));
+  }, []);
+  const endTour = useCallback(() => {
+    setTour(null);
+    setChosen(null);
+    setChosenEvent(null);
+  }, []);
+  // Short to full or back: the same stop where it exists, else the nearest year.
+  const setTourShort = useCallback(
+    (short: boolean) => {
+      if (!tour) return;
+      const next = buildTour(short ? worlds.famous : worlds.all, tour.chapter, short);
+      const cur = tourSteps[tourAt];
+      let i = cur ? next.findIndex((s) => s.key === cur.key) : 0;
+      if (i < 0 && cur) i = Math.max(0, next.findIndex((s) => s.year >= cur.year));
+      setTour({ chapter: tour.chapter, i: Math.max(0, i) });
+      setFamousOnly(short);
+      setChosen(null);
+      setChosenEvent(null);
+    },
+    [tour, tourSteps, tourAt, worlds],
+  );
+  // Each stop: the chapter opens on its box, a person or war flies to the
+  // card, which lands above the bar along the bottom.
+  // (A moment later: on a fresh load, or after a switch to everyone, the
+  // canvas fits itself first and would undo the flight.)
+  useEffect(() => {
+    if (!step) return;
+    const t = setTimeout(() => {
+      if (step.kind === "chapter") {
+        fitChapter(step.focus);
+        return;
+      }
+      const n = byId.get(step.focus) ?? eventsById.get(step.focus);
+      if (!n) return;
+      const zoom = 0.9;
+      flow.setCenter(n.x + n.w / 2, n.y + n.h / 2 + 90 / zoom, { zoom, duration: 650 });
+    }, 260);
+    return () => clearTimeout(t);
+  }, [step, byId, eventsById, flow, fitChapter]);
+  // The address follows the tour, so a stop can be shared.
+  useEffect(() => {
+    const url = new URL(window.location.href);
+    const had = url.searchParams.has("tour");
+    if (tour) {
+      url.searchParams.set("tour", chapterSlug(tour.chapter));
+      url.searchParams.set("step", String(tourAt + 1));
+    } else if (had) {
+      url.searchParams.delete("tour");
+      url.searchParams.delete("step");
+    } else return;
+    window.history.replaceState(window.history.state, "", url);
+  }, [tour, tourAt]);
+
   // A link from a page opens with that person, event or chapter in view;
   // someone not among the famous brings everyone with them.
   const wanted = params.get("focus");
@@ -376,15 +460,19 @@ function Inner({ worlds }: { worlds: Worlds }) {
     const onKey = (e: KeyboardEvent) => {
       if ((e.target as HTMLElement | null)?.tagName === "INPUT") return;
       if (e.key === "Escape") {
+        if (tour && !chosen && !chosenEvent && !menuOpen) endTour();
         setChosen(null);
         setChosenEvent(null);
         setMenuOpen(false);
       }
       if (e.key === "f" || e.key === "F") fitAll();
+      // On the tour the arrow keys step through it.
+      if (tour && e.key === "ArrowRight") goTo(Math.min(tourAt + 1, tourSteps.length));
+      if (tour && e.key === "ArrowLeft") goTo(tourAt - 1);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [flow, fitAll]);
+  }, [flow, fitAll, tour, tourAt, tourSteps.length, goTo, endTour, chosen, chosenEvent, menuOpen]);
 
   const onMove = useCallback((_: unknown, vp: Viewport) => {
     const next: Detail = vp.zoom < COMPACT_BELOW ? "compact" : "full";
@@ -458,6 +546,7 @@ function Inner({ worlds }: { worlds: Worlds }) {
     <div className="fixed inset-0 bg-bg">
       <QuietContext value={setQuiet}>
       <ShowAllContext value={showAll}>
+      <TourContext value={startTour}>
       <ReactFlow
         nodes={treeNodes}
         edges={treeEdges}
@@ -513,6 +602,7 @@ function Inner({ worlds }: { worlds: Worlds }) {
           </FlowPanel>
         )}
       </ReactFlow>
+      </TourContext>
       </ShowAllContext>
       </QuietContext>
       {menuOpen && (
@@ -531,7 +621,7 @@ function Inner({ worlds }: { worlds: Worlds }) {
               <X className="size-5" aria-hidden="true" />
             </button>
           </div>
-          <p className="mt-1 text-[13px] text-muted">Oldest at the top. Zoom in on a chapter to see its people. Click a card to see who they were.</p>
+          <p className="mt-1 text-[13px] text-muted">Oldest at the top. Zoom in on a chapter to see its people. Click a card to see who they were, or take a chapter&apos;s tour.</p>
           <Switch current="people" />
           <FamousToggle on={famousOnly} onChange={toggleFamous} note={`${worlds.famous.people.length} people to remember`} />
           <LinesButton one={oneLine} onChange={setOneLine} />
@@ -564,6 +654,9 @@ function Inner({ worlds }: { worlds: Worlds }) {
                     </span>
                     <span className="shrink-0 text-[11px] text-muted tabular-nums">{c.years}</span>
                   </button>
+                  <button type="button" onClick={() => { if (off) toggleChapter(c.id); startTour(c.id); }} aria-label={`Take the tour of ${c.title}`} title="Take the tour" className="grid size-8 shrink-0 place-items-center rounded-lg text-muted transition-colors hover:bg-fg/8 hover:text-fg">
+                    <Footprints className="size-4" aria-hidden="true" />
+                  </button>
                   <button type="button" onClick={() => toggleChapter(c.id)} aria-pressed={!off} aria-label={off ? `Show ${c.title}` : `Hide ${c.title}`} className="grid size-8 shrink-0 place-items-center rounded-lg text-muted transition-colors hover:bg-fg/8 hover:text-fg">
                     {off ? <EyeOff className="size-4" aria-hidden="true" /> : <Eye className="size-4" aria-hidden="true" />}
                   </button>
@@ -591,6 +684,11 @@ function Inner({ worlds }: { worlds: Worlds }) {
         </aside>
         </>
       )}
+      {tour && tourSteps.length > 0 && (() => {
+        const c = world.chapters.find((x) => x.id === tour.chapter)!;
+        const after = nextChapter(world, tour.chapter);
+        return <TourBar title={c.title} order={c.order} steps={tourSteps} i={tourAt} short={famousOnly} onStep={goTo} onShort={setTourShort} onClose={endTour} next={after ? { id: after.id, title: after.title } : undefined} onNext={startTour} quizHref={`/quiz/?chapter=${chapterSlug(tour.chapter)}`} />;
+      })()}
       {chosenNode && <Panel node={chosenNode} onClose={() => setChosen(null)} onJump={jump} />}
       {chosenCard && <EventPanel card={chosenCard} chapter={chapterFor(world, chosenCard.id)?.title} onClose={() => setChosenEvent(null)} />}
     </div>
