@@ -305,7 +305,15 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
       >
         <Background variant={BackgroundVariant.Dots} gap={22} size={1.6} />
         <YearRail ticks={map.ticks} ages={map.ages} across={across} />
-        <Controls showInteractive={false} position="bottom-left" />
+        <Controls showInteractive={false} position="bottom-right" />
+        {/* The key, bottom left, clear of the year rail (and above it when the years run across). */}
+        <FlowPanel position="bottom-left" className={`!m-3 max-md:hidden ${across ? "!mb-[76px]" : "md:!ml-[104px]"}`}>
+          <div className="rounded-xl border border-border bg-card/92 px-3 py-2 shadow-[0_6px_20px_-10px_rgb(0_0_0/0.35)] backdrop-blur-md">
+            <ul className="flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted" aria-label="Key">
+              <li className="inline-flex items-center gap-1.5"><span className="inline-block rounded-full border border-accent/40 bg-accent/8 px-1.5 text-[10px] font-bold text-accent">2 of 3</span> part of a series</li>
+            </ul>
+            </div>
+        </FlowPanel>
         <FlowPanel position="top-left" className={`!m-3 flex flex-col items-start gap-2 ${across ? "" : "md:!ml-[104px]"}`}>
           {who && (
             <Link href="/wars" className="inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-card px-2.5 py-1 text-[12px] font-semibold text-accent shadow-sm hover:bg-accent/10">
@@ -325,8 +333,8 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
       </ReactFlow>
       {menuOpen && (
         <>
-        <button type="button" aria-label="Close the menu" onClick={() => setMenuOpen(false)} className="absolute inset-0 z-[15] !cursor-default bg-fg/10" />
-        <aside aria-label="Guide" className={`panel-in absolute inset-y-3 left-3 z-20 flex w-[min(21rem,calc(100vw-24px))] flex-col overflow-y-auto rounded-2xl border border-border bg-card p-4 shadow-[0_16px_48px_-20px_rgb(0_0_0/0.5)]`}>
+        <button type="button" aria-label="Close the menu" onClick={() => setMenuOpen(false)} className="scrim-in absolute inset-0 z-[15] !cursor-default bg-fg/25" />
+        <aside aria-label="Guide" className={`drawer-in absolute inset-y-0 left-0 z-20 flex w-[min(21rem,calc(100vw-48px))] flex-col overflow-x-hidden overflow-y-auto border-r border-border bg-card p-4 shadow-[12px_0_40px_-20px_rgb(0_0_0/0.45)]`}>
           <div className="flex items-start justify-between gap-3">
             <div>
               <p className="text-xs text-muted">Vanshavali · the history of India</p>
@@ -345,9 +353,6 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
           <p className="mt-2 text-[12px] text-muted tabular-nums" role="status">
             {shownCount === wars.length ? `${wars.length} wars` : `${shownCount} of ${wars.length} wars`}
           </p>
-          <ul className="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted" aria-label="Key">
-            <li className="inline-flex items-center gap-1.5"><span className="inline-block rounded-full border border-accent/40 bg-accent/8 px-1.5 text-[10px] font-bold text-accent">2 of 3</span> part of a series</li>
-          </ul>
         </aside>
         </>
       )}
