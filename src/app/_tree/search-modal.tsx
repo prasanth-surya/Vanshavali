@@ -15,7 +15,7 @@ export function SearchButton({ onOpen, className = "" }: { onOpen: () => void; c
     <button type="button" onClick={onOpen} aria-label="Search" aria-haspopup="dialog" className={`inline-flex h-8 items-center gap-2 rounded-xl border border-border bg-bg px-2.5 text-[12px] text-muted transition-colors hover:border-fg/40 hover:text-fg ${className}`}>
       <Search className="size-3.5 shrink-0" aria-hidden="true" />
       <span className="max-sm:hidden">Search</span>
-      <kbd className="rounded-md border border-border bg-card px-1.5 py-px font-sans text-[10.5px] text-muted max-md:hidden">Ctrl K</kbd>
+      <kbd className="ml-auto rounded-md border border-border bg-card px-1.5 py-px font-sans text-[10.5px] text-muted max-md:hidden">Ctrl K</kbd>
     </button>
   );
 }
