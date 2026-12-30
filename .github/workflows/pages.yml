@@ -31,6 +31,7 @@ jobs:
         env:
           BASE_PATH: /Vanshavali
           NEXT_PUBLIC_BASE_PATH: /Vanshavali
+          SITE_URL: https://prasanth-surya.github.io/Vanshavali
       - uses: actions/upload-pages-artifact@v4
         with:
           path: out

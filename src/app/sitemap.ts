@@ -1,12 +1,11 @@
 import type { MetadataRoute } from "next";
 import { getGraph } from "@/lib/graph";
 import { regions } from "@/lib/regions";
+import { site } from "@/lib/site";
 import { allOf, idToSlug } from "@/lib/graph/queries";
 import type { Event, Person } from "@/lib/graph/types";
 
 export const dynamic = "force-static";
-
-const site = "https://prasanth-surya.github.io/Vanshavali";
 
 // Every page of the site, for search engines: the four views and each person and war.
 export default function sitemap(): MetadataRoute.Sitemap {
