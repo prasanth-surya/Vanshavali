@@ -27,6 +27,7 @@ import { useAllWorld } from "./use-all-world";
 import { ChapterBox, EventCard, RowLabel, YearRule, type ChapterBoxNode, type EventCardNode, type RowLabelNode, type YearRuleNode } from "./chapter-nodes";
 import { edgeTypes, MARKER, TreeMarkers } from "./edges";
 import { SearchModal, useSearchShortcut } from "./search-modal";
+import { useDrawer } from "./use-drawer";
 import { Navbar, NAV_H } from "@/components/navbar";
 import { relatedTo } from "./highlight";
 import { PersonCard, type Detail, type PersonCardNode } from "./nodes";
@@ -80,14 +81,16 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
   // Someone to fly to once the canvas has switched to everyone.
   const [pending, setPending] = useState<string | null>(null);
   // The guide drawer, the search modal, and the chapters the reader has switched off.
-  const [menuOpen, setMenuOpen] = useState(false);
+  const menu = useDrawer();
+  const menuOpen = menu.open;
+  const hideMenu = menu.hide;
   const [searchOpen, setSearchOpen] = useState(false);
   // Opening the search also fetches everyone, so the results are not only the famous.
   const openSearch = useCallback(() => {
-    setMenuOpen(false);
+    hideMenu();
     setSearchOpen(true);
     if (!loaded) void loadAll();
-  }, [loaded, loadAll]);
+  }, [loaded, loadAll, hideMenu]);
   const closeSearch = useCallback(() => setSearchOpen(false), []);
   useSearchShortcut(openSearch);
   const [hiddenChapters, setHiddenChapters] = useState<Set<string>>(() => new Set());
@@ -459,9 +462,9 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
     setTour({ chapter: chapterId, i: 0 });
     setChosen(null);
     setChosenEvent(null);
-    setMenuOpen(false);
+    hideMenu();
     setYear(null);
-  }, []);
+  }, [hideMenu]);
   const goTo = useCallback((i: number) => {
     setChosen(null);
     setChosenEvent(null);
@@ -559,7 +562,7 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
   }, [worlds]);
   const pickFound = useCallback(
     (it: FindItem) => {
-      setMenuOpen(false);
+      hideMenu();
       if (it.kind === "chapter") {
         if (hiddenChapters.has(it.id)) toggleChapter(it.id);
         setTimeout(() => fitChapter(it.id), hiddenChapters.has(it.id) ? 80 : 0);
@@ -567,7 +570,7 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
       else if (byId.has(it.id)) jump(it.id);
       else showAll(it.id);
     },
-    [hiddenChapters, toggleChapter, fitChapter, router, byId, jump, showAll],
+    [hiddenChapters, toggleChapter, fitChapter, router, byId, jump, showAll, hideMenu],
   );
 
   // Opened with ?year=: start on that year, close enough to read the cards.
@@ -587,7 +590,7 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
         if (tour && !chosen && !chosenEvent && !menuOpen) endTour();
         setChosen(null);
         setChosenEvent(null);
-        setMenuOpen(false);
+        hideMenu();
       }
       if (e.key === "f" || e.key === "F") fitAll();
       // On the tour the arrow keys step through it.
@@ -596,7 +599,7 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [flow, fitAll, tour, tourAt, tourSteps.length, goTo, endTour, chosen, chosenEvent, menuOpen]);
+  }, [flow, fitAll, tour, tourAt, tourSteps.length, goTo, endTour, chosen, chosenEvent, menuOpen, hideMenu]);
 
   const onMove = useCallback((_: unknown, vp: Viewport) => {
     const next: Detail = vp.zoom < COMPACT_BELOW ? "compact" : "full";
@@ -668,7 +671,7 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
 
   return (
     <>
-    <Navbar current="people" onMenu={() => setMenuOpen((o) => !o)} menuOpen={menuOpen} onSearch={openSearch} />
+    <Navbar current="people" onMenu={() => menu.toggle()} menuOpen={menuOpen} onSearch={openSearch} />
     <div className="fixed inset-x-0 bottom-0 bg-bg" style={{ top: NAV_H }}>
       <QuietContext value={setQuiet}>
       <ShowAllContext value={showAll}>
@@ -749,8 +752,8 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
       </QuietContext>
       {menuOpen && (
         <>
-        <button type="button" aria-label="Close the menu" onClick={() => setMenuOpen(false)} className="scrim-in absolute inset-0 z-[15] !cursor-default bg-fg/25" />
-        <aside aria-label="Guide" className="drawer-in absolute inset-y-0 left-0 z-20 flex w-[min(21rem,calc(100vw-48px))] flex-col overflow-x-hidden overflow-y-auto border-r border-border bg-card p-4 shadow-[12px_0_40px_-20px_rgb(0_0_0/0.45)]">
+        <button type="button" aria-label="Close the menu" onClick={() => hideMenu()} className={`${menu.closing ? "scrim-out" : "scrim-in"} absolute inset-0 z-[15] !cursor-default bg-fg/25`} />
+        <aside aria-label="Guide" className={`${menu.closing ? "drawer-out" : "drawer-in"} absolute inset-y-0 left-0 z-20 flex w-[min(21rem,calc(100vw-48px))] flex-col overflow-x-hidden overflow-y-auto border-r border-border bg-card p-4 shadow-[12px_0_40px_-20px_rgb(0_0_0/0.45)]`}>
           <div className="flex items-start justify-between gap-3">
             <div>
               <p className="text-xs text-muted">Vanshavali · the history of India</p>
@@ -759,7 +762,7 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
                 India&apos;s story, one canvas
               </h1>
             </div>
-            <button type="button" onClick={() => setMenuOpen(false)} aria-label="Close" className="-mt-1 -mr-2 grid size-9 shrink-0 place-items-center rounded-full text-muted transition-colors hover:bg-fg/8 hover:text-fg">
+            <button type="button" onClick={() => hideMenu()} aria-label="Close" className="-mt-1 -mr-2 grid size-9 shrink-0 place-items-center rounded-full text-muted transition-colors hover:bg-fg/8 hover:text-fg">
               <X className="size-5" aria-hidden="true" />
             </button>
           </div>

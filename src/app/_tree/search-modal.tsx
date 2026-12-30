@@ -75,23 +75,41 @@ export function SearchModal({
   const input = useRef<HTMLInputElement>(null);
   const listId = useId();
   const matches = matchItems(items, q, 14);
-  // Clear the box each time it opens, and take the focus.
+  // Stays mounted a moment after closing, for the way out.
+  const [shown, setShown] = useState(open);
+  const [closing, setClosing] = useState(false);
   useEffect(() => {
-    if (!open) return;
+    if (open) {
+      const t = setTimeout(() => {
+        setClosing(false);
+        setShown(true);
+        setQ("");
+        setActive(0);
+        input.current?.focus();
+      }, 0);
+      return () => clearTimeout(t);
+    }
+    const t0 = setTimeout(() => setClosing(true), 0);
     const t = setTimeout(() => {
-      setQ("");
-      setActive(0);
-      input.current?.focus();
-    }, 0);
-    return () => clearTimeout(t);
+      setShown(false);
+      setClosing(false);
+    }, 170);
+    return () => {
+      clearTimeout(t0);
+      clearTimeout(t);
+    };
   }, [open]);
+  // Take the focus once the box is in the page.
+  useEffect(() => {
+    if (shown && open) input.current?.focus();
+  }, [shown, open]);
   useEffect(() => {
     if (!open) return;
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [open, onClose]);
-  if (!open || typeof document === "undefined") return null;
+  if (!shown || typeof document === "undefined") return null;
 
   const pick = (it: FindItem) => {
     onClose();
@@ -102,8 +120,8 @@ export function SearchModal({
 
   return createPortal(
     <div className="fixed inset-0 z-[100]" role="dialog" aria-modal="true" aria-label="Search">
-      <button type="button" aria-label="Close search" onClick={onClose} className="absolute inset-0 !cursor-default bg-fg/25 backdrop-blur-[2px]" />
-      <div className="panel-in absolute inset-0 flex flex-col bg-card sm:inset-x-auto sm:top-[8vh] sm:left-1/2 sm:max-h-[80vh] sm:w-[min(40rem,calc(100vw-2rem))] sm:-translate-x-1/2 sm:rounded-2xl sm:border sm:border-border sm:shadow-[0_24px_64px_-24px_rgb(0_0_0/0.6)]">
+      <button type="button" aria-label="Close search" onClick={onClose} className={`${closing ? "scrim-out" : "scrim-in"} absolute inset-0 !cursor-default bg-fg/25 backdrop-blur-[2px]`} />
+      <div className={`${closing ? "modal-out" : "modal-in"} absolute inset-0 flex flex-col bg-card sm:inset-x-auto sm:top-[10vh] sm:left-1/2 sm:max-h-[min(30rem,72vh)] sm:w-[min(38rem,calc(100vw-2rem))] sm:[--modal-x:-50%] sm:rounded-2xl sm:border sm:border-border sm:shadow-[0_24px_64px_-24px_rgb(0_0_0/0.6)]`}>
         <div className="flex items-center gap-2 border-b border-border px-3">
           <Search className="size-4 shrink-0 text-muted" aria-hidden="true" />
           <input
@@ -136,7 +154,7 @@ export function SearchModal({
         <div className="min-h-0 flex-1 overflow-y-auto p-2">
           {q.trim() === "" ? (
             <>
-              <div className="flex items-baseline justify-between gap-3 px-2 pt-2 pb-1">
+              <div className="sticky -top-2 z-10 -mx-2 -mt-2 flex items-baseline justify-between gap-3 bg-card/95 px-4 pt-3 pb-1.5 backdrop-blur-sm">
                 <p className="text-[11px] font-bold tracking-wider text-muted uppercase">Chapters, oldest first</p>
                 {onShowAll && onShowOne && (anyOff ? (
                   <button type="button" onClick={onShowAll} className="text-[12px] font-medium text-accent hover:underline underline-offset-4">
@@ -182,7 +200,7 @@ export function SearchModal({
             <ul id={listId} role="listbox" className="grid grid-cols-[minmax(0,1fr)] gap-0.5">
               {groups.map((g) => (
                 <li key={g.kind}>
-                  <p className="px-2.5 pt-2 pb-1 text-[11px] font-bold tracking-wider text-muted uppercase">{groupWord[g.kind]}</p>
+                  <p className="sticky -top-2 z-10 -mx-2 bg-card/95 px-4.5 pt-3 pb-1.5 text-[11px] font-bold tracking-wider text-muted uppercase backdrop-blur-sm">{groupWord[g.kind]}</p>
                   <ul className="grid gap-0.5">
                     {g.items.map((it) => {
                       const i = matches.indexOf(it);

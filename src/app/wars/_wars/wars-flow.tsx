@@ -10,6 +10,7 @@ import { YearRule, YearRuleAcross, type YearRuleAcrossNode, type YearRuleNode } 
 import type { Detail } from "@/app/_tree/nodes";
 import { DirectionButton, FamousToggle } from "@/app/_tree/switches";
 import { SearchModal, useSearchShortcut } from "@/app/_tree/search-modal";
+import { useDrawer } from "@/app/_tree/use-drawer";
 import { Navbar, NAV_H } from "@/components/navbar";
 import type { FindItem } from "@/lib/search";
 import { YearRail } from "@/app/_tree/year-rail";
@@ -99,13 +100,15 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
   const cardById = useMemo(() => new Map(cards.map((c) => [c.id, c])), [cards]);
   // The wars of this view, each with its place on the canvas.
   const wars = useMemo<WarNodeData[]>(() => map.ids.flatMap((id) => (cardById.has(id) ? [{ ...cardById.get(id)!, ...map.pos[id] }] : [])), [map, cardById]);
-  const [menuOpen, setMenuOpen] = useState(false);
+  const menu = useDrawer();
+  const menuOpen = menu.open;
+  const hideMenu = menu.hide;
   const [searchOpen, setSearchOpen] = useState(false);
   const router = useRouter();
   const openSearch = useCallback(() => {
-    setMenuOpen(false);
+    hideMenu();
     setSearchOpen(true);
-  }, []);
+  }, [hideMenu]);
   const closeSearch = useCallback(() => setSearchOpen(false), []);
   useSearchShortcut(openSearch);
   const [chosen, setChosen] = useState<string | null>(null);
@@ -212,13 +215,13 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
       if ((e.target as HTMLElement | null)?.tagName === "INPUT") return;
       if (e.key === "Escape") {
         setChosen(null);
-        setMenuOpen(false);
+        hideMenu();
       }
       if (e.key === "f" || e.key === "F") toTop();
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [toTop]);
+  }, [toTop, hideMenu]);
   // Years across: the wheel scrolls along the years, so a plain scroll moves sideways.
   const wrap = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -272,7 +275,7 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
 
   return (
     <>
-    <Navbar current="wars" onMenu={() => setMenuOpen((o) => !o)} menuOpen={menuOpen} onSearch={openSearch} />
+    <Navbar current="wars" onMenu={() => menu.toggle()} menuOpen={menuOpen} onSearch={openSearch} />
     <div ref={wrap} className="fixed inset-x-0 bottom-0 bg-bg" style={{ top: NAV_H }}>
       <ReactFlow
         proOptions={{ hideAttribution: true }}
@@ -333,8 +336,8 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
       </ReactFlow>
       {menuOpen && (
         <>
-        <button type="button" aria-label="Close the menu" onClick={() => setMenuOpen(false)} className="scrim-in absolute inset-0 z-[15] !cursor-default bg-fg/25" />
-        <aside aria-label="Guide" className={`drawer-in absolute inset-y-0 left-0 z-20 flex w-[min(21rem,calc(100vw-48px))] flex-col overflow-x-hidden overflow-y-auto border-r border-border bg-card p-4 shadow-[12px_0_40px_-20px_rgb(0_0_0/0.45)]`}>
+        <button type="button" aria-label="Close the menu" onClick={() => hideMenu()} className={`${menu.closing ? "scrim-out" : "scrim-in"} absolute inset-0 z-[15] !cursor-default bg-fg/25`} />
+        <aside aria-label="Guide" className={`${menu.closing ? "drawer-out" : "drawer-in"} absolute inset-y-0 left-0 z-20 flex w-[min(21rem,calc(100vw-48px))] flex-col overflow-x-hidden overflow-y-auto border-r border-border bg-card p-4 shadow-[12px_0_40px_-20px_rgb(0_0_0/0.45)]`}>
           <div className="flex items-start justify-between gap-3">
             <div>
               <p className="text-xs text-muted">Vanshavali · the history of India</p>
@@ -343,7 +346,7 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
                 Who fought whom
               </h1>
             </div>
-            <button type="button" onClick={() => setMenuOpen(false)} aria-label="Close" className="-mt-1 -mr-2 grid size-9 shrink-0 place-items-center rounded-full text-muted transition-colors hover:bg-fg/8 hover:text-fg">
+            <button type="button" onClick={() => hideMenu()} aria-label="Close" className="-mt-1 -mr-2 grid size-9 shrink-0 place-items-center rounded-full text-muted transition-colors hover:bg-fg/8 hover:text-fg">
               <X className="size-5" aria-hidden="true" />
             </button>
           </div>
