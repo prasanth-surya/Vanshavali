@@ -2,7 +2,8 @@ import { MapPin, Swords } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Switch } from "@/app/_tree/switches";
-import { MiniMap, type Pin } from "@/components/mini-map";
+import type { Pin } from "@/components/mini-map";
+import { ZoomMap } from "@/components/zoom-map";
 import { getGraph } from "@/lib/graph";
 import { parseHDate } from "@/lib/graph/dates";
 import { allOf, idToSlug } from "@/lib/graph/queries";
@@ -68,12 +69,12 @@ export default function MapPage() {
         </h1>
         <Switch current="map" />
         <p className="mt-3 text-[13px] text-muted">
-          {events.length} events on {byPlace.size} places. Red is a war, the rest are treaties, buildings and finds; the big dots are the ones every school book has. Rest on a dot to see what happened there, tap it to read.
+          {events.length} events on {byPlace.size} places. Red is a war, the rest are treaties, buildings and finds; the big dots are the ones every school book has. Rest on a dot to see what happened there, tap it to read. Scroll or pinch to zoom in, drag to move about.
         </p>
       </header>
 
       <section className="mt-3 overflow-hidden rounded-2xl border border-border bg-card shadow-[0_8px_24px_-12px_rgb(0_0_0/0.4)]">
-        <MiniMap pins={pins} frame={false} />
+        <ZoomMap pins={pins} />
       </section>
 
       <section className="mt-3 rounded-2xl border border-border bg-card p-4 shadow-[0_8px_24px_-12px_rgb(0_0_0/0.4)] sm:p-5">

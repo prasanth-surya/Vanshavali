@@ -8,11 +8,12 @@ export type Pin = { lat: number; lon: number; label: string; href?: string; big?
 // A small map of the subcontinent with pins on it. Plain SVG, no tiles,
 // no scripts: the outlines are built in, so it works offline and never
 // phones home. Pins with a href are links.
-export function MiniMap({ pins, className = "", frame = true, zoom = false }: { pins: Pin[]; className?: string; frame?: boolean; zoom?: boolean }) {
+export type MapBox = [number, number, number, number];
+export function MiniMap({ pins, className = "", frame = true, zoom = false, box: given }: { pins: Pin[]; className?: string; frame?: boolean; zoom?: boolean; box?: MapBox }) {
   // Zoomed: a wide window around the pins, so one battlefield is not a
-  // speck on the whole subcontinent.
-  let box = [0, 0, MAP.w, MAP.h];
-  if (zoom && pins.length) {
+  // speck on the whole subcontinent. A given box (the zoomable map) wins.
+  let box: number[] = given ?? [0, 0, MAP.w, MAP.h];
+  if (!given && zoom && pins.length) {
     const xy = pins.map((p) => toXY(p.lon, p.lat));
     const cx = xy.reduce((s, q) => s + q[0], 0) / xy.length;
     const cy = xy.reduce((s, q) => s + q[1], 0) / xy.length;
@@ -24,7 +25,7 @@ export function MiniMap({ pins, className = "", frame = true, zoom = false }: { 
   return (
     <svg viewBox={box.join(" ")} className={`block h-auto w-full ${className}`} role="img" aria-label={pins.length === 1 ? `Map: ${pins[0].label}` : `Map of ${pins.length} places`}>
       {frame && <rect width={MAP.w} height={MAP.h} rx={24} className="fill-[color-mix(in_oklch,var(--accent)_6%,var(--card))]" />}
-      <g className="fill-[color-mix(in_oklch,var(--fg)_7%,var(--card))] stroke-[color-mix(in_oklch,var(--fg)_28%,transparent)]" strokeWidth={1.2} strokeLinejoin="round">
+      <g className="fill-[color-mix(in_oklch,var(--fg)_7%,var(--card))] stroke-[color-mix(in_oklch,var(--fg)_28%,transparent)]" strokeWidth={1.2 * scale} strokeLinejoin="round">
         {Object.entries(LAND).map(([name, d]) => (
           <path key={name} d={d} />
         ))}
@@ -32,7 +33,8 @@ export function MiniMap({ pins, className = "", frame = true, zoom = false }: { 
       {pins.map((p, i) => {
         const [x, y] = toXY(p.lon, p.lat);
         // Smaller dots on the full map, where places crowd round Delhi; bigger when zoomed to one.
-        const r = (pins.length > 1 ? (p.big ? 8.5 : 5.5) : 11) * (zoom ? Math.max(0.5, scale) : 1);
+        // Dots keep their size on screen whatever the window shows.
+        const r = (pins.length > 1 ? (p.big ? 8.5 : 5.5) : 11) * (given ? scale : zoom ? Math.max(0.5, scale) : 1);
         const card = (
           <>
             <p className="font-semibold">{p.label}</p>
@@ -49,8 +51,8 @@ export function MiniMap({ pins, className = "", frame = true, zoom = false }: { 
         );
         const dot = (
           <g className={`${p.war ? "text-bad" : "text-accent"} [&:hover_circle:last-of-type]:stroke-fg`}>
-            <circle cx={x} cy={y} r={r + 3.5} className="fill-current opacity-20" />
-            <circle cx={x} cy={y} r={r} className="fill-current stroke-card transition-[stroke]" strokeWidth={2.5} />
+            <circle cx={x} cy={y} r={r + 3.5 * (given ? scale : 1)} className="fill-current opacity-20" />
+            <circle cx={x} cy={y} r={r} className="fill-current stroke-card transition-[stroke]" strokeWidth={2.5 * (given ? scale : 1)} />
             {pins.length === 1 && (
               <text x={x} y={y - r - 8 * scale} textAnchor="middle" className="fill-fg font-bold" style={{ fontSize: 28 * scale, paintOrder: "stroke", stroke: "var(--card)", strokeWidth: 6 * scale, strokeLinejoin: "round" }}>
                 {p.label}
