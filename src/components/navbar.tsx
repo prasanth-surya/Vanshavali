@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeftRight, Crown, GraduationCap, History, ListTree, MapPin, Menu, Swords, Users } from "lucide-react";
+import { ArrowLeftRight, Crown, GraduationCap, MapPin, Menu, Swords, Users } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -53,37 +53,34 @@ export function Navbar({ current, onMenu, menuOpen, onSearch }: { current?: View
 
   return (
     <>
-      <header className="sticky top-0 z-30 flex items-center gap-2 border-b border-border bg-card/92 px-3 backdrop-blur-md" style={{ height: NAV_H }}>
-        {onMenu && (
-          <button type="button" onClick={onMenu} aria-label="Menu" aria-expanded={menuOpen} className="grid size-9 shrink-0 place-items-center rounded-xl transition-colors hover:bg-fg/8">
-            <Menu className="size-5" aria-hidden="true" />
-          </button>
-        )}
-        <Link href="/" className="flex shrink-0 items-center gap-1.5 rounded-lg pr-1 text-[15px] font-semibold tracking-tight">
-          <Crown className="size-4.5 text-accent" aria-hidden="true" />
-          <span className="max-[400px]:sr-only">Vanshavali</span>
-        </Link>
-        <nav aria-label="View" className="@container flex min-w-0 flex-1 items-center">
-          <div className="flex h-9 min-w-0 rounded-xl border border-border bg-bg p-0.5 text-[12.5px]">
+      {/* Ink bar, like the quick-look cards: brand left, the views in the
+          middle, search right. The views sit dead centre on wide screens. */}
+      <header className="sticky top-0 z-30 grid grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-2 border-b border-white/10 bg-nav/88 px-3 text-nav-fg shadow-[inset_0_1px_0_rgb(255_255_255/0.07),0_12px_32px_-20px_rgb(0_0_0/0.7)] backdrop-blur-xl md:grid-cols-[1fr_auto_1fr]" style={{ height: NAV_H }}>
+        <div className="flex min-w-0 items-center gap-1">
+          {onMenu && (
+            <button type="button" onClick={onMenu} aria-label="Menu" aria-expanded={menuOpen} className="grid size-9 shrink-0 place-items-center rounded-xl text-nav-fg transition-colors hover:bg-white/10">
+              <Menu className="size-5" aria-hidden="true" />
+            </button>
+          )}
+          <Link href="/" className="flex shrink-0 items-center gap-1.5 rounded-lg pr-1 text-[15px] font-semibold tracking-tight text-nav-fg">
+            <Crown className="size-4.5 text-[oklch(0.78_0.14_45)]" aria-hidden="true" />
+            <span className="max-[400px]:sr-only">Vanshavali</span>
+          </Link>
+        </div>
+        <nav aria-label="View" className="flex items-center justify-center">
+          <div className="flex h-9 rounded-xl bg-white/8 p-0.5 text-[12.5px] shadow-[inset_0_0_0_1px_rgb(255_255_255/0.1)]">
             {tabs.map((t) => (
-              <Link key={t.view} href={t.href} aria-current={current === t.view ? "page" : undefined} className={`inline-flex min-w-0 items-center justify-center gap-1.5 rounded-lg px-2 font-semibold transition-colors sm:px-2.5 ${current === t.view ? "bg-fg text-bg shadow-sm" : "text-muted hover:text-fg"}`}>
+              <Link key={t.view} href={t.href} aria-current={current === t.view ? "page" : undefined} className={`inline-flex items-center justify-center gap-1.5 rounded-lg px-2 font-semibold whitespace-nowrap transition-colors sm:px-3 ${current === t.view ? "bg-nav-fg text-nav shadow-sm" : "text-nav-fg/75 hover:bg-white/10 hover:text-nav-fg"}`}>
                 <t.icon className="size-3.5 shrink-0" aria-hidden="true" />
-                <span className={current === t.view ? "" : "@max-[34rem]:sr-only"}>{t.text}</span>
+                {/* On phones the other tabs keep only their icons. */}
+                <span className={current === t.view ? "" : "max-md:sr-only"}>{t.text}</span>
               </Link>
             ))}
           </div>
-          <div className="ml-3 hidden items-center gap-3 text-[12.5px] font-medium text-muted lg:flex">
-            <Link href="/text" className="inline-flex items-center gap-1 hover:text-fg">
-              <ListTree className="size-3.5" aria-hidden="true" />
-              Text version
-            </Link>
-            <Link href="/changes" className="inline-flex items-center gap-1 hover:text-fg">
-              <History className="size-3.5" aria-hidden="true" />
-              What changed
-            </Link>
-          </div>
         </nav>
-        <SearchButton onOpen={openSearch} className="h-9 shrink-0" />
+        <div className="flex min-w-0 items-center justify-end">
+          <SearchButton onOpen={openSearch} className="h-9 shrink-0 !border-white/15 !bg-white/8 !text-nav-fg/85 hover:!border-white/35 hover:!text-nav-fg md:w-72 [&_kbd]:!border-white/20 [&_kbd]:!bg-transparent [&_kbd]:!text-nav-fg/70" />
+        </div>
       </header>
       {!onSearch && (
         <SearchModal

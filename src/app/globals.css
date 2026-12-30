@@ -7,6 +7,9 @@
   --border: oklch(0.9 0.008 80);
   --card: oklch(1 0 0);
   --accent: oklch(0.5 0.14 40);
+  /* The bar along the top: deep warm umber, the same in light and dark, drawn as glass. */
+  --nav: oklch(0.27 0.03 40);
+  --nav-fg: oklch(0.96 0.01 70);
   --ok: oklch(0.6 0.14 150);
   --bad: oklch(0.56 0.19 25);
   --good: oklch(0.52 0.14 150);
@@ -84,6 +87,8 @@
 }
 
 @theme inline {
+  --color-nav: var(--nav);
+  --color-nav-fg: var(--nav-fg);
   --color-bg: var(--bg);
   --color-fg: var(--fg);
   --color-muted: var(--muted);

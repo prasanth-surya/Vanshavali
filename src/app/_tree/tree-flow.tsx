@@ -15,7 +15,7 @@ import {
   type OnNodesChange,
   type Viewport,
 } from "@xyflow/react";
-import { Crown, History, ListTree, MapPin, Swords, X } from "lucide-react";
+import { Crown, MapPin, Swords, X } from "lucide-react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -750,14 +750,6 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
             <Link href="/map" className="inline-flex items-center gap-1 text-muted hover:text-fg hover:underline underline-offset-4">
               <MapPin className="size-3.5" aria-hidden="true" />
               Map
-            </Link>
-            <Link href="/text" className="inline-flex items-center gap-1 text-muted hover:text-fg hover:underline underline-offset-4">
-              <ListTree className="size-3.5" aria-hidden="true" />
-              Text version
-            </Link>
-            <Link href="/changes" className="inline-flex items-center gap-1 text-muted hover:text-fg hover:underline underline-offset-4">
-              <History className="size-3.5" aria-hidden="true" />
-              What changed
             </Link>
           </nav>
           <ul className="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted" aria-label="Key">

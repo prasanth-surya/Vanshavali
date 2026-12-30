@@ -73,8 +73,6 @@ export function PhoneView({ famous }: { famous: CanvasWorld }) {
         <FamousToggle on={famousOnly} onChange={(on) => { if (!on) void loadAll(); setFamousOnly(on); }} note={loading ? "Loading everyone…" : `${famous.people.length} people to remember`} />
         <nav aria-label="More" className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-medium">
           <Link href="/map" className="text-muted underline-offset-4 hover:underline">Map</Link>
-          <Link href="/text" className="text-muted underline-offset-4 hover:underline">Text version</Link>
-          <Link href="/changes" className="text-muted underline-offset-4 hover:underline">What changed</Link>
         </nav>
         <SearchModal
           open={searchOpen}
