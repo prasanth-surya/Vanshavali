@@ -9,6 +9,7 @@ import { createPortal } from "react-dom";
 import { QuietContext, ShowAllContext } from "./quiet";
 import { type Role, type TreeNode, consortWord } from "@/lib/tree/tree";
 import { Portrait } from "@/components/portrait";
+import { Tip } from "@/components/tooltip";
 
 // Contextual zoom: far out a card shows only the name, big; close in it
 // shows the role, the years and the battles.
@@ -110,10 +111,12 @@ function More({ id, kids, spouses, gender }: { id: string; kids?: number; spouse
   const parts = [kids ? `+${kids} more ${kids === 1 ? "child" : "children"}` : "", spouses ? `+${spouses} ${spouseWord(spouses)}` : ""].filter(Boolean);
   if (!parts.length) return null;
   return (
-    <button type="button" onClick={(e) => { e.stopPropagation(); showAll(id); }} title="Show everyone in this family" className="inline-flex items-center gap-1 rounded-full border border-dashed border-fg/30 bg-card/70 px-2 py-px text-[11.5px] font-semibold text-fg/75 tabular-nums transition-colors hover:border-fg/60 hover:text-fg">
+    <Tip content="Show everyone in this family">
+    <button type="button" onClick={(e) => { e.stopPropagation(); showAll(id); }} className="inline-flex items-center gap-1 rounded-full border border-dashed border-fg/30 bg-card/70 px-2 py-px text-[11.5px] font-semibold text-fg/75 tabular-nums transition-colors hover:border-fg/60 hover:text-fg">
       <Users className="size-3.5" aria-hidden="true" />
       {parts.join(" · ")}
     </button>
+    </Tip>
   );
 }
 
@@ -156,9 +159,11 @@ export function PersonCard({ data, selected }: NodeProps<PersonCardNode>) {
               {data.battles.length > 0 && <Wars battles={data.battles} who={data.id} />}
               <More id={data.id} kids={data.hiddenKids} spouses={data.hiddenSpouses} gender={data.gender} />
               {data.gk && (
-                <Chip icon={GraduationCap} tone="border-accent/40 bg-accent/8 text-accent" title="Asked in exams and quizzes, though today's school books leave them out">
-                  GK
-                </Chip>
+                <Tip content="Asked in exams and quizzes, though today's school books leave them out">
+                  <Chip icon={GraduationCap} tone="border-accent/40 bg-accent/8 text-accent">
+                    GK
+                  </Chip>
+                </Tip>
               )}
             </div>
           )}

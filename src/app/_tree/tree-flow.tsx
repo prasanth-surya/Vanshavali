@@ -34,6 +34,7 @@ import { Panel } from "./panel";
 import { QuietContext, ShowAllContext, TourContext } from "./quiet";
 import { buildTour, chapterSlug, nextChapter } from "@/lib/tree/tour";
 import { TourBar } from "./tour-bar";
+import { Tip } from "@/components/tooltip";
 import { FamousToggle, LinesButton, Switch, YearPicker } from "./switches";
 import { chapterTone } from "@/lib/tree/tones";
 import { YearRail } from "./year-rail";
@@ -772,9 +773,11 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
                     </span>
                     <span className="shrink-0 text-[11px] text-muted tabular-nums">{c.years}</span>
                   </button>
-                  <button type="button" onClick={() => { if (off) toggleChapter(c.id); startTour(c.id); }} aria-label={`Take the tour of ${c.title}`} title="Take the tour" className="grid size-8 shrink-0 place-items-center rounded-lg text-muted transition-colors hover:bg-fg/8 hover:text-fg">
-                    <Footprints className="size-4" aria-hidden="true" />
-                  </button>
+                  <Tip content="Take the tour">
+                    <button type="button" onClick={() => { if (off) toggleChapter(c.id); startTour(c.id); }} aria-label={`Take the tour of ${c.title}`} className="grid size-8 shrink-0 place-items-center rounded-lg text-muted transition-colors hover:bg-fg/8 hover:text-fg">
+                      <Footprints className="size-4" aria-hidden="true" />
+                    </button>
+                  </Tip>
                   <button type="button" onClick={() => toggleChapter(c.id)} aria-pressed={!off} aria-label={off ? `Show ${c.title}` : `Hide ${c.title}`} className="grid size-8 shrink-0 place-items-center rounded-lg text-muted transition-colors hover:bg-fg/8 hover:text-fg">
                     {off ? <EyeOff className="size-4" aria-hidden="true" /> : <Eye className="size-4" aria-hidden="true" />}
                   </button>

@@ -2,6 +2,7 @@
 
 import { ArrowLeftRight, Check, Minus, Search, Shuffle, X } from "lucide-react";
 import Link from "next/link";
+import { Tip } from "@/components/tooltip";
 import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useId, useMemo, useState, type ReactNode } from "react";
 import { Portrait } from "@/components/portrait";
@@ -69,12 +70,16 @@ export function Compare({ facts }: { facts: Fact[] }) {
       <section className="mt-3 grid grid-cols-[1fr_auto_1fr] items-start gap-2 sm:gap-4">
         <Picker who={a} facts={facts} onPick={setA} other={b.id} />
         <div className="flex flex-col items-center gap-2 pt-10">
-          <button type="button" onClick={() => { setA(b); setB(a); }} title="Swap sides" aria-label="Swap sides" className="grid size-10 place-items-center rounded-full border border-border bg-card text-muted transition-colors hover:text-fg">
-            <ArrowLeftRight className="size-4" aria-hidden="true" />
-          </button>
-          <button type="button" onClick={random} title="Pick two at random" aria-label="Pick two at random" className="grid size-10 place-items-center rounded-full border border-border bg-card text-muted transition-colors hover:text-fg">
-            <Shuffle className="size-4" aria-hidden="true" />
-          </button>
+          <Tip content="Swap sides">
+            <button type="button" onClick={() => { setA(b); setB(a); }} aria-label="Swap sides" className="grid size-10 place-items-center rounded-full border border-border bg-card text-muted transition-colors hover:text-fg">
+              <ArrowLeftRight className="size-4" aria-hidden="true" />
+            </button>
+          </Tip>
+          <Tip content="Pick two at random">
+            <button type="button" onClick={random} aria-label="Pick two at random" className="grid size-10 place-items-center rounded-full border border-border bg-card text-muted transition-colors hover:text-fg">
+              <Shuffle className="size-4" aria-hidden="true" />
+            </button>
+          </Tip>
         </div>
         <Picker who={b} facts={facts} onPick={setB} other={a.id} />
       </section>
@@ -86,7 +91,11 @@ export function Compare({ facts }: { facts: Fact[] }) {
             <span className="w-28 shrink-0 truncate text-[12px] font-semibold text-muted sm:w-40">{f.name}</span>
             <div className="relative h-3 flex-1 rounded-full bg-fg/8">
               {f.born !== undefined && f.died !== undefined && <div className="absolute inset-y-0 rounded-full bg-fg/25" style={{ left: pct(f.born), width: `calc(${pct(f.died)} - ${pct(f.born)})` }} />}
-              {f.reign && <div className="absolute inset-y-0 rounded-full bg-accent" style={{ left: pct(f.reign[0]), width: `calc(${pct(f.reign[1])} - ${pct(f.reign[0])})` }} title={`Ruled ${yearText(f.reign[0])} – ${yearText(f.reign[1])}`} />}
+              {f.reign && (
+                <Tip content={`Ruled ${yearText(f.reign[0])} – ${yearText(f.reign[1])}`}>
+                  <div className="absolute inset-y-0 rounded-full bg-accent" style={{ left: pct(f.reign[0]), width: `calc(${pct(f.reign[1])} - ${pct(f.reign[0])})` }} />
+                </Tip>
+              )}
             </div>
           </div>
         ))}

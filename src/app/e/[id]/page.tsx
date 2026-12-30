@@ -96,7 +96,7 @@ export default async function EventPage({ params }: PageProps<"/e/[id]">) {
       {/* Where it happened, on the map. */}
       {place?.type === "place" && (
         <section className="mt-6 overflow-hidden rounded-3xl border border-border bg-card shadow-[0_1px_2px_rgb(0_0_0/0.05),0_10px_24px_-18px_rgb(0_0_0/0.35)]">
-          <MiniMap pins={[{ lat: place.lat, lon: place.lon, label: place.name, war }]} frame={false} zoom />
+          <MiniMap pins={[{ lat: place.lat, lon: place.lon, label: place.name, war, kind: kinds[e.kind], when: formatHDate(e.date), detail: place.modernName ? `Now ${place.modernName}` : undefined }]} frame={false} zoom />
           <p className="flex items-center justify-between gap-3 px-5 py-2.5 text-[13px] text-muted">
             <span className="inline-flex items-center gap-1.5">
               <MapPin className="size-4" aria-hidden="true" />

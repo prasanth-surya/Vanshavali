@@ -2,6 +2,7 @@
 
 import { ArrowDownUp, ArrowLeftRight, CalendarDays, ChevronLeft, ChevronRight, GitFork, GraduationCap, MapPin, Minus, Sparkles, Swords, Users, X } from "lucide-react";
 import Link from "next/link";
+import { Tip } from "@/components/tooltip";
 
 // The Famous-only toggle: the short version of the story, the people and
 // wars to remember; off, everyone and everything.
@@ -35,7 +36,7 @@ export function Switch({ compact, current = "wars" }: { compact?: boolean; curre
   const on = "bg-fg text-bg shadow-sm";
   const off = "text-muted hover:text-fg";
   const tab = (view: View, href: string, Icon: typeof Users, text: string) => (
-    <Link key={view} href={href} className={`${base} ${current === view ? on : off}`} aria-current={current === view ? "page" : undefined} title={text}>
+    <Link key={view} href={href} className={`${base} ${current === view ? on : off}`} aria-current={current === view ? "page" : undefined}>
       <Icon className="size-3.5 shrink-0" aria-hidden="true" />
       {/* In a narrow row (the drawer, a phone) only the current tab keeps its word; the rest show their icon. */}
       <span className={compact || current === view ? "" : "@max-[26rem]:sr-only"}>{text}</span>
@@ -56,32 +57,34 @@ export function Switch({ compact, current = "wars" }: { compact?: boolean; curre
 // One line per family (a parent's children hang off one bar) or one line per child.
 export function LinesButton({ one, onChange }: { one: boolean; onChange: (one: boolean) => void }) {
   return (
-    <button
-      type="button"
-      onClick={() => onChange(!one)}
-      aria-pressed={one}
-      title={one ? "Draw a line to each child" : "Join a family's lines into one"}
-      className={`mt-2 inline-flex h-10 w-full items-center gap-1.5 rounded-xl border px-3 text-[13px] font-semibold transition-colors ${one ? "border-accent/50 bg-accent/10" : "border-border bg-bg text-muted hover:text-fg"}`}
-    >
-      {one ? <Minus className="size-3.5 shrink-0" aria-hidden="true" /> : <GitFork className="size-3.5 shrink-0" aria-hidden="true" />}
-      <span>{one ? "One line per family" : "A line per child"}</span>
-    </button>
+    <Tip content={one ? "Draw a line to each child" : "Join a family's lines into one"} side="right">
+      <button
+        type="button"
+        onClick={() => onChange(!one)}
+        aria-pressed={one}
+        className={`mt-2 inline-flex h-10 w-full items-center gap-1.5 rounded-xl border px-3 text-[13px] font-semibold transition-colors ${one ? "border-accent/50 bg-accent/10" : "border-border bg-bg text-muted hover:text-fg"}`}
+      >
+        {one ? <Minus className="size-3.5 shrink-0" aria-hidden="true" /> : <GitFork className="size-3.5 shrink-0" aria-hidden="true" />}
+        <span>{one ? "One line per family" : "A line per child"}</span>
+      </button>
+    </Tip>
   );
 }
 
 // Years down the page, or across it (the wars timeline).
 export function DirectionButton({ across, onChange }: { across: boolean; onChange: (across: boolean) => void }) {
   return (
-    <button
-      type="button"
-      onClick={() => onChange(!across)}
-      aria-pressed={across}
-      title={across ? "Run the years down the page" : "Run the years across the page"}
-      className={`mt-2 inline-flex h-10 w-full items-center gap-1.5 rounded-xl border px-3 text-[13px] font-semibold transition-colors ${across ? "border-accent/50 bg-accent/10" : "border-border bg-bg text-muted hover:text-fg"}`}
-    >
-      {across ? <ArrowLeftRight className="size-3.5" aria-hidden="true" /> : <ArrowDownUp className="size-3.5" aria-hidden="true" />}
-      <span>{across ? "Years across" : "Years down"}</span>
-    </button>
+    <Tip content={across ? "Run the years down the page" : "Run the years across the page"} side="right">
+      <button
+        type="button"
+        onClick={() => onChange(!across)}
+        aria-pressed={across}
+        className={`mt-2 inline-flex h-10 w-full items-center gap-1.5 rounded-xl border px-3 text-[13px] font-semibold transition-colors ${across ? "border-accent/50 bg-accent/10" : "border-border bg-bg text-muted hover:text-fg"}`}
+      >
+        {across ? <ArrowLeftRight className="size-3.5" aria-hidden="true" /> : <ArrowDownUp className="size-3.5" aria-hidden="true" />}
+        <span>{across ? "Years across" : "Years down"}</span>
+      </button>
+    </Tip>
   );
 }
 

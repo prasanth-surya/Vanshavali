@@ -17,29 +17,46 @@ export const metadata: Metadata = {
 // the rest the accent colour; the ones every school book has are bigger.
 // Under it, the places that saw the most, so Panipat and Delhi stand out.
 const yearOf = (d: Event["date"]) => parseHDate(d)?.year;
+const kinds: Record<Event["kind"], string> = { battle: "Battle", siege: "Siege", treaty: "Treaty", founding: "New city", death: "Death", building: "Built", phase: "Period", find: "Found", artefact: "Object", other: "Event" };
 
 export default function MapPage() {
   const g = getGraph();
   const events = allOf<Event>(g, "event").filter((e) => e.place && g.nodes.get(e.place)?.type === "place");
   const placeOf = (e: Event) => g.nodes.get(e.place!) as Place;
-  const pins: Pin[] = events
-    .sort((a, b) => (a.significance - b.significance) || ((yearOf(a.date) ?? 0) - (yearOf(b.date) ?? 0)))
-    .map((e) => {
-      const p = placeOf(e);
-      const y = yearOf(e.date);
-      return { lat: p.lat, lon: p.lon, label: e.name, note: `${y === undefined ? "" : y < 0 ? `${-y} BCE` : y}${p.name ? ` · ${p.name}` : ""}`, href: `/e/${idToSlug(e.id)}`, big: e.significance === 3, war: e.kind === "battle" || e.kind === "siege" };
-    });
   // Places by how much happened there.
   const byPlace = new Map<string, { place: Place; events: Event[] }>();
   for (const e of events) {
     const p = placeOf(e);
     byPlace.set(p.id, { place: p, events: [...(byPlace.get(p.id)?.events ?? []), e] });
   }
-  const busiest = [...byPlace.values()].sort((a, b) => b.events.length - a.events.length || a.place.name.localeCompare(b.place.name));
   const yearText = (e: Event) => {
     const y = yearOf(e.date);
     return y === undefined ? "" : y < 0 ? `${-y} BCE` : `${y}`;
   };
+  const isWar = (e: Event) => e.kind === "battle" || e.kind === "siege";
+  // One pin per place (three battles of Panipat share one spot), the card
+  // listing what happened there; the pin opens the biggest of them.
+  const pins: Pin[] = [...byPlace.values()]
+    .sort((a, b) => Math.min(...a.events.map((e) => e.significance)) - Math.min(...b.events.map((e) => e.significance)))
+    .map(({ place, events: evs }) => {
+      const sorted = evs.slice().sort((a, b) => (yearOf(a.date) ?? 0) - (yearOf(b.date) ?? 0));
+      const top = evs.slice().sort((a, b) => b.significance - a.significance || (yearOf(a.date) ?? 0) - (yearOf(b.date) ?? 0))[0];
+      const one = evs.length === 1;
+      return {
+        lat: place.lat,
+        lon: place.lon,
+        label: one ? top.name : place.name,
+        kind: one ? kinds[top.kind] : `${evs.length} events`,
+        when: one ? yearText(top) : undefined,
+        place: one ? place.name : place.modernName ? `now ${place.modernName}` : undefined,
+        detail: one ? (top.outcome ?? (top.summary.length > 140 ? `${top.summary.slice(0, 137).trimEnd()}…` : top.summary)) : undefined,
+        lines: one ? undefined : [...sorted.slice(0, 7).map((e) => `${yearText(e)} · ${e.name}`), ...(sorted.length > 7 ? [`and ${sorted.length - 7} more`] : [])],
+        href: `/e/${idToSlug(top.id)}`,
+        big: evs.some((e) => e.significance === 3),
+        war: evs.some(isWar),
+      };
+    });
+  const busiest = [...byPlace.values()].sort((a, b) => b.events.length - a.events.length || a.place.name.localeCompare(b.place.name));
 
   return (
     <main className="mx-auto w-full max-w-5xl px-4 py-4 md:px-6 md:py-6">
@@ -51,7 +68,7 @@ export default function MapPage() {
         </h1>
         <Switch current="map" />
         <p className="mt-3 text-[13px] text-muted">
-          {events.length} events on {byPlace.size} places. Red is a war, the rest are treaties, buildings and finds; the big dots are the ones every school book has. Tap a dot to read about it.
+          {events.length} events on {byPlace.size} places. Red is a war, the rest are treaties, buildings and finds; the big dots are the ones every school book has. Rest on a dot to see what happened there, tap it to read.
         </p>
       </header>
 

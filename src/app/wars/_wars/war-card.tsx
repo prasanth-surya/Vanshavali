@@ -3,6 +3,7 @@
 import { ArrowRight, Check, Flag, MapPin, Minus, Shield, X } from "lucide-react";
 import Link from "next/link";
 import { Portrait } from "@/components/portrait";
+import { Tip } from "@/components/tooltip";
 import { roleLabel } from "@/components/history-ui";
 import { consortWord, type Fighter } from "@/lib/tree/tree";
 import { roleTone } from "@/lib/tree/tones";
@@ -49,7 +50,8 @@ function Side({ side, treeHref }: { side: WarSide; treeHref: (id: string) => str
       <div className="min-w-0 flex-1">
         <p className="text-[11px] font-bold tracking-wider text-muted uppercase">{side.label}</p>
         {lead ? (
-          <Link href={treeHref(lead.id)} className="group block" title={`See ${lead.name} in the family tree`}>
+          <Tip content={`See ${lead.name} in the family tree`}>
+          <Link href={treeHref(lead.id)} className="group block">
             <span className="block text-[17px] leading-tight font-bold tracking-tight group-hover:underline underline-offset-4">{lead.name}</span>
             <span className={`mt-0.5 flex items-center gap-1 text-[12px] font-semibold ${roleTone[lead.role].ink}`}>
               {lead.role === "person" && <Flag className="size-3" aria-hidden="true" />}
@@ -57,6 +59,7 @@ function Side({ side, treeHref }: { side: WarSide; treeHref: (id: string) => str
               <span className="font-medium text-muted tabular-nums">· {lead.lived}</span>
             </span>
           </Link>
+          </Tip>
         ) : (
           <p className="text-[15px] leading-tight font-semibold text-fg/80">No cards for them yet</p>
         )}
@@ -64,10 +67,12 @@ function Side({ side, treeHref }: { side: WarSide; treeHref: (id: string) => str
           <ul className="mt-2 flex flex-wrap gap-1.5" aria-label="Also fought">
             {rest.map((f) => (
               <li key={f.id}>
-                <Link href={treeHref(f.id)} title={`${f.name} · ${rankOf(f)}`} className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card py-0.5 pr-2.5 pl-0.5 text-[12px] font-semibold transition-colors hover:border-fg/40">
+                <Tip content={`${f.name} · ${rankOf(f)}`}>
+                <Link href={treeHref(f.id)} className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card py-0.5 pr-2.5 pl-0.5 text-[12px] font-semibold transition-colors hover:border-fg/40">
                   <Portrait src={f.portrait} name={f.name} role={f.role} size={22} />
                   <span className="max-w-40 truncate">{f.name}</span>
                 </Link>
+                </Tip>
               </li>
             ))}
           </ul>

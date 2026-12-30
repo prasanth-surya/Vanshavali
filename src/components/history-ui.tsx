@@ -1,5 +1,6 @@
 import { Crown, Flag, Swords } from "lucide-react";
 import { PrinceCoronet, PrincessLotus, QueenCrown, type RoleIcon } from "@/components/royal-icons";
+import { Tip } from "@/components/tooltip";
 
 // Shared pieces for the person and war pages: role badges, stat tiles
 // and the reign bar. Server-safe.
@@ -46,8 +47,16 @@ export function ReignBar({ from, to, life, reign }: { from: number; to: number; 
   return (
     <div className="rounded-2xl border border-border bg-card px-4 py-3">
       <div className="relative h-3 rounded-full bg-fg/8">
-        {life && <div className="absolute inset-y-0 rounded-full bg-fg/25" style={span(life)} title={`Lived ${yearLabel(life[0])} – ${yearLabel(life[1])}`} />}
-        {reign && <div className="absolute inset-y-0 rounded-full bg-accent" style={span(reign)} title={`Ruled ${yearLabel(reign[0])} – ${yearLabel(reign[1])}`} />}
+        {life && (
+          <Tip content={`Lived ${yearLabel(life[0])} – ${yearLabel(life[1])}`}>
+            <div className="absolute inset-y-0 rounded-full bg-fg/25" style={span(life)} />
+          </Tip>
+        )}
+        {reign && (
+          <Tip content={`Ruled ${yearLabel(reign[0])} – ${yearLabel(reign[1])}`}>
+            <div className="absolute inset-y-0 rounded-full bg-accent" style={span(reign)} />
+          </Tip>
+        )}
       </div>
       <div className="mt-1.5 flex justify-between text-[11px] text-muted tabular-nums">
         <span>{yearLabel(from)}</span>

@@ -3,6 +3,7 @@
 import { BookOpen, ChevronLeft, ChevronRight, Footprints, GraduationCap, RotateCcw, Swords, X } from "lucide-react";
 import Link from "next/link";
 import { Portrait } from "@/components/portrait";
+import { Tip } from "@/components/tooltip";
 import { chapterTone } from "@/lib/tree/tones";
 import type { TourStep } from "@/lib/tree/tour";
 
@@ -47,9 +48,11 @@ export function TourBar({
         <span className="ml-auto shrink-0 text-muted tabular-nums">
           {Math.min(i + 1, n)} of {n}
         </span>
-        <button type="button" onClick={() => onShort(!short)} aria-pressed={!short} title={short ? "Walk every ruler and war" : "Only the ones to remember"} className="shrink-0 rounded-md border border-border px-2 py-0.5 text-[10.5px] text-muted transition-colors hover:text-fg">
-          {short ? "Short tour" : "Full tour"}
-        </button>
+        <Tip content={short ? "Walk every ruler and war" : "Only the ones to remember"}>
+          <button type="button" onClick={() => onShort(!short)} aria-pressed={!short} className="shrink-0 rounded-md border border-border px-2 py-0.5 text-[10.5px] text-muted transition-colors hover:text-fg">
+            {short ? "Short tour" : "Full tour"}
+          </button>
+        </Tip>
         <button type="button" onClick={onClose} aria-label="End the tour" className="-mr-2 grid size-7 shrink-0 place-items-center rounded-full text-muted transition-colors hover:bg-fg/8 hover:text-fg">
           <X className="size-4" aria-hidden="true" />
         </button>

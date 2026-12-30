@@ -1,7 +1,9 @@
 import Link from "next/link";
+import { Tip } from "@/components/tooltip";
 import { LAND, MAP, toXY } from "@/lib/map/south-asia";
 
-export type Pin = { lat: number; lon: number; label: string; href?: string; big?: boolean; war?: boolean; note?: string };
+// kind, when, place and detail fill the card that appears when the pointer rests on the pin.
+export type Pin = { lat: number; lon: number; label: string; href?: string; big?: boolean; war?: boolean; kind?: string; when?: string; place?: string; detail?: string; lines?: string[] };
 
 // A small map of the subcontinent with pins on it. Plain SVG, no tiles,
 // no scripts: the outlines are built in, so it works offline and never
@@ -29,25 +31,43 @@ export function MiniMap({ pins, className = "", frame = true, zoom = false }: { 
       </g>
       {pins.map((p, i) => {
         const [x, y] = toXY(p.lon, p.lat);
-        const r = (p.big ? 11 : 7) * (zoom ? Math.max(0.5, scale) : 1);
+        // Smaller dots on the full map, where places crowd round Delhi; bigger when zoomed to one.
+        const r = (pins.length > 1 ? (p.big ? 8.5 : 5.5) : 11) * (zoom ? Math.max(0.5, scale) : 1);
+        const card = (
+          <>
+            <p className="font-semibold">{p.label}</p>
+            {(p.kind || p.when || p.place) && <p className="mt-0.5 text-bg/75">{[p.kind, p.when, p.place].filter(Boolean).join(" · ")}</p>}
+            {p.detail && <p className="mt-1 text-bg/90">{p.detail}</p>}
+            {p.lines && (
+              <ul className="mt-1 text-bg/90">
+                {p.lines.map((l) => (
+                  <li key={l}>{l}</li>
+                ))}
+              </ul>
+            )}
+          </>
+        );
         const dot = (
-          <g className={p.war ? "text-bad" : "text-accent"}>
-            <circle cx={x} cy={y} r={r + 5} className="fill-current opacity-20" />
-            <circle cx={x} cy={y} r={r} className="fill-current stroke-card" strokeWidth={2.5} />
+          <g className={`${p.war ? "text-bad" : "text-accent"} [&:hover_circle:last-of-type]:stroke-fg`}>
+            <circle cx={x} cy={y} r={r + 3.5} className="fill-current opacity-20" />
+            <circle cx={x} cy={y} r={r} className="fill-current stroke-card transition-[stroke]" strokeWidth={2.5} />
             {pins.length === 1 && (
               <text x={x} y={y - r - 8 * scale} textAnchor="middle" className="fill-fg font-bold" style={{ fontSize: 28 * scale, paintOrder: "stroke", stroke: "var(--card)", strokeWidth: 6 * scale, strokeLinejoin: "round" }}>
                 {p.label}
               </text>
             )}
-            <title>{p.note ? `${p.label} · ${p.note}` : p.label}</title>
           </g>
         );
-        return p.href ? (
-          <Link key={`${p.label}-${i}`} href={p.href} className="cursor-pointer [&:hover_circle]:opacity-60">
-            {dot}
-          </Link>
-        ) : (
-          <g key={`${p.label}-${i}`}>{dot}</g>
+        return (
+          <Tip key={`${p.label}-${i}`} content={card}>
+            {p.href ? (
+              <Link href={p.href} aria-label={p.label} className="cursor-pointer">
+                {dot}
+              </Link>
+            ) : (
+              dot
+            )}
+          </Tip>
         );
       })}
     </svg>
