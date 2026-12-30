@@ -58,6 +58,12 @@ export function MiniMap({ pins, className = "", frame = true, zoom = false, box:
                 {p.label}
               </text>
             )}
+            {/* Zoomed well in, every dot gets its name; the big ones first, when there is room. */}
+            {given && pins.length > 1 && (scale < 0.22 || (p.big && scale < 0.45)) && (
+              <text x={x + r + 5 * scale} y={y + 4.5 * scale} className="fill-fg font-semibold" style={{ fontSize: 13 * scale, paintOrder: "stroke", stroke: "var(--card)", strokeWidth: 4 * scale, strokeLinejoin: "round" }}>
+                {p.place && p.place !== p.label && !p.place.startsWith("now ") ? p.place : p.label}
+              </text>
+            )}
           </g>
         );
         return (
