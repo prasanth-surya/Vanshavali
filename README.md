@@ -6,6 +6,8 @@ There is also a "this year" slider (pick 1526 and see who was alive), a page to 
 
 I started this because I could never remember who came after whom. Vanshavali is the old word for a list of kings in order, which is basically what this is.
 
+Live at https://bharat-vanshavali.pages.dev
+
 Built with Next.js and React Flow. Everything is static, no backend.
 
 ## Run it
