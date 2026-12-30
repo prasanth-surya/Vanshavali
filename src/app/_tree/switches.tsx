@@ -37,13 +37,13 @@ export function Switch({ compact, current = "wars" }: { compact?: boolean; curre
   const tab = (view: View, href: string, Icon: typeof Users, text: string) => (
     <Link key={view} href={href} className={`${base} ${current === view ? on : off}`} aria-current={current === view ? "page" : undefined} title={text}>
       <Icon className="size-3.5 shrink-0" aria-hidden="true" />
-      {/* On the narrowest phones the five tabs keep their icons and drop the words. */}
-      <span className={compact ? "" : "max-[400px]:sr-only"}>{text}</span>
+      {/* In a narrow row (the drawer, a phone) only the current tab keeps its word; the rest show their icon. */}
+      <span className={compact || current === view ? "" : "@max-[26rem]:sr-only"}>{text}</span>
     </Link>
   );
   // The compact bar on the canvases holds the two big views; the drawers and pages hold all four.
   return (
-    <nav className={`${compact ? "h-8 text-[12px]" : "mt-3 h-10 text-[13px]"} flex rounded-xl border border-border bg-bg p-0.5`} aria-label="View">
+    <nav className={`${compact ? "h-8 text-[12px]" : "mt-3 h-10 text-[13px]"} @container flex rounded-xl border border-border bg-bg p-0.5`} aria-label="View">
       {tab("people", "/", Users, "People")}
       {tab("wars", "/wars", Swords, "Wars")}
       {!compact && tab("compare", "/compare", ArrowLeftRight, "Compare")}
