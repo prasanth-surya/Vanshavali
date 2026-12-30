@@ -168,17 +168,6 @@
   },
   {
     "type": "succeeded_by",
-    "from": "person:satakarni-i",
-    "to": "person:gautamiputra-satakarni",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Satavahana_dynasty"
-      }
-    ]
-  },
-  {
-    "type": "succeeded_by",
     "from": "person:gautamiputra-satakarni",
     "to": "person:vasishthiputra-pulumavi",
     "sources": [

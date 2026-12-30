@@ -993,5 +993,31 @@
         "url": "https://en.wikipedia.org/wiki/Indian_Councils_Act_1892"
       }
     ]
+  },
+  {
+    "type": "fought_in",
+    "from": "polity:east-india-company",
+    "to": "event:buxar-1764",
+    "side": "polity:east-india-company",
+    "role": "army",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Buxar"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "polity:east-india-company",
+    "to": "event:koregaon-1818",
+    "side": "polity:east-india-company",
+    "role": "army",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_Koregaon"
+      }
+    ]
   }
 ]

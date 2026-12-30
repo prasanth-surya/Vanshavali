@@ -30,7 +30,7 @@ export function FamousToggle({ on, onChange, note }: { on: boolean; onChange: (o
 }
 
 // The People | Wars switch: the two views of the same story.
-export type View = "people" | "wars" | "compare" | "quiz" | "map";
+export type View = "people" | "wars" | "compare" | "quiz" | "map" | "states";
 export function Switch({ compact, current = "wars" }: { compact?: boolean; current?: View }) {
   const base = "inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg px-1.5 font-semibold transition-colors sm:px-2";
   const on = "bg-fg text-bg shadow-sm";

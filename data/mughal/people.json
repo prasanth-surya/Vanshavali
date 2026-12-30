@@ -817,7 +817,8 @@
       "precision": "day",
       "certainty": "estimated",
       "calendar": "gregorian"
-    }
+    },
+    "gender": "f"
   },
   {
     "id": "person:firuz-shah-suri",

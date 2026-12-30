@@ -10,6 +10,7 @@ import { kindCaption, portraitOf } from "@/lib/portraits";
 import { roleTone } from "@/lib/tree/tones";
 import { SourceList } from "@/components/source-list";
 import { MiniMap } from "@/components/mini-map";
+import { nowIn, regionOfPlace } from "@/lib/regions";
 import { getGraph } from "@/lib/graph";
 import { formatHDate } from "@/lib/graph/dates";
 import { allOf, eventOf, idToSlug, personOf, slugToId } from "@/lib/graph/queries";
@@ -101,10 +102,18 @@ export default async function EventPage({ params }: PageProps<"/e/[id]">) {
         <section className="mt-6 overflow-hidden rounded-3xl border border-border bg-card shadow-[0_1px_2px_rgb(0_0_0/0.05),0_10px_24px_-18px_rgb(0_0_0/0.35)]">
           <MiniMap pins={[{ lat: place.lat, lon: place.lon, label: place.name, war, kind: kinds[e.kind], when: formatHDate(e.date), detail: place.modernName ? `Now ${place.modernName}` : undefined }]} frame={false} zoom />
           <p className="flex items-center justify-between gap-3 px-5 py-2.5 text-[13px] text-muted">
-            <span className="inline-flex items-center gap-1.5">
+            <span className="inline-flex flex-wrap items-center gap-x-1.5">
               <MapPin className="size-4" aria-hidden="true" />
               {place.name}
               {place.modernName && ` (now ${place.modernName})`}
+              {regionOfPlace(place.id) && (
+                <>
+                  {" · in "}
+                  <Link href={`/s/${regionOfPlace(place.id)!.id}`} className="underline-offset-4 hover:underline">
+                    {nowIn(regionOfPlace(place.id)!)}
+                  </Link>
+                </>
+              )}
             </span>
             <Link href="/map" className="font-semibold text-accent underline-offset-4 hover:underline">
               All places

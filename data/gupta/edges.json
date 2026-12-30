@@ -231,17 +231,6 @@
     ]
   },
   {
-    "type": "succeeded_by",
-    "from": "person:vasudeva-ii",
-    "to": "person:kipunada",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Kushan_Empire"
-      }
-    ]
-  },
-  {
     "type": "child_of",
     "from": "person:ghatotkacha-gupta",
     "to": "person:sri-gupta",

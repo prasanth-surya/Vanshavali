@@ -221,17 +221,6 @@
     ]
   },
   {
-    "type": "succeeded_by",
-    "from": "person:najm-ud-daulah",
-    "to": "person:mubarak-ud-daulah",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Nawabs_of_Bengal"
-      }
-    ]
-  },
-  {
     "type": "fought_in",
     "from": "person:mir-jafar",
     "to": "event:plassey-1757",

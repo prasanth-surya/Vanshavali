@@ -44,17 +44,6 @@
     ]
   },
   {
-    "type": "succeeded_by",
-    "from": "person:bukka-raya-i",
-    "to": "person:deva-raya-ii",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
-      }
-    ]
-  },
-  {
     "type": "child_of",
     "from": "person:vira-narasimha-raya",
     "to": "person:tuluva-narasa-nayaka",
@@ -335,28 +324,6 @@
     "type": "succeeded_by",
     "from": "person:rama-raya",
     "to": "person:tirumala-deva-raya",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
-      }
-    ]
-  },
-  {
-    "type": "succeeded_by",
-    "from": "person:ala-ud-din-bahman-shah",
-    "to": "person:taj-ud-din-firuz-shah",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"
-      }
-    ]
-  },
-  {
-    "type": "succeeded_by",
-    "from": "person:taj-ud-din-firuz-shah",
-    "to": "person:muhammad-shah-iii-bahmani",
     "sources": [
       {
         "ref": "wikipedia",

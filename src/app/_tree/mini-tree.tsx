@@ -44,7 +44,7 @@ export function MiniTree({ tree, focus }: { tree: Tree; focus: string }) {
           type: e.kind === "marriage" ? "marriage" : e.route === "stack" ? "stack" : e.route === "link" ? "default" : "family",
           sourceHandle: e.kind === "marriage" || e.route === "link" ? "r" : undefined,
           targetHandle: e.kind === "marriage" || e.route === "link" ? "l" : undefined,
-          label: child ? (child.role === "princess" ? "daughter" : child.role === "person" ? "child" : "son") : undefined,
+          label: child ? (child.gender === "f" ? "daughter" : child.gender === "m" ? "son" : child.role === "princess" ? "daughter" : child.role === "prince" ? "son" : "child") : undefined,
           markerStart: e.kind === "child" ? (mine ? MARKER.dotHot : MARKER.dot) : undefined,
           markerEnd: e.kind === "child" ? (mine ? MARKER.arrowHot : MARKER.arrow) : undefined,
           data: { lane: e.lane, fan: e.fan },

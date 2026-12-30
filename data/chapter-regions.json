@@ -1,0 +1,221 @@
+{
+  "chapter:harappa": [
+    "sindh-pk",
+    "punjab-pk",
+    "gujarat",
+    "haryana",
+    "rajasthan"
+  ],
+  "chapter:vedic": [
+    "haryana",
+    "punjab",
+    "uttar-pradesh",
+    "bihar",
+    "punjab-pk"
+  ],
+  "chapter:magadha": [
+    "bihar",
+    "uttar-pradesh",
+    "west-bengal"
+  ],
+  "chapter:maurya": [
+    "bihar",
+    "uttar-pradesh",
+    "madhya-pradesh",
+    "gujarat",
+    "odisha",
+    "karnataka",
+    "andhra-pradesh",
+    "punjab-pk",
+    "khyber-pakhtunkhwa-pk",
+    "afghanistan"
+  ],
+  "chapter:classical": [
+    "maharashtra",
+    "andhra-pradesh",
+    "telangana",
+    "tamil-nadu",
+    "kerala",
+    "gujarat",
+    "punjab-pk",
+    "khyber-pakhtunkhwa-pk"
+  ],
+  "chapter:gupta": [
+    "uttar-pradesh",
+    "bihar",
+    "madhya-pradesh",
+    "gujarat",
+    "haryana",
+    "west-bengal",
+    "punjab-pk",
+    "khyber-pakhtunkhwa-pk",
+    "afghanistan"
+  ],
+  "chapter:medieval": [
+    "karnataka",
+    "maharashtra",
+    "tamil-nadu",
+    "andhra-pradesh",
+    "bihar",
+    "west-bengal",
+    "bangladesh",
+    "uttar-pradesh",
+    "rajasthan",
+    "madhya-pradesh",
+    "gujarat",
+    "sindh-pk"
+  ],
+  "chapter:kashmir": [
+    "jammu-and-kashmir",
+    "ladakh",
+    "azad-kashmir-pk"
+  ],
+  "chapter:chola": [
+    "tamil-nadu",
+    "karnataka",
+    "andhra-pradesh",
+    "kerala",
+    "sri-lanka",
+    "odisha"
+  ],
+  "chapter:odisha": [
+    "odisha",
+    "andhra-pradesh",
+    "west-bengal"
+  ],
+  "chapter:kakatiya": [
+    "telangana",
+    "andhra-pradesh"
+  ],
+  "chapter:northwest": [
+    "punjab-pk",
+    "khyber-pakhtunkhwa-pk",
+    "afghanistan",
+    "punjab",
+    "haryana",
+    "gujarat",
+    "rajasthan",
+    "uttar-pradesh"
+  ],
+  "chapter:delhi-sultanate": [
+    "delhi",
+    "haryana",
+    "uttar-pradesh",
+    "punjab",
+    "rajasthan",
+    "madhya-pradesh",
+    "gujarat",
+    "bihar",
+    "west-bengal",
+    "bangladesh",
+    "maharashtra",
+    "telangana",
+    "punjab-pk",
+    "sindh-pk"
+  ],
+  "chapter:deccan": [
+    "karnataka",
+    "andhra-pradesh",
+    "telangana",
+    "maharashtra",
+    "tamil-nadu"
+  ],
+  "chapter:nayaka": [
+    "tamil-nadu"
+  ],
+  "chapter:mewar": [
+    "rajasthan"
+  ],
+  "chapter:rajput": [
+    "rajasthan"
+  ],
+  "chapter:ahom": [
+    "assam",
+    "arunachal-pradesh",
+    "nagaland"
+  ],
+  "chapter:mughal": [
+    "delhi",
+    "uttar-pradesh",
+    "punjab",
+    "haryana",
+    "rajasthan",
+    "gujarat",
+    "madhya-pradesh",
+    "bihar",
+    "west-bengal",
+    "bangladesh",
+    "maharashtra",
+    "telangana",
+    "andhra-pradesh",
+    "karnataka",
+    "jammu-and-kashmir",
+    "punjab-pk",
+    "sindh-pk",
+    "khyber-pakhtunkhwa-pk",
+    "afghanistan"
+  ],
+  "chapter:maratha": [
+    "maharashtra",
+    "madhya-pradesh",
+    "gujarat",
+    "karnataka",
+    "tamil-nadu",
+    "delhi",
+    "haryana",
+    "rajasthan",
+    "odisha"
+  ],
+  "chapter:sikh": [
+    "punjab",
+    "punjab-pk",
+    "khyber-pakhtunkhwa-pk",
+    "jammu-and-kashmir",
+    "ladakh",
+    "haryana",
+    "himachal-pradesh"
+  ],
+  "chapter:company-kingdoms": [
+    "west-bengal",
+    "bangladesh",
+    "bihar",
+    "uttar-pradesh",
+    "telangana",
+    "karnataka",
+    "kerala",
+    "tamil-nadu",
+    "andhra-pradesh"
+  ],
+  "chapter:raj": [
+    "west-bengal",
+    "delhi",
+    "uttar-pradesh",
+    "bihar",
+    "madhya-pradesh",
+    "maharashtra",
+    "tamil-nadu",
+    "punjab",
+    "punjab-pk",
+    "sindh-pk",
+    "bangladesh",
+    "jharkhand",
+    "odisha",
+    "assam"
+  ],
+  "chapter:freedom": [
+    "delhi",
+    "maharashtra",
+    "gujarat",
+    "west-bengal",
+    "bihar",
+    "punjab",
+    "uttar-pradesh",
+    "tamil-nadu",
+    "bangladesh",
+    "punjab-pk",
+    "sindh-pk",
+    "kerala",
+    "odisha",
+    "assam"
+  ]
+}

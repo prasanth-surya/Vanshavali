@@ -343,7 +343,7 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
         // child is to them, and "married" on the line to a spouse.
         const mine = owner === focus || owner === hoverId;
         const child = e.kind === "child" && mine ? byId.get(e.target) : undefined;
-        const label = child ? (child.role === "princess" ? "daughter" : child.role === "person" ? "child" : "son") : undefined;
+        const label = child ? (child.gender === "f" ? "daughter" : child.gender === "m" ? "son" : child.role === "princess" ? "daughter" : child.role === "prince" ? "son" : "child") : undefined;
         const lit = near || hot;
         return {
           id: e.id,

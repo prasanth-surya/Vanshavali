@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeftRight, Crown, GraduationCap, MapPin, Menu, Swords, Users } from "lucide-react";
+import { ArrowLeftRight, Crown, GraduationCap, Landmark, MapPin, Menu, Swords, Users } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -19,6 +19,7 @@ const tabs: { view: View; href: string; icon: typeof Users; text: string }[] = [
   { view: "compare", href: "/compare", icon: ArrowLeftRight, text: "Compare" },
   { view: "quiz", href: "/quiz", icon: GraduationCap, text: "Quiz" },
   { view: "map", href: "/map", icon: MapPin, text: "Map" },
+  { view: "states", href: "/states", icon: Landmark, text: "States" },
 ];
 
 // Navbar: the brand, the five views, the text version and what changed,

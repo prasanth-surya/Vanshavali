@@ -342,17 +342,6 @@
   },
   {
     "type": "succeeded_by",
-    "from": "person:vigraharaja-iv",
-    "to": "person:someshvara-chahamana",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Chahamanas_of_Shakambhari"
-      }
-    ]
-  },
-  {
-    "type": "succeeded_by",
     "from": "person:someshvara-chahamana",
     "to": "person:prithviraj-iii",
     "sources": [

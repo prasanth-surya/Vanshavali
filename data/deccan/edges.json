@@ -635,17 +635,6 @@
   },
   {
     "type": "succeeded_by",
-    "from": "person:murtaza-nizam-shah-i",
-    "to": "person:bahadur-nizam-shah",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Ahmadnagar_Sultanate"
-      }
-    ]
-  },
-  {
-    "type": "succeeded_by",
     "from": "person:bahadur-nizam-shah",
     "to": "person:murtaza-nizam-shah-ii",
     "sources": [

@@ -573,17 +573,6 @@
     ]
   },
   {
-    "type": "succeeded_by",
-    "from": "person:dantivarman",
-    "to": "person:aparajita",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Pallava_dynasty"
-      }
-    ]
-  },
-  {
     "type": "related_to",
     "from": "person:krishna-i",
     "to": "person:dantidurga",
@@ -863,17 +852,6 @@
   },
   {
     "type": "succeeded_by",
-    "from": "person:indra-iii",
-    "to": "person:amoghavarsha-iii",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Rashtrakuta_dynasty"
-      }
-    ]
-  },
-  {
-    "type": "succeeded_by",
     "from": "person:amoghavarsha-iii",
     "to": "person:krishna-iii",
     "sources": [
@@ -1008,39 +986,6 @@
     "type": "succeeded_by",
     "from": "person:dharmapala-pala",
     "to": "person:devapala-pala",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
-      }
-    ]
-  },
-  {
-    "type": "succeeded_by",
-    "from": "person:devapala-pala",
-    "to": "person:narayanapala",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
-      }
-    ]
-  },
-  {
-    "type": "succeeded_by",
-    "from": "person:narayanapala",
-    "to": "person:mahipala-i-pala",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Pala_Empire"
-      }
-    ]
-  },
-  {
-    "type": "succeeded_by",
-    "from": "person:mahipala-i-pala",
-    "to": "person:ramapala",
     "sources": [
       {
         "ref": "wikipedia",
@@ -1216,17 +1161,6 @@
   },
   {
     "type": "succeeded_by",
-    "from": "person:nagabhata-i",
-    "to": "person:vatsaraja",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
-      }
-    ]
-  },
-  {
-    "type": "succeeded_by",
     "from": "person:vatsaraja",
     "to": "person:nagabhata-ii",
     "sources": [
@@ -1284,17 +1218,6 @@
     "type": "succeeded_by",
     "from": "person:bhoja-ii-pratihara",
     "to": "person:mahipala-i-pratihara",
-    "sources": [
-      {
-        "ref": "wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Gurjara-Pratihara_dynasty"
-      }
-    ]
-  },
-  {
-    "type": "succeeded_by",
-    "from": "person:mahipala-i-pratihara",
-    "to": "person:rajyapala-pratihara",
     "sources": [
       {
         "ref": "wikipedia",
