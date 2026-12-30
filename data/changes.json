@@ -1,0 +1,21 @@
+[
+  { "date": "2026-12-30", "title": "Three more houses, a map, tours and a faster start", "items": [
+    "Kashmir from the Karkotas to the last Sultan, Odisha's Eastern Gangas and Gajapatis, and the Nayakas of Madurai and Thanjavur.",
+    "A map of every place where something happened, and a small map on each event page.",
+    "Every chapter has a tour: Back and Next through the rulers and wars in order.",
+    "Laws, treaties and milestones of the Raj as lanes on its box.",
+    "Search forgives spelling and finds wars and chapters too.",
+    "The page loads only the famous canvas; everyone else arrives when asked for.",
+    "The whole canvas as a page of text, for screen readers and printing.",
+    "Family lines draw again when nothing is selected, and stay under the cards." ] },
+  { "date": "2026-12-29", "title": "Phone view, compare, quiz and this year", "items": [
+    "On a phone the canvas becomes a list, chapter by chapter.",
+    "Compare two rulers side by side.",
+    "A ten-question quiz built from the data, by chapter.",
+    "A this-year slider: pick 1526 and see who was alive.",
+    "The Ahom kings of Assam, Marwar and Amber, and the Kakatiyas of Warangal." ] },
+  { "date": "2026-12-28", "title": "One canvas for all of Indian history", "items": [
+    "Every chapter from Harappa to 1947 on one canvas, oldest at the top.",
+    "A wars timeline with every battle and siege, who fought and who won.",
+    "Published at prasanth-surya.github.io/Vanshavali." ] }
+]

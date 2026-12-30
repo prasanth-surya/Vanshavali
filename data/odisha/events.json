@@ -1,0 +1,112 @@
+[
+  {
+    "id": "event:puri-jagannath-1135",
+    "type": "event",
+    "kind": "building",
+    "name": "The Jagannath temple at Puri is begun",
+    "date": {
+      "value": "1130",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "summary": "Anantavarman Chodaganga began the great temple of Jagannath at Puri, with its tower over sixty metres high. Later kings finished it and the chariot festival, the Rath Yatra, made Puri one of the four holiest places of Hindu India.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri"
+      }
+    ]
+  },
+  {
+    "id": "event:katasin-1243",
+    "type": "event",
+    "kind": "battle",
+    "name": "Narasimhadeva I beats Bengal at Katasin",
+    "date": {
+      "value": "1243",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Tughral Tughan Khan, the Delhi Sultan's governor of Bengal, marched into Odisha. Narasimhadeva's army met him at Katasin, drew his men into a trap with a feigned retreat and routed them. The Odisha army then chased him back to Lakhnauti, his own capital.",
+    "outcome": "Odisha's win. Bengal's governor fled to Lakhnauti and asked Delhi for help.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narasingha_Deva_I"
+      }
+    ],
+    "winners": [
+      "polity:kalinga-ganga"
+    ],
+    "against": "Delhi Sultanate's governor of Bengal"
+  },
+  {
+    "id": "event:konark-1250",
+    "type": "event",
+    "kind": "building",
+    "name": "The Sun Temple at Konark",
+    "date": {
+      "value": "1250",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "summary": "Narasimhadeva I built the temple of the sun god Surya at Konark as a huge stone chariot: twelve pairs of carved wheels, seven horses, and a tower that sailors used as a landmark, the Black Pagoda. The tower fell long ago; the hall of dance and the wheels remain.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple"
+      }
+    ]
+  },
+  {
+    "id": "event:kapilendra-throne-1434",
+    "type": "event",
+    "kind": "other",
+    "name": "Kapilendra Deva takes the throne",
+    "date": {
+      "value": "1434",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Bhanudeva IV, the last Ganga, was away fighting in the south when his general Kapilendra took Cuttack. He founded the Suryavamsa line and in thirty years pushed Odisha's border to the Kaveri.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kapilendra_Deva"
+      }
+    ]
+  },
+  {
+    "id": "event:krishnadevaraya-odisha-1513",
+    "type": "event",
+    "kind": "battle",
+    "name": "Krishnadevaraya's war with Odisha",
+    "date": {
+      "value": "1513",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1518",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Krishnadevaraya of Vijayanagara took the forts of Udayagiri and Kondavidu from Prataparudra, then marched up the coast as far as Cuttack. In 1518 the two kings made peace: Odisha kept the land north of the Krishna river and Prataparudra's daughter married Krishnadevaraya.",
+    "outcome": "Vijayanagara's win. Odisha gave up everything south of the Krishna.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ],
+    "winners": [
+      "polity:vijayanagara"
+    ],
+    "against": "Gajapati kingdom"
+  }
+]

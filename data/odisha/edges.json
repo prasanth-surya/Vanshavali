@@ -1,0 +1,657 @@
+[
+  {
+    "type": "member_of",
+    "from": "person:anantavarman-chodaganga",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kamarnava-vii",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:anantavarman-chodaganga",
+    "to": "person:kamarnava-vii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:raghava-ganga",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kamarnava-vii",
+    "to": "person:raghava-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajaraja-ii-ganga",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:raghava-ganga",
+    "to": "person:rajaraja-ii-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:anangabhima-ii",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rajaraja-ii-ganga",
+    "to": "person:anangabhima-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rajaraja-iii-ganga",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:anangabhima-ii",
+    "to": "person:rajaraja-iii-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:anangabhima-iii",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rajaraja-iii-ganga",
+    "to": "person:anangabhima-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:narasimhadeva-i",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:anangabhima-iii",
+    "to": "person:narasimhadeva-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bhanudeva-i",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:narasimhadeva-i",
+    "to": "person:bhanudeva-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:narasimhadeva-ii",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bhanudeva-i",
+    "to": "person:narasimhadeva-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bhanudeva-ii",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:narasimhadeva-ii",
+    "to": "person:bhanudeva-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:narasimhadeva-iii",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bhanudeva-ii",
+    "to": "person:narasimhadeva-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bhanudeva-iii",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:narasimhadeva-iii",
+    "to": "person:bhanudeva-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:narasimhadeva-iv",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bhanudeva-iii",
+    "to": "person:narasimhadeva-iv",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:bhanudeva-iv",
+    "to": "dynasty:eastern-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:narasimhadeva-iv",
+    "to": "person:bhanudeva-iv",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kamarnava-vii",
+    "to": "person:anantavarman-chodaganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:raghava-ganga",
+    "to": "person:anantavarman-chodaganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajaraja-ii-ganga",
+    "to": "person:anantavarman-chodaganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:anangabhima-ii",
+    "to": "person:anantavarman-chodaganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rajaraja-iii-ganga",
+    "to": "person:anangabhima-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:anangabhima-iii",
+    "to": "person:rajaraja-iii-ganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:narasimhadeva-i",
+    "to": "person:anangabhima-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bhanudeva-i",
+    "to": "person:narasimhadeva-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:narasimhadeva-ii",
+    "to": "person:bhanudeva-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bhanudeva-ii",
+    "to": "person:narasimhadeva-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:narasimhadeva-iii",
+    "to": "person:bhanudeva-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bhanudeva-iii",
+    "to": "person:narasimhadeva-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:narasimhadeva-iv",
+    "to": "person:bhanudeva-iii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:bhanudeva-iv",
+    "to": "person:narasimhadeva-iv",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:purushottama-deva",
+    "to": "person:kapilendra-deva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gajapati_Empire"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:prataparudra-deva",
+    "to": "person:purushottama-deva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gajapati_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kapilendra-deva",
+    "to": "dynasty:suryavamsa-gajapati",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gajapati_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:purushottama-deva",
+    "to": "dynasty:suryavamsa-gajapati",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gajapati_Empire"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:prataparudra-deva",
+    "to": "dynasty:suryavamsa-gajapati",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gajapati_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:bhanudeva-iv",
+    "to": "person:kapilendra-deva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gajapati_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kapilendra-deva",
+    "to": "person:purushottama-deva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gajapati_Empire"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:purushottama-deva",
+    "to": "person:prataparudra-deva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gajapati_Empire"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:puri-jagannath-1135",
+    "to": "place:puri",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:narasimhadeva-i",
+    "to": "event:katasin-1243",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narasingha_Deva_I"
+      }
+    ],
+    "side": "polity:kalinga-ganga",
+    "role": "ruler"
+  },
+  {
+    "type": "happened_at",
+    "from": "event:katasin-1243",
+    "to": "place:katasin",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narasingha_Deva_I"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:konark-1250",
+    "to": "place:konark",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kapilendra-throne-1434",
+    "to": "place:cuttack",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kapilendra_Deva"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:krishnadevaraya",
+    "to": "event:krishnadevaraya-odisha-1513",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ],
+    "side": "polity:vijayanagara",
+    "role": "ruler"
+  },
+  {
+    "type": "fought_in",
+    "from": "person:prataparudra-deva",
+    "to": "event:krishnadevaraya-odisha-1513",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prataparudra_Deva"
+      }
+    ],
+    "side": "polity:gajapati",
+    "role": "ruler"
+  },
+  {
+    "type": "happened_at",
+    "from": "event:krishnadevaraya-odisha-1513",
+    "to": "place:cuttack",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnadevaraya"
+      }
+    ]
+  }
+]

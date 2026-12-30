@@ -1,0 +1,434 @@
+[
+  {
+    "id": "reign:anantavarman-chodaganga-1078",
+    "type": "reign",
+    "person": "person:anantavarman-chodaganga",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1078",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1147",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kamarnava-vii-1147",
+    "type": "reign",
+    "person": "person:kamarnava-vii",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1147",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1156",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:raghava-ganga-1156",
+    "type": "reign",
+    "person": "person:raghava-ganga",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1156",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1170",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rajaraja-ii-ganga-1170",
+    "type": "reign",
+    "person": "person:rajaraja-ii-ganga",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1170",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1190",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:anangabhima-ii-1190",
+    "type": "reign",
+    "person": "person:anangabhima-ii",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1190",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1198",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rajaraja-iii-ganga-1198",
+    "type": "reign",
+    "person": "person:rajaraja-iii-ganga",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1198",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1211",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:anangabhima-iii-1211",
+    "type": "reign",
+    "person": "person:anangabhima-iii",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1211",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1238",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:narasimhadeva-i-1238",
+    "type": "reign",
+    "person": "person:narasimhadeva-i",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1238",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1264",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bhanudeva-i-1264",
+    "type": "reign",
+    "person": "person:bhanudeva-i",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1264",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1279",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:narasimhadeva-ii-1279",
+    "type": "reign",
+    "person": "person:narasimhadeva-ii",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1279",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1306",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bhanudeva-ii-1306",
+    "type": "reign",
+    "person": "person:bhanudeva-ii",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1306",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1328",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:narasimhadeva-iii-1328",
+    "type": "reign",
+    "person": "person:narasimhadeva-iii",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1328",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1352",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bhanudeva-iii-1352",
+    "type": "reign",
+    "person": "person:bhanudeva-iii",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1352",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1378",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:narasimhadeva-iv-1378",
+    "type": "reign",
+    "person": "person:narasimhadeva-iv",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1378",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1414",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:bhanudeva-iv-1414",
+    "type": "reign",
+    "person": "person:bhanudeva-iv",
+    "polity": "polity:kalinga-ganga",
+    "start": {
+      "value": "1414",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1434",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:kapilendra-deva-1434",
+    "type": "reign",
+    "person": "person:kapilendra-deva",
+    "polity": "polity:gajapati",
+    "start": {
+      "value": "1434",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1467",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gajapati_Empire"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:purushottama-deva-1467",
+    "type": "reign",
+    "person": "person:purushottama-deva",
+    "polity": "polity:gajapati",
+    "start": {
+      "value": "1467",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1497",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gajapati_Empire"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:prataparudra-deva-1497",
+    "type": "reign",
+    "person": "person:prataparudra-deva",
+    "polity": "polity:gajapati",
+    "start": {
+      "value": "1497",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1540",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gajapati_Empire"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  }
+]

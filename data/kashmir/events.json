@@ -1,0 +1,131 @@
+[
+  {
+    "id": "event:lalitaditya-kannauj-733",
+    "type": "event",
+    "kind": "battle",
+    "name": "Lalitaditya beats Yashovarman of Kannauj",
+    "date": {
+      "value": "0730",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "summary": "Yashovarman ruled the Ganga plain from Kannauj and would not bow to Kashmir. Lalitaditya marched down from the hills, beat him after a long campaign and made him pay tribute. The chronicle says his armies then went on across north India.",
+    "outcome": "Kashmir's win. Kannauj bowed to Lalitaditya.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lalitaditya_Muktapida"
+      }
+    ],
+    "winners": [
+      "polity:kashmir"
+    ],
+    "against": "Yashovarman of Kannauj"
+  },
+  {
+    "id": "event:martand-temple-740",
+    "type": "event",
+    "kind": "building",
+    "name": "The Sun Temple at Martand",
+    "date": {
+      "value": "0740",
+      "precision": "decade",
+      "certainty": "estimated"
+    },
+    "summary": "Lalitaditya built a temple to the sun on a plateau above the valley, with a courtyard of eighty-four pillars and a view of the whole of Kashmir. Sikandar Butshikan broke it in the 1390s; the ruins are still the grandest in Kashmir.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Martand_Sun_Temple"
+      }
+    ]
+  },
+  {
+    "id": "event:lohkot-1015",
+    "type": "event",
+    "kind": "siege",
+    "name": "Mahmud of Ghazni fails at Lohkot",
+    "date": {
+      "value": "1015",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Mahmud of Ghazni, who had taken every fort he attacked, came for Kashmir. The Lohara fort at Lohkot guarded the pass. He besieged it for a month, the snows came and he turned back with losses. He tried again in 1021 and failed again.",
+    "outcome": "Kashmir's win. Mahmud never entered the valley.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sangramaraja"
+      }
+    ],
+    "winners": [
+      "polity:kashmir"
+    ],
+    "against": "Ghaznavid Empire"
+  },
+  {
+    "id": "event:rajatarangini-1148",
+    "type": "event",
+    "kind": "artefact",
+    "name": "Kalhana writes the Rajatarangini",
+    "date": {
+      "value": "1148",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "In Jayasimha's reign the poet Kalhana wrote the River of Kings, a history of Kashmir in eight books, weighing old records and inscriptions and saying where he was unsure. No other Indian kingdom has a book like it from so early.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajatarangini"
+      }
+    ]
+  },
+  {
+    "id": "event:rinchan-sultan-1320",
+    "type": "event",
+    "kind": "other",
+    "name": "Rinchan becomes Sultan Sadruddin",
+    "date": {
+      "value": "1320",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "After a Mongol raid broke the old kingdom, the Ladakhi prince Rinchan took the throne. Refused by the Brahmins, he turned to the Sufi saint Bulbul Shah and became a Muslim, the first Sultan of Kashmir.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rinchan"
+      }
+    ]
+  },
+  {
+    "id": "event:kashmir-mughal-1586",
+    "type": "event",
+    "kind": "battle",
+    "name": "Akbar's army takes Kashmir",
+    "date": {
+      "value": "1586",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "With Yusuf Shah held at his court, Akbar sent Qasim Khan over the passes. Yaqub Shah fought in the mountains and in the city but could not hold, and Kashmir became a province of the Mughal Empire. Akbar visited his new valley three years later.",
+    "outcome": "Mughal win. Kashmir was a Mughal province for the next 170 years.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yaqub_Shah_Chak"
+      }
+    ],
+    "winners": [
+      "polity:mughal-empire"
+    ],
+    "against": "Chak sultans of Kashmir"
+  }
+]

@@ -12,15 +12,32 @@ import type { TreeNode } from "@/lib/tree/tree";
 import { rankOf } from "@/lib/tree/tour";
 import { PhoneTour } from "./phone-tour";
 import type { CanvasWorld } from "@/lib/tree/world";
+import type { FindItem } from "@/lib/search";
+import { useAllWorld } from "@/app/_tree/use-all-world";
 
 // The phone view of the people canvas: the chapters as a list of cards,
 // each opening into its rulers in order, then the rest of the family; a
 // tap on a person goes to their page. Same data as the canvas, no panning.
-export function PhoneView({ all, famous }: { all: CanvasWorld; famous: CanvasWorld }) {
+export function PhoneView({ famous }: { famous: CanvasWorld }) {
   const router = useRouter();
   const params = useSearchParams();
   const [famousOnly, setFamousOnly] = useState(true);
-  const world = famousOnly ? famous : all;
+  // Everyone is fetched the first time the switch is turned off or the search box is used.
+  const { all, loaded, loading, loadAll } = useAllWorld();
+  const world = famousOnly ? famous : (all ?? famous);
+  const findItems = useMemo<FindItem[]>(() => {
+    const src = all ?? famous;
+    const out: FindItem[] = src.people.map((n) => ({ id: n.id, name: n.name, otherNames: [...(n.otherNames ?? []), ...(n.epithet ? [n.epithet] : [])], note: n.ruled ? n.ruled.replace(/^Ruled\s+/, "ruled ") : n.lived, kind: "person", href: n.href }));
+    const seen = new Set<string>();
+    for (const n of src.people)
+      for (const b of n.battles) {
+        if (seen.has(b.id)) continue;
+        seen.add(b.id);
+        out.push({ id: b.id, name: b.name, note: b.when, kind: "war", href: b.href });
+      }
+    for (const c of src.chapters) out.push({ id: c.id, name: c.title, note: c.years, kind: "chapter" });
+    return out;
+  }, [all, famous]);
   const [open, setOpen] = useState<string | null>(null);
   // The tour of one chapter, over the list. ?tour=mughal opens on it.
   const [tour, setTour] = useState<string | null>(() => (params.get("tour") ? `chapter:${params.get("tour")}` : null));
@@ -46,9 +63,23 @@ export function PhoneView({ all, famous }: { all: CanvasWorld; famous: CanvasWor
           India&apos;s story, chapter by chapter
         </h1>
         <Switch current="people" />
-        <FamousToggle on={famousOnly} onChange={setFamousOnly} note={`${famous.people.length} people to remember`} />
+        <FamousToggle on={famousOnly} onChange={(on) => { if (!on) void loadAll(); setFamousOnly(on); }} note={loading ? "Loading everyone…" : `${famous.people.length} people to remember`} />
+        <nav aria-label="More" className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-medium">
+          <Link href="/map" className="text-muted underline-offset-4 hover:underline">Map</Link>
+          <Link href="/text" className="text-muted underline-offset-4 hover:underline">Text version</Link>
+          <Link href="/changes" className="text-muted underline-offset-4 hover:underline">What changed</Link>
+        </nav>
         <div className="mt-2">
-          <Find tree={{ nodes: all.people }} onPick={(n) => router.push(n.href)} />
+          <Find
+            items={findItems}
+            onFocus={loaded ? undefined : () => void loadAll()}
+            onPick={(it) => {
+              if (it.kind === "chapter") {
+                setOpen(it.id);
+                requestAnimationFrame(() => document.getElementById(it.id)?.scrollIntoView({ behavior: "smooth", block: "start" }));
+              } else if (it.href) router.push(it.href);
+            }}
+          />
         </div>
       </header>
 
@@ -61,7 +92,7 @@ export function PhoneView({ all, famous }: { all: CanvasWorld; famous: CanvasWor
           const events = (eventsByChapter.get(c.id) ?? []).slice();
           const isOpen = open === c.id;
           return (
-            <li key={c.id} className="scroll-mt-3 overflow-hidden rounded-2xl border" style={{ background: tone.wash, borderColor: tone.line }}>
+            <li key={c.id} id={c.id} className="scroll-mt-3 overflow-hidden rounded-2xl border" style={{ background: tone.wash, borderColor: tone.line }}>
               <button type="button" onClick={(e) => { setOpen(isOpen ? null : c.id); if (!isOpen) { const li = e.currentTarget.parentElement; requestAnimationFrame(() => li?.scrollIntoView({ behavior: "smooth", block: "start" })); } }} aria-expanded={isOpen} className="flex w-full items-start gap-3 p-3.5 text-left">
                 <span className="min-w-0 flex-1">
                   <span className="block text-[11px] font-bold tracking-wider uppercase" style={{ color: tone.ink }}>{c.years}</span>

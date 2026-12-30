@@ -1,0 +1,818 @@
+[
+  {
+    "id": "reign:durlabhavardhana-625",
+    "type": "reign",
+    "person": "person:durlabhavardhana",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "0625",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0661",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:durlabhaka-661",
+    "type": "reign",
+    "person": "person:durlabhaka",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "0661",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0711",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:chandrapida-711",
+    "type": "reign",
+    "person": "person:chandrapida",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "0711",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0719",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:tarapida-719",
+    "type": "reign",
+    "person": "person:tarapida",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "0719",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0724",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:lalitaditya-724",
+    "type": "reign",
+    "person": "person:lalitaditya",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "0724",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0760",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kuvalayapida-760",
+    "type": "reign",
+    "person": "person:kuvalayapida",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "0760",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0761",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "abdicated"
+  },
+  {
+    "id": "reign:vajraditya-761",
+    "type": "reign",
+    "person": "person:vajraditya",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "0761",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0768",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:jayapida-776",
+    "type": "reign",
+    "person": "person:jayapida",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "0776",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0807",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:avantivarman-855",
+    "type": "reign",
+    "person": "person:avantivarman",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "0855",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0883",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Utpala_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:shankaravarman-883",
+    "type": "reign",
+    "person": "person:shankaravarman",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "0883",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0902",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Utpala_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sugandha-904",
+    "type": "reign",
+    "person": "person:sugandha",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "0904",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0906",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Utpala_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:kshemagupta-950",
+    "type": "reign",
+    "person": "person:kshemagupta",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "0950",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "0958",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kshemagupta"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:didda-980",
+    "type": "reign",
+    "person": "person:didda",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "0980",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1003",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Didda"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:samgramaraja-1003",
+    "type": "reign",
+    "person": "person:samgramaraja",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "1003",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1028",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ananta-1028",
+    "type": "reign",
+    "person": "person:ananta",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "1028",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1063",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "abdicated"
+  },
+  {
+    "id": "reign:kalasha-1063",
+    "type": "reign",
+    "person": "person:kalasha",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "1063",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1089",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:harsha-kashmir-1089",
+    "type": "reign",
+    "person": "person:harsha-kashmir",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "1089",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1101",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:uchchala-1101",
+    "type": "reign",
+    "person": "person:uchchala",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "1101",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1111",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sussala-1112",
+    "type": "reign",
+    "person": "person:sussala",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "1112",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1128",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:jayasimha-1128",
+    "type": "reign",
+    "person": "person:jayasimha",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "1128",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1155",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rinchan-1320",
+    "type": "reign",
+    "person": "person:rinchan",
+    "polity": "polity:kashmir-sultanate",
+    "start": {
+      "value": "1320",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1323",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rinchan"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:kota-rani-1338",
+    "type": "reign",
+    "person": "person:kota-rani",
+    "polity": "polity:kashmir",
+    "start": {
+      "value": "1338",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1339",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kota_Rani"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:shah-mir-1339",
+    "type": "reign",
+    "person": "person:shah-mir",
+    "polity": "polity:kashmir-sultanate",
+    "start": {
+      "value": "1339",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1342",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ],
+    "began": "coup",
+    "ended": "death"
+  },
+  {
+    "id": "reign:jamshid-kashmir-1342",
+    "type": "reign",
+    "person": "person:jamshid-kashmir",
+    "polity": "polity:kashmir-sultanate",
+    "start": {
+      "value": "1342",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1343",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:alauddin-kashmir-1343",
+    "type": "reign",
+    "person": "person:alauddin-kashmir",
+    "polity": "polity:kashmir-sultanate",
+    "start": {
+      "value": "1343",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1354",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:shihabuddin-kashmir-1354",
+    "type": "reign",
+    "person": "person:shihabuddin-kashmir",
+    "polity": "polity:kashmir-sultanate",
+    "start": {
+      "value": "1354",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1373",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:qutbuddin-kashmir-1373",
+    "type": "reign",
+    "person": "person:qutbuddin-kashmir",
+    "polity": "polity:kashmir-sultanate",
+    "start": {
+      "value": "1373",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1389",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:sikandar-butshikan-1389",
+    "type": "reign",
+    "person": "person:sikandar-butshikan",
+    "polity": "polity:kashmir-sultanate",
+    "start": {
+      "value": "1389",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1413",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:ali-shah-kashmir-1413",
+    "type": "reign",
+    "person": "person:ali-shah-kashmir",
+    "polity": "polity:kashmir-sultanate",
+    "start": {
+      "value": "1413",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1420",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:zain-ul-abidin-1420",
+    "type": "reign",
+    "person": "person:zain-ul-abidin",
+    "polity": "polity:kashmir-sultanate",
+    "start": {
+      "value": "1420",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1470",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:haidar-shah-kashmir-1470",
+    "type": "reign",
+    "person": "person:haidar-shah-kashmir",
+    "polity": "polity:kashmir-sultanate",
+    "start": {
+      "value": "1470",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1472",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:hasan-shah-kashmir-1472",
+    "type": "reign",
+    "person": "person:hasan-shah-kashmir",
+    "polity": "polity:kashmir-sultanate",
+    "start": {
+      "value": "1472",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1484",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:yusuf-shah-chak-1579",
+    "type": "reign",
+    "person": "person:yusuf-shah-chak",
+    "polity": "polity:kashmir-sultanate",
+    "start": {
+      "value": "1579",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1586",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:yaqub-shah-chak-1586",
+    "type": "reign",
+    "person": "person:yaqub-shah-chak",
+    "polity": "polity:kashmir-sultanate",
+    "start": {
+      "value": "1586",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1589",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "id": "polity:madurai-nayak",
+    "type": "polity",
+    "name": "Madurai Nayak kingdom",
+    "rulerWord": "King",
+    "numbered": false,
+    "dynasty": "dynasty:madurai-nayak",
+    "from": {
+      "value": "1529",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1736",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:madurai",
+        "from": {
+          "value": "1529",
+          "precision": "year",
+          "certainty": "estimated"
+        },
+        "to": {
+          "value": "1665",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      },
+      {
+        "place": "place:tiruchirappalli",
+        "from": {
+          "value": "1665",
+          "precision": "year",
+          "certainty": "estimated"
+        },
+        "to": {
+          "value": "1736",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:thanjavur-nayak",
+    "type": "polity",
+    "name": "Thanjavur Nayak kingdom",
+    "rulerWord": "King",
+    "numbered": false,
+    "dynasty": "dynasty:thanjavur-nayak",
+    "from": {
+      "value": "1532",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1673",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:thanjavur",
+        "from": {
+          "value": "1532",
+          "precision": "year",
+          "certainty": "estimated"
+        },
+        "to": {
+          "value": "1673",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ]
+  }
+]

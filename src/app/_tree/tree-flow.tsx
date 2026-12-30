@@ -15,11 +15,15 @@ import {
   type OnNodesChange,
   type Viewport,
 } from "@xyflow/react";
-import { Crown, Eye, EyeOff, Footprints, Menu, Swords, X } from "lucide-react";
-import { useSearchParams } from "next/navigation";
+import { Crown, Eye, EyeOff, Footprints, History, ListTree, MapPin, Menu, Swords, X } from "lucide-react";
+import Link from "next/link";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { type Tree, type TreeNode } from "@/lib/tree/tree";
-import { chapterFor, fromFamousCanvas, type EventCard as EventCardData, type CanvasWorld, type FamousCanvas } from "@/lib/tree/world";
+import { chapterFor, type EventCard as EventCardData, type CanvasWorld } from "@/lib/tree/world";
+import type { FindItem } from "@/lib/search";
+import { idToSlug } from "@/lib/graph/queries";
+import { useAllWorld } from "./use-all-world";
 import { ChapterBox, EventCard, RowLabel, YearRule, type ChapterBoxNode, type EventCardNode, type RowLabelNode, type YearRuleNode } from "./chapter-nodes";
 import { edgeTypes, MARKER, TreeMarkers } from "./edges";
 import { Find } from "./find";
@@ -50,15 +54,16 @@ const WORLD_BELOW = 0.2;
 // A chapter box shows only its cover while it is shorter than this on screen.
 const COVER_PX = 480;
 
-// Two worlds are laid out at build time: everyone, and the famous only
-// (the default). The famous one arrives as positions over the same cards
-// and is put together here; the switch picks which one is drawn.
+// Two worlds are laid out at build time: the famous only (the default,
+// shipped with the page) and everyone (fetched the first time it is
+// wanted). Until it arrives, "all" is the famous world too.
 export type Worlds = { all: CanvasWorld; famous: CanvasWorld };
-export function TreeFlow({ all, famous }: { all: CanvasWorld; famous: FamousCanvas }) {
-  const worlds = useMemo<Worlds>(() => ({ all, famous: fromFamousCanvas(all, famous) }), [all, famous]);
+export function TreeFlow({ famous }: { famous: CanvasWorld }) {
+  const { all, loaded, loading, loadAll } = useAllWorld();
+  const worlds = useMemo<Worlds>(() => ({ all: all ?? famous, famous }), [all, famous]);
   return (
     <ReactFlowProvider>
-      <Inner worlds={worlds} />
+      <Inner worlds={worlds} loadAll={loadAll} loaded={loaded} loading={loading} />
     </ReactFlowProvider>
   );
 }
@@ -66,8 +71,9 @@ export function TreeFlow({ all, famous }: { all: CanvasWorld; famous: FamousCanv
 // The world is laid out at build time; here it is drawn. A click on a card
 // opens the panel and lights up that person's line. Wars live on their
 // own page: a card's wars chip and the panel's war names go there.
-function Inner({ worlds }: { worlds: Worlds }) {
+function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: () => Promise<CanvasWorld>; loaded: boolean; loading: boolean }) {
   const flow = useReactFlow<CanvasNode, Edge>();
+  const router = useRouter();
   const params = useSearchParams();
   const [famousOnly, setFamousOnly] = useState(params.get("all") !== "1");
   const world = famousOnly ? worlds.famous : worlds.all;
@@ -379,10 +385,22 @@ function Inner({ worlds }: { worlds: Worlds }) {
     [byId, eventsById, flow],
   );
   // Show everyone, then fly to one card (a hidden relative, a search hit).
-  const showAll = useCallback((id?: string) => {
-    setFamousOnly(false);
-    if (id) setPending(id);
-  }, []);
+  const showAll = useCallback(
+    (id?: string) => {
+      loadAll().then(() => {
+        setFamousOnly(false);
+        if (id) setPending(id);
+      });
+    },
+    [loadAll],
+  );
+  // Opened with ?all=1: fetch everyone, then fit the bigger canvas.
+  const startAll = useRef(!famousOnly);
+  useEffect(() => {
+    if (!startAll.current) return;
+    startAll.current = false;
+    loadAll().then(() => setTimeout(() => fitAll(0), 150));
+  }, [loadAll, fitAll]);
   useEffect(() => {
     if (!pending || !byId.has(pending)) return;
     const t = setTimeout(() => {
@@ -415,12 +433,16 @@ function Inner({ worlds }: { worlds: Worlds }) {
   );
   const toggleFamous = useCallback(
     (on: boolean) => {
-      setFamousOnly(on);
-      setChosen(null);
-      setChosenEvent(null);
-      setTimeout(() => fitAll(600), 50);
+      const go = () => {
+        setFamousOnly(on);
+        setChosen(null);
+        setChosenEvent(null);
+        setTimeout(() => fitAll(600), 50);
+      };
+      if (on) go();
+      else loadAll().then(go);
     },
-    [fitAll],
+    [fitAll, loadAll],
   );
   // The tour. Starting one closes the drawer and the year view; each stop
   // clears the chosen card so the stop's own card is the one lit up.
@@ -445,16 +467,20 @@ function Inner({ worlds }: { worlds: Worlds }) {
   const setTourShort = useCallback(
     (short: boolean) => {
       if (!tour) return;
-      const next = buildTour(short ? worlds.famous : worlds.all, tour.chapter, short);
-      const cur = tourSteps[tourAt];
-      let i = cur ? next.findIndex((s) => s.key === cur.key) : 0;
-      if (i < 0 && cur) i = Math.max(0, next.findIndex((s) => s.year >= cur.year));
-      setTour({ chapter: tour.chapter, i: Math.max(0, i) });
-      setFamousOnly(short);
-      setChosen(null);
-      setChosenEvent(null);
+      const apply = (w: CanvasWorld) => {
+        const next = buildTour(w, tour.chapter, short);
+        const cur = tourSteps[tourAt];
+        let i = cur ? next.findIndex((s) => s.key === cur.key) : 0;
+        if (i < 0 && cur) i = Math.max(0, next.findIndex((s) => s.year >= cur.year));
+        setTour({ chapter: tour.chapter, i: Math.max(0, i) });
+        setFamousOnly(short);
+        setChosen(null);
+        setChosenEvent(null);
+      };
+      if (short) apply(worlds.famous);
+      else loadAll().then(apply);
     },
-    [tour, tourSteps, tourAt, worlds],
+    [tour, tourSteps, tourAt, worlds, loadAll],
   );
   // Each stop: the chapter opens on its box, a person or war flies to the
   // card, which lands above the bar along the bottom.
@@ -496,10 +522,44 @@ function Inner({ worlds }: { worlds: Worlds }) {
     const t = setTimeout(() => {
       if (byId.has(wanted) || eventsById.has(wanted)) jump(wanted);
       else if (wanted.startsWith("chapter:")) fitChapter(wanted);
-      else if (worlds.all.people.some((n) => n.id === wanted) || worlds.all.events.some((n) => n.id === wanted)) showAll(wanted);
+      else loadAll().then((w) => {
+          if (w.people.some((n) => n.id === wanted) || w.events.some((n) => n.id === wanted)) showAll(wanted);
+        });
     }, 150);
     return () => clearTimeout(t);
-  }, [wanted, byId, eventsById, jump, fitChapter, showAll, worlds]);
+    // Runs once per link: the worlds change when everyone loads, and that must not re-fly.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [wanted]);
+  // What the search box can find: everyone (once loaded), every war, every chapter.
+  const findItems = useMemo<FindItem[]>(() => {
+    const out: FindItem[] = [];
+    const seen = new Set<string>();
+    for (const n of worlds.all.people) {
+      if (seen.has(n.id)) continue;
+      seen.add(n.id);
+      out.push({ id: n.id, name: n.name, otherNames: [...(n.otherNames ?? []), ...(n.epithet ? [n.epithet] : []), ...(n.rankWord ? [`${n.rankWord} ${n.name}`] : [])], note: n.ruled ? n.ruled.replace(/^Ruled\s+/, "ruled ") : n.lived, kind: "person" });
+    }
+    for (const n of worlds.all.people)
+      for (const b of n.battles) {
+        if (seen.has(b.id)) continue;
+        seen.add(b.id);
+        out.push({ id: b.id, name: b.name, note: b.when, kind: "war", href: `/wars#${idToSlug(b.id)}` });
+      }
+    for (const c of worlds.all.chapters) out.push({ id: c.id, name: c.title, note: c.years, kind: "chapter" });
+    return out;
+  }, [worlds]);
+  const pickFound = useCallback(
+    (it: FindItem) => {
+      setMenuOpen(false);
+      if (it.kind === "chapter") {
+        if (hiddenChapters.has(it.id)) toggleChapter(it.id);
+        setTimeout(() => fitChapter(it.id), hiddenChapters.has(it.id) ? 80 : 0);
+      } else if (it.kind === "war") router.push(it.href!);
+      else if (byId.has(it.id)) jump(it.id);
+      else showAll(it.id);
+    },
+    [hiddenChapters, toggleChapter, fitChapter, router, byId, jump, showAll],
+  );
 
   // Opened with ?year=: start on that year, close enough to read the cards.
   const startYear = useRef(year);
@@ -631,6 +691,7 @@ function Inner({ worlds }: { worlds: Worlds }) {
         selectionOnDrag={false}
         defaultEdgeOptions={{ type: "smoothstep" }}
         className="tree-flow"
+        aria-label="The family trees of India's rulers, oldest at the top. Use the text version for a list."
       >
         <TreeMarkers />
         <Background variant={BackgroundVariant.Dots} gap={22} size={1.6} />
@@ -680,11 +741,11 @@ function Inner({ worlds }: { worlds: Worlds }) {
           </div>
           <p className="mt-1 text-[13px] text-muted">Oldest at the top. Zoom in on a chapter to see its people. Click a card to see who they were, or take a chapter&apos;s tour.</p>
           <Switch current="people" />
-          <FamousToggle on={famousOnly} onChange={toggleFamous} note={`${worlds.famous.people.length} people to remember`} />
+          <FamousToggle on={famousOnly} onChange={toggleFamous} note={loading ? "Loading everyone…" : `${worlds.famous.people.length} people to remember`} />
           <LinesButton one={oneLine} onChange={setOneLine} />
           <YearPicker year={year} range={yearRange} note={yearNote} onChange={pickYear} />
           <div className="mt-3">
-            <Find tree={{ nodes: worlds.all.people }} onPick={(n) => { setMenuOpen(false); if (byId.has(n.id)) jump(n.id); else showAll(n.id); }} />
+            <Find items={findItems} onPick={pickFound} onFocus={loaded ? undefined : () => void loadAll()} />
           </div>
           {/* The chapters, oldest first: the name flies to the box, the eye shows or hides it. */}
           <div className="mt-4 flex items-baseline justify-between gap-3">
@@ -721,6 +782,21 @@ function Inner({ worlds }: { worlds: Worlds }) {
               );
             })}
           </ol>
+          {/* Other ways in: the map, the whole thing as text, what changed. */}
+          <nav aria-label="More" className="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-medium">
+            <Link href="/map" className="inline-flex items-center gap-1 text-muted hover:text-fg hover:underline underline-offset-4">
+              <MapPin className="size-3.5" aria-hidden="true" />
+              Map
+            </Link>
+            <Link href="/text" className="inline-flex items-center gap-1 text-muted hover:text-fg hover:underline underline-offset-4">
+              <ListTree className="size-3.5" aria-hidden="true" />
+              Text version
+            </Link>
+            <Link href="/changes" className="inline-flex items-center gap-1 text-muted hover:text-fg hover:underline underline-offset-4">
+              <History className="size-3.5" aria-hidden="true" />
+              What changed
+            </Link>
+          </nav>
           <ul className="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted" aria-label="Key">
             <li className="inline-flex items-center gap-1.5">
               <span className="inline-block size-3 rounded-full border border-emperor-line bg-emperor-bg" /> Emperor

@@ -1,0 +1,705 @@
+[
+  {
+    "id": "person:durlabhavardhana",
+    "type": "person",
+    "name": "Durlabhavardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Durlabhavardhana"
+      }
+    ],
+    "died": {
+      "value": "0661",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A clerk at the royal stables who married the last Gonanda king's daughter and started the Karkota line, so Kalhana's chronicle says.",
+    "epithet": "Founder of the Karkotas"
+  },
+  {
+    "id": "person:durlabhaka",
+    "type": "person",
+    "name": "Durlabhaka Pratapaditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Durlabhaka"
+      }
+    ],
+    "died": {
+      "value": "0711",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:chandrapida",
+    "type": "person",
+    "name": "Chandrapida",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chandrapida"
+      }
+    ],
+    "died": {
+      "value": "0719",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Kalhana's model of a just king: when a cobbler would not sell his hut for a new temple, the king changed the plan rather than take it."
+  },
+  {
+    "id": "person:tarapida",
+    "type": "person",
+    "name": "Tarapida",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tarapida"
+      }
+    ],
+    "died": {
+      "value": "0724",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:lalitaditya",
+    "type": "person",
+    "name": "Lalitaditya Muktapida",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lalitaditya_Muktapida"
+      }
+    ],
+    "otherNames": [
+      "Muktapida"
+    ],
+    "died": {
+      "value": "0760",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Kashmir's greatest king. He beat Yashovarman of Kannauj, marched his armies far beyond the valley, and built the Sun Temple at Martand whose ruins still stand.",
+    "epithet": "The Sun Temple king",
+    "famous": true,
+    "wikidata": "Q335276"
+  },
+  {
+    "id": "person:kuvalayapida",
+    "type": "person",
+    "name": "Kuvalayapida",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kuvalayapida"
+      }
+    ],
+    "gender": "m",
+    "hook": "Gave up the throne after a year to become a holy man, says the chronicle.",
+    "wikidata": "Q104864049"
+  },
+  {
+    "id": "person:vajraditya",
+    "type": "person",
+    "name": "Vajraditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vajraditya_(Karkota_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "0768",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:jayapida",
+    "type": "person",
+    "name": "Jayapida",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jayapida"
+      }
+    ],
+    "otherNames": [
+      "Vinayaditya"
+    ],
+    "died": {
+      "value": "0807",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Lalitaditya's grandson, who kept scholars at court and, the chronicle says, taxed his people hard in his last years."
+  },
+  {
+    "id": "person:avantivarman",
+    "type": "person",
+    "name": "Avantivarman",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Avantivarman_(Utpala_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "0883",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "His engineer Suyya drained the valley's floods and moved the Jhelum's course, so rice grew where marshes had been. He built the town of Avantipur.",
+    "epithet": "The builder of Avantipur",
+    "famous": true
+  },
+  {
+    "id": "person:shankaravarman",
+    "type": "person",
+    "name": "Shankaravarman",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shankaravarman"
+      }
+    ],
+    "died": {
+      "value": "0902",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Taxed temples and villages hard to pay for his wars, and was killed by an arrow on the way home from a campaign in the north."
+  },
+  {
+    "id": "person:sugandha",
+    "type": "person",
+    "name": "Sugandha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sugandha_(queen)"
+      }
+    ],
+    "died": {
+      "value": "0914",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Shankaravarman's widow, who ruled in her own name for two years until the Tantrin soldiers threw her out.",
+    "wikidata": "Q7634699"
+  },
+  {
+    "id": "person:kshemagupta",
+    "type": "person",
+    "name": "Kshemagupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kshemagupta"
+      }
+    ],
+    "died": {
+      "value": "0958",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The king who married Didda of Lohara. He died of a fever after a hunt, and she ruled for the next forty-five years."
+  },
+  {
+    "id": "person:didda",
+    "type": "person",
+    "name": "Didda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Didda"
+      }
+    ],
+    "born": {
+      "value": "0924",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1003",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Lame from birth, she outlived her husband, her son and three grandsons and ruled Kashmir herself for over twenty years: the valley's iron queen.",
+    "epithet": "The iron queen of Kashmir",
+    "famous": true
+  },
+  {
+    "id": "person:samgramaraja",
+    "type": "person",
+    "name": "Samgramaraja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sangramaraja"
+      }
+    ],
+    "died": {
+      "value": "1028",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Didda's nephew, whom she named her heir. Twice Mahmud of Ghazni marched on his fort at Lohkot, and twice the walls and the snow turned him back.",
+    "wikidata": "Q107980357"
+  },
+  {
+    "id": "person:ananta",
+    "type": "person",
+    "name": "Ananta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ananta_(Lohara_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "1081",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:kalasha",
+    "type": "person",
+    "name": "Kalasha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kalasha_(Lohara_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "1089",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:harsha-kashmir",
+    "type": "person",
+    "name": "Harsha of Kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harsha_of_Kashmir"
+      }
+    ],
+    "born": {
+      "value": "1059",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1101",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A gifted, cruel king who looted his own temples to pay his army and died in a palace rising. Kalhana knew him and wrote it all down.",
+    "epithet": "The king who robbed the temples",
+    "famous": true,
+    "wikidata": "Q15282805"
+  },
+  {
+    "id": "person:uchchala",
+    "type": "person",
+    "name": "Uchchala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Uchchala"
+      }
+    ],
+    "died": {
+      "value": "1111",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "wikidata": "Q84767506"
+  },
+  {
+    "id": "person:sussala",
+    "type": "person",
+    "name": "Sussala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sussala"
+      }
+    ],
+    "died": {
+      "value": "1128",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Uchchala's brother, who fought a long civil war against the Damara barons and was murdered."
+  },
+  {
+    "id": "person:jayasimha",
+    "type": "person",
+    "name": "Jayasimha of Kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jayasimha_of_Kashmir"
+      }
+    ],
+    "died": {
+      "value": "1155",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The king in whose reign Kalhana wrote the Rajatarangini, the River of Kings: India's first real history book."
+  },
+  {
+    "id": "person:kalhana",
+    "type": "person",
+    "name": "Kalhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kalhana"
+      }
+    ],
+    "gender": "m",
+    "hook": "Wrote the Rajatarangini in 1148: eight thousand verses on Kashmir's kings from legend to his own day, with dates, sources and doubts. The first Indian to write history as history.",
+    "epithet": "Kashmir's historian",
+    "famous": true
+  },
+  {
+    "id": "person:rinchan",
+    "type": "person",
+    "name": "Rinchan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rinchan"
+      }
+    ],
+    "otherNames": [
+      "Sultan Sadruddin Shah"
+    ],
+    "died": {
+      "value": "1323",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A prince from Ladakh who seized Kashmir in 1320, became a Muslim with the name Sadruddin, and was its first Sultan.",
+    "wikidata": "Q7334600"
+  },
+  {
+    "id": "person:kota-rani",
+    "type": "person",
+    "name": "Kota Rani",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kota_Rani"
+      }
+    ],
+    "died": {
+      "value": "1339",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Rinchan's widow, who married the next king, ruled the valley herself when he died, and lost it to Shah Mir in 1339: the last Hindu ruler of Kashmir.",
+    "epithet": "The last Hindu ruler of Kashmir",
+    "famous": true,
+    "wikidata": "Q6433813"
+  },
+  {
+    "id": "person:shah-mir",
+    "type": "person",
+    "name": "Shah Mir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir"
+      }
+    ],
+    "otherNames": [
+      "Shams-ud-Din Shah Mir"
+    ],
+    "died": {
+      "value": "1342",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Came to Kashmir from the south-west as a soldier of fortune, served three kings, and in 1339 took the throne from Kota Rani. His family ruled for two hundred years.",
+    "epithet": "Founder of the Sultanate",
+    "wikidata": "Q7461311"
+  },
+  {
+    "id": "person:jamshid-kashmir",
+    "type": "person",
+    "name": "Jamshid",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jamshid_(Shah_Mir_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "1343",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:alauddin-kashmir",
+    "type": "person",
+    "name": "Ala-ud-Din",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alauddin_(Shah_Mir_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "1354",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:shihabuddin-kashmir",
+    "type": "person",
+    "name": "Shihab-ud-Din",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shihabuddin_(Shah_Mir_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "1373",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Took Kashmir's armies out to Ladakh, Baltistan and the Punjab hills. The valley's strongest Sultan before Zain-ul-Abidin."
+  },
+  {
+    "id": "person:qutbuddin-kashmir",
+    "type": "person",
+    "name": "Qutb-ud-Din",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qutbuddin_(Shah_Mir_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "1389",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:sikandar-butshikan",
+    "type": "person",
+    "name": "Sikandar Shah Miri",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sikandar_Shah_Miri"
+      }
+    ],
+    "otherNames": [
+      "Sikandar Butshikan"
+    ],
+    "died": {
+      "value": "1413",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Called Butshikan, the breaker of idols, for the temples he pulled down, Martand among them, and the Hindus he drove out or made Muslim.",
+    "epithet": "Butshikan, the breaker of idols",
+    "famous": true,
+    "wikidata": "Q3817955"
+  },
+  {
+    "id": "person:ali-shah-kashmir",
+    "type": "person",
+    "name": "Ali Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ali_Shah_(Shah_Mir_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "1420",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:zain-ul-abidin",
+    "type": "person",
+    "name": "Zain-ul-Abidin",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zain-ul-Abidin_(Sultan_of_Kashmir)"
+      }
+    ],
+    "otherNames": [
+      "Budshah",
+      "Shahi Khan"
+    ],
+    "born": {
+      "value": "1395",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1470",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Budshah, the great king. He let the Hindus who had fled come home, dropped the tax on them, had the Rajatarangini and the Mahabharata put into Persian, and brought paper-making and shawl-weaving to Kashmir.",
+    "epithet": "Budshah, the great king",
+    "famous": true,
+    "wikidata": "Q3029922"
+  },
+  {
+    "id": "person:haidar-shah-kashmir",
+    "type": "person",
+    "name": "Haidar Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Haidar_Shah"
+      }
+    ],
+    "died": {
+      "value": "1472",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:hasan-shah-kashmir",
+    "type": "person",
+    "name": "Hasan Shah",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hasan_Shah_(Shah_Mir_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "1484",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "wikidata": "Q109407167"
+  },
+  {
+    "id": "person:yusuf-shah-chak",
+    "type": "person",
+    "name": "Yusuf Shah Chak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yusuf_Shah_Chak"
+      }
+    ],
+    "died": {
+      "value": "1592",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last real Sultan of Kashmir, a poet's husband and a poet's friend. He went to Akbar's court to make peace and was never let home; the valley became Mughal.",
+    "epithet": "The last Sultan of Kashmir",
+    "famous": true
+  },
+  {
+    "id": "person:habba-khatoon",
+    "type": "person",
+    "name": "Habba Khatoon",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Habba_Khatoon"
+      }
+    ],
+    "otherNames": [
+      "Zoon"
+    ],
+    "born": {
+      "value": "1554",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1609",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "A village girl whose songs are still sung in Kashmir. Yusuf Shah heard her sing and married her; when Akbar took him away, her verses turned to longing.",
+    "epithet": "The nightingale of Kashmir",
+    "famous": true,
+    "wikidata": "Q3631506"
+  },
+  {
+    "id": "person:yaqub-shah-chak",
+    "type": "person",
+    "name": "Yaqub Shah Chak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yaqub_Shah_Chak"
+      }
+    ],
+    "died": {
+      "value": "1592",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Fought the Mughal army in the passes for three years after his father was taken, and lost."
+  }
+]

@@ -3273,5 +3273,117 @@
         "url": "https://en.wikipedia.org/wiki/Battle_of_Dharmat"
       }
     ]
+  },
+  {
+    "id": "place:martand",
+    "type": "place",
+    "name": "Martand",
+    "lat": 33.74,
+    "lon": 75.22,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Martand_Sun_Temple"
+      }
+    ]
+  },
+  {
+    "id": "place:lohkot",
+    "type": "place",
+    "name": "Lohkot (Loharin)",
+    "lat": 33.77,
+    "lon": 74.23,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "place:puri",
+    "type": "place",
+    "name": "Puri",
+    "lat": 19.8,
+    "lon": 85.83,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Puri"
+      }
+    ]
+  },
+  {
+    "id": "place:konark",
+    "type": "place",
+    "name": "Konark",
+    "lat": 19.89,
+    "lon": 86.09,
+    "kind": "site",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Konark_Sun_Temple"
+      }
+    ]
+  },
+  {
+    "id": "place:cuttack",
+    "type": "place",
+    "name": "Cuttack",
+    "lat": 20.46,
+    "lon": 85.88,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cuttack"
+      }
+    ]
+  },
+  {
+    "id": "place:katasin",
+    "type": "place",
+    "name": "Katasin (near Contai)",
+    "lat": 21.78,
+    "lon": 87.75,
+    "kind": "battlefield",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narasingha_Deva_I"
+      }
+    ]
+  },
+  {
+    "id": "place:tiruchirappalli",
+    "type": "place",
+    "name": "Tiruchirappalli (Trichy)",
+    "lat": 10.79,
+    "lon": 78.7,
+    "kind": "fort",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tiruchirappalli"
+      }
+    ]
+  },
+  {
+    "id": "place:tharangambadi",
+    "type": "place",
+    "name": "Tharangambadi (Tranquebar)",
+    "lat": 11.03,
+    "lon": 79.85,
+    "kind": "city",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tharangambadi"
+      }
+    ]
   }
 ]

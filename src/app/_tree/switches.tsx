@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowDownUp, ArrowLeftRight, CalendarDays, ChevronLeft, ChevronRight, GitFork, GraduationCap, Minus, Sparkles, Swords, Users, X } from "lucide-react";
+import { ArrowDownUp, ArrowLeftRight, CalendarDays, ChevronLeft, ChevronRight, GitFork, GraduationCap, MapPin, Minus, Sparkles, Swords, Users, X } from "lucide-react";
 import Link from "next/link";
 
 // The Famous-only toggle: the short version of the story, the people and
@@ -29,15 +29,16 @@ export function FamousToggle({ on, onChange, note }: { on: boolean; onChange: (o
 }
 
 // The People | Wars switch: the two views of the same story.
-export type View = "people" | "wars" | "compare" | "quiz";
+export type View = "people" | "wars" | "compare" | "quiz" | "map";
 export function Switch({ compact, current = "wars" }: { compact?: boolean; current?: View }) {
-  const base = "inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg px-2 font-semibold transition-colors";
+  const base = "inline-flex flex-1 items-center justify-center gap-1.5 rounded-lg px-1.5 font-semibold transition-colors sm:px-2";
   const on = "bg-fg text-bg shadow-sm";
   const off = "text-muted hover:text-fg";
   const tab = (view: View, href: string, Icon: typeof Users, text: string) => (
-    <Link key={view} href={href} className={`${base} ${current === view ? on : off}`} aria-current={current === view ? "page" : undefined}>
+    <Link key={view} href={href} className={`${base} ${current === view ? on : off}`} aria-current={current === view ? "page" : undefined} title={text}>
       <Icon className="size-3.5 shrink-0" aria-hidden="true" />
-      {text}
+      {/* On the narrowest phones the five tabs keep their icons and drop the words. */}
+      <span className={compact ? "" : "max-[400px]:sr-only"}>{text}</span>
     </Link>
   );
   // The compact bar on the canvases holds the two big views; the drawers and pages hold all four.
@@ -47,6 +48,7 @@ export function Switch({ compact, current = "wars" }: { compact?: boolean; curre
       {tab("wars", "/wars", Swords, "Wars")}
       {!compact && tab("compare", "/compare", ArrowLeftRight, "Compare")}
       {!compact && tab("quiz", "/quiz", GraduationCap, "Quiz")}
+      {!compact && tab("map", "/map", MapPin, "Map")}
     </nav>
   );
 }

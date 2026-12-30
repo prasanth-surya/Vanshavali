@@ -1,0 +1,80 @@
+[
+  {
+    "id": "polity:kashmir",
+    "type": "polity",
+    "name": "Kingdom of Kashmir",
+    "rulerWord": "King",
+    "numbered": false,
+    "dynasty": "dynasty:karkota",
+    "from": {
+      "value": "0625",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1339",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:srinagar",
+        "from": {
+          "value": "0625",
+          "precision": "year",
+          "certainty": "estimated"
+        },
+        "to": {
+          "value": "1339",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History_of_Kashmir"
+      }
+    ]
+  },
+  {
+    "id": "polity:kashmir-sultanate",
+    "type": "polity",
+    "name": "Kashmir Sultanate",
+    "rulerWord": "Sultan",
+    "numbered": false,
+    "dynasty": "dynasty:shah-mir",
+    "from": {
+      "value": "1320",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1586",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:srinagar",
+        "from": {
+          "value": "1320",
+          "precision": "year",
+          "certainty": "estimated"
+        },
+        "to": {
+          "value": "1586",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kashmir_Sultanate"
+      }
+    ]
+  }
+]

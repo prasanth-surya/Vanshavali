@@ -1,0 +1,650 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:krishnappa-nayaka-i",
+    "to": "person:viswanatha-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:virappa-nayaka",
+    "to": "person:krishnappa-nayaka-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:krishnappa-nayaka-ii",
+    "to": "person:virappa-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muthu-krishnappa",
+    "to": "person:krishnappa-nayaka-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muthu-virappa-i",
+    "to": "person:muthu-krishnappa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:tirumala-nayaka",
+    "to": "person:muthu-krishnappa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:muthu-alakadri",
+    "to": "person:muthu-krishnappa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:chokkanatha-nayaka",
+    "to": "person:muthu-alakadri",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:rangakrishna-muthu-virappa",
+    "to": "person:chokkanatha-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vijayaranga-chokkanatha",
+    "to": "person:rangakrishna-muthu-virappa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:chokkanatha-nayaka",
+    "to": "person:rani-mangammal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_Mangammal"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:vijayaranga-chokkanatha",
+    "to": "person:meenakshi-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Meenakshi_(Nayak_queen)"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:viswanatha-nayaka",
+    "to": "dynasty:madurai-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:krishnappa-nayaka-i",
+    "to": "dynasty:madurai-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:viswanatha-nayaka",
+    "to": "person:krishnappa-nayaka-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:virappa-nayaka",
+    "to": "dynasty:madurai-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:krishnappa-nayaka-i",
+    "to": "person:virappa-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:krishnappa-nayaka-ii",
+    "to": "dynasty:madurai-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:virappa-nayaka",
+    "to": "person:krishnappa-nayaka-ii",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:muthu-krishnappa",
+    "to": "dynasty:madurai-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:krishnappa-nayaka-ii",
+    "to": "person:muthu-krishnappa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:muthu-virappa-i",
+    "to": "dynasty:madurai-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:muthu-krishnappa",
+    "to": "person:muthu-virappa-i",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:tirumala-nayaka",
+    "to": "dynasty:madurai-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:muthu-virappa-i",
+    "to": "person:tirumala-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:muthu-alakadri",
+    "to": "dynasty:madurai-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:tirumala-nayaka",
+    "to": "person:muthu-alakadri",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:chokkanatha-nayaka",
+    "to": "dynasty:madurai-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:muthu-alakadri",
+    "to": "person:chokkanatha-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rangakrishna-muthu-virappa",
+    "to": "dynasty:madurai-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:chokkanatha-nayaka",
+    "to": "person:rangakrishna-muthu-virappa",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:rani-mangammal",
+    "to": "dynasty:madurai-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rangakrishna-muthu-virappa",
+    "to": "person:rani-mangammal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vijayaranga-chokkanatha",
+    "to": "dynasty:madurai-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rani-mangammal",
+    "to": "person:vijayaranga-chokkanatha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:meenakshi-nayaka",
+    "to": "dynasty:madurai-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vijayaranga-chokkanatha",
+    "to": "person:meenakshi-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:achuthappa-nayaka",
+    "to": "person:sevappa-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:raghunatha-nayaka",
+    "to": "person:achuthappa-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vijaya-raghava-nayaka",
+    "to": "person:raghunatha-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sevappa-nayaka",
+    "to": "dynasty:thanjavur-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:achuthappa-nayaka",
+    "to": "dynasty:thanjavur-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sevappa-nayaka",
+    "to": "person:achuthappa-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:raghunatha-nayaka",
+    "to": "dynasty:thanjavur-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:achuthappa-nayaka",
+    "to": "person:raghunatha-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vijaya-raghava-nayaka",
+    "to": "dynasty:thanjavur-nayak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:raghunatha-nayaka",
+    "to": "person:vijaya-raghava-nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:madurai-nayak-1529",
+    "to": "place:madurai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Viswanatha_Nayak"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:meenakshi-temple-1623",
+    "to": "place:madurai",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Meenakshi_Temple"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:tharangambadi-1620",
+    "to": "place:tharangambadi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tharangambadi"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:chokkanatha-nayaka",
+    "to": "event:thanjavur-1673",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijaya_Raghava_Nayak"
+      }
+    ],
+    "side": "polity:madurai-nayak",
+    "role": "ruler"
+  },
+  {
+    "type": "fought_in",
+    "from": "person:vijaya-raghava-nayaka",
+    "to": "event:thanjavur-1673",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijaya_Raghava_Nayak"
+      }
+    ],
+    "side": "polity:thanjavur-nayak",
+    "role": "ruler"
+  },
+  {
+    "type": "happened_at",
+    "from": "event:thanjavur-1673",
+    "to": "place:thanjavur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijaya_Raghava_Nayak"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:ekoji",
+    "to": "event:ekoji-thanjavur-1675",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ekoji_I"
+      }
+    ],
+    "side": "Ekoji's Maratha army",
+    "role": "commander"
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ekoji-thanjavur-1675",
+    "to": "place:thanjavur",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ekoji_I"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:chanda-sahib",
+    "to": "event:trichy-1736",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chanda_Sahib"
+      }
+    ],
+    "side": "Nawab of Arcot",
+    "role": "commander"
+  },
+  {
+    "type": "fought_in",
+    "from": "person:meenakshi-nayaka",
+    "to": "event:trichy-1736",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chanda_Sahib"
+      }
+    ],
+    "side": "polity:madurai-nayak",
+    "role": "ruler"
+  },
+  {
+    "type": "happened_at",
+    "from": "event:trichy-1736",
+    "to": "place:tiruchirappalli",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chanda_Sahib"
+      }
+    ]
+  }
+]

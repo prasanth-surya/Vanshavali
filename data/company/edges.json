@@ -894,5 +894,104 @@
         "url": "https://en.wikipedia.org/wiki/Emperor_of_India"
       }
     ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:allahabad-1765",
+    "to": "place:allahabad",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Allahabad"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:charter-act-1813",
+    "to": "place:london",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charter_Act_1813"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:english-education-1835",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/English_Education_Act_1835"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:widow-remarriage-1856",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Widows%27_Remarriage_Act,_1856"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:universities-1857",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/University_of_Calcutta"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:councils-act-1861",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Councils_Act_1861"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:vernacular-press-1878",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vernacular_Press_Act"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:ilbert-bill-1883",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ilbert_Bill"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:councils-act-1892",
+    "to": "place:calcutta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Councils_Act_1892"
+      }
+    ]
   }
 ]

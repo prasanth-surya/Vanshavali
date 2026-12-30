@@ -1,0 +1,46 @@
+[
+  {
+    "id": "chapter:nayaka",
+    "type": "chapter",
+    "title": "Madurai and Thanjavur: the Nayakas",
+    "order": 8.5,
+    "from": {
+      "value": "1529",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1736",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Vijayanagara's governors in the Tamil country became kings in their own right. Tirumala Nayaka rebuilt the Meenakshi temple, Raghunatha of Thanjavur wrote plays, Rani Mangammal built the roads, and a queen's misplaced trust ended it all in 1736.",
+    "shape": "tree",
+    "roots": [
+      "person:viswanatha-nayaka",
+      "person:sevappa-nayaka"
+    ],
+    "lists": [
+      {
+        "title": "The Maratha who took Thanjavur",
+        "members": [
+          "person:ekoji"
+        ],
+        "word": "Raja"
+      },
+      {
+        "title": "The man who took Madurai",
+        "members": [
+          "person:chanda-sahib"
+        ],
+        "word": "Nawab"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ]
+  }
+]

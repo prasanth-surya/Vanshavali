@@ -428,5 +428,178 @@
       }
     ],
     "place": "place:delhi"
+  },
+  {
+    "id": "event:allahabad-1765",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Treaty of Allahabad",
+    "date": {
+      "value": "1765-08-12",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "After Buxar, Robert Clive met the Mughal emperor Shah Alam II at Allahabad. The emperor gave the Company the diwani, the right to collect the taxes of Bengal, Bihar and Orissa, for a yearly payment of 26 lakh rupees. A trading company now ran the richest province in India.",
+    "outcome": "The Company became the tax collector of Bengal; its empire in India starts here.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Treaty_of_Allahabad"
+      }
+    ]
+  },
+  {
+    "id": "event:charter-act-1813",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Charter Act of 1813",
+    "date": {
+      "value": "1813",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Parliament renewed the Company's charter but ended its monopoly on trade with India, let Christian missionaries in, and set aside one lakh rupees a year for education: the first time the state took on teaching Indians.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charter_Act_1813"
+      }
+    ]
+  },
+  {
+    "id": "event:english-education-1835",
+    "type": "event",
+    "kind": "treaty",
+    "name": "Macaulay's minute: English in the schools",
+    "date": {
+      "value": "1835-02-02",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Thomas Macaulay argued that government money should teach Indians English and Western science, not Sanskrit and Arabic. Lord Bentinck agreed. English became the language of the courts, the colleges and, in time, of the freedom movement itself.",
+    "outcome": "English became the language of Indian government and higher learning.",
+    "significance": 3,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/English_Education_Act_1835"
+      }
+    ]
+  },
+  {
+    "id": "event:widow-remarriage-1856",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Widow Remarriage Act",
+    "date": {
+      "value": "1856-07-26",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Ishwar Chandra Vidyasagar had argued from the old texts that Hindu widows could marry again; Lord Dalhousie's government made it law. Few widows did remarry at first, but the law broke the old rule.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hindu_Widows%27_Remarriage_Act,_1856"
+      }
+    ]
+  },
+  {
+    "id": "event:universities-1857",
+    "type": "event",
+    "kind": "founding",
+    "name": "The first universities: Calcutta, Bombay, Madras",
+    "date": {
+      "value": "1857",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Three universities were set up in one year on the London model, to examine students from the new colleges. Their graduates became the lawyers, teachers and journalists who later ran the Congress.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/University_of_Calcutta"
+      }
+    ]
+  },
+  {
+    "id": "event:councils-act-1861",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Indian Councils Act of 1861",
+    "date": {
+      "value": "1861-08-01",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "After 1857 the government let a few Indians sit on the Viceroy's law-making council, chosen by the Viceroy himself. A small step; the first Indians were princes and landlords.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Councils_Act_1861"
+      }
+    ]
+  },
+  {
+    "id": "event:vernacular-press-1878",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Vernacular Press Act",
+    "date": {
+      "value": "1878-03-14",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "Lord Lytton's law let the government shut down newspapers in Indian languages that criticised it, while English papers were left alone. Lord Ripon repealed it in 1882, but Indians remembered.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vernacular_Press_Act"
+      }
+    ]
+  },
+  {
+    "id": "event:ilbert-bill-1883",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Ilbert Bill row",
+    "date": {
+      "value": "1883",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Lord Ripon's law would have let Indian judges try Europeans. The English in India raised such a storm that the bill was watered down. Educated Indians learned that they needed an organisation of their own; the Congress followed two years later.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ilbert_Bill"
+      }
+    ]
+  },
+  {
+    "id": "event:councils-act-1892",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Indian Councils Act of 1892",
+    "date": {
+      "value": "1892-06-20",
+      "precision": "day",
+      "certainty": "estimated"
+    },
+    "summary": "More Indians on the councils, and for the first time some were chosen indirectly by Indian bodies rather than named by the Viceroy. They could discuss the budget, but not vote on it.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indian_Councils_Act_1892"
+      }
+    ]
   }
 ]

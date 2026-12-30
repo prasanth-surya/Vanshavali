@@ -1,0 +1,30 @@
+[
+  {
+    "id": "chapter:odisha",
+    "type": "chapter",
+    "title": "Odisha: the Eastern Gangas, Konark and the Gajapatis",
+    "order": 5.3,
+    "from": {
+      "value": "1078",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1540",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "Anantavarman Chodaganga began the Jagannath temple at Puri; his line ruled Kalinga for 350 years and built the stone chariot of Konark. Then the soldier Kapilendra made himself Gajapati, lord of elephants, and ruled from the Ganga to the Kaveri.",
+    "shape": "tree",
+    "roots": [
+      "person:anantavarman-chodaganga"
+    ],
+    "lists": [],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  }
+]

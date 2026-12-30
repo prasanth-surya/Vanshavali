@@ -1,0 +1,410 @@
+[
+  {
+    "id": "reign:viswanatha-nayaka-1529",
+    "type": "reign",
+    "person": "person:viswanatha-nayaka",
+    "polity": "polity:madurai-nayak",
+    "start": {
+      "value": "1529",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1564",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:krishnappa-nayaka-i-1564",
+    "type": "reign",
+    "person": "person:krishnappa-nayaka-i",
+    "polity": "polity:madurai-nayak",
+    "start": {
+      "value": "1564",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1572",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:virappa-nayaka-1572",
+    "type": "reign",
+    "person": "person:virappa-nayaka",
+    "polity": "polity:madurai-nayak",
+    "start": {
+      "value": "1572",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1595",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:krishnappa-nayaka-ii-1595",
+    "type": "reign",
+    "person": "person:krishnappa-nayaka-ii",
+    "polity": "polity:madurai-nayak",
+    "start": {
+      "value": "1595",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1601",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:muthu-krishnappa-1601",
+    "type": "reign",
+    "person": "person:muthu-krishnappa",
+    "polity": "polity:madurai-nayak",
+    "start": {
+      "value": "1601",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1609",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:muthu-virappa-i-1609",
+    "type": "reign",
+    "person": "person:muthu-virappa-i",
+    "polity": "polity:madurai-nayak",
+    "start": {
+      "value": "1609",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1623",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:tirumala-nayaka-1623",
+    "type": "reign",
+    "person": "person:tirumala-nayaka",
+    "polity": "polity:madurai-nayak",
+    "start": {
+      "value": "1623",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1659",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:muthu-alakadri-1659",
+    "type": "reign",
+    "person": "person:muthu-alakadri",
+    "polity": "polity:madurai-nayak",
+    "start": {
+      "value": "1659",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1662",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:chokkanatha-nayaka-1662",
+    "type": "reign",
+    "person": "person:chokkanatha-nayaka",
+    "polity": "polity:madurai-nayak",
+    "start": {
+      "value": "1662",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1682",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rangakrishna-muthu-virappa-1682",
+    "type": "reign",
+    "person": "person:rangakrishna-muthu-virappa",
+    "polity": "polity:madurai-nayak",
+    "start": {
+      "value": "1682",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1689",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:rani-mangammal-1689",
+    "type": "reign",
+    "person": "person:rani-mangammal",
+    "polity": "polity:madurai-nayak",
+    "start": {
+      "value": "1689",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1704",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:vijayaranga-chokkanatha-1704",
+    "type": "reign",
+    "person": "person:vijayaranga-chokkanatha",
+    "polity": "polity:madurai-nayak",
+    "start": {
+      "value": "1704",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1731",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:meenakshi-nayaka-1732",
+    "type": "reign",
+    "person": "person:meenakshi-nayaka",
+    "polity": "polity:madurai-nayak",
+    "start": {
+      "value": "1732",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1736",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Madurai_Nayak_dynasty"
+      }
+    ],
+    "began": "succession",
+    "ended": "deposed"
+  },
+  {
+    "id": "reign:sevappa-nayaka-1532",
+    "type": "reign",
+    "person": "person:sevappa-nayaka",
+    "polity": "polity:thanjavur-nayak",
+    "start": {
+      "value": "1532",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1580",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:achuthappa-nayaka-1580",
+    "type": "reign",
+    "person": "person:achuthappa-nayaka",
+    "polity": "polity:thanjavur-nayak",
+    "start": {
+      "value": "1580",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:raghunatha-nayaka-1600",
+    "type": "reign",
+    "person": "person:raghunatha-nayaka",
+    "polity": "polity:thanjavur-nayak",
+    "start": {
+      "value": "1600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1634",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  },
+  {
+    "id": "reign:vijaya-raghava-nayaka-1634",
+    "type": "reign",
+    "person": "person:vijaya-raghava-nayaka",
+    "polity": "polity:thanjavur-nayak",
+    "start": {
+      "value": "1634",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1673",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thanjavur_Nayak_kingdom"
+      }
+    ],
+    "began": "succession",
+    "ended": "death"
+  }
+]

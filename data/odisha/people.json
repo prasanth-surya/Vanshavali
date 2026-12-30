@@ -1,0 +1,332 @@
+[
+  {
+    "id": "person:anantavarman-chodaganga",
+    "type": "person",
+    "name": "Anantavarman Chodaganga",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anantavarman_Chodaganga"
+      }
+    ],
+    "otherNames": [
+      "Chodaganga Deva"
+    ],
+    "died": {
+      "value": "1147",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Ruled Kalinga for seventy years, from the Ganga to the Godavari, and began the great Jagannath temple at Puri. His mother was a Chola princess.",
+    "epithet": "Builder of Puri",
+    "famous": true
+  },
+  {
+    "id": "person:kamarnava-vii",
+    "type": "person",
+    "name": "Kamarnava VII",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kamarnava_VII"
+      }
+    ],
+    "died": {
+      "value": "1156",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:raghava-ganga",
+    "type": "person",
+    "name": "Raghava",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raghava_(Eastern_Ganga_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "1170",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:rajaraja-ii-ganga",
+    "type": "person",
+    "name": "Rajaraja II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajaraja_II_(Eastern_Ganga_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "1190",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:anangabhima-ii",
+    "type": "person",
+    "name": "Anangabhima II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anangabhima_II"
+      }
+    ],
+    "died": {
+      "value": "1198",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:rajaraja-iii-ganga",
+    "type": "person",
+    "name": "Rajaraja III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajaraja_III_(Eastern_Ganga_dynasty)"
+      }
+    ],
+    "died": {
+      "value": "1211",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:anangabhima-iii",
+    "type": "person",
+    "name": "Anangabhima III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anangabhima_Deva_III"
+      }
+    ],
+    "died": {
+      "value": "1238",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Moved his capital to Cuttack, called himself the deputy of Lord Jagannath, and kept the Muslim governors of Bengal out of Odisha.",
+    "wikidata": "Q4751383"
+  },
+  {
+    "id": "person:narasimhadeva-i",
+    "type": "person",
+    "name": "Narasimhadeva I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narasingha_Deva_I"
+      }
+    ],
+    "otherNames": [
+      "Langula Narasingha Deva"
+    ],
+    "died": {
+      "value": "1264",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Built the Sun Temple at Konark around 1250, a chariot of stone with twelve pairs of wheels. He carried the war into Bengal and won at Katasin.",
+    "epithet": "The Konark king",
+    "famous": true
+  },
+  {
+    "id": "person:bhanudeva-i",
+    "type": "person",
+    "name": "Bhanudeva I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhanudeva_I"
+      }
+    ],
+    "died": {
+      "value": "1279",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:narasimhadeva-ii",
+    "type": "person",
+    "name": "Narasimhadeva II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narasingha_Deva_II"
+      }
+    ],
+    "died": {
+      "value": "1306",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:bhanudeva-ii",
+    "type": "person",
+    "name": "Bhanudeva II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhanudeva_II"
+      }
+    ],
+    "died": {
+      "value": "1328",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:narasimhadeva-iii",
+    "type": "person",
+    "name": "Narasimhadeva III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narasingha_Deva_III"
+      }
+    ],
+    "died": {
+      "value": "1352",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:bhanudeva-iii",
+    "type": "person",
+    "name": "Bhanudeva III",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhanudeva_III"
+      }
+    ],
+    "died": {
+      "value": "1378",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:narasimhadeva-iv",
+    "type": "person",
+    "name": "Narasimhadeva IV",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Narasingha_Deva_IV"
+      }
+    ],
+    "died": {
+      "value": "1414",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:bhanudeva-iv",
+    "type": "person",
+    "name": "Bhanudeva IV",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhanudeva_IV"
+      }
+    ],
+    "died": {
+      "value": "1434",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Ganga king. His general Kapilendra took the throne while he was away at war."
+  },
+  {
+    "id": "person:kapilendra-deva",
+    "type": "person",
+    "name": "Kapilendra Deva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kapilendra_Deva"
+      }
+    ],
+    "died": {
+      "value": "1467",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A soldier who took the throne from the last Ganga and built the biggest kingdom Odisha ever had, from the Ganga to the Kaveri. He took the title Gajapati, lord of elephants.",
+    "epithet": "Lord of elephants",
+    "famous": true,
+    "wikidata": "Q6366651"
+  },
+  {
+    "id": "person:purushottama-deva",
+    "type": "person",
+    "name": "Purushottama Deva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Purushottama_Deva"
+      }
+    ],
+    "died": {
+      "value": "1497",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Kapilendra's chosen son, who fought his brothers for the throne and held the south against Vijayanagara."
+  },
+  {
+    "id": "person:prataparudra-deva",
+    "type": "person",
+    "name": "Prataparudra Deva",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prataparudra_Deva"
+      }
+    ],
+    "died": {
+      "value": "1540",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Patron of Chaitanya, the saint of Puri. He lost the south to Krishnadevaraya of Vijayanagara and made peace by giving him a daughter in marriage.",
+    "epithet": "Chaitanya's king",
+    "famous": true,
+    "wikidata": "Q4376468"
+  }
+]

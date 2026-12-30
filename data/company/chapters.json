@@ -65,6 +65,45 @@
         "ref": "wikipedia",
         "url": "https://en.wikipedia.org/wiki/British_Raj"
       }
+    ],
+    "lanes": [
+      {
+        "title": "Laws and treaties",
+        "items": [
+          "event:allahabad-1765",
+          "event:regulating-act-1773",
+          "event:permanent-settlement-1793",
+          "event:subsidiary-alliance-1798",
+          "event:charter-act-1813",
+          "event:sati-ban-1829",
+          "event:english-education-1835",
+          "event:jhansi-lapse-1854",
+          "event:widow-remarriage-1856",
+          "event:queens-proclamation-1858",
+          "event:councils-act-1861",
+          "event:vernacular-press-1878",
+          "event:ilbert-bill-1883",
+          "event:councils-act-1892"
+        ]
+      },
+      {
+        "title": "1857, step by step",
+        "items": [
+          "event:barrackpore-1857",
+          "event:meerut-1857",
+          "event:delhi-proclaimed-1857",
+          "event:zafar-exile-1858"
+        ]
+      },
+      {
+        "title": "Milestones",
+        "items": [
+          "event:first-train-1853",
+          "event:universities-1857",
+          "event:empress-1877",
+          "event:delhi-durbar-1911"
+        ]
+      }
     ]
   }
 ]

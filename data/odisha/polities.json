@@ -1,0 +1,80 @@
+[
+  {
+    "id": "polity:kalinga-ganga",
+    "type": "polity",
+    "name": "Eastern Ganga kingdom",
+    "rulerWord": "King",
+    "numbered": false,
+    "dynasty": "dynasty:eastern-ganga",
+    "from": {
+      "value": "1078",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1434",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:cuttack",
+        "from": {
+          "value": "1230",
+          "precision": "year",
+          "certainty": "estimated"
+        },
+        "to": {
+          "value": "1434",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "polity:gajapati",
+    "type": "polity",
+    "name": "Gajapati kingdom",
+    "rulerWord": "Gajapati",
+    "numbered": false,
+    "dynasty": "dynasty:suryavamsa-gajapati",
+    "from": {
+      "value": "1434",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1541",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "capitals": [
+      {
+        "place": "place:cuttack",
+        "from": {
+          "value": "1434",
+          "precision": "year",
+          "certainty": "estimated"
+        },
+        "to": {
+          "value": "1541",
+          "precision": "year",
+          "certainty": "estimated"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gajapati_Empire"
+      }
+    ]
+  }
+]

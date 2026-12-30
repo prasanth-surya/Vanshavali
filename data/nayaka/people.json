@@ -1,0 +1,366 @@
+[
+  {
+    "id": "person:viswanatha-nayaka",
+    "type": "person",
+    "name": "Viswanatha Nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Viswanatha_Nayak"
+      }
+    ],
+    "died": {
+      "value": "1564",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Krishnadevaraya's governor who made Madurai his own kingdom. He rebuilt the old Pandya city on a plan of squares around the temple and raised its great gate towers.",
+    "epithet": "Founder of Madurai's Nayaks",
+    "famous": true
+  },
+  {
+    "id": "person:krishnappa-nayaka-i",
+    "type": "person",
+    "name": "Krishnappa Nayaka I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnappa_Nayak_I"
+      }
+    ],
+    "died": {
+      "value": "1572",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:virappa-nayaka",
+    "type": "person",
+    "name": "Virappa Nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Virappa_Nayak"
+      }
+    ],
+    "died": {
+      "value": "1595",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:krishnappa-nayaka-ii",
+    "type": "person",
+    "name": "Krishnappa Nayaka II",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Krishnappa_Nayak_II"
+      }
+    ],
+    "died": {
+      "value": "1601",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:muthu-krishnappa",
+    "type": "person",
+    "name": "Muthu Krishnappa Nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muthu_Krishnappa_Nayak"
+      }
+    ],
+    "died": {
+      "value": "1609",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Set up the Sethupathi chiefs of Ramnad to guard the pilgrims' road to Rameswaram."
+  },
+  {
+    "id": "person:muthu-virappa-i",
+    "type": "person",
+    "name": "Muthu Virappa Nayaka I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muthu_Virappa_Nayak"
+      }
+    ],
+    "died": {
+      "value": "1623",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:tirumala-nayaka",
+    "type": "person",
+    "name": "Tirumala Nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tirumala_Nayaka"
+      }
+    ],
+    "otherNames": [
+      "Thirumalai Nayak"
+    ],
+    "died": {
+      "value": "1659",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Madurai's great builder: the thousand-pillared halls of the Meenakshi temple, the Pudu Mandapam, and his own palace with its huge domed hall. He fought off Mysore and shook off Vijayanagara.",
+    "epithet": "The builder of Madurai",
+    "famous": true,
+    "wikidata": "Q3535322"
+  },
+  {
+    "id": "person:muthu-alakadri",
+    "type": "person",
+    "name": "Muthu Alakadri Nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Muthu_Alakadri_Nayak"
+      }
+    ],
+    "died": {
+      "value": "1662",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:chokkanatha-nayaka",
+    "type": "person",
+    "name": "Chokkanatha Nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chokkanatha_Nayak"
+      }
+    ],
+    "died": {
+      "value": "1682",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Moved his court to Trichy, took Thanjavur in 1673, and lost it two years later to the Marathas.",
+    "wikidata": "Q3535310"
+  },
+  {
+    "id": "person:rangakrishna-muthu-virappa",
+    "type": "person",
+    "name": "Rangakrishna Muthu Virappa Nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rangakrishna_Muthu_Virappa_Nayak"
+      }
+    ],
+    "died": {
+      "value": "1689",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:rani-mangammal",
+    "type": "person",
+    "name": "Rani Mangammal",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rani_Mangammal"
+      }
+    ],
+    "died": {
+      "value": "1705",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "Ruled Madurai for fifteen years for her baby grandson. She built roads lined with trees and rest-houses, made peace with the Mughals and Mysore, and was pushed aside when the boy grew up.",
+    "epithet": "The queen who built the roads",
+    "famous": true
+  },
+  {
+    "id": "person:vijayaranga-chokkanatha",
+    "type": "person",
+    "name": "Vijayaranga Chokkanatha Nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijayaranga_Chokkanatha_Nayak"
+      }
+    ],
+    "died": {
+      "value": "1731",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:meenakshi-nayaka",
+    "type": "person",
+    "name": "Rani Meenakshi",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Meenakshi_(Nayak_queen)"
+      }
+    ],
+    "died": {
+      "value": "1736",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "f",
+    "hook": "The last ruler of Madurai's Nayaks. She trusted Chanda Sahib of Arcot, who took her fort and her kingdom; she is said to have taken poison in 1736.",
+    "epithet": "The last Nayak queen",
+    "famous": true
+  },
+  {
+    "id": "person:sevappa-nayaka",
+    "type": "person",
+    "name": "Sevappa Nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sevappa_Nayak"
+      }
+    ],
+    "died": {
+      "value": "1580",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Got Thanjavur as his wife's dowry from the Vijayanagara emperor, so the story goes. He built the big tank at Vallam and the Sivaganga garden.",
+    "epithet": "Founder of Thanjavur's Nayaks"
+  },
+  {
+    "id": "person:achuthappa-nayaka",
+    "type": "person",
+    "name": "Achuthappa Nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Achuthappa_Nayak"
+      }
+    ],
+    "died": {
+      "value": "1600",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m"
+  },
+  {
+    "id": "person:raghunatha-nayaka",
+    "type": "person",
+    "name": "Raghunatha Nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Raghunatha_Nayak"
+      }
+    ],
+    "died": {
+      "value": "1634",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "A king who wrote plays and music in Telugu and kept Thanjavur rich. He gave the Danes Tharangambadi in 1620 and sheltered the last Vijayanagara emperor.",
+    "epithet": "The scholar king of Thanjavur",
+    "famous": true
+  },
+  {
+    "id": "person:vijaya-raghava-nayaka",
+    "type": "person",
+    "name": "Vijaya Raghava Nayaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijaya_Raghava_Nayak"
+      }
+    ],
+    "died": {
+      "value": "1673",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "The last Nayak of Thanjavur. When Madurai's army broke into his fort he blew up his own palace rather than give in."
+  },
+  {
+    "id": "person:ekoji",
+    "type": "person",
+    "name": "Ekoji I",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ekoji_I"
+      }
+    ],
+    "otherNames": [
+      "Venkoji"
+    ],
+    "born": {
+      "value": "1630",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "died": {
+      "value": "1684",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Shivaji's half-brother, who took Thanjavur in 1675 and started its Maratha line, which lasted until 1855.",
+    "epithet": "Founder of Maratha Thanjavur",
+    "wikidata": "Q5350530"
+  },
+  {
+    "id": "person:chanda-sahib",
+    "type": "person",
+    "name": "Chanda Sahib",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chanda_Sahib"
+      }
+    ],
+    "otherNames": [
+      "Husain Dost Khan"
+    ],
+    "died": {
+      "value": "1752",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "gender": "m",
+    "hook": "Son-in-law of the Nawab of Arcot. He took Madurai from Queen Meenakshi in 1736, and later fought the Carnatic wars with French help until Clive beat him at Arcot.",
+    "wikidata": "Q3634921"
+  }
+]

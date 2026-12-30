@@ -1,0 +1,1079 @@
+[
+  {
+    "type": "child_of",
+    "from": "person:durlabhaka",
+    "to": "person:durlabhavardhana",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:chandrapida",
+    "to": "person:durlabhaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:tarapida",
+    "to": "person:durlabhaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:lalitaditya",
+    "to": "person:durlabhaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kuvalayapida",
+    "to": "person:lalitaditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:vajraditya",
+    "to": "person:lalitaditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jayapida",
+    "to": "person:vajraditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:durlabhavardhana",
+    "to": "dynasty:karkota",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:durlabhaka",
+    "to": "dynasty:karkota",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:chandrapida",
+    "to": "dynasty:karkota",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:tarapida",
+    "to": "dynasty:karkota",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:lalitaditya",
+    "to": "dynasty:karkota",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kuvalayapida",
+    "to": "dynasty:karkota",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:vajraditya",
+    "to": "dynasty:karkota",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jayapida",
+    "to": "dynasty:karkota",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:durlabhavardhana",
+    "to": "person:durlabhaka",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:durlabhaka",
+    "to": "person:chandrapida",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:chandrapida",
+    "to": "person:tarapida",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:tarapida",
+    "to": "person:lalitaditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:lalitaditya",
+    "to": "person:kuvalayapida",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kuvalayapida",
+    "to": "person:vajraditya",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:vajraditya",
+    "to": "person:jayapida",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karkota_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shankaravarman",
+    "to": "person:avantivarman",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Utpala_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:shankaravarman",
+    "to": "person:sugandha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Utpala_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:avantivarman",
+    "to": "dynasty:utpala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Utpala_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shankaravarman",
+    "to": "dynasty:utpala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Utpala_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sugandha",
+    "to": "dynasty:utpala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Utpala_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:avantivarman",
+    "to": "person:shankaravarman",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Utpala_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:didda",
+    "to": "person:kshemagupta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Didda"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kshemagupta",
+    "to": "dynasty:utpala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Utpala_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:didda",
+    "to": "dynasty:lohara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kshemagupta",
+    "to": "person:didda",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Didda"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ananta",
+    "to": "person:samgramaraja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:kalasha",
+    "to": "person:ananta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:harsha-kashmir",
+    "to": "person:kalasha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jayasimha",
+    "to": "person:sussala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:samgramaraja",
+    "to": "dynasty:lohara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ananta",
+    "to": "dynasty:lohara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:kalasha",
+    "to": "dynasty:lohara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:harsha-kashmir",
+    "to": "dynasty:lohara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:uchchala",
+    "to": "dynasty:lohara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sussala",
+    "to": "dynasty:lohara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jayasimha",
+    "to": "dynasty:lohara",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:didda",
+    "to": "person:samgramaraja",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:samgramaraja",
+    "to": "person:ananta",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ananta",
+    "to": "person:kalasha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kalasha",
+    "to": "person:harsha-kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:harsha-kashmir",
+    "to": "person:uchchala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:uchchala",
+    "to": "person:sussala",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sussala",
+    "to": "person:jayasimha",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lohara_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:rinchan",
+    "to": "person:kota-rani",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kota_Rani"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:rinchan",
+    "to": "person:kota-rani",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kota_Rani"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:jamshid-kashmir",
+    "to": "person:shah-mir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:alauddin-kashmir",
+    "to": "person:shah-mir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:shihabuddin-kashmir",
+    "to": "person:alauddin-kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:qutbuddin-kashmir",
+    "to": "person:alauddin-kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:sikandar-butshikan",
+    "to": "person:qutbuddin-kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:ali-shah-kashmir",
+    "to": "person:sikandar-butshikan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:zain-ul-abidin",
+    "to": "person:sikandar-butshikan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:haidar-shah-kashmir",
+    "to": "person:zain-ul-abidin",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:hasan-shah-kashmir",
+    "to": "person:haidar-shah-kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shah-mir",
+    "to": "dynasty:shah-mir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:jamshid-kashmir",
+    "to": "dynasty:shah-mir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:alauddin-kashmir",
+    "to": "dynasty:shah-mir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:shihabuddin-kashmir",
+    "to": "dynasty:shah-mir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:qutbuddin-kashmir",
+    "to": "dynasty:shah-mir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:sikandar-butshikan",
+    "to": "dynasty:shah-mir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:ali-shah-kashmir",
+    "to": "dynasty:shah-mir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:zain-ul-abidin",
+    "to": "dynasty:shah-mir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:haidar-shah-kashmir",
+    "to": "dynasty:shah-mir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:hasan-shah-kashmir",
+    "to": "dynasty:shah-mir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:kota-rani",
+    "to": "person:shah-mir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shah-mir",
+    "to": "person:jamshid-kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:jamshid-kashmir",
+    "to": "person:alauddin-kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:alauddin-kashmir",
+    "to": "person:shihabuddin-kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:shihabuddin-kashmir",
+    "to": "person:qutbuddin-kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:qutbuddin-kashmir",
+    "to": "person:sikandar-butshikan",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:sikandar-butshikan",
+    "to": "person:ali-shah-kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:ali-shah-kashmir",
+    "to": "person:zain-ul-abidin",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:zain-ul-abidin",
+    "to": "person:haidar-shah-kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:haidar-shah-kashmir",
+    "to": "person:hasan-shah-kashmir",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shah_Mir_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "spouse_of",
+    "from": "person:yusuf-shah-chak",
+    "to": "person:habba-khatoon",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Habba_Khatoon"
+      }
+    ]
+  },
+  {
+    "type": "child_of",
+    "from": "person:yaqub-shah-chak",
+    "to": "person:yusuf-shah-chak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:yusuf-shah-chak",
+    "to": "dynasty:chak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "member_of",
+    "from": "person:yaqub-shah-chak",
+    "to": "dynasty:chak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "succeeded_by",
+    "from": "person:yusuf-shah-chak",
+    "to": "person:yaqub-shah-chak",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chak_dynasty"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:lalitaditya",
+    "to": "event:lalitaditya-kannauj-733",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lalitaditya_Muktapida"
+      }
+    ],
+    "side": "polity:kashmir",
+    "role": "ruler"
+  },
+  {
+    "type": "happened_at",
+    "from": "event:lalitaditya-kannauj-733",
+    "to": "place:kannauj",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lalitaditya_Muktapida"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:martand-temple-740",
+    "to": "place:martand",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Martand_Sun_Temple"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:samgramaraja",
+    "to": "event:lohkot-1015",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sangramaraja"
+      }
+    ],
+    "side": "polity:kashmir",
+    "role": "ruler"
+  },
+  {
+    "type": "fought_in",
+    "from": "person:mahmud-of-ghazni",
+    "to": "event:lohkot-1015",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sangramaraja"
+      }
+    ],
+    "side": "polity:ghaznavid-empire",
+    "role": "ruler"
+  },
+  {
+    "type": "happened_at",
+    "from": "event:lohkot-1015",
+    "to": "place:lohkot",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sangramaraja"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:rajatarangini-1148",
+    "to": "place:srinagar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rajatarangini"
+      }
+    ]
+  },
+  {
+    "type": "happened_at",
+    "from": "event:rinchan-sultan-1320",
+    "to": "place:srinagar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rinchan"
+      }
+    ]
+  },
+  {
+    "type": "fought_in",
+    "from": "person:akbar",
+    "to": "event:kashmir-mughal-1586",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yaqub_Shah_Chak"
+      }
+    ],
+    "side": "polity:mughal-empire",
+    "role": "ruler"
+  },
+  {
+    "type": "fought_in",
+    "from": "person:yaqub-shah-chak",
+    "to": "event:kashmir-mughal-1586",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yaqub_Shah_Chak"
+      }
+    ],
+    "side": "polity:kashmir-sultanate",
+    "role": "ruler"
+  },
+  {
+    "type": "happened_at",
+    "from": "event:kashmir-mughal-1586",
+    "to": "place:srinagar",
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yaqub_Shah_Chak"
+      }
+    ]
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "event:madurai-nayak-1529",
+    "type": "event",
+    "kind": "founding",
+    "name": "Viswanatha makes Madurai his own",
+    "date": {
+      "value": "1529",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Sent south by Vijayanagara to govern the old Pandya lands, Viswanatha Nayaka set up his own court at Madurai. He divided the kingdom among seventy-two chiefs, each holding a bastion of the city wall, and rebuilt the town in squares around the Meenakshi temple.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Viswanatha_Nayak"
+      }
+    ]
+  },
+  {
+    "id": "event:meenakshi-temple-1623",
+    "type": "event",
+    "kind": "building",
+    "name": "Tirumala Nayaka rebuilds the Meenakshi temple",
+    "date": {
+      "value": "1623",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "end": {
+      "value": "1659",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Over his long reign Tirumala Nayaka gave the Meenakshi Amman temple much of what visitors see today: the thousand-pillared hall, the Pudu Mandapam outside the east gate, and the great tank. His palace nearby had a domed hall twenty metres high.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Meenakshi_Temple"
+      }
+    ]
+  },
+  {
+    "id": "event:tharangambadi-1620",
+    "type": "event",
+    "kind": "treaty",
+    "name": "The Danes get Tharangambadi",
+    "date": {
+      "value": "1620",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Raghunatha Nayaka let the Danish East India Company build a fort at Tharangambadi on the coast, the first Danish settlement in India. Fort Dansborg still stands there.",
+    "significance": 1,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tharangambadi"
+      }
+    ]
+  },
+  {
+    "id": "event:thanjavur-1673",
+    "type": "event",
+    "kind": "siege",
+    "name": "Madurai takes Thanjavur",
+    "date": {
+      "value": "1673",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Chokkanatha Nayaka of Madurai, refused a Thanjavur princess in marriage, marched on the city. His army broke into the fort; Vijaya Raghava died fighting after blowing up his palace with his family inside. Chokkanatha put his brother on the throne.",
+    "outcome": "Madurai's win. Two years later the Marathas took the city from Madurai.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vijaya_Raghava_Nayak"
+      }
+    ],
+    "winners": [
+      "polity:madurai-nayak"
+    ],
+    "against": "Thanjavur Nayaks"
+  },
+  {
+    "id": "event:ekoji-thanjavur-1675",
+    "type": "event",
+    "kind": "battle",
+    "name": "Ekoji takes Thanjavur",
+    "date": {
+      "value": "1675",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Sent by Bijapur to put a Thanjavur prince back on the throne, Ekoji, Shivaji's half-brother, took the city and kept it for himself. His family ruled Thanjavur for 180 years and made it a home of Carnatic music and Marathi learning.",
+    "outcome": "Ekoji's win. Thanjavur became a Maratha kingdom.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ekoji_I"
+      }
+    ],
+    "against": "Madurai's governor of Thanjavur"
+  },
+  {
+    "id": "event:trichy-1736",
+    "type": "event",
+    "kind": "siege",
+    "name": "Chanda Sahib takes Madurai",
+    "date": {
+      "value": "1736",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "summary": "Chanda Sahib came to Trichy as the Nawab of Arcot's man and swore friendship to Queen Meenakshi. Once inside the fort he seized it and her kingdom. She is said to have taken poison. The Nayak kingdom of Madurai was over.",
+    "outcome": "Arcot's win. The last Nayak queen died a prisoner and Madurai passed to the Nawabs.",
+    "significance": 2,
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chanda_Sahib"
+      }
+    ],
+    "against": "Queen Meenakshi's Madurai"
+  }
+]

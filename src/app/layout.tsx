@@ -15,7 +15,13 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full antialiased">
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {/* Keyboard and screen-reader users can skip the canvas for the text version. */}
+        <a href="/text" className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-lg focus:bg-fg focus:px-3 focus:py-2 focus:text-sm focus:font-semibold focus:text-bg">
+          Skip to the text version
+        </a>
+        {children}
+      </body>
     </html>
   );
 }

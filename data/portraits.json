@@ -961,6 +961,13 @@
     "kind": "photo",
     "caption": "A photograph from their own time"
   },
+  "person:ekoji": {
+    "file": "/portraits/ekoji.jpg",
+    "title": "File:Vyankoji.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vyankoji.jpg",
+    "license": "Public domain",
+    "artist": "Unknown authorUnknown author"
+  },
   "person:eyre-coote": {
     "file": "/portraits/eyre-coote.jpg",
     "title": "File:Eyre Coote.jpg",
@@ -1157,6 +1164,13 @@
     "artist": "CNG Coins",
     "kind": "coin",
     "caption": "A coin from his reign"
+  },
+  "person:harsha-kashmir": {
+    "file": "/portraits/harsha-kashmir.jpg",
+    "title": "File:Harshadeva of Kashmir 1089-1101 CE.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Harshadeva_of_Kashmir_1089-1101_CE.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "CNG Coins"
   },
   "person:henry-hardinge": {
     "file": "/portraits/henry-hardinge.jpg",
@@ -1419,6 +1433,13 @@
     "artist": "PHGCOM",
     "kind": "coin",
     "caption": "A coin from his reign"
+  },
+  "person:kapilendra-deva": {
+    "file": "/portraits/kapilendra-deva.jpg",
+    "title": "File:Gajapati Kapilendradeva.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gajapati_Kapilendradeva.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Prachites"
   },
   "person:kasturba-gandhi": {
     "file": "/portraits/kasturba-gandhi.jpg",
@@ -2643,6 +2664,13 @@
     "license": "Public domain",
     "artist": "Gurkan1526"
   },
+  "person:shah-mir": {
+    "file": "/portraits/shah-mir.jpg",
+    "title": "File:Islamic Sultanates. Kashmir. AR Sasnu (6.26 g). Kashmir mint. Fixed date AH 842 on reverse.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Islamic_Sultanates._Kashmir._AR_Sasnu_(6.26_g)._Kashmir_mint._Fixed_date_AH_842_on_reverse.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "CNG Coins"
+  },
   "person:shah-shuja": {
     "file": "/portraits/shah-shuja.jpg",
     "title": "File:Sháh Shujáʿ.jpg",
@@ -2890,6 +2918,13 @@
     "license": "Public domain",
     "artist": "AnonymousUnknown author"
   },
+  "person:tirumala-nayaka": {
+    "file": "/portraits/tirumala-nayaka.jpg",
+    "title": "File:Tnayak-edited.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Tnayak-edited.JPG",
+    "license": "Public domain",
+    "artist": "K.ManojNayak"
+  },
   "person:tishyaraksha": {
     "file": "/portraits/tishyaraksha.jpg",
     "title": "File:Asoka's Queen.jpg",
@@ -3067,6 +3102,13 @@
     "page": "https://commons.wikimedia.org/wiki/File:Yusuf_Adil_Shah.jpg",
     "license": "CC0",
     "artist": "Kamal Muhammad; Chand Muhammad (17th century)"
+  },
+  "person:zain-ul-abidin": {
+    "file": "/portraits/zain-ul-abidin.jpg",
+    "title": "File:Story of the King of Kashmir from the Anwar-i suhayli of Husayn Wa’iz Kashifi. probably Herat, c. 1480. Smithsonian The Art and History Collection, LTS1995.2.155 (King detail).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Story_of_the_King_of_Kashmir_from_the_Anwar-i_suhayli_of_Husayn_Wa%E2%80%99iz_Kashifi._probably_Herat,_c._1480._Smithsonian_The_Art_and_History_Collection,_LTS1995.2.155_(King_detail).jpg",
+    "license": "Public domain",
+    "artist": "c. 1480 artist"
   },
   "person:zeb-un-nisa": {
     "file": "/portraits/zeb-un-nisa.jpg",

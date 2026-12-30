@@ -1,0 +1,42 @@
+[
+  {
+    "id": "chapter:kashmir",
+    "type": "chapter",
+    "title": "Kashmir: Lalitaditya to the last Sultan",
+    "order": 4.7,
+    "from": {
+      "value": "0625",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "to": {
+      "value": "1586",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "hook": "A valley that kept its own history: Lalitaditya's Sun Temple, the iron queen Didda, Kalhana's River of Kings, Zain-ul-Abidin's tolerant court, and Habba Khatoon's songs when Akbar took it all.",
+    "shape": "tree",
+    "roots": [
+      "person:durlabhavardhana",
+      "person:avantivarman",
+      "person:didda",
+      "person:rinchan",
+      "person:yusuf-shah-chak"
+    ],
+    "lists": [
+      {
+        "title": "Kashmir's historian",
+        "members": [
+          "person:kalhana"
+        ],
+        "word": "Historian"
+      }
+    ],
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/History_of_Kashmir"
+      }
+    ]
+  }
+]

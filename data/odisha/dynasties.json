@@ -1,0 +1,44 @@
+[
+  {
+    "id": "dynasty:eastern-ganga",
+    "type": "dynasty",
+    "name": "Eastern Ganga",
+    "founded": {
+      "value": "1078",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1434",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eastern_Ganga_dynasty"
+      }
+    ]
+  },
+  {
+    "id": "dynasty:suryavamsa-gajapati",
+    "type": "dynasty",
+    "name": "Suryavamsa Gajapati",
+    "founded": {
+      "value": "1434",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "ended": {
+      "value": "1541",
+      "precision": "year",
+      "certainty": "estimated"
+    },
+    "sources": [
+      {
+        "ref": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gajapati_Empire"
+      }
+    ]
+  }
+]
