@@ -244,6 +244,7 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
   return (
     <div ref={wrap} className="fixed inset-0 bg-bg">
       <ReactFlow
+        proOptions={{ hideAttribution: true }}
         nodes={nodes}
         edges={[]}
         nodeTypes={nodeTypes}

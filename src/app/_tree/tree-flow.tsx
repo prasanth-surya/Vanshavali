@@ -603,6 +603,7 @@ function Inner({ worlds }: { worlds: Worlds }) {
       <ShowAllContext value={showAll}>
       <TourContext value={startTour}>
       <ReactFlow
+        proOptions={{ hideAttribution: true }}
         nodes={treeNodes}
         edges={treeEdges}
         nodeTypes={nodeTypes}
