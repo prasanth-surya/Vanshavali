@@ -2,14 +2,15 @@
 
 import "@xyflow/react/dist/style.css";
 import { Background, BackgroundVariant, Controls, Handle, Panel as FlowPanel, PanOnScrollMode, Position, ReactFlow, ReactFlowProvider, useReactFlow, type Node, type NodeMouseHandler, type NodeProps, type Viewport } from "@xyflow/react";
-import { Menu, Swords, X } from "lucide-react";
+import { Swords, X } from "lucide-react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { YearRule, YearRuleAcross, type YearRuleAcrossNode, type YearRuleNode } from "@/app/_tree/chapter-nodes";
 import type { Detail } from "@/app/_tree/nodes";
-import { DirectionButton, FamousToggle, Switch } from "@/app/_tree/switches";
-import { SearchButton, SearchModal, useSearchShortcut } from "@/app/_tree/search-modal";
+import { DirectionButton, FamousToggle } from "@/app/_tree/switches";
+import { SearchModal, useSearchShortcut } from "@/app/_tree/search-modal";
+import { Navbar, NAV_H } from "@/components/navbar";
 import type { FindItem } from "@/lib/search";
 import { YearRail } from "@/app/_tree/year-rail";
 import { ageOf } from "@/lib/tree/timeline";
@@ -134,15 +135,15 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
   // the rail (on a phone, zoomed so both columns fit); years across, the
   // first war at the left under the bar.
   const left = useCallback(() => (across ? 24 : window.matchMedia(SHEET).matches ? 12 : RAIL + 20), [across]);
-  const homeZoom = useCallback(() => (across ? Math.min(1, (window.innerHeight - 200) / (map.h + 8)) : window.matchMedia(SHEET).matches ? Math.min(1, (window.innerWidth - 24) / (map.w + 8)) : 1), [map, across]);
+  const homeZoom = useCallback(() => (across ? Math.min(1, ((window.innerHeight - NAV_H) - 200) / (map.h + 8)) : window.matchMedia(SHEET).matches ? Math.min(1, (window.innerWidth - 24) / (map.w + 8)) : 1), [map, across]);
   // Years across, the rows sit in the middle of the room between the bar and the rail.
-  const top = useCallback(() => (across ? Math.max(100, 70 + (window.innerHeight - 64 - 70 - map.h * homeZoom()) / 2) : 90), [across, map, homeZoom]);
+  const top = useCallback(() => (across ? Math.max(100, 70 + ((window.innerHeight - NAV_H) - 64 - 70 - map.h * homeZoom()) / 2) : 90), [across, map, homeZoom]);
   const jump = useCallback(
     (id: string, zoom = homeZoom()) => {
       const w = byId.get(id);
       if (!w) return;
       setChosen(id);
-      const dy = window.matchMedia(SHEET).matches && !across ? (window.innerHeight * 0.22) / zoom : 0;
+      const dy = window.matchMedia(SHEET).matches && !across ? ((window.innerHeight - NAV_H) * 0.22) / zoom : 0;
       flow.setCenter(w.x + w.w / 2, w.y + w.h / 2 + dy, { zoom, duration: 600 });
     },
     [byId, flow, homeZoom, across],
@@ -270,7 +271,9 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
   const topCount = maps.downTop.ids.length;
 
   return (
-    <div ref={wrap} className="fixed inset-0 bg-bg">
+    <>
+    <Navbar current="wars" onMenu={() => setMenuOpen((o) => !o)} menuOpen={menuOpen} onSearch={openSearch} />
+    <div ref={wrap} className="fixed inset-x-0 bottom-0 bg-bg" style={{ top: NAV_H }}>
       <ReactFlow
         proOptions={{ hideAttribution: true }}
         nodes={nodes}
@@ -304,14 +307,6 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
         <YearRail ticks={map.ticks} ages={map.ages} across={across} />
         <Controls showInteractive={false} position="bottom-left" />
         <FlowPanel position="top-left" className={`!m-3 flex flex-col items-start gap-2 ${across ? "" : "md:!ml-[104px]"}`}>
-          <div className="flex flex-wrap items-center gap-1.5 rounded-2xl border border-border bg-card/92 p-1.5 shadow-[0_8px_24px_-12px_rgb(0_0_0/0.4)] backdrop-blur-md">
-            <button type="button" onClick={() => setMenuOpen((o) => !o)} aria-label="Menu" aria-expanded={menuOpen} className="grid size-9 place-items-center rounded-xl transition-colors hover:bg-fg/8">
-              <Menu className="size-5" aria-hidden="true" />
-            </button>
-            <span className="pr-1 text-sm font-semibold tracking-tight max-sm:hidden">Vanshavali</span>
-            <Switch compact />
-            <SearchButton onOpen={openSearch} />
-          </div>
           {who && (
             <Link href="/wars" className="inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-card px-2.5 py-1 text-[12px] font-semibold text-accent shadow-sm hover:bg-accent/10">
               Wars of {whoName ?? "one person"}
@@ -345,7 +340,6 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
             </button>
           </div>
           <p className="mt-1 text-[13px] text-muted">{across ? "Every war along the years, oldest at the left. Scroll to move through time. Click a war to read it." : "Every war down the years, oldest at the top. Scroll to move through time. Click a war to read it."}</p>
-          <Switch />
           <FamousToggle on={famousOnly} onChange={setFamousOnly} note={`${topCount} wars to remember`} />
           <DirectionButton across={across} onChange={setAcross} />
           <p className="mt-2 text-[12px] text-muted tabular-nums" role="status">
@@ -380,5 +374,6 @@ function Inner({ cards, maps, periods }: { cards: WarCardData[]; maps: WarMaps; 
         </aside>
       )}
     </div>
+    </>
   );
 }

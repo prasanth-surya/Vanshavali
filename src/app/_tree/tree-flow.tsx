@@ -15,7 +15,7 @@ import {
   type OnNodesChange,
   type Viewport,
 } from "@xyflow/react";
-import { Crown, History, ListTree, MapPin, Menu, Swords, X } from "lucide-react";
+import { Crown, History, ListTree, MapPin, Swords, X } from "lucide-react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
@@ -26,7 +26,8 @@ import { idToSlug } from "@/lib/graph/queries";
 import { useAllWorld } from "./use-all-world";
 import { ChapterBox, EventCard, RowLabel, YearRule, type ChapterBoxNode, type EventCardNode, type RowLabelNode, type YearRuleNode } from "./chapter-nodes";
 import { edgeTypes, MARKER, TreeMarkers } from "./edges";
-import { SearchButton, SearchModal, useSearchShortcut } from "./search-modal";
+import { SearchModal, useSearchShortcut } from "./search-modal";
+import { Navbar, NAV_H } from "@/components/navbar";
 import { relatedTo } from "./highlight";
 import { PersonCard, type Detail, type PersonCardNode } from "./nodes";
 import { EventPanel, HoverCard } from "./panels";
@@ -34,7 +35,7 @@ import { Panel } from "./panel";
 import { QuietContext, ShowAllContext, TourContext } from "./quiet";
 import { buildTour, chapterSlug, nextChapter } from "@/lib/tree/tour";
 import { TourBar } from "./tour-bar";
-import { FamousToggle, LinesButton, Switch, YearPicker } from "./switches";
+import { FamousToggle, LinesButton, YearPicker } from "./switches";
 import { YearRail } from "./year-rail";
 
 type CanvasNode = PersonCardNode | ChapterBoxNode | RowLabelNode | EventCardNode | YearRuleNode;
@@ -359,7 +360,7 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
       // chapter opens at its top, where the oldest people are.
       const left = window.matchMedia(SHEET).matches ? 16 : 380;
       const vw = window.innerWidth - left - 24;
-      const vh = window.innerHeight - 48;
+      const vh = window.innerHeight - NAV_H - 48;
       // Never so far out that the box folds to its cover.
       // A huge box is not shrunk to fit: it opens at a readable zoom on its founder.
       const zoom = Math.max(0.32, (COVER_PX + 60) / c.h, Math.min(vw / c.w, vh / c.h) * 0.96);
@@ -666,7 +667,9 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
   const chosenCard: EventCardData | undefined = chosenEvent ? eventsById.get(chosenEvent) : undefined;
 
   return (
-    <div className="fixed inset-0 bg-bg">
+    <>
+    <Navbar current="people" onMenu={() => setMenuOpen((o) => !o)} menuOpen={menuOpen} onSearch={openSearch} />
+    <div className="fixed inset-x-0 bottom-0 bg-bg" style={{ top: NAV_H }}>
       <QuietContext value={setQuiet}>
       <ShowAllContext value={showAll}>
       <TourContext value={startTour}>
@@ -710,16 +713,6 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
             covered near the pointer. */}
         {/* Top left: the menu button and the two switches. The guide itself
             (search, chapters, key) lives in a drawer, out of the way. */}
-        <FlowPanel position="top-left" className="!m-3 flex flex-col items-start gap-2 md:!ml-[104px]">
-          <div className="flex flex-wrap items-center gap-1.5 rounded-2xl border border-border bg-card/92 p-1.5 shadow-[0_8px_24px_-12px_rgb(0_0_0/0.4)] backdrop-blur-md">
-            <button type="button" onClick={() => setMenuOpen((o) => !o)} aria-label="Menu" aria-expanded={menuOpen} className="grid size-9 place-items-center rounded-xl transition-colors hover:bg-fg/8">
-              <Menu className="size-5" aria-hidden="true" />
-            </button>
-            <span className="pr-1 text-sm font-semibold tracking-tight max-sm:hidden">Vanshavali</span>
-            <Switch current="people" compact />
-            <SearchButton onOpen={openSearch} />
-          </div>
-        </FlowPanel>
         {/* The quick look at whichever card the pointer rests on: top right,
             one fixed size, in ink so it reads as a note and not as a card;
             it steps left when the details panel is open on that side. */}
@@ -749,7 +742,6 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
             </button>
           </div>
           <p className="mt-1 text-[13px] text-muted">Oldest at the top. Zoom in on a chapter to see its people. Click a card to see who they were, or take a chapter&apos;s tour. Search finds anyone, any war, any chapter.</p>
-          <Switch current="people" />
           <FamousToggle on={famousOnly} onChange={toggleFamous} note={loading ? "Loading everyone…" : `${worlds.famous.people.length} people to remember`} />
           <LinesButton one={oneLine} onChange={setOneLine} />
           <YearPicker year={year} range={yearRange} note={yearNote} onChange={pickYear} />
@@ -814,6 +806,7 @@ function Inner({ worlds, loadAll, loaded, loading }: { worlds: Worlds; loadAll: 
       {chosenNode && <Panel node={chosenNode} onClose={() => setChosen(null)} onJump={jump} />}
       {chosenCard && <EventPanel card={chosenCard} chapter={chapterFor(world, chosenCard.id)?.title} onClose={() => setChosenEvent(null)} />}
     </div>
+    </>
   );
 }
 

@@ -5,8 +5,9 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import { Portrait } from "@/components/portrait";
-import { SearchButton, SearchModal } from "@/app/_tree/search-modal";
-import { FamousToggle, Switch } from "@/app/_tree/switches";
+import { SearchModal } from "@/app/_tree/search-modal";
+import { FamousToggle } from "@/app/_tree/switches";
+import { Navbar } from "@/components/navbar";
 import { chapterTone } from "@/lib/tree/tones";
 import type { TreeNode } from "@/lib/tree/tree";
 import { rankOf } from "@/lib/tree/tour";
@@ -60,6 +61,8 @@ export function PhoneView({ famous }: { famous: CanvasWorld }) {
   const rank = rankOf;
 
   return (
+    <>
+    <Navbar current="people" onSearch={() => { if (!loaded) void loadAll(); setSearchOpen(true); }} />
     <main className="mx-auto min-h-dvh w-full max-w-xl px-3 pt-3 pb-16">
       <header className="rounded-2xl border border-border bg-card p-3 shadow-[0_8px_24px_-12px_rgb(0_0_0/0.4)]">
         <p className="text-xs text-muted">Vanshavali · the history of India</p>
@@ -67,14 +70,12 @@ export function PhoneView({ famous }: { famous: CanvasWorld }) {
           <Crown className="size-5 text-accent" aria-hidden="true" />
           India&apos;s story, chapter by chapter
         </h1>
-        <Switch current="people" />
         <FamousToggle on={famousOnly} onChange={(on) => { if (!on) void loadAll(); setFamousOnly(on); }} note={loading ? "Loading everyone…" : `${famous.people.length} people to remember`} />
         <nav aria-label="More" className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[12px] font-medium">
           <Link href="/map" className="text-muted underline-offset-4 hover:underline">Map</Link>
           <Link href="/text" className="text-muted underline-offset-4 hover:underline">Text version</Link>
           <Link href="/changes" className="text-muted underline-offset-4 hover:underline">What changed</Link>
         </nav>
-        <SearchButton onOpen={() => { if (!loaded) void loadAll(); setSearchOpen(true); }} className="mt-2 h-10 w-full justify-start text-[14px]" />
         <SearchModal
           open={searchOpen}
           onClose={() => setSearchOpen(false)}
@@ -146,6 +147,7 @@ export function PhoneView({ famous }: { famous: CanvasWorld }) {
       </ol>
       {tour && <PhoneTour world={world} chapter={tour} short={famousOnly} onShort={setFamousOnly} onChapter={setTour} onClose={() => setTour(null)} />}
     </main>
+    </>
   );
 }
 

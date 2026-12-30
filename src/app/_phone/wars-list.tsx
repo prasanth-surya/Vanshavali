@@ -3,7 +3,8 @@
 import { Check, Minus, Swords, X } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { FamousToggle, Switch } from "@/app/_tree/switches";
+import { FamousToggle } from "@/app/_tree/switches";
+import { Navbar } from "@/components/navbar";
 import { chapterTone } from "@/lib/tree/tones";
 import type { WarCard, WarSide } from "@/lib/tree/wars";
 import type { Period } from "@/app/wars/_wars/wars-flow";
@@ -21,6 +22,8 @@ export function WarsList({ cards, periods }: { cards: WarCard[]; periods: Period
   const top = cards.filter((c) => c.top).length;
 
   return (
+    <>
+    <Navbar current="wars" />
     <main className="mx-auto min-h-dvh w-full max-w-xl px-3 pt-3 pb-16">
       <header className="rounded-2xl border border-border bg-card p-3 shadow-[0_8px_24px_-12px_rgb(0_0_0/0.4)]">
         <p className="text-xs text-muted">Vanshavali · the history of India</p>
@@ -28,7 +31,6 @@ export function WarsList({ cards, periods }: { cards: WarCard[]; periods: Period
           <Swords className="size-5 text-accent" aria-hidden="true" />
           The wars, year by year
         </h1>
-        <Switch current="wars" />
         <FamousToggle on={topOnly} onChange={setTopOnly} note={`${top} wars to remember`} />
       </header>
 
@@ -70,6 +72,7 @@ export function WarsList({ cards, periods }: { cards: WarCard[]; periods: Period
         })}
       </ol>
     </main>
+    </>
   );
 }
 

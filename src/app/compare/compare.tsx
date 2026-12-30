@@ -7,7 +7,7 @@ import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useId, useMemo, useState, type ReactNode } from "react";
 import { Portrait } from "@/components/portrait";
 import { ordinal } from "@/components/history-ui";
-import { Switch } from "@/app/_tree/switches";
+import { Navbar } from "@/components/navbar";
 import type { Fact } from "@/lib/compare";
 
 const yearText = (y: number) => (y < 0 ? `${-y} BCE` : `${y}`);
@@ -57,6 +57,8 @@ export function Compare({ facts }: { facts: Fact[] }) {
   const pct = (y: number) => `${Math.min(100, Math.max(0, ((y - from) / (to - from || 1)) * 100))}%`;
 
   return (
+    <>
+    <Navbar current="compare" />
     <main className="mx-auto min-h-dvh w-full max-w-4xl px-3 pt-3 pb-16 sm:px-6">
       <header className="rounded-2xl border border-border bg-card p-4 shadow-[0_8px_24px_-12px_rgb(0_0_0/0.4)]">
         <p className="text-xs text-muted">Vanshavali · the history of India</p>
@@ -64,7 +66,6 @@ export function Compare({ facts }: { facts: Fact[] }) {
           <ArrowLeftRight className="size-5 text-accent" aria-hidden="true" />
           Compare two rulers
         </h1>
-        <Switch current="compare" />
       </header>
 
       <section className="mt-3 grid grid-cols-[1fr_auto_1fr] items-start gap-2 sm:gap-4">
@@ -118,6 +119,7 @@ export function Compare({ facts }: { facts: Fact[] }) {
         </div>
       </section>
     </main>
+    </>
   );
 }
 

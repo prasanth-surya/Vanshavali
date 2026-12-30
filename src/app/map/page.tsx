@@ -1,7 +1,7 @@
 import { MapPin, Swords } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Switch } from "@/app/_tree/switches";
+import { Navbar } from "@/components/navbar";
 import type { Pin } from "@/components/mini-map";
 import { ZoomMap } from "@/components/zoom-map";
 import { getGraph } from "@/lib/graph";
@@ -60,6 +60,8 @@ export default function MapPage() {
   const busiest = [...byPlace.values()].sort((a, b) => b.events.length - a.events.length || a.place.name.localeCompare(b.place.name));
 
   return (
+    <>
+    <Navbar current="map" />
     <main className="mx-auto w-full max-w-5xl px-4 py-4 md:px-6 md:py-6">
       <header className="rounded-2xl border border-border bg-card p-4 shadow-[0_8px_24px_-12px_rgb(0_0_0/0.4)] sm:p-5">
         <p className="text-xs text-muted">Vanshavali · the history of India</p>
@@ -67,7 +69,6 @@ export default function MapPage() {
           <MapPin className="size-5 text-accent" aria-hidden="true" />
           Where it happened
         </h1>
-        <Switch current="map" />
         <p className="mt-3 text-[13px] text-muted">
           {events.length} events on {byPlace.size} places. Red is a war, the rest are treaties, buildings and finds; the big dots are the ones every school book has. Rest on a dot to see what happened there, tap it to read. Scroll or pinch to zoom in, drag to move about.
         </p>
@@ -105,5 +106,6 @@ export default function MapPage() {
         </ol>
       </section>
     </main>
+    </>
   );
 }

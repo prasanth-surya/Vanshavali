@@ -1,6 +1,7 @@
 import { BookOpen, CalendarDays, Flag, Hourglass, Landmark, MapPin, Network, Pickaxe, Scroll, Skull } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Navbar } from "@/components/navbar";
 import { notFound } from "next/navigation";
 import { BattleIcon, roleIcon, roleLabel } from "@/components/history-ui";
 import { consortWord } from "@/lib/tree/tree";
@@ -48,6 +49,8 @@ export default async function EventPage({ params }: PageProps<"/e/[id]">) {
   const tints = ["border-accent/40 bg-accent/6", "border-bad/40 bg-bad/6", "border-border bg-fg/4"];
 
   return (
+    <>
+    <Navbar current="wars" />
     <main className="mx-auto w-full max-w-3xl px-5 py-8 md:py-12">
       <nav className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
         <Link href="/" className="underline-offset-4 hover:underline">
@@ -173,5 +176,6 @@ export default async function EventPage({ params }: PageProps<"/e/[id]">) {
         </p>
       )}
     </main>
+    </>
   );
 }

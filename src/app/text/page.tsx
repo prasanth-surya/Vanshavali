@@ -1,7 +1,7 @@
 import { ListTree } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Switch } from "@/app/_tree/switches";
+import { Navbar } from "@/components/navbar";
 import { getGraph } from "@/lib/graph";
 import { idToSlug } from "@/lib/graph/queries";
 import { rankOf } from "@/lib/tree/tour";
@@ -19,6 +19,8 @@ export default function TextPage() {
   const world = worldOf(getGraph());
   const byYear = (a: { year?: number }, b: { year?: number }) => (a.year ?? 9999) - (b.year ?? 9999);
   return (
+    <>
+    <Navbar current="people" />
     <main className="mx-auto w-full max-w-3xl px-5 py-6 md:py-10">
       <header className="rounded-2xl border border-border bg-card p-4 shadow-[0_8px_24px_-12px_rgb(0_0_0/0.4)] sm:p-5">
         <p className="text-xs text-muted">Vanshavali · the history of India</p>
@@ -26,7 +28,6 @@ export default function TextPage() {
           <ListTree className="size-5 text-accent" aria-hidden="true" />
           The whole story as text
         </h1>
-        <Switch current="people" />
         <p className="mt-3 text-[13px] text-muted">
           Everything on the canvas, as a list: {world.chapters.length} chapters, {world.people.length} people, {world.battles.length} wars. Each name opens its page.
         </p>
@@ -105,5 +106,6 @@ export default function TextPage() {
         );
       })}
     </main>
+    </>
   );
 }

@@ -1,6 +1,7 @@
 import { Lightbulb, Network, Swords, Users } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Navbar } from "@/components/navbar";
 import { notFound } from "next/navigation";
 import { BattleIcon, ordinal, ReignBar, RoleBadge, StatTile, type Role } from "@/components/history-ui";
 import { SourceList } from "@/components/source-list";
@@ -78,6 +79,8 @@ export default async function PersonPage({ params }: PageProps<"/p/[id]">) {
   const tone = roleTone[role];
 
   return (
+    <>
+    <Navbar current="people" />
     <main className="mx-auto w-full max-w-3xl px-5 py-8 md:py-12">
       <nav className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted">
         <Link href="/" className="underline-offset-4 hover:underline">
@@ -222,5 +225,6 @@ export default async function PersonPage({ params }: PageProps<"/p/[id]">) {
         </p>
       )}
     </main>
+    </>
   );
 }

@@ -4,7 +4,7 @@ import { ArrowRight, Check, GraduationCap, RotateCcw, X } from "lucide-react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { Switch } from "@/app/_tree/switches";
+import { Navbar } from "@/components/navbar";
 import type { Question, Quiz as QuizData } from "@/lib/quiz";
 
 const ROUND = 10;
@@ -85,6 +85,8 @@ export function Quiz({ quiz }: { quiz: QuizData }) {
   const verdict = (s: number) => (s === ROUND ? "Perfect. You know this chapter cold." : s >= 8 ? "Very good. A couple more and it is yours." : s >= 5 ? "Half way there. Read the ones you missed." : "A start. Open the pages and come back.");
 
   return (
+    <>
+    <Navbar current="quiz" />
     <main className="mx-auto min-h-dvh w-full max-w-2xl px-3 pt-3 pb-16 sm:px-6">
       <header className="rounded-2xl border border-border bg-card p-4 shadow-[0_8px_24px_-12px_rgb(0_0_0/0.4)]">
         <p className="text-xs text-muted">Vanshavali · the history of India</p>
@@ -92,7 +94,6 @@ export function Quiz({ quiz }: { quiz: QuizData }) {
           <GraduationCap className="size-5 text-accent" aria-hidden="true" />
           Quiz
         </h1>
-        <Switch current="quiz" />
         <label className="mt-3 flex items-center gap-2 text-[13px]">
           <span className="shrink-0 font-semibold text-muted">Chapter</span>
           <select value={chapter} onChange={(e) => setChapter(e.target.value)} className="h-10 min-w-0 flex-1 rounded-xl border border-border bg-bg px-3 text-[13px] font-semibold outline-none focus:border-accent">
@@ -172,5 +173,6 @@ export function Quiz({ quiz }: { quiz: QuizData }) {
 
       {round.length === 0 && pool.length < ROUND && <p className="mt-3 text-center text-[13px] text-muted">Not enough questions for this chapter yet.</p>}
     </main>
+    </>
   );
 }

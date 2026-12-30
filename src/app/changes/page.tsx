@@ -1,6 +1,6 @@
 import { History } from "lucide-react";
 import type { Metadata } from "next";
-import { Switch } from "@/app/_tree/switches";
+import { Navbar } from "@/components/navbar";
 import changes from "../../../data/changes.json";
 
 export const metadata: Metadata = {
@@ -13,6 +13,8 @@ export default function ChangesPage() {
   const list = changes as { date: string; title: string; items: string[] }[];
   const when = (d: string) => new Date(`${d}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
   return (
+    <>
+    <Navbar current="people" />
     <main className="mx-auto w-full max-w-2xl px-5 py-6 md:py-10">
       <header className="rounded-2xl border border-border bg-card p-4 shadow-[0_8px_24px_-12px_rgb(0_0_0/0.4)] sm:p-5">
         <p className="text-xs text-muted">Vanshavali · the history of India</p>
@@ -20,7 +22,6 @@ export default function ChangesPage() {
           <History className="size-5 text-accent" aria-hidden="true" />
           What changed
         </h1>
-        <Switch current="people" />
       </header>
       <ol className="mt-4 grid gap-4">
         {list.map((c) => (
@@ -36,5 +37,6 @@ export default function ChangesPage() {
         ))}
       </ol>
     </main>
+    </>
   );
 }
